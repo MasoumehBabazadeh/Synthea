@@ -1,7 +1,9 @@
-build/
-engine/
-output/
+# generated at run time (repository root only - do NOT match omansynth/build/)
+/build/
+/engine/
+/output/
+/java/build/
 __pycache__/
 *.pyc
 .pytest_cache/
-java/build/
+.DS_Store

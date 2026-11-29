@@ -1,0 +1,155 @@
+"""Assemble the complete Oman module set for a Synthea run.
+
+Output: a directory passed to Synthea with ``-d`` (local modules override the
+upstream module of the same relative path and add new ones) plus a manifest
+describing what was done to every module and why.
+"""
+from __future__ import annotations
+
+import json
+import shutil
+from pathlib import Path
+from typing import Any
+
+import yaml
+
+from ..paths import CALIBRATION, CUSTOM_MODULES, EPI, ROOT
+from . import cancer, genetics, stock_patches
+from .engine import list_stock_modules, read_stock_resource
+from .patching import apply_ops, disabled_module, validate_module
+from .templates import _detection_block, _onset_block, chronic_module
+
+Json = dict[str, Any]
+VENDOR_DIR = ROOT / "modules" / "vendor" / "tietai"
+
+
+def _yaml(name: str) -> Json:
+    with open(EPI / name) as f:
+        return yaml.safe_load(f)
+
+
+def load_factors(path: Path | None = None) -> dict[str, float]:
+    path = path or CALIBRATION / "factors.yaml"
+    if not path.exists():
+        return {}
+    data = yaml.safe_load(open(path)) or {}
+    return {k: float(v) for k, v in (data.get("factors") or {}).items()}
+
+
+def _stock(name: str) -> Json:
+    return json.loads(read_stock_resource(f"modules/{name}"))
+
+
+def replace_onset(module: Json, key: str, spec: Json, factor: float) -> Json:
+    """Swap a vendored module's generic onset block for an Oman onset model."""
+    st = module["states"]
+    for n in [n for n in st if n.startswith("Onset_Age_")]:
+        del st[n]
+    truth = f"oman_true_{key}"
+    block = _onset_block(f"Oman_{key}", spec["onset"], factor, f"Oman_{key}_Truth", st)
+    st["Initial"] = dict({"type": "Initial", "remarks": [
+        "Oman onset model (config/epidemiology/vendor_modules.yaml)"]}, **block)
+    st.setdefault("Terminal", {"type": "Terminal"})
+    entry = _detection_block(f"Oman_{key}", spec.get("diagnosis", {"at_onset": 1.0}),
+                             "Onset_Entry", st)
+    st[f"Oman_{key}_Truth"] = {"type": "SetAttribute", "attribute": truth, "value": True,
+                               "direct_transition": entry}
+    module.setdefault("remarks", []).extend(f"Oman source: {s}" for s in spec.get("sources", []))
+    validate_module(module)
+    return module
+
+
+def build_modules(out_dir: Path, factors: dict[str, float] | None = None) -> Json:
+    factors = factors if factors is not None else load_factors()
+    if out_dir.exists():
+        shutil.rmtree(out_dir)
+    out_dir.mkdir(parents=True)
+    modules: dict[str, Json] = {}
+    manifest: dict[str, Json] = {}
+
+    def put(rel: str, mod: Json, action: str, why: str, source: str = "") -> None:
+        validate_module(mod)
+        modules[rel] = mod
+        manifest[rel] = {"action": action, "why": why, "source": source}
+
+    tuning = _yaml("module_tuning.yaml")
+    # 1) disabled upstream modules
+    for rel, why in tuning["disable"].items():
+        put(rel, disabled_module(rel, why), "disable", why)
+    # 2) declaratively tuned upstream modules
+    for rel, spec in tuning["tune"].items():
+        ops = []
+        for op in spec["ops"]:
+            op = dict(op)
+            if op.get("calibrate") and op["calibrate"] in factors:
+                op["factor"] = op["factor"] * factors[op["calibrate"]]
+            ops.append(op)
+        put(rel, apply_ops(_stock(rel), ops), "tune", spec["why"], spec.get("source", ""))
+    # 3) structural cardiometabolic patches
+    cm = _yaml("cardiometabolic.yaml")
+    put("hypertension.json",
+        stock_patches.patch_hypertension(_stock("hypertension.json"), cm["hypertension"],
+                                         factors.get("hypertension", 1.0)),
+        "oman", "Onset fitted to STEPS 2025 + undiagnosed phase", "A: STEPS 2025")
+    put("metabolic_syndrome_disease.json",
+        stock_patches.patch_diabetes(_stock("metabolic_syndrome_disease.json"),
+                                     cm["type2_diabetes"], factors.get("type2_diabetes", 1.0)),
+        "oman", "Diabetes/prediabetes onset fitted to STEPS 2025", "A: STEPS 2025")
+    put("metabolic_syndrome_care.json",
+        stock_patches.patch_diabetes_care(_stock("metabolic_syndrome_care.json"),
+                                          cm["type2_diabetes"]),
+        "oman", "Undiagnosed-diabetes detection gate", "A: STEPS 2025 awareness")
+    cvd = {n: _stock(f"{n}.json") for n in ("myocardial_infarction",
+                                             "stable_ischemic_heart_disease", "stroke",
+                                             "atrial_fibrillation")}
+    cvd_factor = factors.get("cardiovascular", 1.0)
+    mult = {k: min(1.0, v * factors.get(k, 1.0) * cvd_factor)
+            for k, v in cm["cardiovascular"]["risk_multipliers"].items()}
+    stock_patches.patch_cvd(cvd, mult)
+    for n, mod in cvd.items():
+        put(f"{n}.json", mod, "oman", f"US risk-equation events x{mult[n]:.3f}",
+            "A: STEPS 2025 CVD history; C: GBD 2021 Oman")
+    put("oman_lifestyle.json", stock_patches.lifestyle_module(cm["tobacco"]), "new",
+        "Oman tobacco / alcohol-dependence rates", "A: STEPS 2025")
+    put("oman_body_weight.json", stock_patches.body_weight_module(_yaml("anthropometry.yaml")),
+        "new", "Person-specific adult weight gain (BMI spread)", "A: STEPS 2025 BMI")
+    # 4) cancers
+    cc = _yaml("cancers.yaml")
+    put("breast_cancer.json", cancer.patch_breast(_stock("breast_cancer.json"), cc,
+                                                  factors.get("breast_cancer", 1.0)),
+        "oman", "Lifetime risk & onset age from Oman Cancer Registry", "A: Oman NCR 2020-21")
+    for key, mod in cancer.generated_cancer_modules(cc, factors).items():
+        put(f"{key}.json", mod, "new", "Registry-derived cancer incidence", "A: Oman NCR 2020-21")
+    # 5) generated chronic conditions
+    for key, spec in _yaml("chronic_conditions.yaml").items():
+        put(f"{key}.json", chronic_module(key, spec, factors.get(key, 1.0)), "new",
+            spec["name"], "; ".join(spec.get("sources", [])))
+    # 6) genetics
+    for key, mod in genetics.build_genetics_modules(_yaml("genetics.yaml")).items():
+        put(f"{key}.json", mod, "new", "Consanguinity-adjusted inherited blood disorders",
+            "A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys")
+    # 7) vendored TIET-AI modules with Oman onset
+    for key, spec in _yaml("vendor_modules.yaml").items():
+        mod = json.load(open(VENDOR_DIR / f"{key}.json"))
+        if spec.get("keep_upstream_onset"):
+            put(f"{key}.json", mod, "vendor", "TIET-AI module, upstream onset kept")
+            continue
+        if spec.get("registry_site"):
+            spec = dict(spec, onset=cancer.registry_onset(cc, [spec["registry_site"]]))
+        put(f"{key}.json", replace_onset(mod, key, spec, factors.get(key, 1.0)), "vendor+oman",
+            "TIET-AI module with Oman onset/undiagnosed model",
+            "; ".join(spec.get("sources", [])))
+    # 8) hand-written Oman modules (if any) in modules/oman/
+    for path in sorted(CUSTOM_MODULES.glob("*.json")):
+        put(path.name, json.load(open(path)), "custom", "hand-written Oman module")
+
+    for rel, mod in modules.items():
+        dest = out_dir / rel
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        with open(dest, "w") as f:
+            json.dump(mod, f, indent=1)
+    for rel in list_stock_modules():
+        if rel not in manifest and "/" not in rel:
+            manifest[rel] = {"action": "keep", "why": "no Oman-specific evidence of material "
+                             "difference (acute/universal condition)", "source": ""}
+    return manifest

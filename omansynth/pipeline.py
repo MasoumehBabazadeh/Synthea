@@ -90,7 +90,11 @@ def run(cfg: RunConfig) -> dict:
     if workdir.exists():
         shutil.rmtree(workdir)
     overlay, modules = build(cfg, workdir)
-    if out.exists():
+    if out.exists() and any(out.iterdir()):
+        # Only ever wipe a folder that is recognisably a previous omansynth output.
+        if not ((out / "run_summary.json").exists() or (out / "synthea_run.log").exists()):
+            raise SystemExit(f"--output-dir {out} is not empty and is not a previous omansynth "
+                             "output; refusing to overwrite it. Choose an empty or new folder.")
         shutil.rmtree(out)
     props = write_properties(workdir / "synthea.properties", output_dir=out.resolve(),
                              formats=cfg.formats, csv_files="all",

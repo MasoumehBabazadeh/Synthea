@@ -1,7 +1,7 @@
 """Command-line interface.
 
     python -m omansynth run       --population 5000 --seed 7 [--scope omani] [--formats csv|all]
-    python -m omansynth build     (only build overlay + modules into build/)
+    python -m omansynth build     (only write overlay + modules to build/manual/ for inspection)
     python -m omansynth validate  --csv output/csv
     python -m omansynth dashboard --csv output/csv [--out FILE.html] [--reference-date YYYYMMDD]
     python -m omansynth calibrate --population 3000 --iterations 3
@@ -19,22 +19,39 @@ from .paths import BUILD
 
 
 def _common(p: argparse.ArgumentParser) -> None:
-    p.add_argument("--config", type=Path, help="pipeline YAML (default config/pipeline.yaml)")
-    p.add_argument("-p", "--population", type=int)
-    p.add_argument("-s", "--seed", type=int)
-    p.add_argument("--clinician-seed", type=int)
-    p.add_argument("--scope", choices=["omani", "non_omani", "total"])
-    p.add_argument("--reference-date", help="YYYYMMDD simulation end date")
-    p.add_argument("--output-dir")
-    p.add_argument("--formats", nargs="+", help="csv | fhir | ccda | text | json | all")
-    p.add_argument("--csv-files", nargs="+", help="subset of CSV tables (default: all)")
-    p.add_argument("--include-deceased", action="store_true", default=None)
-    p.add_argument("--years-of-history", type=int)
-    p.add_argument("--java-heap")
-    p.add_argument("--no-ground-truth", action="store_true")
-    p.add_argument("--no-validate", action="store_true")
-    p.add_argument("--no-dashboard", action="store_true")
-    p.add_argument("--factors-file")
+    """Run options. Every option is optional: unset ones fall back to
+    config/pipeline.yaml (defaults shown in brackets)."""
+    g = p.add_argument_group("population & simulation")
+    g.add_argument("-p", "--population", type=int, help="number of LIVING patients [1000]")
+    g.add_argument("-s", "--seed", type=int, help="random seed, reproducible [2025]")
+    g.add_argument("--clinician-seed", type=int, help="provider-assignment seed [= --seed]")
+    g.add_argument("--scope", choices=["omani", "non_omani", "total"],
+                   help="Omani nationals, expatriates or whole resident population [omani]")
+    g.add_argument("--reference-date", help="YYYYMMDD: ages anchored and simulation stopped "
+                   "here [20251231]")
+    g.add_argument("--include-deceased", action="store_true", default=None,
+                   help="also export patients who died before the reference date [off]")
+    g.add_argument("--years-of-history", type=int,
+                   help="keep only the last N years of records; 0 = whole life [0]")
+    g = p.add_argument_group("output")
+    g.add_argument("--output-dir", help="where results go; a previous run there is replaced "
+                   "[output]")
+    g.add_argument("--formats", nargs="+", help="csv | fhir | ccda | text | json | all [csv]")
+    g.add_argument("--csv-files", nargs="+",
+                   help="keep only these CSV tables, e.g. patients conditions [all]")
+    g = p.add_argument_group("optional steps (all on by default; skip to save time)")
+    g.add_argument("--no-ground-truth", action="store_true",
+                   help="skip ground_truth_*.csv (true vs diagnosed status)")
+    g.add_argument("--no-validate", action="store_true",
+                   help="skip the comparison with config/targets.yaml")
+    g.add_argument("--no-dashboard", action="store_true",
+                   help="skip the HTML epidemiology dashboard")
+    g = p.add_argument_group("advanced")
+    g.add_argument("--config", type=Path, help="alternative pipeline YAML "
+                   "[config/pipeline.yaml]")
+    g.add_argument("--java-heap", help="Java max heap, raise for big populations [4g]")
+    g.add_argument("--factors-file", help="alternative calibration factors YAML "
+                   "[config/calibration/factors.yaml]")
 
 
 def _cfg(a) -> RunConfig:
@@ -59,9 +76,11 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="omansynth", description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    r = sub.add_parser("run", help="build + simulate + post-process + validate")
+    r = sub.add_parser("run", help="build + simulate + post-process + validate + dashboard "
+                       "(the only command most users need)")
     _common(r)
-    b = sub.add_parser("build", help="build overlay and modules only")
+    b = sub.add_parser("build", help="only write the Oman overlay and all modules to "
+                       "build/manual/ (to inspect them; not needed before run)")
     _common(b)
     v = sub.add_parser("validate", help="validate an existing CSV output folder")
     v.add_argument("--csv", type=Path, required=True)
@@ -71,12 +90,14 @@ def main(argv=None) -> int:
     d.add_argument("--csv", type=Path, required=True, help="folder containing patients.csv etc.")
     d.add_argument("--out", type=Path, help="HTML path (default <csv>/../dashboard/...)")
     d.add_argument("--reference-date", help="YYYYMMDD; default = latest encounter in the data")
-    c = sub.add_parser("calibrate", help="iteratively fit calibration factors")
+    c = sub.add_parser("calibrate", help="refit config/calibration/factors.yaml "
+                       "(only after changing epidemiology YAMLs)")
     _common(c)
     c.add_argument("--iterations", type=int, default=3)
     c.add_argument("--seeds", type=int, nargs="+", default=[101])
     c.add_argument("--damping", type=float, default=0.8)
-    sub.add_parser("prepare-data", help="re-derive data/derived from data/raw")
+    sub.add_parser("prepare-data", help="re-derive data/derived from data/raw "
+                   "(only after editing data/raw)")
     a = ap.parse_args(argv)
 
     if a.cmd == "run":

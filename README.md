@@ -33,16 +33,27 @@ All CSV tables are produced, including `allergies`, `careplans`, `devices`,
 
 ## Quick start
 
-Requirements: **Java 17+**, **Python 3.9+**.
+**You need:** Java 17+ and Python 3.9+. Nothing has to be compiled.
 
 ```bash
-pip install -r requirements.txt
-python -m omansynth run --population 5000 --seed 1
+# macOS:   brew install openjdk@17 python      Ubuntu:  sudo apt install openjdk-17-jre python3-pip
+java -version                                  # must say 17 or higher
+git clone https://github.com/MasoumehBabazadeh/Synthea.git && cd Synthea
+pip install -r requirements.txt                # pyyaml, pandas, numpy
+python -m omansynth run --population 1000 --seed 1
 ```
 
+That single command builds the Oman setup, runs Synthea, post-processes,
+validates and writes the dashboard. 1,000 patients take a minute or two.
+Run it from the repository folder; `pip install -e .` also gives you an
+`omansynth` command that works from anywhere.
+
 The first run downloads the pinned Synthea release jar (~200 MB) into
-`engine/` (or set `SYNTHEA_JAR=/path/to/synthea-with-dependencies.jar`).
-Output goes to `output/`:
+`engine/` and checks its SHA-256. To use a jar you already have, set
+`SYNTHEA_JAR=/path/to/synthea-with-dependencies.jar`.
+
+Output goes to `output/` (a previous run there is replaced; a non-empty
+folder that is not an omansynth output is never deleted):
 
 ```
 output/
@@ -55,6 +66,59 @@ output/
   synthea_run.log
 ```
 
+### What you need to run and what you can skip
+
+| step | needed? | why / when |
+|---|---|---|
+| `python -m omansynth run` | **yes** | the only command needed to make data |
+| `java/build.sh` | no | the ground-truth exporter jar is prebuilt in `java/` (needs a JDK, not just a JRE) |
+| `python -m omansynth calibrate` | no | factors are already fitted in `config/calibration/factors.yaml`; rerun only after changing epidemiology YAMLs |
+| `python -m omansynth prepare-data` | no | `data/derived/` is committed; rerun only after editing `data/raw/` |
+| `python -m omansynth build` | no | `run` builds automatically; use it only to inspect the generated modules |
+| `scripts/*.py` | no | maintainer helpers (registry extraction, docs regeneration, multi-seed validation) |
+| validation / dashboard / ground truth | optional | on by default; `--no-validate`, `--no-dashboard`, `--no-ground-truth` skip them |
+
+### Where to look to change something
+
+| I want to change... | edit | notes |
+|---|---|---|
+| population size, seed, dates, formats, which CSVs | `config/pipeline.yaml` or CLI flags | `python -m omansynth run --help` lists every flag with its default |
+| age/sex pyramid, governorates, nationality mix | `config/epidemiology/demographics.yaml`, `data/derived/` | |
+| hypertension, diabetes, obesity, smoking, CVD | `config/epidemiology/cardiometabolic.yaml` | STEPS 2025 onset curves + detection rates |
+| dyslipidaemia, MASLD, vitamin D, anaemia, coeliac, PCOS... | `config/epidemiology/chronic_conditions.yaml` | schema explained at the top of the file |
+| consanguinity, sickle cell, thalassaemia, G6PD | `config/epidemiology/genetics.yaml` | |
+| cancer incidence | `config/epidemiology/cancers.yaml` | from the Oman National Cancer Registry |
+| what happens to each upstream Synthea module | `config/epidemiology/module_tuning.yaml` | `disable`, `tune` (patch ops), or `oman` (replaced) |
+| TIET-AI modules (HBV, HCV, depression, GERD...) | `config/epidemiology/vendor_modules.yaml` | Oman onset curve + undiagnosed model per module |
+| vaccination schedule | `config/epidemiology/immunizations.yaml` | |
+| BMI / height distribution | `config/epidemiology/anthropometry.yaml` | |
+| overall level of a calibrated condition | `config/calibration/factors.yaml` | multiplies that module's whole onset curve |
+| validation targets (the numbers outputs are compared against) | `config/targets.yaml` | used only by `validate`/`calibrate`, never by the simulation |
+| dashboard case definitions | `omansynth/analysis/disease_definitions.py` | SNOMED/LOINC/CVX code lists |
+
+Every value in the YAMLs carries its source and evidence tier (A = Oman official, B = Oman peer-reviewed,
+C = GCC/MENA, D = assumption). [docs/PARAMETERS.md](docs/PARAMETERS.md) lists them all.
+
+### Where are the modules?
+
+Modules come from three places and are combined at build time:
+
+1. **Upstream Synthea modules** are inside the pinned jar, not in this repo. Each one is
+   kept, tuned or disabled according to `config/epidemiology/module_tuning.yaml`.
+2. **Vendored TIET-AI modules:** `modules/vendor/tietai/*.json` (15 files, unmodified,
+   Apache-2.0). Oman onset values are applied from `vendor_modules.yaml`.
+3. **Oman modules generated from the YAMLs** (`oman_*.json`: genetics, chronic
+   conditions, cancers, lifestyle, body weight) by `omansynth/build/templates.py`,
+   `genetics.py` and `cancer.py`. They exist only after a build.
+
+To see the final JSON of every module that differs from upstream (tuned,
+replaced, generated or vendored), exactly as Synthea receives it, run
+`python -m omansynth build` and open `build/manual/modules/`. Upstream modules
+that are kept unchanged are read from the jar. After a `run` the
+same files are in `build/run_<scope>_<seed>/modules/`. Each run's
+`module_manifest.json` records what was done to each module, and
+[docs/MODULES.md](docs/MODULES.md) is the full table with rationale and source.
+
 ### Common options
 
 | option | meaning | default |
@@ -64,10 +128,12 @@ output/
 | `--scope omani\|non_omani\|total` | Omani nationals, expatriates or whole resident population | omani |
 | `--formats csv` / `--formats all` / `--formats csv fhir` | export formats (`all` = CSV + FHIR R4 + C-CDA + text) | csv |
 | `--csv-files patients conditions ...` | keep only some CSV tables | all |
-| `--reference-date YYYYMMDD` | simulation end ("today") | 20251231 |
+| `--reference-date YYYYMMDD` | ages anchored and simulation stopped here | 20251231 |
 | `--include-deceased` | also export patients who died | off |
-| `--years-of-history N` | 0 = full lifetime record | 0 |
-| `--no-ground-truth`, `--no-validate`, `--no-dashboard` | skip extras | |
+| `--years-of-history N` | keep only the last N years of records (0 = whole life) | 0 |
+| `--output-dir DIR` | output folder | output |
+| `--java-heap 8g` | Java memory; raise for 20,000+ patients | 4g |
+| `--no-ground-truth`, `--no-validate`, `--no-dashboard` | skip optional steps | all on |
 
 All defaults live in [config/pipeline.yaml](config/pipeline.yaml).
 
@@ -76,7 +142,7 @@ All defaults live in [config/pipeline.yaml](config/pipeline.yaml).
 ```bash
 python -m omansynth validate  --csv output/csv          # re-run validation on any output
 python -m omansynth dashboard --csv output/csv          # epidemiological check dashboard (HTML)
-python -m omansynth build                               # only build overlay + modules (build/manual)
+python -m omansynth build                               # only write overlay + modules to build/manual/ (inspection)
 python -m omansynth calibrate -p 4000 --iterations 2    # refit calibration factors
 python -m omansynth prepare-data                        # re-derive the 2025 population pyramid
 python scripts/generate_docs.py                         # regenerate docs/PARAMETERS.md & MODULES.md
