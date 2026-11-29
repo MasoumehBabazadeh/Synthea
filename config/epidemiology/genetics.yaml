@@ -1,0 +1,71 @@
+# ===========================================================================
+# Genetic structure & inherited blood disorders
+# ===========================================================================
+# The Omani population has one of the highest consanguinity rates worldwide.
+# Rather than applying global Hardy-Weinberg frequencies, every simulated
+# Omani is assigned a *parental relationship* drawn from the 2025 STEPS survey,
+# and genotypes are drawn with the inbreeding coefficient implied by that
+# relationship (Wright's F), plus a background population-substructure term
+# (tribal / regional endogamy -> Wahlund effect).
+#
+#   P(aa | F) = q^2 + F p q        P(Aa | F) = 2 p q (1 - F)
+#
+# Evidence tiers: A = Oman official statistic, B = Oman peer-reviewed,
+#                 C = GCC/MENA, D = modelling assumption.
+consanguinity:
+  omani:
+    # STEPS 2025 Omani databook p.10: 47.0% of married respondents related to
+    # spouse; among related, 64.0% first cousins, 35.3% other relation.     (A)
+    first_cousin: 0.301          # 0.470 x 0.640
+    second_cousin_or_distant: 0.166  # 0.470 x 0.353
+    none: 0.533
+    F_first_cousin: 0.0625       # 1/16
+    F_second_cousin_or_distant: 0.0156  # 1/64 (second cousins)
+    F_background: 0.010          # tribal/regional substructure (B/D; Rajab & Patton 2000, Islam 2012)
+  south_asian: {first_cousin: 0.10, second_cousin_or_distant: 0.05, none: 0.85,
+                F_first_cousin: 0.0625, F_second_cousin_or_distant: 0.0156, F_background: 0.005}
+  african:     {first_cousin: 0.05, second_cousin_or_distant: 0.05, none: 0.90,
+                F_first_cousin: 0.0625, F_second_cousin_or_distant: 0.0156, F_background: 0.002}
+  arab_other:  {first_cousin: 0.20, second_cousin_or_distant: 0.10, none: 0.70,
+                F_first_cousin: 0.0625, F_second_cousin_or_distant: 0.0156, F_background: 0.005}
+
+# Allele frequencies (q) by population.
+#   Omani targets: sickle-cell trait 4.8-6.0%, SCD 0.2-0.3%, beta-thal trait
+#   2.0-2.6%, beta-thal homozygous 0.07-0.08%, alpha-thal (any deletion)
+#   ~48% of neonates, G6PD deficiency ~25-27% of males / ~10% females.
+#   Sources (B): Al-Riyami & Ebrahim, J Trop Pediatr 2003;49 Suppl 1:i1-20
+#   (National Genetic Blood Disorders Survey); Alkindi et al. 2010 neonatal
+#   screening (SCT 4.8%, beta-thal trait 2.6%, alpha-thal 48.5%);
+#   Al Zeedi & Al Abri 2021 premarital screening; Al-Mashaikhi 2022 review.
+allele_frequencies:
+  omani:       {HbS: 0.031, beta_thal: 0.0125, alpha_plus: 0.28, alpha_zero: 0.002, G6PD_def: 0.25}
+  south_asian: {HbS: 0.004, beta_thal: 0.020, alpha_plus: 0.15, alpha_zero: 0.002, G6PD_def: 0.05}
+  african:     {HbS: 0.060, beta_thal: 0.005, alpha_plus: 0.20, alpha_zero: 0.001, G6PD_def: 0.15}
+  arab_other:  {HbS: 0.010, beta_thal: 0.020, alpha_plus: 0.10, alpha_zero: 0.003, G6PD_def: 0.05}
+
+screening:
+  # Oman national newborn screening for haemoglobinopathies & G6PD deficiency
+  # (cord-blood / dried-blood-spot) - assumed universal for births since 2006 (B/D).
+  newborn_program_start_year: 2006
+  newborn_detection_probability: 0.95
+  # National premarital screening & counselling programme (since 1999,
+  # nationally expanded 2008-2011); uptake rising (B).
+  premarital_program_start_year: 2000
+  premarital_uptake: 0.65
+  premarital_age_range: [20, 30]
+  # Probability that an adult trait carrier is found incidentally
+  # (antenatal booking for women, microcytosis work-up) if never screened (D)
+  incidental_lifetime_detection: 0.30
+  # G6PD: clinical detection after haemolysis (fava, drugs, infection) if not
+  # screened at birth (D)
+  g6pd_clinical_detection_unscreened: 0.35
+
+# SNOMED CT (ICD-10-CM added as second coding)
+codes:
+  sickle_cell_trait:   {code: "16402000",  display: "Sickle cell trait (disorder)", icd10: "D57.3"}
+  sickle_cell_disease: {code: "127040003", display: "Sickle cell-hemoglobin SS disease (disorder)", icd10: "D57.1"}
+  sickle_beta_thal:    {code: "417357006", display: "Sickling disorder due to hemoglobin S (disorder)", icd10: "D57.40"}
+  beta_thal_trait:     {code: "86715000",  display: "Beta thalassemia minor (disorder)", icd10: "D56.3"}
+  beta_thal_major:     {code: "65959000",  display: "Homozygous beta thalassemia (disorder)", icd10: "D56.1"}
+  alpha_thal:          {code: "68913001",  display: "Alpha thalassemia (disorder)", icd10: "D56.0"}
+  g6pd_deficiency:     {code: "62403005",  display: "Glucose-6-phosphate dehydrogenase deficiency anemia (disorder)", icd10: "D55.0"}

@@ -1,0 +1,3493 @@
+{
+ "meta": {
+  "source": "examples/sample_200_patients/csv",
+  "reference_date": "2025-12-31",
+  "generated": "2026-11-29 04:37",
+  "adult_definition": "living patients aged 18+ at the reference date",
+  "prevalence_definition": "condition recorded on or before the reference date (lifetime diagnosed); 'active' = no stop date"
+ },
+ "demographics": {
+  "kpis": {
+   "living": 198,
+   "deceased_in_file": 0,
+   "male_pct": 51.01,
+   "sex_ratio_m_per_100f": 104.1,
+   "median_age": 21.0,
+   "mean_age": 24.8,
+   "under5_pct": 13.64,
+   "under15_pct": 40.91,
+   "age60plus_pct": 6.06,
+   "adults": 112,
+   "dependency_ratio": 83.3,
+   "omani_pct": 100.0,
+   "median_income": 38166.0
+  },
+  "pyramid": [
+   {
+    "group": "0-4",
+    "M": 12,
+    "F": 15,
+    "M_pct": 6.06,
+    "F_pct": 7.58
+   },
+   {
+    "group": "5-9",
+    "M": 17,
+    "F": 7,
+    "M_pct": 8.59,
+    "F_pct": 3.54
+   },
+   {
+    "group": "10-14",
+    "M": 12,
+    "F": 18,
+    "M_pct": 6.06,
+    "F_pct": 9.09
+   },
+   {
+    "group": "15-19",
+    "M": 7,
+    "F": 6,
+    "M_pct": 3.54,
+    "F_pct": 3.03
+   },
+   {
+    "group": "20-24",
+    "M": 7,
+    "F": 11,
+    "M_pct": 3.54,
+    "F_pct": 5.56
+   },
+   {
+    "group": "25-29",
+    "M": 10,
+    "F": 4,
+    "M_pct": 5.05,
+    "F_pct": 2.02
+   },
+   {
+    "group": "30-34",
+    "M": 10,
+    "F": 9,
+    "M_pct": 5.05,
+    "F_pct": 4.55
+   },
+   {
+    "group": "35-39",
+    "M": 6,
+    "F": 6,
+    "M_pct": 3.03,
+    "F_pct": 3.03
+   },
+   {
+    "group": "40-44",
+    "M": 4,
+    "F": 4,
+    "M_pct": 2.02,
+    "F_pct": 2.02
+   },
+   {
+    "group": "45-49",
+    "M": 4,
+    "F": 3,
+    "M_pct": 2.02,
+    "F_pct": 1.52
+   },
+   {
+    "group": "50-54",
+    "M": 4,
+    "F": 2,
+    "M_pct": 2.02,
+    "F_pct": 1.01
+   },
+   {
+    "group": "55-59",
+    "M": 3,
+    "F": 5,
+    "M_pct": 1.52,
+    "F_pct": 2.53
+   },
+   {
+    "group": "60-64",
+    "M": 0,
+    "F": 3,
+    "M_pct": 0.0,
+    "F_pct": 1.52
+   },
+   {
+    "group": "65-69",
+    "M": 1,
+    "F": 1,
+    "M_pct": 0.51,
+    "F_pct": 0.51
+   },
+   {
+    "group": "70-74",
+    "M": 2,
+    "F": 1,
+    "M_pct": 1.01,
+    "F_pct": 0.51
+   },
+   {
+    "group": "75-79",
+    "M": 1,
+    "F": 1,
+    "M_pct": 0.51,
+    "F_pct": 0.51
+   },
+   {
+    "group": "80-84",
+    "M": 1,
+    "F": 1,
+    "M_pct": 0.51,
+    "F_pct": 0.51
+   },
+   {
+    "group": "85+",
+    "M": 0,
+    "F": 0,
+    "M_pct": 0.0,
+    "F_pct": 0.0
+   }
+  ],
+  "broad_age": [
+   {
+    "band": "0-4",
+    "n": 27,
+    "pct": 13.64,
+    "M": 12,
+    "F": 15
+   },
+   {
+    "band": "5-14",
+    "n": 54,
+    "pct": 27.27,
+    "M": 29,
+    "F": 25
+   },
+   {
+    "band": "15-49",
+    "n": 91,
+    "pct": 45.96,
+    "M": 48,
+    "F": 43
+   },
+   {
+    "band": "50-59",
+    "n": 14,
+    "pct": 7.07,
+    "M": 7,
+    "F": 7
+   },
+   {
+    "band": "60+",
+    "n": 12,
+    "pct": 6.06,
+    "M": 5,
+    "F": 7
+   }
+  ],
+  "governorate": [
+   {
+    "name": "North Al Batinah",
+    "n": 43,
+    "pct": 21.72,
+    "M": 20,
+    "F": 23,
+    "median_age": 26.0
+   },
+   {
+    "name": "Muscat",
+    "n": 38,
+    "pct": 19.19,
+    "M": 18,
+    "F": 20,
+    "median_age": 23.5
+   },
+   {
+    "name": "South Ash Sharqiyah",
+    "n": 20,
+    "pct": 10.1,
+    "M": 9,
+    "F": 11,
+    "median_age": 22.5
+   },
+   {
+    "name": "Ad Dakhiliyah",
+    "n": 20,
+    "pct": 10.1,
+    "M": 12,
+    "F": 8,
+    "median_age": 16.5
+   },
+   {
+    "name": "Dhofar",
+    "n": 18,
+    "pct": 9.09,
+    "M": 10,
+    "F": 8,
+    "median_age": 20.0
+   },
+   {
+    "name": "South Al Batinah",
+    "n": 18,
+    "pct": 9.09,
+    "M": 11,
+    "F": 7,
+    "median_age": 16.5
+   },
+   {
+    "name": "North Ash Sharqiyah",
+    "n": 16,
+    "pct": 8.08,
+    "M": 8,
+    "F": 8,
+    "median_age": 18.5
+   },
+   {
+    "name": "Ad Dhahirah",
+    "n": 11,
+    "pct": 5.56,
+    "M": 6,
+    "F": 5,
+    "median_age": 11.0
+   },
+   {
+    "name": "Al Buraimi",
+    "n": 9,
+    "pct": 4.55,
+    "M": 4,
+    "F": 5,
+    "median_age": 29.0
+   },
+   {
+    "name": "Musandam",
+    "n": 4,
+    "pct": 2.02,
+    "M": 2,
+    "F": 2,
+    "median_age": 4.5
+   },
+   {
+    "name": "Al Wusta",
+    "n": 1,
+    "pct": 0.51,
+    "M": 1,
+    "F": 0,
+    "median_age": 54.0
+   }
+  ],
+  "wilayat": [
+   {
+    "name": "Salalah",
+    "n": 16,
+    "pct": 8.08,
+    "M": 9,
+    "F": 7,
+    "median_age": 19.5
+   },
+   {
+    "name": "As Seeb",
+    "n": 15,
+    "pct": 7.58,
+    "M": 4,
+    "F": 11,
+    "median_age": 22.0
+   },
+   {
+    "name": "Sohar",
+    "n": 14,
+    "pct": 7.07,
+    "M": 6,
+    "F": 8,
+    "median_age": 33.5
+   },
+   {
+    "name": "Ibri",
+    "n": 9,
+    "pct": 4.55,
+    "M": 4,
+    "F": 5,
+    "median_age": 11.0
+   },
+   {
+    "name": "Shinas",
+    "n": 9,
+    "pct": 4.55,
+    "M": 4,
+    "F": 5,
+    "median_age": 24.0
+   },
+   {
+    "name": "Bawshar",
+    "n": 9,
+    "pct": 4.55,
+    "M": 5,
+    "F": 4,
+    "median_age": 31.0
+   },
+   {
+    "name": "Sur",
+    "n": 9,
+    "pct": 4.55,
+    "M": 5,
+    "F": 4,
+    "median_age": 19.0
+   },
+   {
+    "name": "As Suwayq",
+    "n": 8,
+    "pct": 4.04,
+    "M": 3,
+    "F": 5,
+    "median_age": 17.5
+   },
+   {
+    "name": "Al Mudaybi",
+    "n": 7,
+    "pct": 3.54,
+    "M": 3,
+    "F": 4,
+    "median_age": 16.0
+   },
+   {
+    "name": "Barka",
+    "n": 7,
+    "pct": 3.54,
+    "M": 4,
+    "F": 3,
+    "median_age": 8.0
+   },
+   {
+    "name": "Al Buraimi",
+    "n": 7,
+    "pct": 3.54,
+    "M": 3,
+    "F": 4,
+    "median_age": 19.0
+   },
+   {
+    "name": "Saham",
+    "n": 7,
+    "pct": 3.54,
+    "M": 3,
+    "F": 4,
+    "median_age": 26.0
+   },
+   {
+    "name": "Al Amrat",
+    "n": 6,
+    "pct": 3.03,
+    "M": 4,
+    "F": 2,
+    "median_age": 12.0
+   },
+   {
+    "name": "Jaalan Bani Bu Ali",
+    "n": 6,
+    "pct": 3.03,
+    "M": 3,
+    "F": 3,
+    "median_age": 22.0
+   },
+   {
+    "name": "Al Khaburah",
+    "n": 5,
+    "pct": 2.53,
+    "M": 4,
+    "F": 1,
+    "median_age": 13.0
+   },
+   {
+    "name": "Jaalan Bani Bu Hassan",
+    "n": 5,
+    "pct": 2.53,
+    "M": 1,
+    "F": 4,
+    "median_age": 39.0
+   },
+   {
+    "name": "Ar Rustaq",
+    "n": 5,
+    "pct": 2.53,
+    "M": 3,
+    "F": 2,
+    "median_age": 39.0
+   },
+   {
+    "name": "Ibra",
+    "n": 4,
+    "pct": 2.02,
+    "M": 4,
+    "F": 0,
+    "median_age": 28.0
+   },
+   {
+    "name": "Nizwa",
+    "n": 4,
+    "pct": 2.02,
+    "M": 2,
+    "F": 2,
+    "median_age": 12.0
+   },
+   {
+    "name": "Bahla",
+    "n": 4,
+    "pct": 2.02,
+    "M": 1,
+    "F": 3,
+    "median_age": 21.0
+   }
+  ],
+  "nationality": [
+   {
+    "name": "omani",
+    "n": 198,
+    "pct": 100.0,
+    "M": 101,
+    "F": 97,
+    "median_age": 21.0
+   }
+  ],
+  "race": [
+   {
+    "name": "arab",
+    "n": 198,
+    "pct": 100.0,
+    "M": 101,
+    "F": 97,
+    "median_age": 21.0
+   }
+  ],
+  "marital_adults": [
+   {
+    "name": "married",
+    "n": 44,
+    "pct": 39.29,
+    "M": 21,
+    "F": 23,
+    "median_age": 39.0
+   },
+   {
+    "name": "unknown",
+    "n": 34,
+    "pct": 30.36,
+    "M": 16,
+    "F": 18,
+    "median_age": 22.0
+   },
+   {
+    "name": "single",
+    "n": 18,
+    "pct": 16.07,
+    "M": 10,
+    "F": 8,
+    "median_age": 36.0
+   },
+   {
+    "name": "divorced",
+    "n": 12,
+    "pct": 10.71,
+    "M": 8,
+    "F": 4,
+    "median_age": 52.0
+   },
+   {
+    "name": "widowed",
+    "n": 4,
+    "pct": 3.57,
+    "M": 2,
+    "F": 2,
+    "median_age": 55.5
+   }
+  ],
+  "adult_bands": [
+   {
+    "band": "18-29",
+    "n_T": 40,
+    "n_M": 21,
+    "n_F": 19,
+    "share_T": 35.71,
+    "share_M": 36.84,
+    "share_F": 34.55,
+    "share_of_total_population": 20.2
+   },
+   {
+    "band": "30-44",
+    "n_T": 39,
+    "n_M": 20,
+    "n_F": 19,
+    "share_T": 34.82,
+    "share_M": 35.09,
+    "share_F": 34.55,
+    "share_of_total_population": 19.7
+   },
+   {
+    "band": "45-59",
+    "n_T": 21,
+    "n_M": 11,
+    "n_F": 10,
+    "share_T": 18.75,
+    "share_M": 19.3,
+    "share_F": 18.18,
+    "share_of_total_population": 10.61
+   },
+   {
+    "band": "60+",
+    "n_T": 12,
+    "n_M": 5,
+    "n_F": 7,
+    "share_T": 10.71,
+    "share_M": 8.77,
+    "share_F": 12.73,
+    "share_of_total_population": 6.06
+   }
+  ]
+ },
+ "diseases": [
+  {
+   "group": "Cardiometabolic",
+   "key": "hypertension",
+   "label": "Hypertension",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 16,
+   "prevalence": 14.29,
+   "ci_low": 8.99,
+   "ci_high": 21.95,
+   "active_prevalence": 14.29,
+   "M": 17.54,
+   "F": 10.91,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 12.82,
+   "30-44|M": 15.0,
+   "30-44|F": 10.53,
+   "45-59|T": 14.29,
+   "45-59|M": 18.18,
+   "45-59|F": 10.0,
+   "60+|T": 66.67,
+   "60+|M": 100.0,
+   "60+|F": 42.86
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "t2dm",
+   "label": "Type 2 diabetes",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 15,
+   "prevalence": 13.39,
+   "ci_low": 8.29,
+   "ci_high": 20.93,
+   "active_prevalence": 13.39,
+   "M": 10.53,
+   "F": 16.36,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 15.38,
+   "30-44|M": 5.0,
+   "30-44|F": 26.32,
+   "45-59|T": 23.81,
+   "45-59|M": 27.27,
+   "45-59|F": 20.0,
+   "60+|T": 33.33,
+   "60+|M": 40.0,
+   "60+|F": 28.57
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "t1dm",
+   "label": "Type 1 diabetes",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "prediabetes",
+   "label": "Prediabetes",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 6,
+   "prevalence": 5.36,
+   "ci_low": 2.48,
+   "ci_high": 11.2,
+   "active_prevalence": 5.36,
+   "M": 3.51,
+   "F": 7.27,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 0.0,
+   "30-44|F": 5.26,
+   "45-59|T": 9.52,
+   "45-59|M": 9.09,
+   "45-59|F": 10.0,
+   "60+|T": 25.0,
+   "60+|M": 20.0,
+   "60+|F": 28.57
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "dyslipidaemia",
+   "label": "Hyperlipidaemia / dyslipidaemia",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 22,
+   "prevalence": 19.64,
+   "ci_low": 13.34,
+   "ci_high": 27.95,
+   "active_prevalence": 19.64,
+   "M": 12.28,
+   "F": 27.27,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 17.95,
+   "30-44|M": 10.0,
+   "30-44|F": 26.32,
+   "45-59|T": 38.1,
+   "45-59|M": 27.27,
+   "45-59|F": 50.0,
+   "60+|T": 58.33,
+   "60+|M": 40.0,
+   "60+|F": 71.43
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "hypertriglyceridaemia",
+   "label": "Hypertriglyceridaemia",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 15,
+   "prevalence": 13.39,
+   "ci_low": 8.29,
+   "ci_high": 20.93,
+   "active_prevalence": 13.39,
+   "M": 10.53,
+   "F": 16.36,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 15.38,
+   "30-44|M": 5.0,
+   "30-44|F": 26.32,
+   "45-59|T": 23.81,
+   "45-59|M": 27.27,
+   "45-59|F": 20.0,
+   "60+|T": 33.33,
+   "60+|M": 40.0,
+   "60+|F": 28.57
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "metabolic_syndrome",
+   "label": "Metabolic syndrome",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 17,
+   "prevalence": 15.18,
+   "ci_low": 9.7,
+   "ci_high": 22.97,
+   "active_prevalence": 15.18,
+   "M": 12.28,
+   "F": 18.18,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 15.38,
+   "30-44|M": 5.0,
+   "30-44|F": 26.32,
+   "45-59|T": 28.57,
+   "45-59|M": 36.36,
+   "45-59|F": 20.0,
+   "60+|T": 41.67,
+   "60+|M": 40.0,
+   "60+|F": 42.86
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "obesity_dx",
+   "label": "Obesity (BMI 30+ finding recorded)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 39,
+   "prevalence": 34.82,
+   "ci_low": 26.63,
+   "ci_high": 44.01,
+   "active_prevalence": 34.82,
+   "M": 31.58,
+   "F": 38.18,
+   "18-29|T": 22.5,
+   "18-29|M": 23.81,
+   "18-29|F": 21.05,
+   "30-44|T": 33.33,
+   "30-44|M": 30.0,
+   "30-44|F": 36.84,
+   "45-59|T": 47.62,
+   "45-59|M": 36.36,
+   "45-59|F": 60.0,
+   "60+|T": 58.33,
+   "60+|M": 60.0,
+   "60+|F": 57.14
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "ihd",
+   "label": "Ischaemic heart disease (incl. MI)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 2,
+   "prevalence": 1.79,
+   "ci_low": 0.49,
+   "ci_high": 6.28,
+   "active_prevalence": 1.79,
+   "M": 1.75,
+   "F": 1.82,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 4.76,
+   "45-59|M": 9.09,
+   "45-59|F": 0.0,
+   "60+|T": 8.33,
+   "60+|M": 0.0,
+   "60+|F": 14.29
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "mi",
+   "label": "Myocardial infarction (ever)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 1,
+   "prevalence": 0.89,
+   "ci_low": 0.16,
+   "ci_high": 4.88,
+   "active_prevalence": 0.89,
+   "M": 1.75,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 4.76,
+   "45-59|M": 9.09,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "stroke",
+   "label": "Stroke",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "heart_failure",
+   "label": "Heart failure",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "af",
+   "label": "Atrial fibrillation",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "ckd",
+   "label": "Chronic kidney disease (any stage)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 8,
+   "prevalence": 7.14,
+   "ci_low": 3.66,
+   "ci_high": 13.46,
+   "active_prevalence": 6.25,
+   "M": 7.02,
+   "F": 7.27,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 5.13,
+   "30-44|M": 10.0,
+   "30-44|F": 0.0,
+   "45-59|T": 9.52,
+   "45-59|M": 9.09,
+   "45-59|F": 10.0,
+   "60+|T": 33.33,
+   "60+|M": 20.0,
+   "60+|F": 42.86
+  },
+  {
+   "group": "Cardiometabolic",
+   "key": "ckd3",
+   "label": "Chronic kidney disease stage 3-5",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 3,
+   "prevalence": 2.68,
+   "ci_low": 0.92,
+   "ci_high": 7.58,
+   "active_prevalence": 1.79,
+   "M": 0.0,
+   "F": 5.45,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 4.76,
+   "45-59|M": 0.0,
+   "45-59|F": 10.0,
+   "60+|T": 16.67,
+   "60+|M": 0.0,
+   "60+|F": 28.57
+  },
+  {
+   "group": "Liver",
+   "key": "masld",
+   "label": "Fatty liver (steatosis / MASLD)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 9,
+   "prevalence": 8.04,
+   "ci_low": 4.29,
+   "ci_high": 14.57,
+   "active_prevalence": 8.04,
+   "M": 8.77,
+   "F": 7.27,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 5.0,
+   "30-44|F": 0.0,
+   "45-59|T": 23.81,
+   "45-59|M": 27.27,
+   "45-59|F": 20.0,
+   "60+|T": 25.0,
+   "60+|M": 20.0,
+   "60+|F": 28.57
+  },
+  {
+   "group": "Liver",
+   "key": "hbv",
+   "label": "Chronic hepatitis B",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 2,
+   "prevalence": 1.79,
+   "ci_low": 0.49,
+   "ci_high": 6.28,
+   "active_prevalence": 1.79,
+   "M": 1.75,
+   "F": 1.82,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 0.0,
+   "30-44|F": 5.26,
+   "45-59|T": 4.76,
+   "45-59|M": 9.09,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Liver",
+   "key": "hcv",
+   "label": "Chronic hepatitis C",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Liver",
+   "key": "cirrhosis",
+   "label": "Cirrhosis of liver",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 2,
+   "prevalence": 1.79,
+   "ci_low": 0.49,
+   "ci_high": 6.28,
+   "active_prevalence": 1.79,
+   "M": 1.75,
+   "F": 1.82,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 0.0,
+   "30-44|F": 5.26,
+   "45-59|T": 4.76,
+   "45-59|M": 9.09,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Blood",
+   "key": "ida",
+   "label": "Iron-deficiency anaemia",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 31,
+   "prevalence": 27.68,
+   "ci_low": 20.24,
+   "ci_high": 36.6,
+   "active_prevalence": 0.0,
+   "M": 17.54,
+   "F": 38.18,
+   "18-29|T": 17.5,
+   "18-29|M": 14.29,
+   "18-29|F": 21.05,
+   "30-44|T": 41.03,
+   "30-44|M": 25.0,
+   "30-44|F": 57.89,
+   "45-59|T": 23.81,
+   "45-59|M": 9.09,
+   "45-59|F": 40.0,
+   "60+|T": 25.0,
+   "60+|M": 20.0,
+   "60+|F": 28.57
+  },
+  {
+   "group": "Blood",
+   "key": "anaemia_any",
+   "label": "Anaemia (any type)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 57,
+   "prevalence": 50.89,
+   "ci_low": 41.76,
+   "ci_high": 59.97,
+   "active_prevalence": 16.96,
+   "M": 35.09,
+   "F": 67.27,
+   "18-29|T": 22.5,
+   "18-29|M": 14.29,
+   "18-29|F": 31.58,
+   "30-44|T": 58.97,
+   "30-44|M": 40.0,
+   "30-44|F": 78.95,
+   "45-59|T": 66.67,
+   "45-59|M": 45.45,
+   "45-59|F": 90.0,
+   "60+|T": 91.67,
+   "60+|M": 80.0,
+   "60+|F": 100.0
+  },
+  {
+   "group": "Blood",
+   "key": "sct",
+   "label": "Sickle-cell trait",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Blood",
+   "key": "scd",
+   "label": "Sickle-cell disease (HbSS / HbS-beta-thal)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Blood",
+   "key": "btt",
+   "label": "Beta-thalassaemia trait (minor)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Blood",
+   "key": "btm",
+   "label": "Beta-thalassaemia major",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Blood",
+   "key": "alpha_thal",
+   "label": "Alpha-thalassaemia",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 4,
+   "prevalence": 3.57,
+   "ci_low": 1.4,
+   "ci_high": 8.82,
+   "active_prevalence": 3.57,
+   "M": 1.75,
+   "F": 5.45,
+   "18-29|T": 2.5,
+   "18-29|M": 0.0,
+   "18-29|F": 5.26,
+   "30-44|T": 5.13,
+   "30-44|M": 0.0,
+   "30-44|F": 10.53,
+   "45-59|T": 4.76,
+   "45-59|M": 9.09,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Blood",
+   "key": "g6pd",
+   "label": "G6PD deficiency",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 8,
+   "prevalence": 7.14,
+   "ci_low": 3.66,
+   "ci_high": 13.46,
+   "active_prevalence": 7.14,
+   "M": 14.04,
+   "F": 0.0,
+   "18-29|T": 2.5,
+   "18-29|M": 4.76,
+   "18-29|F": 0.0,
+   "30-44|T": 7.69,
+   "30-44|M": 15.0,
+   "30-44|F": 0.0,
+   "45-59|T": 9.52,
+   "45-59|M": 18.18,
+   "45-59|F": 0.0,
+   "60+|T": 16.67,
+   "60+|M": 40.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "asthma",
+   "label": "Asthma",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 5,
+   "prevalence": 4.46,
+   "ci_low": 1.92,
+   "ci_high": 10.03,
+   "active_prevalence": 1.79,
+   "M": 8.77,
+   "F": 0.0,
+   "18-29|T": 5.0,
+   "18-29|M": 9.52,
+   "18-29|F": 0.0,
+   "30-44|T": 5.13,
+   "30-44|M": 10.0,
+   "30-44|F": 0.0,
+   "45-59|T": 4.76,
+   "45-59|M": 9.09,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "copd",
+   "label": "COPD (emphysema / chronic bronchitis)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "allergic_rhinitis",
+   "label": "Allergic rhinitis",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 15,
+   "prevalence": 13.39,
+   "ci_low": 8.29,
+   "ci_high": 20.93,
+   "active_prevalence": 0.0,
+   "M": 14.04,
+   "F": 12.73,
+   "18-29|T": 10.0,
+   "18-29|M": 9.52,
+   "18-29|F": 10.53,
+   "30-44|T": 20.51,
+   "30-44|M": 20.0,
+   "30-44|F": 21.05,
+   "45-59|T": 14.29,
+   "45-59|M": 18.18,
+   "45-59|F": 10.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "atopic_dermatitis",
+   "label": "Atopic dermatitis",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 7,
+   "prevalence": 6.25,
+   "ci_low": 3.06,
+   "ci_high": 12.34,
+   "active_prevalence": 1.79,
+   "M": 3.51,
+   "F": 9.09,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 15.38,
+   "30-44|M": 10.0,
+   "30-44|F": 21.05,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 8.33,
+   "60+|M": 0.0,
+   "60+|F": 14.29
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "ra",
+   "label": "Rheumatoid arthritis",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "sle",
+   "label": "Systemic lupus erythematosus",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "ms",
+   "label": "Multiple sclerosis",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "psoriasis",
+   "label": "Psoriasis",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "ibd",
+   "label": "Inflammatory bowel disease",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "coeliac",
+   "label": "Coeliac disease",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 1,
+   "prevalence": 0.89,
+   "ci_low": 0.16,
+   "ci_high": 4.88,
+   "active_prevalence": 0.89,
+   "M": 1.75,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 5.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Immune, allergy & respiratory",
+   "key": "hypothyroid",
+   "label": "Hypothyroidism",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Mental & neurological",
+   "key": "depression",
+   "label": "Depression (MDD / major depression)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 3,
+   "prevalence": 2.68,
+   "ci_low": 0.92,
+   "ci_high": 7.58,
+   "active_prevalence": 2.68,
+   "M": 1.75,
+   "F": 3.64,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 5.0,
+   "30-44|F": 0.0,
+   "45-59|T": 4.76,
+   "45-59|M": 0.0,
+   "45-59|F": 10.0,
+   "60+|T": 8.33,
+   "60+|M": 0.0,
+   "60+|F": 14.29
+  },
+  {
+   "group": "Mental & neurological",
+   "key": "anxiety",
+   "label": "Generalised anxiety disorder",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 1,
+   "prevalence": 0.89,
+   "ci_low": 0.16,
+   "ci_high": 4.88,
+   "active_prevalence": 0.89,
+   "M": 0.0,
+   "F": 1.82,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 0.0,
+   "30-44|F": 5.26,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Mental & neurological",
+   "key": "bipolar",
+   "label": "Bipolar disorder",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Mental & neurological",
+   "key": "epilepsy",
+   "label": "Epilepsy / seizure disorder",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 3,
+   "prevalence": 2.68,
+   "ci_low": 0.92,
+   "ci_high": 7.58,
+   "active_prevalence": 2.68,
+   "M": 3.51,
+   "F": 1.82,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 7.69,
+   "30-44|M": 10.0,
+   "30-44|F": 5.26,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Mental & neurological",
+   "key": "dementia",
+   "label": "Dementia (Alzheimer's)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Mental & neurological",
+   "key": "migraine",
+   "label": "Migraine",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 23,
+   "prevalence": 20.54,
+   "ci_low": 14.09,
+   "ci_high": 28.93,
+   "active_prevalence": 20.54,
+   "M": 15.79,
+   "F": 25.45,
+   "18-29|T": 7.5,
+   "18-29|M": 9.52,
+   "18-29|F": 5.26,
+   "30-44|T": 33.33,
+   "30-44|M": 30.0,
+   "30-44|F": 36.84,
+   "45-59|T": 28.57,
+   "45-59|M": 9.09,
+   "45-59|F": 50.0,
+   "60+|T": 8.33,
+   "60+|M": 0.0,
+   "60+|F": 14.29
+  },
+  {
+   "group": "Mental & neurological",
+   "key": "parkinson",
+   "label": "Parkinson's disease",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cancer",
+   "key": "cancer_any",
+   "label": "Any malignant neoplasm",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 2,
+   "prevalence": 1.79,
+   "ci_low": 0.49,
+   "ci_high": 6.28,
+   "active_prevalence": 0.89,
+   "M": 0.0,
+   "F": 3.64,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 0.0,
+   "30-44|F": 5.26,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 8.33,
+   "60+|M": 0.0,
+   "60+|F": 14.29
+  },
+  {
+   "group": "Cancer",
+   "key": "ca_breast",
+   "label": "Breast cancer",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 1,
+   "prevalence": 0.89,
+   "ci_low": 0.16,
+   "ci_high": 4.88,
+   "active_prevalence": 0.89,
+   "M": 0.0,
+   "F": 1.82,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 8.33,
+   "60+|M": 0.0,
+   "60+|F": 14.29
+  },
+  {
+   "group": "Cancer",
+   "key": "ca_colorectal",
+   "label": "Colorectal cancer",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cancer",
+   "key": "ca_lung",
+   "label": "Lung cancer",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cancer",
+   "key": "ca_prostate",
+   "label": "Prostate cancer",
+   "population": "adult men",
+   "n_denominator": 57,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 6.31,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": null,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": null,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": null,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": null,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": null
+  },
+  {
+   "group": "Cancer",
+   "key": "ca_thyroid",
+   "label": "Thyroid cancer",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cancer",
+   "key": "ca_lymphoma",
+   "label": "Lymphoma (Hodgkin & non-Hodgkin)",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cancer",
+   "key": "ca_leukaemia",
+   "label": "Leukaemia",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 1,
+   "prevalence": 0.89,
+   "ci_low": 0.16,
+   "ci_high": 4.88,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 1.82,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 0.0,
+   "30-44|F": 5.26,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cancer",
+   "key": "ca_stomach",
+   "label": "Stomach cancer",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cancer",
+   "key": "ca_liver",
+   "label": "Liver cancer",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Cancer",
+   "key": "ca_gyn",
+   "label": "Ovarian / cervical cancer",
+   "population": "adult women",
+   "n_denominator": 55,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 6.53,
+   "active_prevalence": 0.0,
+   "M": null,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": null,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": null,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": null,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": null,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Other chronic",
+   "key": "vitd",
+   "label": "Vitamin D deficiency",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 29,
+   "prevalence": 25.89,
+   "ci_low": 18.68,
+   "ci_high": 34.71,
+   "active_prevalence": 0.0,
+   "M": 19.3,
+   "F": 32.73,
+   "18-29|T": 12.5,
+   "18-29|M": 9.52,
+   "18-29|F": 15.79,
+   "30-44|T": 23.08,
+   "30-44|M": 15.0,
+   "30-44|F": 31.58,
+   "45-59|T": 38.1,
+   "45-59|M": 27.27,
+   "45-59|F": 50.0,
+   "60+|T": 58.33,
+   "60+|M": 60.0,
+   "60+|F": 57.14
+  },
+  {
+   "group": "Other chronic",
+   "key": "osteoporosis",
+   "label": "Osteoporosis",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Other chronic",
+   "key": "osteoarthritis",
+   "label": "Osteoarthritis",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 6,
+   "prevalence": 5.36,
+   "ci_low": 2.48,
+   "ci_high": 11.2,
+   "active_prevalence": 5.36,
+   "M": 3.51,
+   "F": 7.27,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 5.13,
+   "30-44|M": 5.0,
+   "30-44|F": 5.26,
+   "45-59|T": 4.76,
+   "45-59|M": 9.09,
+   "45-59|F": 0.0,
+   "60+|T": 25.0,
+   "60+|M": 0.0,
+   "60+|F": 42.86
+  },
+  {
+   "group": "Other chronic",
+   "key": "gout",
+   "label": "Gout",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 1,
+   "prevalence": 0.89,
+   "ci_low": 0.16,
+   "ci_high": 4.88,
+   "active_prevalence": 0.89,
+   "M": 1.75,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 8.33,
+   "60+|M": 20.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Other chronic",
+   "key": "gerd",
+   "label": "Gastro-oesophageal reflux disease",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 3,
+   "prevalence": 2.68,
+   "ci_low": 0.92,
+   "ci_high": 7.58,
+   "active_prevalence": 2.68,
+   "M": 3.51,
+   "F": 1.82,
+   "18-29|T": 2.5,
+   "18-29|M": 4.76,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 5.0,
+   "30-44|F": 0.0,
+   "45-59|T": 4.76,
+   "45-59|M": 0.0,
+   "45-59|F": 10.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Other chronic",
+   "key": "glaucoma",
+   "label": "Glaucoma",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Other chronic",
+   "key": "osa",
+   "label": "Obstructive sleep apnoea",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 4,
+   "prevalence": 3.57,
+   "ci_low": 1.4,
+   "ci_high": 8.82,
+   "active_prevalence": 3.57,
+   "M": 1.75,
+   "F": 5.45,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 2.56,
+   "30-44|M": 0.0,
+   "30-44|F": 5.26,
+   "45-59|T": 14.29,
+   "45-59|M": 9.09,
+   "45-59|F": 20.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Other chronic",
+   "key": "gallstones",
+   "label": "Gallstones",
+   "population": "adult men & women",
+   "n_denominator": 112,
+   "n_cases": 0,
+   "prevalence": 0.0,
+   "ci_low": 0.0,
+   "ci_high": 3.32,
+   "active_prevalence": 0.0,
+   "M": 0.0,
+   "F": 0.0,
+   "18-29|T": 0.0,
+   "18-29|M": 0.0,
+   "18-29|F": 0.0,
+   "30-44|T": 0.0,
+   "30-44|M": 0.0,
+   "30-44|F": 0.0,
+   "45-59|T": 0.0,
+   "45-59|M": 0.0,
+   "45-59|F": 0.0,
+   "60+|T": 0.0,
+   "60+|M": 0.0,
+   "60+|F": 0.0
+  },
+  {
+   "group": "Other chronic",
+   "key": "pcos",
+   "label": "Polycystic ovary syndrome",
+   "population": "adult women",
+   "n_denominator": 55,
+   "n_cases": 5,
+   "prevalence": 9.09,
+   "ci_low": 3.95,
+   "ci_high": 19.58,
+   "active_prevalence": 9.09,
+   "M": null,
+   "F": 9.09,
+   "18-29|T": 5.26,
+   "18-29|M": null,
+   "18-29|F": 5.26,
+   "30-44|T": 10.53,
+   "30-44|M": null,
+   "30-44|F": 10.53,
+   "45-59|T": 20.0,
+   "45-59|M": null,
+   "45-59|F": 20.0,
+   "60+|T": 0.0,
+   "60+|M": null,
+   "60+|F": 0.0
+  }
+ ],
+ "measured": {
+  "rows": [
+   {
+    "key": "underweight",
+    "label": "Underweight (BMI < 18.5)",
+    "n_measured": 112,
+    "coverage_pct": 100.0,
+    "prevalence": 7.14,
+    "ci_low": 3.66,
+    "ci_high": 13.46,
+    "M": 7.02,
+    "F": 7.27,
+    "18-29|T": 10.0,
+    "18-29|M": 4.76,
+    "18-29|F": 15.79,
+    "30-44|T": 7.69,
+    "30-44|M": 10.0,
+    "30-44|F": 5.26,
+    "45-59|T": 4.76,
+    "45-59|M": 9.09,
+    "45-59|F": 0.0,
+    "60+|T": 0.0,
+    "60+|M": 0.0,
+    "60+|F": 0.0
+   },
+   {
+    "key": "overweight_obese",
+    "label": "Overweight or obese (BMI \u2265 25)",
+    "n_measured": 112,
+    "coverage_pct": 100.0,
+    "prevalence": 62.5,
+    "ci_low": 53.26,
+    "ci_high": 70.91,
+    "M": 66.67,
+    "F": 58.18,
+    "18-29|T": 50.0,
+    "18-29|M": 52.38,
+    "18-29|F": 47.37,
+    "30-44|T": 64.1,
+    "30-44|M": 75.0,
+    "30-44|F": 52.63,
+    "45-59|T": 80.95,
+    "45-59|M": 72.73,
+    "45-59|F": 90.0,
+    "60+|T": 66.67,
+    "60+|M": 80.0,
+    "60+|F": 57.14
+   },
+   {
+    "key": "obese",
+    "label": "Obese (BMI \u2265 30)",
+    "n_measured": 112,
+    "coverage_pct": 100.0,
+    "prevalence": 28.57,
+    "ci_low": 21.02,
+    "ci_high": 37.54,
+    "M": 24.56,
+    "F": 32.73,
+    "18-29|T": 20.0,
+    "18-29|M": 14.29,
+    "18-29|F": 26.32,
+    "30-44|T": 28.21,
+    "30-44|M": 30.0,
+    "30-44|F": 26.32,
+    "45-59|T": 38.1,
+    "45-59|M": 36.36,
+    "45-59|F": 40.0,
+    "60+|T": 41.67,
+    "60+|M": 20.0,
+    "60+|F": 57.14
+   },
+   {
+    "key": "severe_obese",
+    "label": "Severely obese (BMI \u2265 40)",
+    "n_measured": 112,
+    "coverage_pct": 100.0,
+    "prevalence": 5.36,
+    "ci_low": 2.48,
+    "ci_high": 11.2,
+    "M": 5.26,
+    "F": 5.45,
+    "18-29|T": 2.5,
+    "18-29|M": 4.76,
+    "18-29|F": 0.0,
+    "30-44|T": 10.26,
+    "30-44|M": 5.0,
+    "30-44|F": 15.79,
+    "45-59|T": 4.76,
+    "45-59|M": 9.09,
+    "45-59|F": 0.0,
+    "60+|T": 0.0,
+    "60+|M": 0.0,
+    "60+|F": 0.0
+   },
+   {
+    "key": "raised_bp",
+    "label": "Raised BP (last SBP \u2265 140 or DBP \u2265 90)",
+    "n_measured": 112,
+    "coverage_pct": 100.0,
+    "prevalence": 35.71,
+    "ci_low": 27.45,
+    "ci_high": 44.93,
+    "M": 36.84,
+    "F": 34.55,
+    "18-29|T": 20.0,
+    "18-29|M": 23.81,
+    "18-29|F": 15.79,
+    "30-44|T": 35.9,
+    "30-44|M": 30.0,
+    "30-44|F": 42.11,
+    "45-59|T": 52.38,
+    "45-59|M": 54.55,
+    "45-59|F": 50.0,
+    "60+|T": 58.33,
+    "60+|M": 80.0,
+    "60+|F": 42.86
+   },
+   {
+    "key": "hba1c_diabetic",
+    "label": "HbA1c \u2265 6.5% (tested adults)",
+    "n_measured": 21,
+    "coverage_pct": 18.75,
+    "prevalence": 38.1,
+    "ci_low": 20.75,
+    "ci_high": 59.12,
+    "M": 37.5,
+    "F": 38.46,
+    "18-29|T": null,
+    "18-29|M": null,
+    "18-29|F": null,
+    "30-44|T": 57.14,
+    "30-44|M": 0.0,
+    "30-44|F": 66.67,
+    "45-59|T": 42.86,
+    "45-59|M": 50.0,
+    "45-59|F": 33.33,
+    "60+|T": 14.29,
+    "60+|M": 33.33,
+    "60+|F": 0.0
+   },
+   {
+    "key": "hba1c_prediabetic",
+    "label": "HbA1c 5.7-6.4% (tested adults)",
+    "n_measured": 21,
+    "coverage_pct": 18.75,
+    "prevalence": 28.57,
+    "ci_low": 13.81,
+    "ci_high": 49.96,
+    "M": 25.0,
+    "F": 30.77,
+    "18-29|T": null,
+    "18-29|M": null,
+    "18-29|F": null,
+    "30-44|T": 28.57,
+    "30-44|M": 0.0,
+    "30-44|F": 33.33,
+    "45-59|T": 28.57,
+    "45-59|M": 25.0,
+    "45-59|F": 33.33,
+    "60+|T": 28.57,
+    "60+|M": 33.33,
+    "60+|F": 25.0
+   },
+   {
+    "key": "chol_raised",
+    "label": "Cholesterol \u2265 190 mg/dL (tested)",
+    "n_measured": 69,
+    "coverage_pct": 61.61,
+    "prevalence": 39.13,
+    "ci_low": 28.48,
+    "ci_high": 50.93,
+    "M": 28.57,
+    "F": 50.0,
+    "18-29|T": null,
+    "18-29|M": null,
+    "18-29|F": null,
+    "30-44|T": 25.0,
+    "30-44|M": 15.79,
+    "30-44|F": 35.29,
+    "45-59|T": 66.67,
+    "45-59|M": 54.55,
+    "45-59|F": 80.0,
+    "60+|T": 33.33,
+    "60+|M": 20.0,
+    "60+|F": 42.86
+   },
+   {
+    "key": "current_smoker",
+    "label": "Current smoker (last status)",
+    "n_measured": 112,
+    "coverage_pct": 100.0,
+    "prevalence": 6.25,
+    "ci_low": 3.06,
+    "ci_high": 12.34,
+    "M": 12.28,
+    "F": 0.0,
+    "18-29|T": 7.5,
+    "18-29|M": 14.29,
+    "18-29|F": 0.0,
+    "30-44|T": 7.69,
+    "30-44|M": 15.0,
+    "30-44|F": 0.0,
+    "45-59|T": 4.76,
+    "45-59|M": 9.09,
+    "45-59|F": 0.0,
+    "60+|T": 0.0,
+    "60+|M": 0.0,
+    "60+|F": 0.0
+   }
+  ],
+  "bmi_table": [
+   {
+    "band": "18-29",
+    "sex": "M",
+    "n": 21,
+    "mean": 26.1,
+    "sd": 6.0,
+    "p25": 21.9,
+    "median": 26.0,
+    "p75": 28.4,
+    "mean_sbp": 123.5
+   },
+   {
+    "band": "18-29",
+    "sex": "F",
+    "n": 19,
+    "mean": 25.0,
+    "sd": 6.2,
+    "p25": 21.0,
+    "median": 24.9,
+    "p75": 29.4,
+    "mean_sbp": 116.6
+   },
+   {
+    "band": "30-44",
+    "sex": "M",
+    "n": 20,
+    "mean": 27.4,
+    "sd": 5.9,
+    "p25": 25.0,
+    "median": 27.4,
+    "p75": 30.1,
+    "mean_sbp": 127.2
+   },
+   {
+    "band": "30-44",
+    "sex": "F",
+    "n": 19,
+    "mean": 27.5,
+    "sd": 9.0,
+    "p25": 21.2,
+    "median": 25.9,
+    "p75": 30.4,
+    "mean_sbp": 122.6
+   },
+   {
+    "band": "45-59",
+    "sex": "M",
+    "n": 11,
+    "mean": 28.5,
+    "sd": 9.2,
+    "p25": 23.5,
+    "median": 29.8,
+    "p75": 30.1,
+    "mean_sbp": 134.5
+   },
+   {
+    "band": "45-59",
+    "sex": "F",
+    "n": 10,
+    "mean": 30.4,
+    "sd": 5.8,
+    "p25": 27.6,
+    "median": 29.1,
+    "p75": 35.9,
+    "mean_sbp": 134.1
+   },
+   {
+    "band": "60+",
+    "sex": "M",
+    "n": 5,
+    "mean": 28.1,
+    "sd": 2.8,
+    "p25": 27.4,
+    "median": 27.8,
+    "p75": 27.8,
+    "mean_sbp": 125.0
+   },
+   {
+    "band": "60+",
+    "sex": "F",
+    "n": 7,
+    "mean": 28.0,
+    "sd": 6.1,
+    "p25": 22.7,
+    "median": 30.2,
+    "p75": 32.1,
+    "mean_sbp": 119.6
+   }
+  ],
+  "bmi_hist": {
+   "edges": [
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30,
+    32,
+    34,
+    36,
+    38,
+    40,
+    42,
+    44,
+    46,
+    48,
+    50
+   ],
+   "series": [
+    {
+     "sex": "M",
+     "counts": [
+      1,
+      1,
+      5,
+      7,
+      3,
+      4,
+      13,
+      9,
+      6,
+      3,
+      0,
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ]
+    },
+    {
+     "sex": "F",
+     "counts": [
+      1,
+      1,
+      5,
+      8,
+      3,
+      5,
+      7,
+      6,
+      6,
+      3,
+      2,
+      4,
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+     ]
+    }
+   ]
+  }
+ },
+ "truth": [
+  {
+   "label": "Hypertension",
+   "true_prevalence": 34.82,
+   "recorded_prevalence": 14.29,
+   "true_and_recorded": 14.29,
+   "undiagnosed": 20.54,
+   "undiagnosed_share_of_true": 58.97,
+   "n_true": 39
+  },
+  {
+   "label": "Type 2 diabetes",
+   "true_prevalence": 14.29,
+   "recorded_prevalence": 13.39,
+   "true_and_recorded": 13.39,
+   "undiagnosed": 0.89,
+   "undiagnosed_share_of_true": 6.25,
+   "n_true": 16
+  },
+  {
+   "label": "Prediabetes",
+   "true_prevalence": 21.43,
+   "recorded_prevalence": 5.36,
+   "true_and_recorded": 5.36,
+   "undiagnosed": 16.07,
+   "undiagnosed_share_of_true": 75.0,
+   "n_true": 24
+  },
+  {
+   "label": "Dyslipidaemia",
+   "true_prevalence": 33.93,
+   "recorded_prevalence": 19.64,
+   "true_and_recorded": 19.64,
+   "undiagnosed": 14.29,
+   "undiagnosed_share_of_true": 42.11,
+   "n_true": 38
+  },
+  {
+   "label": "Fatty liver (MASLD)",
+   "true_prevalence": 26.79,
+   "recorded_prevalence": 8.04,
+   "true_and_recorded": 8.04,
+   "undiagnosed": 18.75,
+   "undiagnosed_share_of_true": 70.0,
+   "n_true": 30
+  },
+  {
+   "label": "Chronic hepatitis B",
+   "true_prevalence": 1.79,
+   "recorded_prevalence": 1.79,
+   "true_and_recorded": 1.79,
+   "undiagnosed": 0.0,
+   "undiagnosed_share_of_true": 0.0,
+   "n_true": 2
+  },
+  {
+   "label": "Chronic hepatitis C",
+   "true_prevalence": 0.0,
+   "recorded_prevalence": 0.0,
+   "true_and_recorded": 0.0,
+   "undiagnosed": 0.0,
+   "undiagnosed_share_of_true": null,
+   "n_true": 0
+  },
+  {
+   "label": "Vitamin D deficiency",
+   "true_prevalence": 59.82,
+   "recorded_prevalence": 25.89,
+   "true_and_recorded": 25.89,
+   "undiagnosed": 33.93,
+   "undiagnosed_share_of_true": 56.72,
+   "n_true": 67
+  },
+  {
+   "label": "Iron-deficiency anaemia",
+   "true_prevalence": 27.68,
+   "recorded_prevalence": 27.68,
+   "true_and_recorded": 27.68,
+   "undiagnosed": 0.0,
+   "undiagnosed_share_of_true": 0.0,
+   "n_true": 31
+  },
+  {
+   "label": "Depression",
+   "true_prevalence": 9.82,
+   "recorded_prevalence": 2.68,
+   "true_and_recorded": 2.68,
+   "undiagnosed": 7.14,
+   "undiagnosed_share_of_true": 72.73,
+   "n_true": 11
+  },
+  {
+   "label": "Generalised anxiety",
+   "true_prevalence": 2.68,
+   "recorded_prevalence": 0.89,
+   "true_and_recorded": 0.89,
+   "undiagnosed": 1.79,
+   "undiagnosed_share_of_true": 66.67,
+   "n_true": 3
+  },
+  {
+   "label": "Glaucoma",
+   "true_prevalence": 0.0,
+   "recorded_prevalence": 0.0,
+   "true_and_recorded": 0.0,
+   "undiagnosed": 0.0,
+   "undiagnosed_share_of_true": null,
+   "n_true": 0
+  },
+  {
+   "label": "GERD",
+   "true_prevalence": 8.93,
+   "recorded_prevalence": 2.68,
+   "true_and_recorded": 1.79,
+   "undiagnosed": 7.14,
+   "undiagnosed_share_of_true": 80.0,
+   "n_true": 10
+  },
+  {
+   "label": "Sickle-cell trait",
+   "true_prevalence": 0.89,
+   "recorded_prevalence": 0.0,
+   "true_and_recorded": 0.0,
+   "undiagnosed": 0.89,
+   "undiagnosed_share_of_true": 100.0,
+   "n_true": 1
+  },
+  {
+   "label": "Beta-thalassaemia trait",
+   "true_prevalence": 1.79,
+   "recorded_prevalence": 0.0,
+   "true_and_recorded": 0.0,
+   "undiagnosed": 1.79,
+   "undiagnosed_share_of_true": 100.0,
+   "n_true": 2
+  },
+  {
+   "label": "Alpha-thalassaemia trait",
+   "true_prevalence": 11.61,
+   "recorded_prevalence": 3.57,
+   "true_and_recorded": 3.57,
+   "undiagnosed": 8.04,
+   "undiagnosed_share_of_true": 69.23,
+   "n_true": 13
+  },
+  {
+   "label": "G6PD deficiency",
+   "true_prevalence": 19.64,
+   "recorded_prevalence": 7.14,
+   "true_and_recorded": 7.14,
+   "undiagnosed": 12.5,
+   "undiagnosed_share_of_true": 63.64,
+   "n_true": 22
+  }
+ ],
+ "children": {
+  "n_children_2_5": 19,
+  "coverage": [
+   {
+    "vaccine": "BCG",
+    "pct": 100.0,
+    "n": 19
+   },
+   {
+    "vaccine": "Hepatitis B (3 doses)",
+    "pct": 100.0,
+    "n": 19
+   },
+   {
+    "vaccine": "DTaP (3 doses)",
+    "pct": 100.0,
+    "n": 19
+   },
+   {
+    "vaccine": "Polio OPV/IPV (3 doses)",
+    "pct": 100.0,
+    "n": 19
+   },
+   {
+    "vaccine": "Hib (3 doses)",
+    "pct": 100.0,
+    "n": 19
+   },
+   {
+    "vaccine": "Pneumococcal PCV13 (3 doses)",
+    "pct": 100.0,
+    "n": 19
+   },
+   {
+    "vaccine": "Rotavirus (2 doses)",
+    "pct": 100.0,
+    "n": 19
+   },
+   {
+    "vaccine": "MMR (1 dose)",
+    "pct": 100.0,
+    "n": 19
+   },
+   {
+    "vaccine": "MMR (2 doses)",
+    "pct": 100.0,
+    "n": 19
+   }
+  ],
+  "paediatric": [
+   {
+    "band": "0-4",
+    "n": 27,
+    "asthma": 0.0,
+    "ida": 0.0,
+    "sct": 0.0,
+    "g6pd": 22.22
+   },
+   {
+    "band": "5-11",
+    "n": 39,
+    "asthma": 2.56,
+    "ida": 2.56,
+    "sct": 10.26,
+    "g6pd": 7.69
+   },
+   {
+    "band": "12-17",
+    "n": 20,
+    "asthma": 0.0,
+    "ida": 20.0,
+    "sct": 0.0,
+    "g6pd": 20.0
+   }
+  ]
+ },
+ "utilisation": {
+  "window": "2024-12-31 to 2025-12-31",
+  "per_person_year": 4.45,
+  "by_class": [
+   {
+    "class": "ambulatory",
+    "per_person_year": 2.33,
+    "n": 461
+   },
+   {
+    "class": "wellness",
+    "per_person_year": 1.12,
+    "n": 222
+   },
+   {
+    "class": "outpatient",
+    "per_person_year": 0.48,
+    "n": 96
+   },
+   {
+    "class": "emergency",
+    "per_person_year": 0.25,
+    "n": 49
+   },
+   {
+    "class": "urgentcare",
+    "per_person_year": 0.21,
+    "n": 42
+   },
+   {
+    "class": "virtual",
+    "per_person_year": 0.03,
+    "n": 6
+   },
+   {
+    "class": "inpatient",
+    "per_person_year": 0.02,
+    "n": 3
+   },
+   {
+    "class": "snf",
+    "per_person_year": 0.01,
+    "n": 2
+   }
+  ]
+ },
+ "allergies": {
+  "any_pct": 25.25,
+  "by_category": [
+   {
+    "category": "environment",
+    "pct_all_ages": 25.25
+   },
+   {
+    "category": "food",
+    "pct_all_ages": 20.2
+   },
+   {
+    "category": "medication",
+    "pct_all_ages": 10.61
+   }
+  ],
+  "top": [
+   {
+    "allergen": "Allergic disposition (finding)",
+    "pct": 25.25
+   },
+   {
+    "allergen": "Animal dander (substance)",
+    "pct": 17.17
+   },
+   {
+    "allergen": "Tree pollen (substance)",
+    "pct": 15.15
+   },
+   {
+    "allergen": "Mold (organism)",
+    "pct": 15.15
+   },
+   {
+    "allergen": "Grass pollen (substance)",
+    "pct": 14.14
+   },
+   {
+    "allergen": "House dust mite (organism)",
+    "pct": 14.14
+   },
+   {
+    "allergen": "Tree nut (substance)",
+    "pct": 7.07
+   },
+   {
+    "allergen": "Latex (substance)",
+    "pct": 6.06
+   },
+   {
+    "allergen": "Shellfish (substance)",
+    "pct": 6.06
+   },
+   {
+    "allergen": "Aspirin",
+    "pct": 5.56
+   }
+  ]
+ },
+ "definitions": {
+  "Cardiometabolic": [
+   {
+    "key": "hypertension",
+    "label": "Hypertension",
+    "codes": [
+     "59621000"
+    ]
+   },
+   {
+    "key": "t2dm",
+    "label": "Type 2 diabetes",
+    "codes": [
+     "44054006"
+    ]
+   },
+   {
+    "key": "t1dm",
+    "label": "Type 1 diabetes",
+    "codes": [
+     "46635009"
+    ]
+   },
+   {
+    "key": "prediabetes",
+    "label": "Prediabetes",
+    "codes": [
+     "714628002"
+    ]
+   },
+   {
+    "key": "dyslipidaemia",
+    "label": "Hyperlipidaemia / dyslipidaemia",
+    "codes": [
+     "55822004",
+     "13644009"
+    ]
+   },
+   {
+    "key": "hypertriglyceridaemia",
+    "label": "Hypertriglyceridaemia",
+    "codes": [
+     "302870006"
+    ]
+   },
+   {
+    "key": "metabolic_syndrome",
+    "label": "Metabolic syndrome",
+    "codes": [
+     "237602007"
+    ]
+   },
+   {
+    "key": "obesity_dx",
+    "label": "Obesity (BMI 30+ finding recorded)",
+    "codes": [
+     "162864005",
+     "408512008"
+    ]
+   },
+   {
+    "key": "ihd",
+    "label": "Ischaemic heart disease (incl. MI)",
+    "codes": [
+     "414545008",
+     "53741008",
+     "22298006",
+     "399211009",
+     "401303003",
+     "401314000"
+    ]
+   },
+   {
+    "key": "mi",
+    "label": "Myocardial infarction (ever)",
+    "codes": [
+     "22298006",
+     "399211009",
+     "401303003",
+     "401314000"
+    ]
+   },
+   {
+    "key": "stroke",
+    "label": "Stroke",
+    "codes": [
+     "230690007"
+    ]
+   },
+   {
+    "key": "heart_failure",
+    "label": "Heart failure",
+    "codes": [
+     "88805009",
+     "84114007"
+    ]
+   },
+   {
+    "key": "af",
+    "label": "Atrial fibrillation",
+    "codes": [
+     "49436004"
+    ]
+   },
+   {
+    "key": "ckd",
+    "label": "Chronic kidney disease (any stage)",
+    "codes": [
+     "431855005",
+     "431856006",
+     "433144002",
+     "431857002",
+     "46177005",
+     "709044004"
+    ]
+   },
+   {
+    "key": "ckd3",
+    "label": "Chronic kidney disease stage 3-5",
+    "codes": [
+     "433144002",
+     "431857002",
+     "46177005"
+    ]
+   }
+  ],
+  "Liver": [
+   {
+    "key": "masld",
+    "label": "Fatty liver (steatosis / MASLD)",
+    "codes": [
+     "197321007"
+    ]
+   },
+   {
+    "key": "hbv",
+    "label": "Chronic hepatitis B",
+    "codes": [
+     "61977001"
+    ]
+   },
+   {
+    "key": "hcv",
+    "label": "Chronic hepatitis C",
+    "codes": [
+     "128302006"
+    ]
+   },
+   {
+    "key": "cirrhosis",
+    "label": "Cirrhosis of liver",
+    "codes": [
+     "19943007"
+    ]
+   }
+  ],
+  "Blood": [
+   {
+    "key": "ida",
+    "label": "Iron-deficiency anaemia",
+    "codes": [
+     "87522002"
+    ]
+   },
+   {
+    "key": "anaemia_any",
+    "label": "Anaemia (any type)",
+    "keywords": [
+     "anemia",
+     "anaemia"
+    ],
+    "exclude": [
+     "sickle"
+    ]
+   },
+   {
+    "key": "sct",
+    "label": "Sickle-cell trait",
+    "codes": [
+     "16402000"
+    ]
+   },
+   {
+    "key": "scd",
+    "label": "Sickle-cell disease (HbSS / HbS-beta-thal)",
+    "codes": [
+     "127040003",
+     "417357006"
+    ]
+   },
+   {
+    "key": "btt",
+    "label": "Beta-thalassaemia trait (minor)",
+    "codes": [
+     "86715000"
+    ]
+   },
+   {
+    "key": "btm",
+    "label": "Beta-thalassaemia major",
+    "codes": [
+     "65959000"
+    ]
+   },
+   {
+    "key": "alpha_thal",
+    "label": "Alpha-thalassaemia",
+    "codes": [
+     "68913001"
+    ]
+   },
+   {
+    "key": "g6pd",
+    "label": "G6PD deficiency",
+    "codes": [
+     "62403005"
+    ]
+   }
+  ],
+  "Immune, allergy & respiratory": [
+   {
+    "key": "asthma",
+    "label": "Asthma",
+    "codes": [
+     "195967001",
+     "233678006"
+    ]
+   },
+   {
+    "key": "copd",
+    "label": "COPD (emphysema / chronic bronchitis)",
+    "codes": [
+     "185086009",
+     "87433001"
+    ]
+   },
+   {
+    "key": "allergic_rhinitis",
+    "label": "Allergic rhinitis",
+    "codes": [
+     "367498001",
+     "446096008",
+     "232353008"
+    ]
+   },
+   {
+    "key": "atopic_dermatitis",
+    "label": "Atopic dermatitis",
+    "codes": [
+     "24079001"
+    ]
+   },
+   {
+    "key": "ra",
+    "label": "Rheumatoid arthritis",
+    "codes": [
+     "69896004"
+    ]
+   },
+   {
+    "key": "sle",
+    "label": "Systemic lupus erythematosus",
+    "codes": [
+     "200936003"
+    ]
+   },
+   {
+    "key": "ms",
+    "label": "Multiple sclerosis",
+    "codes": [
+     "24700007"
+    ]
+   },
+   {
+    "key": "psoriasis",
+    "label": "Psoriasis",
+    "codes": [
+     "9014002"
+    ]
+   },
+   {
+    "key": "ibd",
+    "label": "Inflammatory bowel disease",
+    "codes": [
+     "34000006",
+     "64766004"
+    ]
+   },
+   {
+    "key": "coeliac",
+    "label": "Coeliac disease",
+    "codes": [
+     "396331005"
+    ]
+   },
+   {
+    "key": "hypothyroid",
+    "label": "Hypothyroidism",
+    "codes": [
+     "83664006"
+    ]
+   }
+  ],
+  "Mental & neurological": [
+   {
+    "key": "depression",
+    "label": "Depression (MDD / major depression)",
+    "codes": [
+     "370143000",
+     "36923009"
+    ]
+   },
+   {
+    "key": "anxiety",
+    "label": "Generalised anxiety disorder",
+    "codes": [
+     "21897009"
+    ]
+   },
+   {
+    "key": "bipolar",
+    "label": "Bipolar disorder",
+    "codes": [
+     "13746004"
+    ]
+   },
+   {
+    "key": "epilepsy",
+    "label": "Epilepsy / seizure disorder",
+    "codes": [
+     "84757009",
+     "128613002"
+    ]
+   },
+   {
+    "key": "dementia",
+    "label": "Dementia (Alzheimer's)",
+    "codes": [
+     "26929004",
+     "230265002"
+    ]
+   },
+   {
+    "key": "migraine",
+    "label": "Migraine",
+    "codes": [
+     "37796009",
+     "124171000119105"
+    ]
+   },
+   {
+    "key": "parkinson",
+    "label": "Parkinson's disease",
+    "codes": [
+     "49049000"
+    ]
+   }
+  ],
+  "Cancer": [
+   {
+    "key": "cancer_any",
+    "label": "Any malignant neoplasm",
+    "keywords": [
+     "malignant",
+     "carcinoma",
+     "lymphoma",
+     "leukemia",
+     "leukaemia",
+     "myeloma",
+     "hodgkin"
+    ],
+    "exclude": [
+     "suspected",
+     "history of",
+     "benign",
+     "screening",
+     "in situ",
+     "secondary"
+    ]
+   },
+   {
+    "key": "ca_breast",
+    "label": "Breast cancer",
+    "codes": [
+     "254837009"
+    ]
+   },
+   {
+    "key": "ca_colorectal",
+    "label": "Colorectal cancer",
+    "keywords": [
+     "colon",
+     "rectum",
+     "colorectal"
+    ],
+    "exclude": [
+     "polyp",
+     "suspected",
+     "benign",
+     "history"
+    ],
+    "require": [
+     "malignant",
+     "carcinoma"
+    ]
+   },
+   {
+    "key": "ca_lung",
+    "label": "Lung cancer",
+    "codes": [
+     "254637007",
+     "254632001",
+     "424132000",
+     "425048006",
+     "422968005",
+     "423121009",
+     "67811000119102",
+     "67841000119103"
+    ]
+   },
+   {
+    "key": "ca_prostate",
+    "label": "Prostate cancer",
+    "codes": [
+     "399068003",
+     "126906006"
+    ],
+    "sex": "M"
+   },
+   {
+    "key": "ca_thyroid",
+    "label": "Thyroid cancer",
+    "codes": [
+     "363478007"
+    ]
+   },
+   {
+    "key": "ca_lymphoma",
+    "label": "Lymphoma (Hodgkin & non-Hodgkin)",
+    "codes": [
+     "118601006",
+     "118599009"
+    ]
+   },
+   {
+    "key": "ca_leukaemia",
+    "label": "Leukaemia",
+    "codes": [
+     "91861009",
+     "91857003",
+     "93143009"
+    ]
+   },
+   {
+    "key": "ca_stomach",
+    "label": "Stomach cancer",
+    "codes": [
+     "363349007"
+    ]
+   },
+   {
+    "key": "ca_liver",
+    "label": "Liver cancer",
+    "codes": [
+     "93870000"
+    ]
+   },
+   {
+    "key": "ca_gyn",
+    "label": "Ovarian / cervical cancer",
+    "codes": [
+     "363443007",
+     "363354003"
+    ],
+    "sex": "F"
+   }
+  ],
+  "Other chronic": [
+   {
+    "key": "vitd",
+    "label": "Vitamin D deficiency",
+    "codes": [
+     "34713006"
+    ]
+   },
+   {
+    "key": "osteoporosis",
+    "label": "Osteoporosis",
+    "codes": [
+     "64859006"
+    ]
+   },
+   {
+    "key": "osteoarthritis",
+    "label": "Osteoarthritis",
+    "codes": [
+     "239873007",
+     "239872002",
+     "201834006"
+    ]
+   },
+   {
+    "key": "gout",
+    "label": "Gout",
+    "codes": [
+     "90560007"
+    ]
+   },
+   {
+    "key": "gerd",
+    "label": "Gastro-oesophageal reflux disease",
+    "codes": [
+     "235595009"
+    ]
+   },
+   {
+    "key": "glaucoma",
+    "label": "Glaucoma",
+    "codes": [
+     "84494001"
+    ]
+   },
+   {
+    "key": "osa",
+    "label": "Obstructive sleep apnoea",
+    "codes": [
+     "78275009"
+    ]
+   },
+   {
+    "key": "gallstones",
+    "label": "Gallstones",
+    "codes": [
+     "235919008"
+    ]
+   },
+   {
+    "key": "pcos",
+    "label": "Polycystic ovary syndrome",
+    "codes": [
+     "69878008"
+    ],
+    "sex": "F"
+   }
+  ]
+ }
+}

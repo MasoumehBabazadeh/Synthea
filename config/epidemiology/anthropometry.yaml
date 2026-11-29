@@ -1,0 +1,19 @@
+# Adult body-weight dynamics.
+# Targets - Oman STEPS 2025 (Omani, measured):
+#   mean BMI 18-29: M 24.8 / F 25.0 ; 30-44: 27.9 / 29.6 ; 45-59: 28.7 / 31.5 ; 60+: 28.0 / 30.5
+#   obesity (BMI>=30): M 17.1/29.7/33.4/30.9 ; F 21.1/42.6/54.9/50.9
+#   overweight+obese:  M 39.8/70.3/78.3/71.4 ; F 43.9/73.8/88.4/77.6
+# Synthea applies a uniform yearly adult weight gain (biometrics.yml) to
+# everybody, which yields a far too narrow BMI distribution (almost every adult
+# between 26 and 30).  We therefore (1) lower the common yearly gain and
+# (2) apply a person-specific Gaussian *relative* weight change at age 20 and
+# again at 35 (oman_body_weight module; women's second change includes
+# post-partum weight retention - Omani TFR 2.8).
+synthea_lifecycle:          # written into biometrics.yml
+  adult_weight_gain: [0.25, 0.85]   # kg/year, ages 20-50 (US default 1-2)
+  adult_max_weight_age: 50
+  geriatric_weight_loss_age: 65
+  geriatric_weight_loss: [0.2, 0.6]
+weight_shock_fraction:      # relative change of body weight, N(mean, sd)
+  age_20: {male: {mean: 0.04, sd: 0.20}, female: {mean: 0.10, sd: 0.24}}
+  age_35: {male: {mean: 0.04, sd: 0.12}, female: {mean: 0.16, sd: 0.21}}

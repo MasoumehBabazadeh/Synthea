@@ -1,0 +1,78 @@
+# ===========================================================================
+# Cardiometabolic disease parameters (patches to upstream Synthea modules)
+# ===========================================================================
+# Primary source: Oman WHO STEPS NCD risk-factor survey 2025, Omani nationals
+# (n = 7,097 adults 18+, April-October 2025; databook dated 18-05-2026).  (A)
+# Age bands 18-29 / 30-44 / 45-59 / 60+ ; cumulative curves are evaluated at
+# band mid-points (24, 37, 52, 68) and extrapolated to 90.
+# ===========================================================================
+
+hypertension:
+  module: hypertension.json
+  # TRUE hypertension (measured SBP>=140 and/or DBP>=90, or on medication, or
+  # previously diagnosed) - STEPS 2025 p.140
+  onset:
+    ages:   [18, 24, 37, 52, 68, 90]
+    male:   [0.0, 0.200, 0.265, 0.503, 0.800, 0.88]
+    female: [0.0, 0.067, 0.217, 0.451, 0.800, 0.88]
+    by_population:   # expatriates (South Asian / Arab / African) - C (STEPS 2025 non-Omani databook)
+      south_asian: {ages: [18, 24, 37, 52, 68, 90], male: [0.0, 0.12, 0.25, 0.45, 0.65, 0.75], female: [0.0, 0.05, 0.18, 0.40, 0.65, 0.75]}
+  # Undiagnosed hypertension: awareness among hypertensives (STEPS 2025 p.142)
+  #   18-29: 4.3%, 30-44: 21.9%, 45-59: 49.9%, 60+: 75.4% ; M 36.9% / F 48.6%
+  # Oman MOH NCD screening programme targets adults 40+ annually.
+  diagnosis:
+    at_onset: 0.05
+    annual: {"<30": 0.04, "<40": 0.05, "<50": 0.08, "<60": 0.11, ">=60": 0.16}
+    # men are diagnosed later than women (awareness 36.9% vs 48.6%)
+    annual_male: {"<30": 0.03, "<40": 0.03, "<50": 0.065, "<60": 0.10, ">=60": 0.14}
+  targets:
+    total: hypertension_total_incl_prev_dx
+    diagnosed: hypertension_diagnosed
+
+type2_diabetes:
+  module: metabolic_syndrome_disease.json
+  care_module: metabolic_syndrome_care.json
+  # TRUE diabetes: FBG>=7.0 mmol/L or meds or previously diagnosed (STEPS p.152).
+  # Ages are absolute; module starts counting at age 18 (Age_Guard).
+  onset:
+    ages:   [18, 24, 37, 52, 68, 90]
+    male:   [0.0, 0.034, 0.070, 0.248, 0.420, 0.50]
+    female: [0.0, 0.028, 0.098, 0.281, 0.520, 0.60]
+    by_population:
+      south_asian: {ages: [18, 24, 37, 52, 68, 90], male: [0.0, 0.03, 0.10, 0.25, 0.38, 0.42], female: [0.0, 0.03, 0.10, 0.25, 0.38, 0.42]}
+  # Impaired fasting glycaemia 6.1-6.9 mmol/L (STEPS p.150) -> prediabetes path
+  prediabetes_onset:
+    ages:   [18, 24, 37, 52, 68, 90]
+    male:   [0.0, 0.049, 0.067, 0.121, 0.145, 0.15]
+    female: [0.0, 0.031, 0.077, 0.125, 0.134, 0.14]
+  # Awareness among diabetics (STEPS p.153): 30-44 43.9%, 45-59 70.6%, 60+ 83.7%
+  # Detection is applied at each wellness review once diabetes is present.
+  diagnosis:
+    per_review: {"<30": 0.06, "<40": 0.15, "<50": 0.25, ">=50": 0.35}
+    per_review_female: {"<30": 0.06, "<40": 0.15, "<50": 0.18, ">=50": 0.22}
+    prediabetes_per_review: {">=18": 0.10}
+  targets:
+    total: diabetes_total_incl_prev_dx
+    diagnosed: diabetes_diagnosed
+
+cardiovascular:
+  # Upstream Synthea drives MI / IHD / stroke / AF from US risk equations
+  # (ASCVD pooled cohort, Framingham).  Oman STEPS 2025 (p.107): ever had heart
+  # attack/angina or stroke: 18-29 0.5%, 30-44 1.1%, 45-59 3.8%, 60+ 10.0%.
+  # GBD 2021 Oman: IHD prevalence ~1.6%, stroke ~0.7% of all ages (C).
+  # Risk multipliers (<=1 thin the monthly event probability).
+  risk_multipliers:
+    myocardial_infarction: 0.15
+    stable_ischemic_heart_disease: 0.05
+    stroke: 0.60
+    atrial_fibrillation: 0.60
+  targets:
+    combined: cvd_history
+
+tobacco:
+  # STEPS 2025 Omani: current smoking M 10.3%, F 0.2%; daily M 7.7%.
+  # Synthea's Lifecycle assigns US smoking rates at age 16; the Oman lifestyle
+  # module overrides the draw (sex-specific) one week later.
+  start_probability_at_16: {male: 0.20, female: 0.004}
+  quit_probability_per_week: 0.0005     # -> ~2.6%/year cessation (synthea properties)
+  alcohol_dependence_probability: 0.002  # STEPS: 99.0% lifetime abstainers (A)

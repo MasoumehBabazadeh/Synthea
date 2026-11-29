@@ -1,0 +1,321 @@
+START,STOP,PATIENT,ENCOUNTER,CODE,SYSTEM,DESCRIPTION,TYPE,CATEGORY,REACTION1,DESCRIPTION1,SEVERITY1,REACTION2,DESCRIPTION2,SEVERITY2
+1999-03-13,,46ee9d82-b52c-856d-069b-5064ff052225,46ee9d82-b52c-856d-6fd5-126f947375e9,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1999-03-13,,46ee9d82-b52c-856d-069b-5064ff052225,46ee9d82-b52c-856d-6fd5-126f947375e9,84489001,Unknown,Mold (organism),allergy,environment,76067001,Sneezing (finding),MILD,,,
+1999-03-13,,46ee9d82-b52c-856d-069b-5064ff052225,46ee9d82-b52c-856d-6fd5-126f947375e9,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1999-03-13,,46ee9d82-b52c-856d-069b-5064ff052225,46ee9d82-b52c-856d-6fd5-126f947375e9,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+1999-03-13,,46ee9d82-b52c-856d-069b-5064ff052225,46ee9d82-b52c-856d-6fd5-126f947375e9,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1999-03-13,,46ee9d82-b52c-856d-069b-5064ff052225,46ee9d82-b52c-856d-6fd5-126f947375e9,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1994-09-14,,eb5910f1-26e6-bc6f-b300-716eae678d6f,eb5910f1-26e6-bc6f-f237-5ea04c57ae79,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1994-09-14,,eb5910f1-26e6-bc6f-b300-716eae678d6f,eb5910f1-26e6-bc6f-f237-5ea04c57ae79,111088007,Unknown,Latex (substance),allergy,environment,247472004,Wheal (finding),MILD,,,
+1994-09-14,,eb5910f1-26e6-bc6f-b300-716eae678d6f,eb5910f1-26e6-bc6f-f237-5ea04c57ae79,84489001,Unknown,Mold (organism),allergy,environment,21626009,Cutaneous hypersensitivity (disorder),MILD,,,
+1994-09-14,,eb5910f1-26e6-bc6f-b300-716eae678d6f,eb5910f1-26e6-bc6f-f237-5ea04c57ae79,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1994-09-14,,eb5910f1-26e6-bc6f-b300-716eae678d6f,eb5910f1-26e6-bc6f-f237-5ea04c57ae79,264287008,Unknown,Animal dander (substance),allergy,environment,247472004,Wheal (finding),MILD,271807003,Eruption of skin (disorder),MILD
+1994-09-14,,eb5910f1-26e6-bc6f-b300-716eae678d6f,eb5910f1-26e6-bc6f-f237-5ea04c57ae79,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1994-09-14,,eb5910f1-26e6-bc6f-b300-716eae678d6f,eb5910f1-26e6-bc6f-f237-5ea04c57ae79,29046,Unknown,Lisinopril,intolerance,medication,,,,,,
+1994-09-14,,eb5910f1-26e6-bc6f-b300-716eae678d6f,eb5910f1-26e6-bc6f-f237-5ea04c57ae79,7984,Unknown,Penicillin V,allergy,medication,,,,,,
+1994-09-14,,eb5910f1-26e6-bc6f-b300-716eae678d6f,eb5910f1-26e6-bc6f-f237-5ea04c57ae79,3718001,Unknown,Cow's milk (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,62315008,Diarrhea (finding),MILD
+1994-09-14,,eb5910f1-26e6-bc6f-b300-716eae678d6f,eb5910f1-26e6-bc6f-f237-5ea04c57ae79,442571000124108,Unknown,Tree nut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+1945-10-07,,7f869932-826c-8c71-493a-25c6dbedeacd,7f869932-826c-8c71-845f-6bae2b2284cb,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1945-10-07,,7f869932-826c-8c71-493a-25c6dbedeacd,7f869932-826c-8c71-845f-6bae2b2284cb,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1945-10-07,,7f869932-826c-8c71-493a-25c6dbedeacd,7f869932-826c-8c71-845f-6bae2b2284cb,735029006,Unknown,Shellfish (substance),allergy,food,402387002,Allergic angioedema (disorder),MODERATE,62315008,Diarrhea (finding),MILD
+1972-06-18,,982750f4-569b-5949-196b-60699bdda3fb,982750f4-569b-5949-d9ac-2cadba27ad20,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1972-06-18,,982750f4-569b-5949-196b-60699bdda3fb,982750f4-569b-5949-d9ac-2cadba27ad20,111088007,Unknown,Latex (substance),allergy,environment,267036007,Dyspnea (finding),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+1972-06-18,,982750f4-569b-5949-196b-60699bdda3fb,982750f4-569b-5949-d9ac-2cadba27ad20,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+1972-06-18,,982750f4-569b-5949-196b-60699bdda3fb,982750f4-569b-5949-d9ac-2cadba27ad20,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1972-06-18,,982750f4-569b-5949-196b-60699bdda3fb,982750f4-569b-5949-d9ac-2cadba27ad20,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,271807003,Eruption of skin (disorder),MILD
+1972-06-18,,982750f4-569b-5949-196b-60699bdda3fb,982750f4-569b-5949-d9ac-2cadba27ad20,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1972-06-18,,982750f4-569b-5949-196b-60699bdda3fb,982750f4-569b-5949-d9ac-2cadba27ad20,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1972-06-18,,982750f4-569b-5949-196b-60699bdda3fb,982750f4-569b-5949-d9ac-2cadba27ad20,102263004,Unknown,Eggs (edible) (substance),allergy,food,,,,,,
+1972-06-18,,982750f4-569b-5949-196b-60699bdda3fb,982750f4-569b-5949-d9ac-2cadba27ad20,735971005,Unknown,Fish (substance),allergy,food,267036007,Dyspnea (finding),MODERATE,300359004,Finding of vomiting (finding),MILD
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,288328004,Unknown,Bee venom (substance),allergy,environment,,,,,,
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,84489001,Unknown,Mold (organism),allergy,environment,267101005,Nasal discharge present (situation),MILD,,,
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,412071004,Unknown,Wheat (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,,,
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,735971005,Unknown,Fish (substance),allergy,food,271807003,Eruption of skin (disorder),MILD,878820003,Rhinoconjunctivitis (disorder),MILD
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,442571000124108,Unknown,Tree nut (substance),allergy,food,247472004,Wheal (finding),MODERATE,271807003,Eruption of skin (disorder),MODERATE
+2023-10-28,,2c167999-289d-95fa-5c27-7d8b8d35348c,2c167999-289d-95fa-643f-a3f66c954921,762952008,Unknown,Peanut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,,,
+2018-01-18,,9661a432-4630-2cd9-142c-386845fae837,9661a432-4630-2cd9-c0c7-afc36f9dce7a,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2018-01-18,,9661a432-4630-2cd9-142c-386845fae837,9661a432-4630-2cd9-c0c7-afc36f9dce7a,84489001,Unknown,Mold (organism),allergy,environment,21626009,Cutaneous hypersensitivity (disorder),MILD,,,
+2018-01-18,,9661a432-4630-2cd9-142c-386845fae837,9661a432-4630-2cd9-c0c7-afc36f9dce7a,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,271807003,Eruption of skin (disorder),MILD
+2018-01-18,,9661a432-4630-2cd9-142c-386845fae837,9661a432-4630-2cd9-c0c7-afc36f9dce7a,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2018-01-18,,9661a432-4630-2cd9-142c-386845fae837,9661a432-4630-2cd9-c0c7-afc36f9dce7a,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2018-01-18,,9661a432-4630-2cd9-142c-386845fae837,9661a432-4630-2cd9-c0c7-afc36f9dce7a,1191,Unknown,Aspirin,allergy,medication,,,,,,
+2018-01-18,,9661a432-4630-2cd9-142c-386845fae837,9661a432-4630-2cd9-c0c7-afc36f9dce7a,412071004,Unknown,Wheat (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,271807003,Eruption of skin (disorder),MODERATE
+2018-01-18,,9661a432-4630-2cd9-142c-386845fae837,9661a432-4630-2cd9-c0c7-afc36f9dce7a,735029006,Unknown,Shellfish (substance),allergy,food,402387002,Allergic angioedema (disorder),MODERATE,62315008,Diarrhea (finding),MILD
+2018-01-18,,9661a432-4630-2cd9-142c-386845fae837,9661a432-4630-2cd9-c0c7-afc36f9dce7a,442571000124108,Unknown,Tree nut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+1996-11-15,,080b069b-5108-46b6-ecef-6aacd3b9ef3f,080b069b-5108-46b6-5307-983b078fe251,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1996-11-15,,080b069b-5108-46b6-ecef-6aacd3b9ef3f,080b069b-5108-46b6-5307-983b078fe251,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+1996-11-15,,080b069b-5108-46b6-ecef-6aacd3b9ef3f,080b069b-5108-46b6-5307-983b078fe251,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1996-11-15,,080b069b-5108-46b6-ecef-6aacd3b9ef3f,080b069b-5108-46b6-5307-983b078fe251,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+1996-11-15,,080b069b-5108-46b6-ecef-6aacd3b9ef3f,080b069b-5108-46b6-5307-983b078fe251,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1996-11-15,,080b069b-5108-46b6-ecef-6aacd3b9ef3f,080b069b-5108-46b6-5307-983b078fe251,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1996-11-15,,080b069b-5108-46b6-ecef-6aacd3b9ef3f,080b069b-5108-46b6-5307-983b078fe251,735971005,Unknown,Fish (substance),allergy,food,267036007,Dyspnea (finding),MODERATE,271807003,Eruption of skin (disorder),MILD
+1996-11-15,,080b069b-5108-46b6-ecef-6aacd3b9ef3f,080b069b-5108-46b6-5307-983b078fe251,762952008,Unknown,Peanut (substance),allergy,food,247472004,Wheal (finding),MODERATE,62315008,Diarrhea (finding),MILD
+1990-05-13,,6aed9210-c500-4375-b0fc-3374c40b8591,6aed9210-c500-4375-ff0d-fa9305482343,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1990-05-13,,6aed9210-c500-4375-b0fc-3374c40b8591,6aed9210-c500-4375-ff0d-fa9305482343,264287008,Unknown,Animal dander (substance),allergy,environment,,,,,,
+1990-05-13,,6aed9210-c500-4375-b0fc-3374c40b8591,6aed9210-c500-4375-ff0d-fa9305482343,102263004,Unknown,Eggs (edible) (substance),allergy,food,402387002,Allergic angioedema (disorder),MODERATE,,,
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,288328004,Unknown,Bee venom (substance),allergy,environment,271807003,Eruption of skin (disorder),MODERATE,,,
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,84489001,Unknown,Mold (organism),allergy,environment,21626009,Cutaneous hypersensitivity (disorder),MILD,,,
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,29046,Unknown,Lisinopril,intolerance,medication,,,,,,
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,7984,Unknown,Penicillin V,allergy,medication,247472004,Wheal (finding),MILD,271807003,Eruption of skin (disorder),MILD
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,3718001,Unknown,Cow's milk (substance),allergy,food,300359004,Finding of vomiting (finding),MODERATE,,,
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,412071004,Unknown,Wheat (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,271807003,Eruption of skin (disorder),MODERATE
+1993-11-06,,b6a1cac9-8873-36a7-e726-4aad8a07d44d,b6a1cac9-8873-36a7-ad4b-4bad01266dfb,762952008,Unknown,Peanut (substance),allergy,food,247472004,Wheal (finding),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+1991-05-17,,4aaa0001-3832-cc52-e2f3-47aad08f4284,4aaa0001-3832-cc52-244c-68bd014d7850,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1991-05-17,,4aaa0001-3832-cc52-e2f3-47aad08f4284,4aaa0001-3832-cc52-244c-68bd014d7850,111088007,Unknown,Latex (substance),allergy,environment,247472004,Wheal (finding),MILD,,,
+1991-05-17,,4aaa0001-3832-cc52-e2f3-47aad08f4284,4aaa0001-3832-cc52-244c-68bd014d7850,84489001,Unknown,Mold (organism),allergy,environment,267101005,Nasal discharge present (situation),MILD,,,
+1991-05-17,,4aaa0001-3832-cc52-e2f3-47aad08f4284,4aaa0001-3832-cc52-244c-68bd014d7850,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1991-05-17,,4aaa0001-3832-cc52-e2f3-47aad08f4284,4aaa0001-3832-cc52-244c-68bd014d7850,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+1991-05-17,,4aaa0001-3832-cc52-e2f3-47aad08f4284,4aaa0001-3832-cc52-244c-68bd014d7850,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1991-05-17,,4aaa0001-3832-cc52-e2f3-47aad08f4284,4aaa0001-3832-cc52-244c-68bd014d7850,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1991-05-17,,4aaa0001-3832-cc52-e2f3-47aad08f4284,4aaa0001-3832-cc52-244c-68bd014d7850,3718001,Unknown,Cow's milk (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MILD
+1991-05-17,,4aaa0001-3832-cc52-e2f3-47aad08f4284,4aaa0001-3832-cc52-244c-68bd014d7850,735029006,Unknown,Shellfish (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,111088007,Unknown,Latex (substance),allergy,environment,267036007,Dyspnea (finding),MODERATE,,,
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,288328004,Unknown,Bee venom (substance),allergy,environment,,,,,,
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,84489001,Unknown,Mold (organism),allergy,environment,21626009,Cutaneous hypersensitivity (disorder),MILD,,,
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,49727002,Cough (finding),MODERATE
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,412071004,Unknown,Wheat (substance),allergy,food,62315008,Diarrhea (finding),MODERATE,271807003,Eruption of skin (disorder),MODERATE
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,735029006,Unknown,Shellfish (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,271807003,Eruption of skin (disorder),MODERATE
+1991-12-09,,f32a088b-988b-d7d5-008b-89ea4ed1fc48,f32a088b-988b-d7d5-3eea-34d9e292d6df,735971005,Unknown,Fish (substance),allergy,food,267036007,Dyspnea (finding),MODERATE,271807003,Eruption of skin (disorder),MILD
+2023-05-23,,5e7ebf2c-22ec-a89b-53ab-38edddd81be9,5e7ebf2c-22ec-a89b-f09b-4ba004dbdf6b,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2023-05-23,,5e7ebf2c-22ec-a89b-53ab-38edddd81be9,5e7ebf2c-22ec-a89b-f09b-4ba004dbdf6b,735029006,Unknown,Shellfish (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,247472004,Wheal (finding),MILD
+2015-07-01,,7811dc30-8c86-8164-6c33-6b6f464745ef,7811dc30-8c86-8164-1ed2-9b08fc866c8e,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2015-07-01,,7811dc30-8c86-8164-6c33-6b6f464745ef,7811dc30-8c86-8164-1ed2-9b08fc866c8e,111088007,Unknown,Latex (substance),allergy,environment,402387002,Allergic angioedema (disorder),MODERATE,,,
+2015-07-01,,7811dc30-8c86-8164-6c33-6b6f464745ef,7811dc30-8c86-8164-1ed2-9b08fc866c8e,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+2015-07-01,,7811dc30-8c86-8164-6c33-6b6f464745ef,7811dc30-8c86-8164-1ed2-9b08fc866c8e,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2015-07-01,,7811dc30-8c86-8164-6c33-6b6f464745ef,7811dc30-8c86-8164-1ed2-9b08fc866c8e,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,49727002,Cough (finding),MODERATE
+2015-07-01,,7811dc30-8c86-8164-6c33-6b6f464745ef,7811dc30-8c86-8164-1ed2-9b08fc866c8e,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2015-07-01,,7811dc30-8c86-8164-6c33-6b6f464745ef,7811dc30-8c86-8164-1ed2-9b08fc866c8e,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2015-07-01,,7811dc30-8c86-8164-6c33-6b6f464745ef,7811dc30-8c86-8164-1ed2-9b08fc866c8e,735971005,Unknown,Fish (substance),allergy,food,267036007,Dyspnea (finding),MODERATE,300359004,Finding of vomiting (finding),MILD
+2024-10-04,,47d390c6-a1a2-1a80-dd1d-9722c7b24159,47d390c6-a1a2-1a80-4bf4-8350a28d85a4,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2024-10-04,,47d390c6-a1a2-1a80-dd1d-9722c7b24159,47d390c6-a1a2-1a80-4bf4-8350a28d85a4,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+2024-10-04,,47d390c6-a1a2-1a80-dd1d-9722c7b24159,47d390c6-a1a2-1a80-4bf4-8350a28d85a4,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2024-10-04,,47d390c6-a1a2-1a80-dd1d-9722c7b24159,47d390c6-a1a2-1a80-4bf4-8350a28d85a4,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,49727002,Cough (finding),MODERATE
+2024-10-04,,47d390c6-a1a2-1a80-dd1d-9722c7b24159,47d390c6-a1a2-1a80-4bf4-8350a28d85a4,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2024-10-04,,47d390c6-a1a2-1a80-dd1d-9722c7b24159,47d390c6-a1a2-1a80-4bf4-8350a28d85a4,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2024-10-04,,47d390c6-a1a2-1a80-dd1d-9722c7b24159,47d390c6-a1a2-1a80-4bf4-8350a28d85a4,1191,Unknown,Aspirin,allergy,medication,21522001,Abdominal pain (finding),MODERATE,,,
+2024-10-04,,47d390c6-a1a2-1a80-dd1d-9722c7b24159,47d390c6-a1a2-1a80-4bf4-8350a28d85a4,412071004,Unknown,Wheat (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,271807003,Eruption of skin (disorder),MODERATE
+2024-10-04,,47d390c6-a1a2-1a80-dd1d-9722c7b24159,47d390c6-a1a2-1a80-4bf4-8350a28d85a4,762952008,Unknown,Peanut (substance),allergy,food,247472004,Wheal (finding),MODERATE,267036007,Dyspnea (finding),MILD
+2007-05-19,,b329ef8d-a18b-a62f-aa37-7b5ca4504f4b,b329ef8d-a18b-a62f-4307-159f58579a3f,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2007-05-19,,b329ef8d-a18b-a62f-aa37-7b5ca4504f4b,b329ef8d-a18b-a62f-4307-159f58579a3f,29046,Unknown,Lisinopril,intolerance,medication,,,,,,
+2007-05-19,,b329ef8d-a18b-a62f-aa37-7b5ca4504f4b,b329ef8d-a18b-a62f-4307-159f58579a3f,7984,Unknown,Penicillin V,allergy,medication,,,,,,
+2007-05-19,,b329ef8d-a18b-a62f-aa37-7b5ca4504f4b,b329ef8d-a18b-a62f-4307-159f58579a3f,442571000124108,Unknown,Tree nut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+2013-04-10,,df2f3ddb-2760-b3c7-40be-f2fbee474089,df2f3ddb-2760-b3c7-9274-e17dcdd8cc8e,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2013-04-10,,df2f3ddb-2760-b3c7-40be-f2fbee474089,df2f3ddb-2760-b3c7-9274-e17dcdd8cc8e,7984,Unknown,Penicillin V,allergy,medication,247472004,Wheal (finding),MILD,271807003,Eruption of skin (disorder),MILD
+2015-10-10,,b27ee48d-2590-6e78-ee68-28a31a2b37e1,b27ee48d-2590-6e78-9973-45f59fc11ec2,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2015-10-10,,b27ee48d-2590-6e78-ee68-28a31a2b37e1,b27ee48d-2590-6e78-9973-45f59fc11ec2,7984,Unknown,Penicillin V,allergy,medication,247472004,Wheal (finding),MILD,,,
+1989-12-25,,3236b1f8-2bc1-3e38-c539-a29407c6a206,3236b1f8-2bc1-3e38-4dc5-08e005a82a73,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1989-12-25,,3236b1f8-2bc1-3e38-c539-a29407c6a206,3236b1f8-2bc1-3e38-4dc5-08e005a82a73,111088007,Unknown,Latex (substance),allergy,environment,402387002,Allergic angioedema (disorder),MODERATE,,,
+1989-12-25,,3236b1f8-2bc1-3e38-c539-a29407c6a206,3236b1f8-2bc1-3e38-4dc5-08e005a82a73,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+1989-12-25,,3236b1f8-2bc1-3e38-c539-a29407c6a206,3236b1f8-2bc1-3e38-4dc5-08e005a82a73,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1989-12-25,,3236b1f8-2bc1-3e38-c539-a29407c6a206,3236b1f8-2bc1-3e38-4dc5-08e005a82a73,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,,,
+1989-12-25,,3236b1f8-2bc1-3e38-c539-a29407c6a206,3236b1f8-2bc1-3e38-4dc5-08e005a82a73,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1989-12-25,,3236b1f8-2bc1-3e38-c539-a29407c6a206,3236b1f8-2bc1-3e38-4dc5-08e005a82a73,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1989-12-25,,3236b1f8-2bc1-3e38-c539-a29407c6a206,3236b1f8-2bc1-3e38-4dc5-08e005a82a73,29046,Unknown,Lisinopril,intolerance,medication,49727002,Cough (finding),MODERATE,,,
+1989-12-25,,3236b1f8-2bc1-3e38-c539-a29407c6a206,3236b1f8-2bc1-3e38-4dc5-08e005a82a73,735029006,Unknown,Shellfish (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,422587007,Nausea (finding),MODERATE
+1989-12-25,,3236b1f8-2bc1-3e38-c539-a29407c6a206,3236b1f8-2bc1-3e38-4dc5-08e005a82a73,762952008,Unknown,Peanut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+2009-06-07,,8a378120-cbc8-8dc0-04be-44a8c807932f,8a378120-cbc8-8dc0-1030-55f32cde4169,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1998-02-23,,06fe0fa1-aba9-b4f6-6231-5f41bd42492d,06fe0fa1-aba9-b4f6-1464-8857951998f8,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1998-02-23,,06fe0fa1-aba9-b4f6-6231-5f41bd42492d,06fe0fa1-aba9-b4f6-1464-8857951998f8,288328004,Unknown,Bee venom (substance),allergy,environment,,,,,,
+1998-02-23,,06fe0fa1-aba9-b4f6-6231-5f41bd42492d,06fe0fa1-aba9-b4f6-1464-8857951998f8,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+1998-02-23,,06fe0fa1-aba9-b4f6-6231-5f41bd42492d,06fe0fa1-aba9-b4f6-1464-8857951998f8,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1998-02-23,,06fe0fa1-aba9-b4f6-6231-5f41bd42492d,06fe0fa1-aba9-b4f6-1464-8857951998f8,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,267036007,Dyspnea (finding),MILD
+1998-02-23,,06fe0fa1-aba9-b4f6-6231-5f41bd42492d,06fe0fa1-aba9-b4f6-1464-8857951998f8,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1998-02-23,,06fe0fa1-aba9-b4f6-6231-5f41bd42492d,06fe0fa1-aba9-b4f6-1464-8857951998f8,735029006,Unknown,Shellfish (substance),allergy,food,402387002,Allergic angioedema (disorder),MODERATE,878820003,Rhinoconjunctivitis (disorder),MILD
+1998-02-23,,06fe0fa1-aba9-b4f6-6231-5f41bd42492d,06fe0fa1-aba9-b4f6-1464-8857951998f8,735971005,Unknown,Fish (substance),allergy,food,267036007,Dyspnea (finding),MODERATE,271807003,Eruption of skin (disorder),MILD
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,111088007,Unknown,Latex (substance),allergy,environment,247472004,Wheal (finding),MILD,,,
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,288328004,Unknown,Bee venom (substance),allergy,environment,271807003,Eruption of skin (disorder),MODERATE,,,
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,84489001,Unknown,Mold (organism),allergy,environment,267101005,Nasal discharge present (situation),MILD,,,
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,49727002,Cough (finding),MODERATE
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,1191,Unknown,Aspirin,allergy,medication,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,735029006,Unknown,Shellfish (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,271807003,Eruption of skin (disorder),MODERATE
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,735971005,Unknown,Fish (substance),allergy,food,,,,,,
+2011-07-11,,6550f07d-78c7-bd66-5faa-a6aa4604e490,6550f07d-78c7-bd66-4e8b-75803d5b5d30,762952008,Unknown,Peanut (substance),allergy,food,56018004,Wheezing (finding),MILD,,,
+2002-05-13,,13bbd9ac-5c42-f173-5411-4e30e7da9e8d,13bbd9ac-5c42-f173-e48a-65edd23a6d49,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2002-05-13,,13bbd9ac-5c42-f173-5411-4e30e7da9e8d,13bbd9ac-5c42-f173-e48a-65edd23a6d49,288328004,Unknown,Bee venom (substance),allergy,environment,,,,,,
+2002-05-13,,13bbd9ac-5c42-f173-5411-4e30e7da9e8d,13bbd9ac-5c42-f173-e48a-65edd23a6d49,84489001,Unknown,Mold (organism),allergy,environment,56018004,Wheezing (finding),MILD,,,
+2002-05-13,,13bbd9ac-5c42-f173-5411-4e30e7da9e8d,13bbd9ac-5c42-f173-e48a-65edd23a6d49,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2002-05-13,,13bbd9ac-5c42-f173-5411-4e30e7da9e8d,13bbd9ac-5c42-f173-e48a-65edd23a6d49,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,,,
+2002-05-13,,13bbd9ac-5c42-f173-5411-4e30e7da9e8d,13bbd9ac-5c42-f173-e48a-65edd23a6d49,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2002-05-13,,13bbd9ac-5c42-f173-5411-4e30e7da9e8d,13bbd9ac-5c42-f173-e48a-65edd23a6d49,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2002-05-13,,13bbd9ac-5c42-f173-5411-4e30e7da9e8d,13bbd9ac-5c42-f173-e48a-65edd23a6d49,256355007,Unknown,Glycine max (substance),allergy,food,300359004,Finding of vomiting (finding),MODERATE,,,
+2002-05-13,,13bbd9ac-5c42-f173-5411-4e30e7da9e8d,13bbd9ac-5c42-f173-e48a-65edd23a6d49,102263004,Unknown,Eggs (edible) (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+2002-05-13,,13bbd9ac-5c42-f173-5411-4e30e7da9e8d,13bbd9ac-5c42-f173-e48a-65edd23a6d49,412071004,Unknown,Wheat (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,62315008,Diarrhea (finding),MODERATE
+2017-04-11,,bec25def-e2ce-2fe3-4022-747293bc775e,bec25def-e2ce-2fe3-6241-401d02f0d6d3,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2017-04-11,,bec25def-e2ce-2fe3-4022-747293bc775e,bec25def-e2ce-2fe3-6241-401d02f0d6d3,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,271807003,Eruption of skin (disorder),MILD
+2017-04-11,,bec25def-e2ce-2fe3-4022-747293bc775e,bec25def-e2ce-2fe3-6241-401d02f0d6d3,1191,Unknown,Aspirin,allergy,medication,21522001,Abdominal pain (finding),MODERATE,,,
+1958-07-24,,edadf487-4fc9-ec52-1970-a272f7777014,edadf487-4fc9-ec52-63be-d77e9ebb4b7e,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1958-07-24,,edadf487-4fc9-ec52-1970-a272f7777014,edadf487-4fc9-ec52-63be-d77e9ebb4b7e,1191,Unknown,Aspirin,allergy,medication,,,,,,
+2015-02-08,,23c94034-f050-04d5-c5a3-2d42bf3ccc7f,23c94034-f050-04d5-6763-d85e58066c59,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2015-02-08,,23c94034-f050-04d5-c5a3-2d42bf3ccc7f,23c94034-f050-04d5-6763-d85e58066c59,84489001,Unknown,Mold (organism),allergy,environment,267101005,Nasal discharge present (situation),MILD,,,
+2015-02-08,,23c94034-f050-04d5-c5a3-2d42bf3ccc7f,23c94034-f050-04d5-6763-d85e58066c59,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2015-02-08,,23c94034-f050-04d5-c5a3-2d42bf3ccc7f,23c94034-f050-04d5-6763-d85e58066c59,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,271807003,Eruption of skin (disorder),MILD
+2015-02-08,,23c94034-f050-04d5-c5a3-2d42bf3ccc7f,23c94034-f050-04d5-6763-d85e58066c59,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2015-02-08,,23c94034-f050-04d5-c5a3-2d42bf3ccc7f,23c94034-f050-04d5-6763-d85e58066c59,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2015-02-08,,23c94034-f050-04d5-c5a3-2d42bf3ccc7f,23c94034-f050-04d5-6763-d85e58066c59,442571000124108,Unknown,Tree nut (substance),allergy,food,247472004,Wheal (finding),MODERATE,271807003,Eruption of skin (disorder),MODERATE
+1991-08-29,,ce2e160d-4a41-c64a-859f-2653d0ec39ad,ce2e160d-4a41-c64a-3397-5e548da4e483,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1991-08-29,,ce2e160d-4a41-c64a-859f-2653d0ec39ad,ce2e160d-4a41-c64a-3397-5e548da4e483,111088007,Unknown,Latex (substance),allergy,environment,247472004,Wheal (finding),MILD,,,
+1991-08-29,,ce2e160d-4a41-c64a-859f-2653d0ec39ad,ce2e160d-4a41-c64a-3397-5e548da4e483,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+1991-08-29,,ce2e160d-4a41-c64a-859f-2653d0ec39ad,ce2e160d-4a41-c64a-3397-5e548da4e483,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1991-08-29,,ce2e160d-4a41-c64a-859f-2653d0ec39ad,ce2e160d-4a41-c64a-3397-5e548da4e483,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+1991-08-29,,ce2e160d-4a41-c64a-859f-2653d0ec39ad,ce2e160d-4a41-c64a-3397-5e548da4e483,1191,Unknown,Aspirin,allergy,medication,,,,,,
+1991-08-29,,ce2e160d-4a41-c64a-859f-2653d0ec39ad,ce2e160d-4a41-c64a-3397-5e548da4e483,3718001,Unknown,Cow's milk (substance),allergy,food,62315008,Diarrhea (finding),MILD,,,
+2015-01-14,,483e25a3-67ac-6cf9-d374-28ee0adc2035,483e25a3-67ac-6cf9-4392-4df9f41a9e62,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1993-05-07,,f7adc5f3-fc3c-f928-7cd1-d8d3a49f3c38,f7adc5f3-fc3c-f928-d605-94ad3c0c896f,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1993-05-07,,f7adc5f3-fc3c-f928-7cd1-d8d3a49f3c38,f7adc5f3-fc3c-f928-d605-94ad3c0c896f,288328004,Unknown,Bee venom (substance),allergy,environment,,,,,,
+1993-05-07,,f7adc5f3-fc3c-f928-7cd1-d8d3a49f3c38,f7adc5f3-fc3c-f928-d605-94ad3c0c896f,84489001,Unknown,Mold (organism),allergy,environment,76067001,Sneezing (finding),MILD,,,
+1993-05-07,,f7adc5f3-fc3c-f928-7cd1-d8d3a49f3c38,f7adc5f3-fc3c-f928-d605-94ad3c0c896f,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1993-05-07,,f7adc5f3-fc3c-f928-7cd1-d8d3a49f3c38,f7adc5f3-fc3c-f928-d605-94ad3c0c896f,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,271807003,Eruption of skin (disorder),MILD
+1993-05-07,,f7adc5f3-fc3c-f928-7cd1-d8d3a49f3c38,f7adc5f3-fc3c-f928-d605-94ad3c0c896f,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1993-05-07,,f7adc5f3-fc3c-f928-7cd1-d8d3a49f3c38,f7adc5f3-fc3c-f928-d605-94ad3c0c896f,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1993-05-07,,f7adc5f3-fc3c-f928-7cd1-d8d3a49f3c38,f7adc5f3-fc3c-f928-d605-94ad3c0c896f,3718001,Unknown,Cow's milk (substance),allergy,food,300359004,Finding of vomiting (finding),MODERATE,247472004,Wheal (finding),MILD
+1999-10-31,,8580a690-4d97-5739-4f07-788ad44e6f04,8580a690-4d97-5739-504e-603c5daaab57,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1999-10-31,,8580a690-4d97-5739-4f07-788ad44e6f04,8580a690-4d97-5739-504e-603c5daaab57,442571000124108,Unknown,Tree nut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+1987-09-30,,8e6f1056-7af7-9eab-f985-c9c9c13e0095,8e6f1056-7af7-9eab-ce07-97d7b7ee8ce0,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1987-09-30,,8e6f1056-7af7-9eab-f985-c9c9c13e0095,8e6f1056-7af7-9eab-ce07-97d7b7ee8ce0,288328004,Unknown,Bee venom (substance),allergy,environment,271807003,Eruption of skin (disorder),MODERATE,,,
+1987-09-30,,8e6f1056-7af7-9eab-f985-c9c9c13e0095,8e6f1056-7af7-9eab-ce07-97d7b7ee8ce0,84489001,Unknown,Mold (organism),allergy,environment,21626009,Cutaneous hypersensitivity (disorder),MILD,,,
+1987-09-30,,8e6f1056-7af7-9eab-f985-c9c9c13e0095,8e6f1056-7af7-9eab-ce07-97d7b7ee8ce0,264287008,Unknown,Animal dander (substance),allergy,environment,,,,,,
+1987-09-30,,8e6f1056-7af7-9eab-f985-c9c9c13e0095,8e6f1056-7af7-9eab-ce07-97d7b7ee8ce0,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1987-09-30,,8e6f1056-7af7-9eab-f985-c9c9c13e0095,8e6f1056-7af7-9eab-ce07-97d7b7ee8ce0,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1987-09-30,,8e6f1056-7af7-9eab-f985-c9c9c13e0095,8e6f1056-7af7-9eab-ce07-97d7b7ee8ce0,256355007,Unknown,Glycine max (substance),allergy,food,300359004,Finding of vomiting (finding),MODERATE,,,
+1987-09-30,,8e6f1056-7af7-9eab-f985-c9c9c13e0095,8e6f1056-7af7-9eab-ce07-97d7b7ee8ce0,735029006,Unknown,Shellfish (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+2015-12-08,,a060ad2b-a93a-a1a6-b3ae-e187655ab0a3,a060ad2b-a93a-a1a6-924e-9dcb36f2ab76,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2015-12-08,,a060ad2b-a93a-a1a6-b3ae-e187655ab0a3,a060ad2b-a93a-a1a6-924e-9dcb36f2ab76,111088007,Unknown,Latex (substance),allergy,environment,247472004,Wheal (finding),MILD,,,
+2015-12-08,,a060ad2b-a93a-a1a6-b3ae-e187655ab0a3,a060ad2b-a93a-a1a6-924e-9dcb36f2ab76,288328004,Unknown,Bee venom (substance),allergy,environment,,,,,,
+2015-12-08,,a060ad2b-a93a-a1a6-b3ae-e187655ab0a3,a060ad2b-a93a-a1a6-924e-9dcb36f2ab76,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+2015-12-08,,a060ad2b-a93a-a1a6-b3ae-e187655ab0a3,a060ad2b-a93a-a1a6-924e-9dcb36f2ab76,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2015-12-08,,a060ad2b-a93a-a1a6-b3ae-e187655ab0a3,a060ad2b-a93a-a1a6-924e-9dcb36f2ab76,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+2015-12-08,,a060ad2b-a93a-a1a6-b3ae-e187655ab0a3,a060ad2b-a93a-a1a6-924e-9dcb36f2ab76,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2015-12-08,,a060ad2b-a93a-a1a6-b3ae-e187655ab0a3,a060ad2b-a93a-a1a6-924e-9dcb36f2ab76,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2015-12-08,,a060ad2b-a93a-a1a6-b3ae-e187655ab0a3,a060ad2b-a93a-a1a6-924e-9dcb36f2ab76,442571000124108,Unknown,Tree nut (substance),allergy,food,247472004,Wheal (finding),MODERATE,271807003,Eruption of skin (disorder),MODERATE
+1998-05-26,,9d361982-b058-0cea-4715-a66fa5d38e99,9d361982-b058-0cea-0910-3bb28414a95b,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1998-05-26,,9d361982-b058-0cea-4715-a66fa5d38e99,9d361982-b058-0cea-0910-3bb28414a95b,442571000124108,Unknown,Tree nut (substance),allergy,food,247472004,Wheal (finding),MODERATE,267036007,Dyspnea (finding),MODERATE
+1972-09-13,,bcec5d06-fef8-2b77-69a9-332c43bc2233,bcec5d06-fef8-2b77-904c-b0a7b6003526,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1972-09-13,,bcec5d06-fef8-2b77-69a9-332c43bc2233,bcec5d06-fef8-2b77-904c-b0a7b6003526,84489001,Unknown,Mold (organism),allergy,environment,76067001,Sneezing (finding),MILD,267101005,Nasal discharge present (situation),MILD
+1972-09-13,,bcec5d06-fef8-2b77-69a9-332c43bc2233,bcec5d06-fef8-2b77-904c-b0a7b6003526,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1972-09-13,,bcec5d06-fef8-2b77-69a9-332c43bc2233,bcec5d06-fef8-2b77-904c-b0a7b6003526,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+1972-09-13,,bcec5d06-fef8-2b77-69a9-332c43bc2233,bcec5d06-fef8-2b77-904c-b0a7b6003526,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1972-09-13,,bcec5d06-fef8-2b77-69a9-332c43bc2233,bcec5d06-fef8-2b77-904c-b0a7b6003526,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1972-09-13,,bcec5d06-fef8-2b77-69a9-332c43bc2233,bcec5d06-fef8-2b77-904c-b0a7b6003526,102263004,Unknown,Eggs (edible) (substance),allergy,food,247472004,Wheal (finding),MODERATE,,,
+1972-09-13,,bcec5d06-fef8-2b77-69a9-332c43bc2233,bcec5d06-fef8-2b77-904c-b0a7b6003526,442571000124108,Unknown,Tree nut (substance),allergy,food,247472004,Wheal (finding),MODERATE,267036007,Dyspnea (finding),MODERATE
+1972-09-13,,bcec5d06-fef8-2b77-69a9-332c43bc2233,bcec5d06-fef8-2b77-904c-b0a7b6003526,762952008,Unknown,Peanut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,111088007,Unknown,Latex (substance),allergy,environment,247472004,Wheal (finding),MILD,,,
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,,,
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,29046,Unknown,Lisinopril,intolerance,medication,,,,,,
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,10831,Unknown,Sulfamethoxazole / Trimethoprim,allergy,medication,,,,,,
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,1191,Unknown,Aspirin,allergy,medication,,,,,,
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,735971005,Unknown,Fish (substance),allergy,food,267036007,Dyspnea (finding),MODERATE,271807003,Eruption of skin (disorder),MILD
+2017-06-19,,c6814385-c565-06bc-cbf9-8ad36e67bba8,c6814385-c565-06bc-8cc2-935a46f24607,762952008,Unknown,Peanut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+2025-03-25,,28fe5454-0301-961c-85a0-b1f787314069,28fe5454-0301-961c-f1ad-262c56d6c6b0,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2025-03-25,,28fe5454-0301-961c-85a0-b1f787314069,28fe5454-0301-961c-f1ad-262c56d6c6b0,102263004,Unknown,Eggs (edible) (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,,,
+2020-08-30,,cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f,cb7ce8c8-c3cb-6ad3-ebdb-6d3efcfe9534,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2020-08-30,,cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f,cb7ce8c8-c3cb-6ad3-ebdb-6d3efcfe9534,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+2020-08-30,,cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f,cb7ce8c8-c3cb-6ad3-ebdb-6d3efcfe9534,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2020-08-30,,cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f,cb7ce8c8-c3cb-6ad3-ebdb-6d3efcfe9534,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+2020-08-30,,cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f,cb7ce8c8-c3cb-6ad3-ebdb-6d3efcfe9534,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2020-08-30,,cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f,cb7ce8c8-c3cb-6ad3-ebdb-6d3efcfe9534,1191,Unknown,Aspirin,allergy,medication,,,,,,
+2020-08-30,,cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f,cb7ce8c8-c3cb-6ad3-ebdb-6d3efcfe9534,3718001,Unknown,Cow's milk (substance),allergy,food,247472004,Wheal (finding),MILD,,,
+2020-08-30,,cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f,cb7ce8c8-c3cb-6ad3-ebdb-6d3efcfe9534,102263004,Unknown,Eggs (edible) (substance),allergy,food,247472004,Wheal (finding),MODERATE,,,
+2020-08-30,,cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f,cb7ce8c8-c3cb-6ad3-ebdb-6d3efcfe9534,442571000124108,Unknown,Tree nut (substance),allergy,food,247472004,Wheal (finding),MODERATE,267036007,Dyspnea (finding),MODERATE
+2024-12-20,,8af9d5d7-2600-556b-5158-64501509f9f5,8af9d5d7-2600-556b-f2f2-6f95b121f3fa,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2024-12-20,,8af9d5d7-2600-556b-5158-64501509f9f5,8af9d5d7-2600-556b-f2f2-6f95b121f3fa,111088007,Unknown,Latex (substance),allergy,environment,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MILD
+2024-12-20,,8af9d5d7-2600-556b-5158-64501509f9f5,8af9d5d7-2600-556b-f2f2-6f95b121f3fa,84489001,Unknown,Mold (organism),allergy,environment,21626009,Cutaneous hypersensitivity (disorder),MILD,,,
+2024-12-20,,8af9d5d7-2600-556b-5158-64501509f9f5,8af9d5d7-2600-556b-f2f2-6f95b121f3fa,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2024-12-20,,8af9d5d7-2600-556b-5158-64501509f9f5,8af9d5d7-2600-556b-f2f2-6f95b121f3fa,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,,,
+2024-12-20,,8af9d5d7-2600-556b-5158-64501509f9f5,8af9d5d7-2600-556b-f2f2-6f95b121f3fa,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2024-12-20,,8af9d5d7-2600-556b-5158-64501509f9f5,8af9d5d7-2600-556b-f2f2-6f95b121f3fa,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2024-12-20,,8af9d5d7-2600-556b-5158-64501509f9f5,8af9d5d7-2600-556b-f2f2-6f95b121f3fa,442571000124108,Unknown,Tree nut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+2015-03-15,,8c8ada4e-c0d8-4abb-5cf8-adecff77bd35,8c8ada4e-c0d8-4abb-679d-987fa287f65e,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2015-03-15,,8c8ada4e-c0d8-4abb-5cf8-adecff77bd35,8c8ada4e-c0d8-4abb-679d-987fa287f65e,84489001,Unknown,Mold (organism),allergy,environment,21626009,Cutaneous hypersensitivity (disorder),MILD,267101005,Nasal discharge present (situation),MILD
+2015-03-15,,8c8ada4e-c0d8-4abb-5cf8-adecff77bd35,8c8ada4e-c0d8-4abb-679d-987fa287f65e,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2015-03-15,,8c8ada4e-c0d8-4abb-5cf8-adecff77bd35,8c8ada4e-c0d8-4abb-679d-987fa287f65e,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,271807003,Eruption of skin (disorder),MILD
+2015-03-15,,8c8ada4e-c0d8-4abb-5cf8-adecff77bd35,8c8ada4e-c0d8-4abb-679d-987fa287f65e,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2015-03-15,,8c8ada4e-c0d8-4abb-5cf8-adecff77bd35,8c8ada4e-c0d8-4abb-679d-987fa287f65e,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2015-03-15,,8c8ada4e-c0d8-4abb-5cf8-adecff77bd35,8c8ada4e-c0d8-4abb-679d-987fa287f65e,735029006,Unknown,Shellfish (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+1956-05-05,,88d9f932-beeb-dab3-0982-21fce29cad49,88d9f932-beeb-dab3-8903-7e74c311f0c5,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1956-05-05,,88d9f932-beeb-dab3-0982-21fce29cad49,88d9f932-beeb-dab3-8903-7e74c311f0c5,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1956-05-05,,88d9f932-beeb-dab3-0982-21fce29cad49,88d9f932-beeb-dab3-8903-7e74c311f0c5,7984,Unknown,Penicillin V,allergy,medication,,,,,,
+1956-05-05,,88d9f932-beeb-dab3-0982-21fce29cad49,88d9f932-beeb-dab3-8903-7e74c311f0c5,412071004,Unknown,Wheat (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,271807003,Eruption of skin (disorder),MODERATE
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,264287008,Unknown,Animal dander (substance),allergy,environment,,,,,,
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,1191,Unknown,Aspirin,allergy,medication,,,,,,
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,7984,Unknown,Penicillin V,allergy,medication,247472004,Wheal (finding),MILD,271807003,Eruption of skin (disorder),MILD
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,102263004,Unknown,Eggs (edible) (substance),allergy,food,402387002,Allergic angioedema (disorder),MODERATE,,,
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,412071004,Unknown,Wheat (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,,,
+2023-03-06,,7b7389cb-00f6-4022-6b66-c233c3375d64,7b7389cb-00f6-4022-e8c0-df2a8ed0012b,762952008,Unknown,Peanut (substance),allergy,food,402387002,Allergic angioedema (disorder),MODERATE,300359004,Finding of vomiting (finding),MILD
+1994-09-27,,9a574a84-f76d-12dc-0cde-7690f012514a,9a574a84-f76d-12dc-07f8-9d4040f3b23a,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1994-09-27,,9a574a84-f76d-12dc-0cde-7690f012514a,9a574a84-f76d-12dc-07f8-9d4040f3b23a,84489001,Unknown,Mold (organism),allergy,environment,267101005,Nasal discharge present (situation),MILD,,,
+1994-09-27,,9a574a84-f76d-12dc-0cde-7690f012514a,9a574a84-f76d-12dc-07f8-9d4040f3b23a,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1994-09-27,,9a574a84-f76d-12dc-0cde-7690f012514a,9a574a84-f76d-12dc-07f8-9d4040f3b23a,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+1994-09-27,,9a574a84-f76d-12dc-0cde-7690f012514a,9a574a84-f76d-12dc-07f8-9d4040f3b23a,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1994-09-27,,9a574a84-f76d-12dc-0cde-7690f012514a,9a574a84-f76d-12dc-07f8-9d4040f3b23a,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1994-09-27,,9a574a84-f76d-12dc-0cde-7690f012514a,9a574a84-f76d-12dc-07f8-9d4040f3b23a,1191,Unknown,Aspirin,allergy,medication,,,,,,
+1994-09-27,,9a574a84-f76d-12dc-0cde-7690f012514a,9a574a84-f76d-12dc-07f8-9d4040f3b23a,3718001,Unknown,Cow's milk (substance),allergy,food,247472004,Wheal (finding),MILD,,,
+1994-09-27,,9a574a84-f76d-12dc-0cde-7690f012514a,9a574a84-f76d-12dc-07f8-9d4040f3b23a,735029006,Unknown,Shellfish (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+1994-09-27,,9a574a84-f76d-12dc-0cde-7690f012514a,9a574a84-f76d-12dc-07f8-9d4040f3b23a,762952008,Unknown,Peanut (substance),allergy,food,247472004,Wheal (finding),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+1963-02-01,,929fdbf9-4801-37e1-fd1f-929a91f61e49,929fdbf9-4801-37e1-cd1a-b2cedcc14a81,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1963-02-01,,929fdbf9-4801-37e1-fd1f-929a91f61e49,929fdbf9-4801-37e1-cd1a-b2cedcc14a81,1191,Unknown,Aspirin,allergy,medication,247472004,Wheal (finding),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+1963-02-01,,929fdbf9-4801-37e1-fd1f-929a91f61e49,929fdbf9-4801-37e1-cd1a-b2cedcc14a81,735029006,Unknown,Shellfish (substance),allergy,food,271807003,Eruption of skin (disorder),MODERATE,402387002,Allergic angioedema (disorder),MODERATE
+2018-09-01,,92683f03-a77a-0f78-b618-266ad9a301be,92683f03-a77a-0f78-ee67-3b1f808740f7,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2018-09-01,,92683f03-a77a-0f78-b618-266ad9a301be,92683f03-a77a-0f78-ee67-3b1f808740f7,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,,,
+1994-10-07,,6f422ce6-7bc6-2cc2-1e30-1bb279eb8a09,6f422ce6-7bc6-2cc2-164e-5b15707002e9,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1994-10-07,,6f422ce6-7bc6-2cc2-1e30-1bb279eb8a09,6f422ce6-7bc6-2cc2-164e-5b15707002e9,442571000124108,Unknown,Tree nut (substance),allergy,food,247472004,Wheal (finding),MODERATE,267036007,Dyspnea (finding),MODERATE
+2020-08-11,,8c9658c1-37b5-c9fc-2510-1190835eca52,8c9658c1-37b5-c9fc-996d-ddcaa1591837,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2020-08-11,,8c9658c1-37b5-c9fc-2510-1190835eca52,8c9658c1-37b5-c9fc-996d-ddcaa1591837,288328004,Unknown,Bee venom (substance),allergy,environment,,,,,,
+2020-08-11,,8c9658c1-37b5-c9fc-2510-1190835eca52,8c9658c1-37b5-c9fc-996d-ddcaa1591837,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+2020-08-11,,8c9658c1-37b5-c9fc-2510-1190835eca52,8c9658c1-37b5-c9fc-996d-ddcaa1591837,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2020-08-11,,8c9658c1-37b5-c9fc-2510-1190835eca52,8c9658c1-37b5-c9fc-996d-ddcaa1591837,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+2020-08-11,,8c9658c1-37b5-c9fc-2510-1190835eca52,8c9658c1-37b5-c9fc-996d-ddcaa1591837,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2020-08-11,,8c9658c1-37b5-c9fc-2510-1190835eca52,8c9658c1-37b5-c9fc-996d-ddcaa1591837,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2020-08-11,,8c9658c1-37b5-c9fc-2510-1190835eca52,8c9658c1-37b5-c9fc-996d-ddcaa1591837,442571000124108,Unknown,Tree nut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+2020-03-20,,989701a8-74fe-34f8-49dd-6a2973370b2e,989701a8-74fe-34f8-ebed-fb258114acc3,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2020-03-20,,989701a8-74fe-34f8-49dd-6a2973370b2e,989701a8-74fe-34f8-ebed-fb258114acc3,5640,Unknown,Ibuprofen,allergy,medication,271811009,Face goes red (finding),MODERATE,,,
+1969-10-19,,e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf,e9cefaa0-33c4-ddf2-e7f6-e2ef8646eec2,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1969-10-19,,e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf,e9cefaa0-33c4-ddf2-e7f6-e2ef8646eec2,288328004,Unknown,Bee venom (substance),allergy,environment,,,,,,
+1969-10-19,,e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf,e9cefaa0-33c4-ddf2-e7f6-e2ef8646eec2,84489001,Unknown,Mold (organism),allergy,environment,21626009,Cutaneous hypersensitivity (disorder),MILD,267101005,Nasal discharge present (situation),MILD
+1969-10-19,,e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf,e9cefaa0-33c4-ddf2-e7f6-e2ef8646eec2,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+1969-10-19,,e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf,e9cefaa0-33c4-ddf2-e7f6-e2ef8646eec2,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,49727002,Cough (finding),MODERATE
+1969-10-19,,e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf,e9cefaa0-33c4-ddf2-e7f6-e2ef8646eec2,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1969-10-19,,e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf,e9cefaa0-33c4-ddf2-e7f6-e2ef8646eec2,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+1969-10-19,,e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf,e9cefaa0-33c4-ddf2-e7f6-e2ef8646eec2,29046,Unknown,Lisinopril,intolerance,medication,,,,,,
+1969-10-19,,e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf,e9cefaa0-33c4-ddf2-e7f6-e2ef8646eec2,442571000124108,Unknown,Tree nut (substance),allergy,food,247472004,Wheal (finding),MODERATE,267036007,Dyspnea (finding),MODERATE
+1981-07-07,,3e28ed9f-1bb7-3814-305d-407bb74917b2,3e28ed9f-1bb7-3814-467d-e9335471be6d,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1981-07-07,,3e28ed9f-1bb7-3814-305d-407bb74917b2,3e28ed9f-1bb7-3814-467d-e9335471be6d,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+1981-07-07,,3e28ed9f-1bb7-3814-305d-407bb74917b2,3e28ed9f-1bb7-3814-467d-e9335471be6d,762952008,Unknown,Peanut (substance),allergy,food,39579001,Anaphylaxis (disorder),SEVERE,247472004,Wheal (finding),MODERATE
+1985-05-03,,d03f2a52-171c-1cc4-a786-ac4c6738c9a4,d03f2a52-171c-1cc4-770e-22b0ec1461be,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+1985-05-03,,d03f2a52-171c-1cc4-a786-ac4c6738c9a4,d03f2a52-171c-1cc4-770e-22b0ec1461be,264287008,Unknown,Animal dander (substance),allergy,environment,49727002,Cough (finding),MODERATE,247472004,Wheal (finding),MILD
+1985-05-03,,d03f2a52-171c-1cc4-a786-ac4c6738c9a4,d03f2a52-171c-1cc4-770e-22b0ec1461be,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2012-09-25,,132074e8-9d74-8f18-0e61-4734cdd9f956,132074e8-9d74-8f18-7029-055b5caa0121,609328004,Unknown,Allergic disposition (finding),allergy,environment,,,,,,
+2012-09-25,,132074e8-9d74-8f18-0e61-4734cdd9f956,132074e8-9d74-8f18-7029-055b5caa0121,111088007,Unknown,Latex (substance),allergy,environment,247472004,Wheal (finding),MILD,,,
+2012-09-25,,132074e8-9d74-8f18-0e61-4734cdd9f956,132074e8-9d74-8f18-7029-055b5caa0121,84489001,Unknown,Mold (organism),allergy,environment,,,,,,
+2012-09-25,,132074e8-9d74-8f18-0e61-4734cdd9f956,132074e8-9d74-8f18-7029-055b5caa0121,260147004,Unknown,House dust mite (organism),allergy,environment,,,,,,
+2012-09-25,,132074e8-9d74-8f18-0e61-4734cdd9f956,132074e8-9d74-8f18-7029-055b5caa0121,264287008,Unknown,Animal dander (substance),allergy,environment,878820003,Rhinoconjunctivitis (disorder),MODERATE,247472004,Wheal (finding),MILD
+2012-09-25,,132074e8-9d74-8f18-0e61-4734cdd9f956,132074e8-9d74-8f18-7029-055b5caa0121,256277009,Unknown,Grass pollen (substance),allergy,environment,,,,,,
+2012-09-25,,132074e8-9d74-8f18-0e61-4734cdd9f956,132074e8-9d74-8f18-7029-055b5caa0121,782576004,Unknown,Tree pollen (substance),allergy,environment,,,,,,
+2012-09-25,,132074e8-9d74-8f18-0e61-4734cdd9f956,132074e8-9d74-8f18-7029-055b5caa0121,29046,Unknown,Lisinopril,intolerance,medication,49727002,Cough (finding),MODERATE,,,
+2012-09-25,,132074e8-9d74-8f18-0e61-4734cdd9f956,132074e8-9d74-8f18-7029-055b5caa0121,735971005,Unknown,Fish (substance),allergy,food,271807003,Eruption of skin (disorder),MILD,,,

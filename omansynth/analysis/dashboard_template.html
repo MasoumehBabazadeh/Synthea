@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthetic Oman EHR - epidemiological check</title>
+<style>
+:root{
+  --plane:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink2:#666666;
+  --grid:#e7e7e7; --axis:#c2c2c2; --border:#e3e3e3;
+  --m:#257de0; --f:#f47230; --tot:#191919; --ci:#9a9a9a;
+  --dx:#257de0; --undx:#9dc8f7; --one:#257de0; --totbar:#d4d4d4;
+  --seq0:#ffffff; --seq1:#1b64be; --chip:#efefef; --chipOn:#191919; --chipOnInk:#ffffff;
+  --warn:#8a5a00;
+}
+:root[data-theme="dark"]{
+  --plane:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c;
+  --grid:#303030; --axis:#474747; --border:#2b2b2b;
+  --m:#338ced; --f:#e76624; --tot:#efefef; --ci:#777777;
+  --dx:#338ced; --undx:#1757ac; --one:#338ced; --totbar:#4a4a4a;
+  --seq0:#191919; --seq1:#6aabf1; --chip:#2a2a2a; --chipOn:#efefef; --chipOnInk:#191919;
+  --warn:#fbb315;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --plane:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c;
+    --grid:#303030; --axis:#474747; --border:#2b2b2b;
+    --m:#338ced; --f:#e76624; --tot:#efefef; --ci:#777777;
+    --dx:#338ced; --undx:#1757ac; --one:#338ced; --totbar:#4a4a4a;
+    --seq0:#191919; --seq1:#6aabf1; --chip:#2a2a2a; --chipOn:#efefef; --chipOnInk:#191919;
+    --warn:#fbb315;
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink);
+  font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{background:var(--surface);border-bottom:1px solid var(--border);padding:18px 28px 10px}
+header h1{margin:0;font-size:20px;font-weight:650}
+header .sub{color:var(--ink2);font-size:13px;margin-top:4px}
+nav{position:sticky;top:0;z-index:5;background:var(--surface);border-bottom:1px solid var(--border);
+  padding:8px 28px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+nav a{color:var(--ink2);text-decoration:none;font-size:13px}
+nav a:hover{color:var(--ink)}
+nav .sp{flex:1}
+button,select{font:inherit;font-size:13px;color:var(--ink);background:var(--chip);
+  border:1px solid var(--border);border-radius:6px;padding:4px 10px;cursor:pointer}
+main{max-width:1320px;margin:0 auto;padding:20px 28px 60px}
+section{margin-bottom:34px}
+h2{font-size:17px;font-weight:650;margin:0 0 4px}
+.lead{color:var(--ink2);font-size:13px;margin:0 0 14px;max-width:900px}
+.grid{display:grid;gap:16px;align-items:start}
+.g2{grid-template-columns:repeat(auto-fit,minmax(520px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(360px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 16px;min-width:0}
+.card h3{font-size:14px;font-weight:600;margin:0}
+.card .note{color:var(--ink2);font-size:12px;margin:2px 0 8px}
+.card .head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
+.tbtn{font-size:11px;padding:2px 8px;color:var(--ink2);background:transparent}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(108px,1fr));gap:10px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:12px 14px}
+.kpi .v{font-size:24px;font-weight:650;letter-spacing:-.5px}
+.kpi .l{color:var(--ink2);font-size:12px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--ink2);margin:4px 0 6px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:11px;height:11px;border-radius:3px;display:inline-block}
+.sw.line{height:2px;border-radius:0;width:16px}
+.sw.dot{border-radius:50%}
+svg{display:block;overflow:visible}
+svg text{fill:var(--ink2);font-size:11px}
+svg .lab{fill:var(--ink);font-size:12px}
+svg .val{fill:var(--ink);font-size:11px}
+.gl{stroke:var(--grid);stroke-width:1}
+.ax{stroke:var(--axis);stroke-width:1}
+.fm{fill:var(--m)} .ff{fill:var(--f)} .fone{fill:var(--one)}
+.ftot{fill:var(--totbar)} .fdx{fill:var(--dx)} .fundx{fill:var(--undx)}
+.hit{fill:transparent}
+.hit:hover{fill:var(--ink);fill-opacity:.05}
+#tip{position:fixed;pointer-events:none;z-index:50;background:var(--surface);color:var(--ink);
+  border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:12px;
+  box-shadow:0 4px 18px rgba(0,0,0,.18);max-width:320px;display:none}
+#tip b{font-weight:600}
+#tip .r{display:flex;justify-content:space-between;gap:14px}
+#tip .k{color:var(--ink2)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 14px}
+.filters label{color:var(--ink2);font-size:12px}
+.chip{border-radius:999px;padding:3px 12px}
+.chip.on{background:var(--chipOn);color:var(--chipOnInk);border-color:var(--chipOn)}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{padding:5px 8px;border-bottom:1px solid var(--grid);text-align:right;white-space:nowrap}
+th{color:var(--ink2);font-weight:600;position:sticky;top:0;background:var(--surface)}
+th:first-child,td:first-child{text-align:left}
+td.grp{font-weight:650;text-align:left;padding-top:12px;color:var(--ink)}
+td.lbl{white-space:normal;min-width:200px}
+.tw{max-height:640px;overflow:auto;border:1px solid var(--grid);border-radius:8px}
+.tw.small{max-height:360px}
+.ci{color:var(--ink2);font-size:11px}
+.muted{color:var(--ink2)}
+.defs{columns:2 420px;font-size:12px}
+.defs div{break-inside:avoid;margin-bottom:10px}
+.defs code{font-size:11px;color:var(--ink2)}
+.flag{color:var(--warn);font-size:12px}
+.foot{color:var(--ink2);font-size:12px;border-top:1px solid var(--border);padding-top:12px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Synthetic Oman EHR &mdash; epidemiological check</h1>
+  <div class="sub" id="meta"></div>
+</header>
+<nav>
+  <a href="#demo">Demographics</a><a href="#dis">Adult disease prevalence</a>
+  <a href="#age">Age profiles</a><a href="#meas">Measured risk factors</a>
+  <a href="#truth">Undiagnosed</a><a href="#kids">Children</a><a href="#util">Utilisation &amp; allergies</a>
+  <a href="#defs">Definitions</a><span class="sp"></span>
+  <button id="dl">Download stats (JSON)</button>
+  <button id="theme">Theme</button>
+</nav>
+<main>
+<section id="demo">
+  <h2>Population structure</h2>
+  <p class="lead">Living patients at the reference date. Every figure on this page is calculated from the exported CSV files; nothing comes from the pipeline configuration or its validation targets.</p>
+  <div class="kpis" id="kpis"></div>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card" data-chart="pyramid"></div>
+    <div class="card" data-chart="broad"></div>
+    <div class="card" data-chart="gov"></div>
+    <div class="card" data-chart="wil"></div>
+    <div class="card" data-chart="marital"></div>
+    <div class="card" data-chart="nat"></div>
+  </div>
+</section>
+
+<section id="dis">
+  <h2>Adult disease prevalence (18+)</h2>
+  <p class="lead">Share of living adults with the diagnosis recorded on or before the reference date (lifetime diagnosed). Bars show the total, with a 95% Wilson confidence interval. Dots show men and women. Sex-specific conditions use a same-sex denominator. Each panel has its own scale.</p>
+  <div class="filters" id="disfilters"></div>
+  <div class="grid g2" id="dispanels"></div>
+  <div class="card" style="margin-top:16px">
+    <div class="head"><div><h3>Full table: adult prevalence by sex and age band</h3>
+      <div class="note">% of the denominator. Age-band cells are shaded by value within each row. "Active" means no stop date on the condition.</div></div>
+      <div><label class="muted" style="font-size:12px">Age bands for&nbsp;</label><select id="bandsex"><option value="T">Both sexes</option><option value="M">Men</option><option value="F">Women</option></select></div></div>
+    <div class="tw" id="distable"></div>
+  </div>
+</section>
+
+<section id="age">
+  <h2>Age-specific profile</h2>
+  <p class="lead">Pick any diagnosis or measured indicator to see how its adult prevalence changes with age, by sex. Below the chart, each band's prevalence is multiplied by that band's share of the adult population. The products are each band's contribution to the overall adult prevalence, and they add up to it.</p>
+  <div class="card">
+    <div class="filters" style="margin-bottom:6px"><label>Indicator</label><select id="agesel"></select></div>
+    <div id="agechart"></div>
+  </div>
+  <div class="card" style="margin-top:16px">
+    <div class="head"><div><h3 id="contribtitle">Prevalence × share of adult population, by age band</h3>
+      <div class="note" id="contribnote"></div></div><button class="tbtn" id="contribtbtn">Chart</button></div>
+    <div id="contrib"></div>
+  </div>
+</section>
+
+<section id="meas">
+  <h2>Measured risk factors (latest observation, adults)</h2>
+  <p class="lead">Taken from each adult's most recent observation, whether or not a diagnosis was recorded. The denominator is the adults with at least one measurement (coverage is shown). Lab tests are only done on some adults, so lab-based figures describe the tested group, not the whole population.</p>
+  <div class="grid g2">
+    <div class="card" data-chart="meas"></div>
+    <div class="card" data-chart="bmihist"></div>
+  </div>
+  <div class="grid g2" style="margin-top:16px"><div class="card" data-chart="bmitab"></div><div class="card" data-chart="sbptab"></div></div>
+</section>
+
+<section id="truth">
+  <h2>True vs recorded prevalence (undiagnosed burden)</h2>
+  <p class="lead" id="truthlead">From ground_truth_attributes.csv: the simulated true disease state, compared with what appears in conditions.csv. The light segment is the share of adults who have the condition but no recorded diagnosis.</p>
+  <div class="card" data-chart="truth"></div>
+</section>
+
+<section id="kids">
+  <h2>Children</h2>
+  <div class="grid g2">
+    <div class="card" data-chart="imm"></div>
+    <div class="card" data-chart="ped"></div>
+  </div>
+</section>
+
+<section id="util">
+  <h2>Utilisation and allergies</h2>
+  <div class="grid g2">
+    <div class="card" data-chart="util"></div>
+    <div class="card" data-chart="allergy"></div>
+  </div>
+</section>
+
+<section id="defs">
+  <h2>Case definitions</h2>
+  <p class="lead">The only fixed inputs are these code lists (SNOMED CT for conditions, LOINC for observations, CVX for vaccines). A patient counts as a case if any matching condition row exists. Keyword definitions match the condition description, case-insensitive.</p>
+  <div class="card"><div class="defs" id="deflist"></div></div>
+</section>
+<div class="foot" id="foot"></div>
+</main>
+<div id="tip"></div>
+
+<script>
+const D = /*__DATA__*/null;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pct = v => v == null ? "–" : (v >= 10 ? v.toFixed(1) : v.toFixed(2).replace(/0$/, "")) + "%";
+const num = v => v == null ? "–" : Number(v).toLocaleString("en-US");
+const SEX = {M: "Men", F: "Women", T: "Both sexes"};
+const BANDS = ["18-29", "30-44", "45-59", "60+"];
+
+/* ---------- tooltip ---------- */
+const tip = $("#tip");
+function showTip(ev, html){ tip.innerHTML = html; tip.style.display = "block"; moveTip(ev); }
+function moveTip(ev){
+  const w = tip.offsetWidth, h = tip.offsetHeight;
+  let x = ev.clientX + 14, y = ev.clientY + 14;
+  if (x + w > innerWidth - 8) x = ev.clientX - w - 14;
+  if (y + h > innerHeight - 8) y = ev.clientY - h - 14;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+function hideTip(){ tip.style.display = "none"; }
+const TIPS = [];
+function tipAttr(html){ TIPS.push(html); return `data-tip="${TIPS.length - 1}"`; }
+document.addEventListener("mouseover", e => { const t = e.target.closest("[data-tip]"); if (t) showTip(e, TIPS[+t.dataset.tip]); });
+document.addEventListener("mousemove", e => { if (tip.style.display === "block") { if (e.target.closest("[data-tip]")) moveTip(e); else hideTip(); } });
+const trow = (k, v) => `<div class="r"><span class="k">${esc(k)}</span><span>${v}</span></div>`;
+
+/* ---------- scale helpers ---------- */
+function niceMax(v){
+  if (!(v > 0)) return 1;
+  const e = Math.pow(10, Math.floor(Math.log10(v))), f = v / e;
+  return (f <= 1 ? 1 : f <= 2 ? 2 : f <= 2.5 ? 2.5 : f <= 5 ? 5 : 10) * e;
+}
+function ticks(max, n = 4){ const s = max / n; return Array.from({length: n + 1}, (_, i) => +(i * s).toFixed(6)); }
+const tfmt = (v, unit) => (Math.abs(v) >= 1000 ? num(v) : +v.toFixed(2)) + (unit || "");
+function legend(items){
+  return `<div class="legend">${items.map(i => `<span><i class="sw ${i.kind || ""}" style="background:var(${i.c})"></i>${esc(i.n)}</span>`).join("")}</div>`;
+}
+function rbar(x, y, w, h, cls, r = 4, attrs = ""){
+  // horizontal bar: square at baseline (left), rounded data end (right)
+  if (w <= 0) return "";
+  r = Math.min(r, h / 2, w);
+  return `<path class="${cls}" ${attrs} d="M${x},${y}h${w - r}a${r},${r} 0 0 1 ${r},${r}v${h - 2 * r}a${r},${r} 0 0 1 ${-r},${r}h${-(w - r)}z"/>`;
+}
+function rbarL(x, y, w, h, cls, r = 4){
+  // bar growing leftwards from x: rounded on the left end
+  if (w <= 0) return "";
+  r = Math.min(r, h / 2, w);
+  return `<path class="${cls}" d="M${x},${y}h${-(w - r)}a${r},${r} 0 0 0 ${-r},${r}v${h - 2 * r}a${r},${r} 0 0 0 ${r},${r}h${w - r}z"/>`;
+}
+function vbar(x, y0, w, h, cls){
+  if (h <= 0) return "";
+  const r = Math.min(4, w / 2, h);
+  return `<path class="${cls}" d="M${x},${y0}v${-(h - r)}a${r},${r} 0 0 1 ${r},${-r}h${w - 2 * r}a${r},${r} 0 0 1 ${r},${r}v${h - r}z"/>`;
+}
+
+/* ---------- card shell with chart/table toggle ---------- */
+function card(el, {title, note, legendHtml = "", draw, table}){
+  el.innerHTML = `<div class="head"><div><h3>${esc(title)}</h3>${note ? `<div class="note">${note}</div>` : ""}</div>
+    ${table ? `<button class="tbtn">Table</button>` : ""}</div>${legendHtml}<div class="body"></div>`;
+  const body = el.querySelector(".body");
+  let mode = "chart";
+  const render = () => { body.innerHTML = mode === "chart" ? draw(body.clientWidth || el.clientWidth - 32) : tableHtml(table()); };
+  if (table) el.querySelector(".tbtn").onclick = e => { mode = mode === "chart" ? "table" : "chart"; e.target.textContent = mode === "chart" ? "Table" : "Chart"; render(); };
+  el._render = render; render();
+}
+function tableHtml({cols, rows}){
+  return `<div class="tw small"><table><thead><tr>${cols.map(c => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${
+    rows.map(r => `<tr>${r.map(v => `<td>${v ?? "–"}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+
+/* ---------- horizontal bars (1 or 2 series) ---------- */
+function hbars(W, rows, {series, labelW = 150, unit = "%", fmt = pct, rowH, tipFn, maxV}){
+  const ns = series.length, bh = ns === 1 ? 14 : 10, gap = 2;
+  rowH = rowH || (ns * bh + (ns - 1) * gap + 12);
+  const padT = 4, padB = 22, plotW = Math.max(80, W - labelW - 46);
+  const H = padT + rows.length * rowH + padB;
+  const mx = niceMax(maxV || Math.max(...rows.flatMap(r => series.map(s => r[s.k] || 0))));
+  const x = v => labelW + (v / mx) * plotW;
+  let s = `<svg width="${W}" height="${H}" role="img">`;
+  for (const t of ticks(mx)) s += `<line class="gl" x1="${x(t)}" x2="${x(t)}" y1="${padT}" y2="${H - padB}"/><text x="${x(t)}" y="${H - 6}" text-anchor="middle">${tfmt(t, unit)}</text>`;
+  rows.forEach((r, i) => {
+    const y0 = padT + i * rowH, yc = y0 + rowH / 2;
+    s += `<text class="lab" x="${labelW - 8}" y="${yc + 4}" text-anchor="end">${esc(r.label)}</text>`;
+    const top = yc - (ns * bh + (ns - 1) * gap) / 2;
+    series.forEach((se, j) => {
+      const v = r[se.k];
+      if (v == null) return;
+      const y = top + j * (bh + gap);
+      s += rbar(labelW, y, x(v) - labelW, bh, se.cls);
+      if (ns === 1) s += `<text class="val" x="${x(v) + 5}" y="${y + bh / 2 + 4}">${fmt(v)}</text>`;
+    });
+    s += `<rect class="hit" x="0" y="${y0}" width="${W}" height="${rowH}" ${tipAttr(tipFn ? tipFn(r) :
+      `<b>${esc(r.label)}</b>` + series.map(se => trow(se.n, fmt(r[se.k]))).join(""))}/>`;
+  });
+  s += `<line class="ax" x1="${labelW}" x2="${labelW}" y1="${padT}" y2="${H - padB}"/></svg>`;
+  return s;
+}
+
+/* ---------- population pyramid ---------- */
+function pyramid(W, rows){
+  const mid = W / 2, lab = 44, rowH = 15, padT = 4, padB = 22;
+  const half = mid - lab / 2 - 8, H = padT + rows.length * rowH + padB;
+  const mx = niceMax(Math.max(...rows.flatMap(r => [r.M_pct, r.F_pct])));
+  const sx = v => (v / mx) * half;
+  let s = `<svg width="${W}" height="${H}" role="img">`;
+  for (const t of ticks(mx, 2)) {
+    for (const side of [-1, 1]) {
+      const xx = mid + side * (lab / 2 + sx(t));
+      s += `<line class="gl" x1="${xx}" x2="${xx}" y1="${padT}" y2="${H - padB}"/>`;
+      s += `<text x="${xx}" y="${H - 6}" text-anchor="middle">${+t.toFixed(1)}%</text>`;
+    }
+  }
+  [...rows].reverse().forEach((r, i) => {
+    const y = padT + i * rowH + 2, h = rowH - 2;
+    s += rbarL(mid - lab / 2, y, sx(r.M_pct), h, "fm", 3);
+    s += rbar(mid + lab / 2, y, sx(r.F_pct), h, "ff", 3);
+    s += `<text x="${mid}" y="${y + h / 2 + 4}" text-anchor="middle">${r.group}</text>`;
+    s += `<rect class="hit" x="0" y="${y - 1}" width="${W}" height="${rowH}" ${tipAttr(`<b>Age ${r.group}</b>${trow("Men", `${num(r.M)} (${pct(r.M_pct)})`)}${trow("Women", `${num(r.F)} (${pct(r.F_pct)})`)}`)}/>`;
+  });
+  return s + `</svg>`;
+}
+
+/* ---------- vertical grouped bars ---------- */
+function vbars(W, cats, series, {H = 230, unit = "%", fmt = pct, tipFn}){
+  const padL = 40, padB = 26, padT = 8, plotH = H - padB - padT, plotW = W - padL - 6;
+  const mx = niceMax(Math.max(...cats.flatMap(c => series.map(s => c[s.k] || 0))));
+  const bw = plotW / cats.length, ns = series.length, inner = Math.min(22, (bw * 0.7 - (ns - 1) * 2) / ns);
+  const y = v => padT + plotH - (v / mx) * plotH;
+  let s = `<svg width="${W}" height="${H}" role="img">`;
+  for (const t of ticks(mx)) s += `<line class="gl" x1="${padL}" x2="${W - 6}" y1="${y(t)}" y2="${y(t)}"/><text x="${padL - 6}" y="${y(t) + 4}" text-anchor="end">${tfmt(t, unit)}</text>`;
+  cats.forEach((c, i) => {
+    const cx = padL + bw * i + bw / 2, x0 = cx - (ns * inner + (ns - 1) * 2) / 2;
+    series.forEach((se, j) => { const v = c[se.k] || 0; s += vbar(x0 + j * (inner + 2), y(0), inner, y(0) - y(v), se.cls); });
+    s += `<text x="${cx}" y="${H - 8}" text-anchor="middle">${esc(c.label)}</text>`;
+    s += `<rect class="hit" x="${padL + bw * i}" y="${padT}" width="${bw}" height="${plotH}" ${tipAttr(tipFn ? tipFn(c) : `<b>${esc(c.label)}</b>` + series.map(se => trow(se.n, fmt(c[se.k]))).join(""))}/>`;
+  });
+  return s + `<line class="ax" x1="${padL}" x2="${W - 6}" y1="${y(0)}" y2="${y(0)}"/></svg>`;
+}
+
+/* ---------- line chart over categories ---------- */
+function lines(W, cats, series, {H = 260, unit = "%", fmt = pct, yMax, yMin = 0, xTitle}){
+  const padL = 44, padR = 70, padB = xTitle ? 40 : 26, padT = 10, plotH = H - padB - padT, plotW = W - padL - padR;
+  const all = series.flatMap(s => s.v.filter(v => v != null));
+  const mx = yMax || (yMin ? yMin + niceMax(Math.max(1e-9, ...all) - yMin) : niceMax(Math.max(1e-9, ...all)));
+  const x = i => padL + (cats.length === 1 ? plotW / 2 : (i / (cats.length - 1)) * plotW);
+  const y = v => padT + plotH - ((v - yMin) / (mx - yMin)) * plotH;
+  let s = `<svg width="${W}" height="${H}" role="img">`;
+  for (const t of ticks(mx - yMin).map(t => t + yMin)) s += `<line class="gl" x1="${padL}" x2="${padL + plotW}" y1="${y(t)}" y2="${y(t)}"/><text x="${padL - 6}" y="${y(t) + 4}" text-anchor="end">${tfmt(t, unit)}</text>`;
+  cats.forEach((c, i) => s += `<text x="${x(i)}" y="${padT + plotH + 16}" text-anchor="middle">${esc(c)}</text>`);
+  if (xTitle) s += `<text x="${padL + plotW / 2}" y="${H - 4}" text-anchor="middle">${esc(xTitle)}</text>`;
+  const labs = [];
+  series.forEach(se => {
+    let d = "", pen = false;
+    se.v.forEach((v, i) => { if (v == null) { pen = false; return; } d += (pen ? "L" : "M") + x(i) + "," + y(v); pen = true; });
+    s += `<path d="${d}" fill="none" stroke="var(${se.c})" stroke-width="2" ${se.dash ? 'stroke-dasharray="4 3"' : ""} stroke-linejoin="round"/>`;
+    se.v.forEach((v, i) => { if (v != null && cats.length <= 30) s += `<circle cx="${x(i)}" cy="${y(v)}" r="4" fill="var(${se.c})" stroke="var(--surface)" stroke-width="2"/>`; });
+    const li = se.v.map((v, i) => v != null ? i : -1).filter(i => i >= 0).pop();
+    if (li != null && li >= 0) labs.push({y: y(se.v[li]), x: x(li) + 8, t: se.n});
+  });
+  labs.sort((a, b) => a.y - b.y);
+  for (let i = 1; i < labs.length; i++) if (labs[i].y - labs[i - 1].y < 13) labs[i].y = labs[i - 1].y + 13;
+  labs.forEach(l => s += `<text class="lab" x="${l.x}" y="${l.y + 4}">${esc(l.t)}</text>`);
+  cats.forEach((c, i) => {
+    const w = plotW / Math.max(1, cats.length - 1);
+    s += `<rect class="hit" x="${x(i) - w / 2}" y="${padT}" width="${w}" height="${plotH}" ${tipAttr(`<b>${esc(c)}</b>` + series.map(se => trow(se.n, fmt(se.v[i]))).join(""))}/>`;
+  });
+  return s + `<line class="ax" x1="${padL}" x2="${padL + plotW}" y1="${y(yMin)}" y2="${y(yMin)}"/></svg>`;
+}
+
+/* ---------- prevalence dot plot (total bar + CI + M/F dots) ---------- */
+function dotplot(W, rows, labelW = 210){
+  const rowH = 24, padT = 4, padB = 22, plotW = Math.max(80, W - labelW - 16);
+  const H = padT + rows.length * rowH + padB;
+  const mx = niceMax(Math.max(0.5, ...rows.flatMap(r => [r.ci_high || 0, r.M || 0, r.F || 0])));
+  const x = v => labelW + (v / mx) * plotW;
+  let s = `<svg width="${W}" height="${H}" role="img">`;
+  for (const t of ticks(mx)) s += `<line class="gl" x1="${x(t)}" x2="${x(t)}" y1="${padT}" y2="${H - padB}"/><text x="${x(t)}" y="${H - 6}" text-anchor="middle">${tfmt(t, "%")}</text>`;
+  rows.forEach((r, i) => {
+    const y0 = padT + i * rowH, yc = y0 + rowH / 2;
+    const label = r.label.length > 34 ? r.label.slice(0, 32) + "…" : r.label;
+    s += `<text class="lab" x="${labelW - 8}" y="${yc + 4}" text-anchor="end">${esc(label)}</text>`;
+    s += rbar(labelW, yc - 5, x(r.prevalence || 0) - labelW, 10, "ftot", 4);
+    if (r.ci_low != null) s += `<line x1="${x(r.ci_low)}" x2="${x(r.ci_high)}" y1="${yc}" y2="${yc}" stroke="var(--ci)" stroke-width="1.5"/><line x1="${x(r.ci_low)}" x2="${x(r.ci_low)}" y1="${yc - 4}" y2="${yc + 4}" stroke="var(--ci)" stroke-width="1.5"/><line x1="${x(r.ci_high)}" x2="${x(r.ci_high)}" y1="${yc - 4}" y2="${yc + 4}" stroke="var(--ci)" stroke-width="1.5"/>`;
+    s += `<line x1="${x(r.prevalence || 0)}" x2="${x(r.prevalence || 0)}" y1="${yc - 7}" y2="${yc + 7}" stroke="var(--tot)" stroke-width="2"/>`;
+    if (r.M != null) s += `<circle cx="${x(r.M)}" cy="${yc}" r="4.5" class="fm" stroke="var(--surface)" stroke-width="2"/>`;
+    if (r.F != null) s += `<circle cx="${x(r.F)}" cy="${yc}" r="4.5" class="ff" stroke="var(--surface)" stroke-width="2"/>`;
+    s += `<rect class="hit" x="0" y="${y0}" width="${W}" height="${rowH}" ${tipAttr(
+      `<b>${esc(r.label)}</b><div class="muted" style="margin-bottom:4px">${esc(r.population)}</div>` +
+      trow("Prevalence", `${pct(r.prevalence)} <span class="ci">(${pct(r.ci_low)}–${pct(r.ci_high)})</span>`) +
+      trow("Cases / denominator", `${num(r.n_cases)} / ${num(r.n_denominator)}`) +
+      (r.M != null ? trow("Men", pct(r.M)) : "") + (r.F != null ? trow("Women", pct(r.F)) : "") +
+      (r.active_prevalence != null ? trow("Active (no stop date)", pct(r.active_prevalence)) : ""))}/>`;
+  });
+  return s + `<line class="ax" x1="${labelW}" x2="${labelW}" y1="${padT}" y2="${H - padB}"/></svg>`;
+}
+const DOTLEG = legend([{n: "Both sexes (bar + tick)", c: "--totbar"}, {n: "95% CI", c: "--ci", kind: "line"}, {n: "Men", c: "--m", kind: "dot"}, {n: "Women", c: "--f", kind: "dot"}]);
+
+/* ---------- stacked bar: diagnosed + undiagnosed ---------- */
+function truthChart(W, rows){
+  const labelW = 200, rowH = 26, padT = 4, padB = 22, plotW = Math.max(80, W - labelW - 70);
+  const H = padT + rows.length * rowH + padB;
+  const mx = niceMax(Math.max(...rows.map(r => r.true_prevalence || 0)));
+  const sx = v => (v / mx) * plotW;
+  let s = `<svg width="${W}" height="${H}" role="img">`;
+  for (const t of ticks(mx)) s += `<line class="gl" x1="${labelW + sx(t)}" x2="${labelW + sx(t)}" y1="${padT}" y2="${H - padB}"/><text x="${labelW + sx(t)}" y="${H - 6}" text-anchor="middle">${tfmt(t, "%")}</text>`;
+  rows.forEach((r, i) => {
+    const y = padT + i * rowH + 6, h = 14, w1 = sx(r.true_and_recorded), w2 = sx(r.undiagnosed);
+    s += `<text class="lab" x="${labelW - 8}" y="${y + h / 2 + 4}" text-anchor="end">${esc(r.label)}</text>`;
+    if (w2 > 0) { s += `<rect class="fdx" x="${labelW}" y="${y}" width="${Math.max(0, w1 - 1)}" height="${h}"/>`; s += rbar(labelW + w1 + 1, y, Math.max(0, w2 - 1), h, "fundx"); }
+    else s += rbar(labelW, y, w1, h, "fdx");
+    s += `<text class="val" x="${labelW + w1 + w2 + 6}" y="${y + h / 2 + 4}">${pct(r.true_prevalence)}</text>`;
+    s += `<rect class="hit" x="0" y="${y - 6}" width="${W}" height="${rowH}" ${tipAttr(`<b>${esc(r.label)}</b>` +
+      trow("True prevalence", pct(r.true_prevalence)) + trow("True & diagnosed", pct(r.true_and_recorded)) + trow("Any recorded diagnosis", pct(r.recorded_prevalence)) +
+      trow("Undiagnosed", pct(r.undiagnosed)) + trow("Undiagnosed share of true cases", pct(r.undiagnosed_share_of_true)) +
+      trow("True cases (n)", num(r.n_true)))}/>`;
+  });
+  return s + `<line class="ax" x1="${labelW}" x2="${labelW}" y1="${padT}" y2="${H - padB}"/></svg>`;
+}
+
+/* ====================================================================== */
+function renderAll(){
+  TIPS.length = 0;
+  document.querySelectorAll("[data-chart]").forEach(el => el._render && el._render());
+  renderDisease(); renderAge();
+}
+
+function init(){
+  const m = D.meta, k = D.demographics.kpis;
+  $("#meta").innerHTML = `Reference date <b>${m.reference_date}</b> · ${num(k.living)} living patients · ${num(k.adults)} adults · source <code>${esc(m.source)}</code> · generated ${m.generated}`;
+  $("#foot").innerHTML = `Adults = ${esc(m.adult_definition)}. Prevalence = ${esc(m.prevalence_definition)}. 95% intervals are Wilson score intervals for a binomial proportion and do not include between-run variance; generate several seeds to see that.`;
+  const tiles = [
+    [num(k.living), "Living patients"], [num(k.deceased_in_file), "Deceased (in file)"],
+    [pct(k.male_pct), `Male · ${k.sex_ratio_m_per_100f} M per 100 F`], [k.median_age, `Median age (mean ${k.mean_age})`],
+    [pct(k.under5_pct), "Aged under 5"], [pct(k.under15_pct), "Aged under 15"], [pct(k.age60plus_pct), "Aged 60+"],
+    [k.dependency_ratio, "Dependency ratio (<15 & 65+ per 100 aged 15–64)"], [pct(k.omani_pct), "Omani nationals"],
+    [num(D.utilisation.per_person_year), "Encounters per person, last 12 months"]];
+  $("#kpis").innerHTML = tiles.map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${esc(l)}</div></div>`).join("");
+
+  const dm = D.demographics, MF = [{k: "M", n: "Men", cls: "fm"}, {k: "F", n: "Women", cls: "ff"}];
+  const sexLeg = legend([{n: "Men", c: "--m"}, {n: "Women", c: "--f"}]);
+  card(document.querySelector('[data-chart="pyramid"]'), {title: "Population pyramid", note: "% of all living patients, 5-year bands",
+    legendHtml: sexLeg, draw: W => pyramid(W, dm.pyramid),
+    table: () => ({cols: ["Age", "Men", "Men %", "Women", "Women %"], rows: dm.pyramid.map(r => [r.group, num(r.M), pct(r.M_pct), num(r.F), pct(r.F_pct)])})});
+  const broad = dm.broad_age.map(r => ({label: r.band, M: 100 * r.M / k.living, F: 100 * r.F / k.living, n: r.n, pct: r.pct, Mn: r.M, Fn: r.F}));
+  card(document.querySelector('[data-chart="broad"]'), {title: "Broad age groups", note: "% of all living patients",
+    legendHtml: sexLeg, draw: W => vbars(W, broad, MF, {tipFn: c => `<b>Age ${c.label}</b>${trow("Total", `${num(c.n)} (${pct(c.pct)})`)}${trow("Men", num(c.Mn))}${trow("Women", num(c.Fn))}`}),
+    table: () => ({cols: ["Age", "n", "% of total", "Men", "Women"], rows: dm.broad_age.map(r => [r.band, num(r.n), pct(r.pct), num(r.M), num(r.F)])})});
+  const distCard = (sel, title, note, rows, labelW) => card(document.querySelector(`[data-chart="${sel}"]`), {title, note,
+    draw: W => hbars(W, rows.map(r => ({...r, label: r.name})), {series: [{k: "pct", n: "Share", cls: "fone"}], labelW,
+      tipFn: r => `<b>${esc(r.name)}</b>${trow("Patients", num(r.n))}${trow("Share", pct(r.pct))}${trow("Men / Women", `${num(r.M)} / ${num(r.F)}`)}${trow("Median age", r.median_age)}`}),
+    table: () => ({cols: ["Group", "n", "%", "Men", "Women", "Median age"], rows: rows.map(r => [esc(r.name), num(r.n), pct(r.pct), num(r.M), num(r.F), r.median_age])})});
+  distCard("gov", "Governorate of residence", "% of living patients", dm.governorate, 150);
+  distCard("wil", "Top 20 wilayats", "% of living patients", dm.wilayat, 130);
+  distCard("marital", "Marital status (adults 18+)", "% of living adults", dm.marital_adults, 100);
+  const natRows = dm.nationality.map(r => ({...r, name: r.name.replace("non_omani", "non-Omani").replace(/^omani$/, "Omani")}))
+    .concat(dm.race.map(r => ({...r, name: "Ancestry: " + r.name})));
+  distCard("nat", "Nationality and ancestry group", "% of living patients", natRows, 140);
+
+  buildDiseaseFilters();
+  buildMeasured(); buildTruth(); buildKids(); buildUtil(); buildDefs(); buildAge();
+  $("#dl").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(D, null, 1)], {type: "application/json"})); a.download = "epidemiology_stats.json"; a.click(); };
+  $("#theme").onclick = () => {
+    const cur = document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.dataset.theme = cur === "dark" ? "light" : "dark";
+  };
+  let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(renderAll, 150); });
+}
+
+/* ---------- disease section ---------- */
+const GROUPS = () => [...new Set(D.diseases.map(r => r.group))];
+let disGroup = "All", disSort = "def";
+function buildDiseaseFilters(){
+  const f = $("#disfilters");
+  f.innerHTML = `<label>Group</label>` + ["All", ...GROUPS()].map(g => `<button class="chip${g === disGroup ? " on" : ""}" data-g="${esc(g)}">${esc(g)}</button>`).join("") +
+    `<label style="margin-left:12px">Sort</label><select id="dissort"><option value="def">Clinical order</option><option value="prev">By prevalence</option></select>`;
+  f.querySelectorAll(".chip").forEach(b => b.onclick = () => { disGroup = b.dataset.g; f.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x === b)); renderDisease(); });
+  $("#dissort").onchange = e => { disSort = e.target.value; renderDisease(); };
+  $("#bandsex").onchange = renderDisTable;
+}
+function renderDisease(){
+  const wrap = $("#dispanels");
+  const gs = disGroup === "All" ? GROUPS() : [disGroup];
+  wrap.innerHTML = gs.map((g, i) => `<div class="card" id="dp${i}"></div>`).join("");
+  gs.forEach((g, i) => {
+    let rows = D.diseases.filter(r => r.group === g);
+    if (disSort === "prev") rows = [...rows].sort((a, b) => (b.prevalence || 0) - (a.prevalence || 0));
+    card($("#dp" + i), {title: g, note: `Adults 18+ · n = ${num(D.demographics.kpis.adults)}`, legendHtml: DOTLEG,
+      draw: W => dotplot(W, rows, Math.min(220, W * 0.42)),
+      table: () => ({cols: ["Condition", "Prevalence", "95% CI", "Men", "Women", "Cases"], rows: rows.map(r => [esc(r.label), pct(r.prevalence), `${pct(r.ci_low)}–${pct(r.ci_high)}`, pct(r.M), pct(r.F), num(r.n_cases)])})});
+  });
+  renderDisTable();
+}
+function renderDisTable(){
+  const sx = $("#bandsex").value;
+  const gs = disGroup === "All" ? GROUPS() : [disGroup];
+  let h = `<table><thead><tr><th>Condition</th><th>Denominator</th><th>Cases</th><th>Prevalence</th><th>95% CI</th><th>Men</th><th>Women</th>${BANDS.map(b => `<th>${b}</th>`).join("")}<th>Active</th></tr></thead><tbody>`;
+  for (const g of gs) {
+    h += `<tr><td class="grp" colspan="${8 + BANDS.length}">${esc(g)}</td></tr>`;
+    let rows = D.diseases.filter(r => r.group === g);
+    if (disSort === "prev") rows = [...rows].sort((a, b) => (b.prevalence || 0) - (a.prevalence || 0));
+    for (const r of rows) {
+      const bv = BANDS.map(b => r[`${b}|${sx}`]);
+      const mx = Math.max(1e-9, ...bv.filter(v => v != null));
+      h += `<tr><td class="lbl">${esc(r.label)}</td><td class="muted">${esc(r.population.replace("adult ", ""))} · ${num(r.n_denominator)}</td><td>${num(r.n_cases)}</td><td><b>${pct(r.prevalence)}</b></td><td class="ci">${pct(r.ci_low)}–${pct(r.ci_high)}</td><td>${pct(r.M)}</td><td>${pct(r.F)}</td>` +
+        bv.map(v => v == null ? `<td>–</td>` : `<td style="background:color-mix(in srgb, var(--seq1) ${Math.round(45 * v / mx)}%, var(--seq0))">${pct(v)}</td>`).join("") +
+        `<td class="muted">${pct(r.active_prevalence)}</td></tr>`;
+    }
+  }
+  $("#distable").innerHTML = h + `</tbody></table>`;
+}
+
+/* ---------- age profile ---------- */
+function buildAge(){
+  const opts = [];
+  for (const g of GROUPS()) opts.push(`<optgroup label="${esc(g)}">` + D.diseases.filter(r => r.group === g).map(r => `<option value="d:${r.key}">${esc(r.label)}</option>`).join("") + `</optgroup>`);
+  opts.push(`<optgroup label="Measured (latest observation)">` + D.measured.rows.map(r => `<option value="m:${r.key}">${esc(r.label)}</option>`).join("") + `</optgroup>`);
+  $("#agesel").innerHTML = opts.join("");
+  $("#agesel").value = "d:t2dm";
+  $("#agesel").onchange = renderAge;
+  $("#contribtbtn").onclick = e => { contribMode = contribMode === "table" ? "chart" : "table"; e.target.textContent = contribMode === "table" ? "Chart" : "Table"; renderAge(); };
+}
+function renderAge(){
+  const [t, key] = $("#agesel").value.split(":");
+  const r = (t === "d" ? D.diseases : D.measured.rows).find(x => x.key === key);
+  const el = $("#agechart"), W = el.clientWidth || 800;
+  const ser = [{n: "Men", c: "--m", v: BANDS.map(b => r[`${b}|M`])}, {n: "Women", c: "--f", v: BANDS.map(b => r[`${b}|F`])},
+    {n: "Both", c: "--ink2", dash: true, v: BANDS.map(b => r[`${b}|T`])}].filter(s => s.v.some(v => v != null));
+  el.innerHTML = legend(ser.map(s => ({n: s.n, c: s.c, kind: "line"}))) + lines(W, BANDS, ser, {xTitle: "Age group (years)"}) +
+    `<div class="note" style="margin-top:6px">${esc(r.label)} · overall ${pct(r.prevalence)}${r.population ? " · " + esc(r.population) : ""}${r.n_measured != null ? ` · ${num(r.n_measured)} adults measured` : ""}</div>`;
+  renderContrib(r, t);
+}
+
+/* contribution of each age band = band prevalence x band share of the adult population */
+let contribMode = "table";
+function contribRows(r){
+  const AB = D.demographics.adult_bands;
+  const only = /adult women/.test(r.population || "") ? "F" : /adult men$/.test(r.population || "") ? "M" : null;
+  const sexes = only ? [only] : ["T", "M", "F"];
+  const rows = AB.map(a => {
+    const o = {band: a.band, label: a.band};
+    for (const sx of sexes) {
+      const shareKey = only ? only : sx;              // sex-specific condition: share within that sex
+      const prev = r[`${a.band}|${only && sx === only ? "T" : sx}`];
+      o[`prev_${sx}`] = prev; o[`share_${sx}`] = a[`share_${shareKey}`]; o[`n_${sx}`] = a[`n_${shareKey}`];
+      o[`c_${sx}`] = prev == null || a[`share_${shareKey}`] == null ? null : prev * a[`share_${shareKey}`] / 100;
+    }
+    o.share_pop = a.share_of_total_population;
+    return o;
+  });
+  const sum = {};
+  for (const sx of sexes) sum[sx] = rows.reduce((t, o) => t + (o[`c_${sx}`] || 0), 0);
+  return {rows, sexes, sum, only};
+}
+function renderContrib(r, t){
+  const {rows, sexes, sum, only} = contribRows(r);
+  const SX = {T: "Both sexes", M: "Men", F: "Women"};
+  $("#contribtitle").textContent = `${r.label}: prevalence × share of adult population, by age band`;
+  $("#contribnote").innerHTML = `Contribution = band prevalence × band share of ${only ? (only === "F" ? "adult women" : "adult men") : "adults (same sex for the sex columns)"}. ` +
+    `The contributions add up to the overall adult prevalence` + (t === "m" ? `. For a measured indicator the prevalence uses measured adults, so the sum is that prevalence re-weighted to the whole adult age structure` : "") + `.`;
+  const el = $("#contrib"), W = el.clientWidth || 800;
+  const pctpp = v => v == null ? "–" : v.toFixed(2) + " pp";
+  if (contribMode === "chart") {
+    const series = (only ? [only] : ["M", "F"]).map(sx => ({k: `c_${sx}`, n: SX[sx], cls: sx === "M" ? "fm" : "ff"}));
+    el.innerHTML = legend(series.map(s => ({n: s.n, c: s.cls === "fm" ? "--m" : "--f"}))) +
+      vbars(W, rows, series, {H: 240, unit: " pp", fmt: pctpp, tipFn: o => `<b>Age ${o.band}</b>` + sexes.map(sx =>
+        trow(SX[sx], `${pct(o[`prev_${sx}`])} × ${pct(o[`share_${sx}`])} = ${pctpp(o[`c_${sx}`])}`)).join("")}) +
+      `<div class="note">Bars are in percentage points of the adult population. Totals: ${sexes.map(sx => `${SX[sx]} ${sum[sx].toFixed(2)}%`).join(" · ")}</div>`;
+    return;
+  }
+  let h = `<div class="tw small"><table><thead><tr><th rowspan="2">Age band</th><th rowspan="2">Share of all patients</th>` +
+    sexes.map(sx => `<th colspan="3" style="text-align:center;border-left:1px solid var(--grid)">${SX[sx]}</th>`).join("") + `</tr><tr>`;
+  for (const sx of sexes) h += `<th style="border-left:1px solid var(--grid)">Prevalence</th><th>× Share</th><th>= Contribution</th>`;
+  h += `</tr></thead><tbody>`;
+  for (const o of rows) {
+    h += `<tr><td>${o.band}</td><td class="muted">${pct(o.share_pop)}</td>`;
+    for (const sx of sexes) h += `<td style="border-left:1px solid var(--grid)">${pct(o[`prev_${sx}`])}</td><td class="muted" title="n = ${num(o[`n_${sx}`])}">${pct(o[`share_${sx}`])}</td><td><b>${pctpp(o[`c_${sx}`])}</b></td>`;
+    h += `</tr>`;
+  }
+  h += `<tr><td><b>Total (sum)</b></td><td class="muted">${pct(rows.reduce((t, o) => t + (o.share_pop || 0), 0))}</td>`;
+  for (const sx of sexes) h += `<td style="border-left:1px solid var(--grid)"></td><td class="muted">100%</td><td><b>${sum[sx].toFixed(2)}%</b></td>`;
+  h += `</tr></tbody></table></div>`;
+  h += `<div class="note" style="margin-top:6px">Reported overall adult prevalence: ${pct(r.prevalence)}${r.M != null && !only ? ` (men ${pct(r.M)}, women ${pct(r.F)})` : ""}. "Share of all patients" is that band's share of all living patients, children included, for reference.</div>`;
+  el.innerHTML = h;
+}
+/* ---------- measured ---------- */
+function buildMeasured(){
+  const M = D.measured;
+  card(document.querySelector('[data-chart="meas"]'), {title: "Risk-factor prevalence", note: "Adults, most recent value",
+    legendHtml: DOTLEG, draw: W => dotplot(W, M.rows.map(r => ({...r, population: `${num(r.n_measured)} adults measured (${pct(r.coverage_pct)} coverage)`, n_cases: Math.round((r.prevalence || 0) * r.n_measured / 100), n_denominator: r.n_measured, active_prevalence: null})), Math.min(260, W * 0.5)),
+    table: () => ({cols: ["Indicator", "Measured", "Coverage", "Prevalence", "95% CI", "Men", "Women", ...BANDS], rows: M.rows.map(r => [esc(r.label), num(r.n_measured), pct(r.coverage_pct), pct(r.prevalence), `${pct(r.ci_low)}–${pct(r.ci_high)}`, pct(r.M), pct(r.F), ...BANDS.map(b => pct(r[`${b}|T`]))])})});
+  const e = M.bmi_hist.edges, cats = e.slice(0, -1).map((v, i) => `${v}`);
+  const ser = M.bmi_hist.series.map(s => { const tot = s.counts.reduce((a, b) => a + b, 0) || 1; return {n: SEX[s.sex], c: s.sex === "M" ? "--m" : "--f", v: s.counts.map(c => 100 * c / tot)}; });
+  card(document.querySelector('[data-chart="bmihist"]'), {title: "BMI distribution, adults", note: "% of each sex per 2 kg/m² bin (bin start shown; last bin is open-ended)",
+    legendHtml: legend(ser.map(s => ({n: s.n, c: s.c, kind: "line"}))), draw: W => lines(W, cats, ser, {xTitle: "BMI (kg/m²)"}),
+    table: () => ({cols: ["BMI bin", ...ser.map(s => s.n + " %")], rows: cats.map((c, i) => [`${c}–${+c + 2}`, ...ser.map(s => pct(s.v[i]))])})});
+  const bt = M.bmi_table;
+  const meanCard = (sel, title, key, unit, yMin) => card(document.querySelector(`[data-chart="${sel}"]`), {title, note: "Adults, most recent value; mean per age group",
+    legendHtml: legend([{n: "Men", c: "--m", kind: "line"}, {n: "Women", c: "--f", kind: "line"}]),
+    draw: W => lines(W, BANDS, ["M", "F"].map(sx => ({n: SEX[sx], c: sx === "M" ? "--m" : "--f", v: BANDS.map(b => (bt.find(r => r.band === b && r.sex === sx) || {})[key])})), {unit: "", yMin, fmt: v => v == null ? "–" : v.toFixed(1) + " " + unit, H: 220, xTitle: "Age group (years)"}),
+    table: () => ({cols: ["Age", "Sex", "n", "Mean BMI", "SD", "P25", "Median", "P75", "Mean SBP"], rows: bt.map(r => [r.band, SEX[r.sex], num(r.n), r.mean, r.sd, r.p25, r.median, r.p75, r.mean_sbp])})});
+  meanCard("bmitab", "Mean BMI by age and sex", "mean", "kg/m²", 20);
+  meanCard("sbptab", "Mean systolic blood pressure by age and sex", "mean_sbp", "mmHg", 100);
+}
+
+/* ---------- truth ---------- */
+function buildTruth(){
+  const el = document.querySelector('[data-chart="truth"]');
+  if (!D.truth.length) { el.innerHTML = `<div class="muted">ground_truth_attributes.csv not found in this output; enable <code>ground_truth</code> in the pipeline to see it.</div>`; return; }
+  const rows = [...D.truth].sort((a, b) => b.true_prevalence - a.true_prevalence);
+  card(el, {title: "Adults 18+: recorded vs undiagnosed", note: "Full bar = true prevalence",
+    legendHtml: legend([{n: "Has condition, diagnosis recorded", c: "--dx"}, {n: "Has condition, undiagnosed", c: "--undx"}]),
+    draw: W => truthChart(W, rows),
+    table: () => ({cols: ["Condition", "True", "Recorded", "Undiagnosed", "% of true undiagnosed", "True cases"], rows: rows.map(r => [esc(r.label), pct(r.true_prevalence), pct(r.recorded_prevalence), pct(r.undiagnosed), pct(r.undiagnosed_share_of_true), num(r.n_true)])})});
+}
+
+/* ---------- children ---------- */
+function buildKids(){
+  const C = D.children;
+  card(document.querySelector('[data-chart="imm"]'), {title: "Immunisation coverage, children aged 2–5", note: `n = ${num(C.n_children_2_5)} · % with at least the stated number of doses (CVX)`,
+    draw: W => hbars(W, C.coverage.map(r => ({label: r.vaccine, v: r.pct, n: r.n})), {series: [{k: "v", n: "Coverage", cls: "fone"}], labelW: 190, maxV: 100}),
+    table: () => ({cols: ["Vaccine", "Coverage", "Children"], rows: C.coverage.map(r => [esc(r.vaccine), pct(r.pct), num(r.n)])})});
+  const P = C.paediatric, ks = [["asthma", "Asthma"], ["ida", "Iron-deficiency anaemia"], ["sct", "Sickle-cell trait"], ["g6pd", "G6PD deficiency"]];
+  card(document.querySelector('[data-chart="ped"]'), {title: "Selected conditions in children", note: "% of living children in each age group with a recorded diagnosis (one panel per condition)",
+    draw: W => { const w = Math.max(150, Math.floor((W - 12) / 2) - 6);
+      return `<div style="display:flex;flex-wrap:wrap;gap:12px">` + ks.map(([k, n]) => `<div style="width:${w}px"><div class="lab" style="font-size:12px;margin:2px 0 2px">${esc(n)}</div>` +
+        vbars(w, P.map(p => ({label: p.band, v: p[k], n: p.n})), [{k: "v", n: n, cls: "fone"}], {H: 130, tipFn: c => `<b>${esc(n)}, age ${c.label}</b>${trow("Prevalence", pct(c.v))}${trow("Children", num(c.n))}`}) + `</div>`).join("") + `</div>`; },
+    table: () => ({cols: ["Age", "n", ...ks.map(k => k[1])], rows: P.map(p => [p.band, num(p.n), ...ks.map(([k]) => pct(p[k]))])})});
+}
+
+/* ---------- utilisation & allergies ---------- */
+function buildUtil(){
+  const U = D.utilisation;
+  card(document.querySelector('[data-chart="util"]'), {title: "Encounters per person per year, by class", note: `${esc(U.window)} · ${U.per_person_year} encounters per person in total`,
+    draw: W => hbars(W, U.by_class.map(r => ({label: r.class, v: r.per_person_year, n: r.n})), {series: [{k: "v", n: "Per person-year", cls: "fone"}], labelW: 100, unit: "", fmt: v => v == null ? "–" : v.toFixed(2),
+      tipFn: r => `<b>${esc(r.label)}</b>${trow("Per person-year", r.v.toFixed(2))}${trow("Encounters", num(r.n))}`}),
+    table: () => ({cols: ["Class", "Per person-year", "Encounters"], rows: U.by_class.map(r => [r.class, r.per_person_year, num(r.n)])})});
+  const A = D.allergies;
+  if (!A || !A.top) return;
+  const rows = [{label: "Any allergy recorded", v: A.any_pct}, ...A.by_category.map(r => ({label: "Category: " + r.category, v: r.pct_all_ages})),
+    ...A.top.filter(r => !/disposition/i.test(r.allergen)).map(r => ({label: r.allergen.replace(/ \((substance|organism)\)/, ""), v: r.pct}))];
+  card(document.querySelector('[data-chart="allergy"]'), {title: "Allergies (all ages)", note: "% of living patients with at least one recorded allergy of that kind",
+    draw: W => hbars(W, rows, {series: [{k: "v", n: "Patients", cls: "fone"}], labelW: 170}),
+    table: () => ({cols: ["Allergy", "% of patients"], rows: rows.map(r => [esc(r.label), pct(r.v)])})});
+}
+
+/* ---------- definitions ---------- */
+function buildDefs(){
+  let h = "";
+  for (const [g, items] of Object.entries(D.definitions)) {
+    h += `<div><b>${esc(g)}</b><br>` + items.map(d => {
+      const parts = [];
+      if (d.codes) parts.push("SNOMED " + d.codes.join(", "));
+      if (d.keywords) parts.push("description ~ " + d.keywords.join(" | ") + (d.require ? " & " + d.require.join(" | ") : "") + (d.exclude ? " (excl. " + d.exclude.join(", ") + ")" : ""));
+      if (d.sex) parts.push(d.sex === "M" ? "men only" : "women only");
+      return `${esc(d.label)} <code>${esc(parts.join("; "))}</code>`;
+    }).join("<br>") + `</div>`;
+  }
+  h += `<div><b>Measured indicators (LOINC)</b><br>BMI <code>39156-5</code> · SBP <code>8480-6</code> · DBP <code>8462-4</code> · HbA1c <code>4548-4</code> · Total cholesterol <code>2093-3</code> · Smoking status <code>72166-2</code></div>`;
+  $("#deflist").innerHTML = h;
+}
+
+init(); renderDisease(); renderAge();
+</script>
+</body>
+</html>

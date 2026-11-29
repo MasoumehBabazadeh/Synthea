@@ -1,0 +1,325 @@
+indicator,sex,age_group,value_pct,definition,databook_page
+obesity,M,18-29,17.1,BMI>=30 kg/m2 (measured),147
+obesity,F,18-29,21.1,BMI>=30 kg/m2 (measured),147
+obesity,T,18-29,19.0,BMI>=30 kg/m2 (measured),147
+obesity,M,30-44,29.7,BMI>=30 kg/m2 (measured),147
+obesity,F,30-44,42.6,BMI>=30 kg/m2 (measured),147
+obesity,T,30-44,35.8,BMI>=30 kg/m2 (measured),147
+obesity,M,45-59,33.4,BMI>=30 kg/m2 (measured),147
+obesity,F,45-59,54.9,BMI>=30 kg/m2 (measured),147
+obesity,T,45-59,44.2,BMI>=30 kg/m2 (measured),147
+obesity,M,60+,30.9,BMI>=30 kg/m2 (measured),147
+obesity,F,60+,50.9,BMI>=30 kg/m2 (measured),147
+obesity,T,60+,41.8,BMI>=30 kg/m2 (measured),147
+obesity,M,18+,26.4,BMI>=30 kg/m2 (measured),147
+obesity,F,18+,39.3,BMI>=30 kg/m2 (measured),147
+obesity,T,18+,32.7,BMI>=30 kg/m2 (measured),147
+overweight_or_obese,M,18-29,39.8,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,F,18-29,43.9,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,T,18-29,41.7,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,M,30-44,70.3,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,F,30-44,73.8,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,T,30-44,71.9,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,M,45-59,78.3,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,F,45-59,88.4,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,T,45-59,83.4,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,M,60+,71.4,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,F,60+,77.6,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,T,60+,74.8,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,M,18+,62.0,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,F,18+,67.7,BMI>=25 kg/m2 (measured),146
+overweight_or_obese,T,18+,64.8,BMI>=25 kg/m2 (measured),146
+underweight,M,18-29,7.5,BMI<18.5 (measured),145
+underweight,F,18-29,12.2,BMI<18.5 (measured),145
+underweight,T,18-29,9.8,BMI<18.5 (measured),145
+underweight,M,30-44,1.0,BMI<18.5 (measured),145
+underweight,F,30-44,1.9,BMI<18.5 (measured),145
+underweight,T,30-44,1.5,BMI<18.5 (measured),145
+underweight,M,45-59,0.8,BMI<18.5 (measured),145
+underweight,F,45-59,0.5,BMI<18.5 (measured),145
+underweight,T,45-59,0.7,BMI<18.5 (measured),145
+underweight,M,60+,2.5,BMI<18.5 (measured),145
+underweight,F,60+,2.5,BMI<18.5 (measured),145
+underweight,T,60+,2.5,BMI<18.5 (measured),145
+underweight,M,18+,3.2,BMI<18.5 (measured),145
+underweight,F,18+,4.9,BMI<18.5 (measured),145
+underweight,T,18+,4.1,BMI<18.5 (measured),145
+mean_bmi,M,18-29,24.8,mean BMI kg/m2,144
+mean_bmi,F,18-29,25.0,mean BMI kg/m2,144
+mean_bmi,T,18-29,24.9,mean BMI kg/m2,144
+mean_bmi,M,30-44,27.9,mean BMI kg/m2,144
+mean_bmi,F,30-44,29.6,mean BMI kg/m2,144
+mean_bmi,T,30-44,28.7,mean BMI kg/m2,144
+mean_bmi,M,45-59,28.7,mean BMI kg/m2,144
+mean_bmi,F,45-59,31.5,mean BMI kg/m2,144
+mean_bmi,T,45-59,30.1,mean BMI kg/m2,144
+mean_bmi,M,60+,28.0,mean BMI kg/m2,144
+mean_bmi,F,60+,30.5,mean BMI kg/m2,144
+mean_bmi,T,60+,29.4,mean BMI kg/m2,144
+mean_bmi,M,18+,27.0,mean BMI kg/m2,144
+mean_bmi,F,18+,28.6,mean BMI kg/m2,144
+mean_bmi,T,18+,27.8,mean BMI kg/m2,144
+hypertension_total,M,18-29,14.9,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,F,18-29,5.2,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,T,18-29,10.1,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,M,30-44,27.5,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,F,30-44,20.4,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,T,30-44,24.0,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,M,45-59,49.6,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,F,45-59,43.5,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,T,45-59,46.5,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,M,60+,68.2,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,F,60+,73.0,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,T,60+,70.9,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,M,18+,31.4,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,F,18+,26.0,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total,T,18+,28.7,SBP>=140 and/or DBP>=90 or on medication,139
+hypertension_total_incl_prev_dx,M,18-29,16.8,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,F,18-29,6.7,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,T,18-29,11.8,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,M,30-44,28.8,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,F,30-44,21.7,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,T,30-44,25.3,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,M,45-59,50.3,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,F,45-59,45.1,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,T,45-59,47.7,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,M,60+,71.1,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,F,60+,74.0,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,T,60+,72.7,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,M,18+,32.9,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,F,18+,27.4,raised BP or on meds or previously diagnosed,140
+hypertension_total_incl_prev_dx,T,18+,30.1,raised BP or on meds or previously diagnosed,140
+hypertension_diagnosed,M,18-29,2.6,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,F,18-29,1.8,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,T,18-29,2.2,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,M,30-44,7.5,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,F,30-44,5.6,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,T,30-44,6.6,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,M,45-59,24.1,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,F,45-59,24.4,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,T,45-59,24.2,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,M,60+,50.0,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,F,60+,59.5,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,T,60+,55.2,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,M,18+,13.0,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,F,18+,14.1,"ever told by health worker (self-report, whole population)",92
+hypertension_diagnosed,T,18+,13.6,"ever told by health worker (self-report, whole population)",92
+hypertension_awareness,M,18-29,4.7,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,F,18-29,,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,T,18-29,4.3,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,M,30-44,22.9,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,F,30-44,20.5,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,T,30-44,21.9,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,M,45-59,47.6,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,F,45-59,52.5,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,T,45-59,49.9,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,M,60+,69.2,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,F,60+,80.1,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,T,60+,75.4,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,M,18+,36.9,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,F,18+,48.6,% previously diagnosed among those with raised BP/meds,142
+hypertension_awareness,T,18+,42.2,% previously diagnosed among those with raised BP/meds,142
+diabetes_total,M,18-29,3.4,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,F,18-29,2.5,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,T,18-29,2.9,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,M,30-44,6.9,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,F,30-44,7.9,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,T,30-44,7.4,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,M,45-59,23.4,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,F,45-59,26.3,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,T,45-59,24.9,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,M,60+,39.7,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,F,60+,47.0,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,T,60+,43.7,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,M,18+,11.9,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,F,18+,14.1,FBG>=7.0 mmol/L or on medication,151
+diabetes_total,T,18+,13.0,FBG>=7.0 mmol/L or on medication,151
+diabetes_total_incl_prev_dx,M,18-29,3.4,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,F,18-29,2.8,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,T,18-29,3.1,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,M,30-44,7.0,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,F,30-44,9.8,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,T,30-44,8.4,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,M,45-59,24.8,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,F,45-59,28.1,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,T,45-59,26.5,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,M,60+,40.7,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,F,60+,47.8,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,T,60+,44.6,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,M,18+,12.3,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,F,18+,15.4,raised FBG or meds or previously diagnosed,152
+diabetes_total_incl_prev_dx,T,18+,13.8,raised FBG or meds or previously diagnosed,152
+diabetes_diagnosed,M,18-29,0.0,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,F,18-29,0.5,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,T,18-29,0.3,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,M,30-44,2.0,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,F,30-44,6.3,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,T,30-44,4.2,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,M,45-59,18.0,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,F,45-59,20.0,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,T,45-59,19.1,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,M,60+,36.3,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,F,60+,38.7,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,T,60+,37.7,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,M,18+,7.6,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,F,18+,10.7,"ever told by health worker (self-report, whole population)",97
+diabetes_diagnosed,T,18+,9.2,"ever told by health worker (self-report, whole population)",97
+diabetes_awareness,M,18-29,,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,F,18-29,,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,T,18-29,,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,M,30-44,29.0,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,F,30-44,57.1,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,T,30-44,43.9,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,M,45-59,71.5,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,F,45-59,69.8,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,T,45-59,70.6,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,M,60+,88.6,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,F,60+,80.3,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,T,60+,83.7,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,M,18+,60.7,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,F,18+,67.8,% previously diagnosed among raised FBG/meds,153
+diabetes_awareness,T,18+,64.5,% previously diagnosed among raised FBG/meds,153
+impaired_fasting_glycaemia,M,18-29,4.9,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,F,18-29,3.1,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,T,18-29,4.0,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,M,30-44,6.7,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,F,30-44,7.7,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,T,30-44,7.2,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,M,45-59,12.1,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,F,45-59,12.5,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,T,45-59,12.3,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,M,60+,14.5,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,F,60+,13.4,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,T,60+,13.9,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,M,18+,7.8,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,F,18+,7.8,FBG 6.1-6.9 mmol/L,150
+impaired_fasting_glycaemia,T,18+,7.8,FBG 6.1-6.9 mmol/L,150
+raised_cholesterol_total,M,18-29,10.4,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,F,18-29,17.3,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,T,18-29,14.0,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,M,30-44,21.4,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,F,30-44,36.1,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,T,30-44,28.9,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,M,45-59,41.2,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,F,45-59,54.7,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,T,45-59,48.3,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,M,60+,43.9,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,F,60+,68.3,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,T,60+,58.0,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,M,18+,23.8,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,F,18+,37.7,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_total,T,18+,31.1,TC>=5.0 mmol/L or on medication,158
+raised_cholesterol_incl_prev_dx,M,18-29,11.2,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,F,18-29,17.7,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,T,18-29,14.6,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,M,30-44,28.9,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,F,30-44,39.2,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,T,30-44,34.2,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,M,45-59,48.9,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,F,45-59,60.1,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,T,45-59,54.8,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,M,60+,53.6,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,F,60+,79.4,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,T,60+,68.5,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,M,18+,29.5,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,F,18+,41.4,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_incl_prev_dx,T,18+,35.7,TC>=5.0 or meds or previously diagnosed,159
+raised_cholesterol_diagnosed,M,18-29,0.7,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,F,18-29,1.1,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,T,18-29,0.9,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,M,30-44,9.8,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,F,30-44,7.2,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,T,30-44,8.5,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,M,45-59,28.1,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,F,45-59,28.5,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,T,45-59,28.3,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,M,60+,40.4,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,F,60+,55.5,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,T,60+,48.6,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,M,18+,13.1,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,F,18+,14.7,ever told raised cholesterol (self-report),103
+raised_cholesterol_diagnosed,T,18+,14.0,ever told raised cholesterol (self-report),103
+cvd_history,M,18-29,0.1,ever had heart attack/angina or stroke (self-report),107
+cvd_history,F,18-29,0.9,ever had heart attack/angina or stroke (self-report),107
+cvd_history,T,18-29,0.5,ever had heart attack/angina or stroke (self-report),107
+cvd_history,M,30-44,1.6,ever had heart attack/angina or stroke (self-report),107
+cvd_history,F,30-44,0.6,ever had heart attack/angina or stroke (self-report),107
+cvd_history,T,30-44,1.1,ever had heart attack/angina or stroke (self-report),107
+cvd_history,M,45-59,4.5,ever had heart attack/angina or stroke (self-report),107
+cvd_history,F,45-59,3.0,ever had heart attack/angina or stroke (self-report),107
+cvd_history,T,45-59,3.8,ever had heart attack/angina or stroke (self-report),107
+cvd_history,M,60+,10.8,ever had heart attack/angina or stroke (self-report),107
+cvd_history,F,60+,9.3,ever had heart attack/angina or stroke (self-report),107
+cvd_history,T,60+,10.0,ever had heart attack/angina or stroke (self-report),107
+cvd_history,M,18+,2.5,ever had heart attack/angina or stroke (self-report),107
+cvd_history,F,18+,2.2,ever had heart attack/angina or stroke (self-report),107
+cvd_history,T,18+,2.3,ever had heart attack/angina or stroke (self-report),107
+chronic_respiratory_disease_diagnosed,M,18-29,3.6,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,F,18-29,4.2,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,T,18-29,3.9,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,M,30-44,3.0,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,F,30-44,3.1,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,T,30-44,3.0,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,M,45-59,2.3,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,F,45-59,5.0,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,T,45-59,3.6,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,M,60+,6.3,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,F,60+,8.3,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,T,60+,7.4,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,M,18+,3.4,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,F,18+,4.4,ever told asthma or COPD,112
+chronic_respiratory_disease_diagnosed,T,18+,3.9,ever told asthma or COPD,112
+statin_use,M,18-29,0.3,currently taking statins,108
+statin_use,F,18-29,0.1,currently taking statins,108
+statin_use,T,18-29,0.2,currently taking statins,108
+statin_use,M,30-44,1.9,currently taking statins,108
+statin_use,F,30-44,1.4,currently taking statins,108
+statin_use,T,30-44,1.7,currently taking statins,108
+statin_use,M,45-59,15.1,currently taking statins,108
+statin_use,F,45-59,19.0,currently taking statins,108
+statin_use,T,45-59,17.0,currently taking statins,108
+statin_use,M,60+,33.4,currently taking statins,108
+statin_use,F,60+,47.0,currently taking statins,108
+statin_use,T,60+,40.9,currently taking statins,108
+statin_use,M,18+,6.8,currently taking statins,108
+statin_use,F,18+,9.5,currently taking statins,108
+statin_use,T,18+,8.2,currently taking statins,108
+raised_triglycerides,M,18-29,13.5,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,F,18-29,10.6,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,T,18-29,12.1,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,M,30-44,22.2,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,F,30-44,19.7,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,T,30-44,21.0,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,M,45-59,26.8,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,F,45-59,24.8,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,T,45-59,25.8,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,M,60+,21.7,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,F,60+,23.0,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,T,60+,22.4,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,M,18+,20.7,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,F,18+,18.6,fasting TG>=1.7 mmol/L,162
+raised_triglycerides,T,18+,19.7,fasting TG>=1.7 mmol/L,162
+depressive_episode_12m,M,18+,5.9,depressive episode in last 12 months (MH module),120
+depressive_episode_12m,F,18+,8.2,depressive episode in last 12 months (MH module),120
+depressive_episode_12m,T,18+,7.1,depressive episode in last 12 months (MH module),120
+current_smoking,M,18+,10.3,currently smoke tobacco,factsheet
+current_smoking,F,18+,0.2,currently smoke tobacco,factsheet
+current_smoking,T,18+,5.2,currently smoke tobacco,factsheet
+current_tobacco_use,M,18+,11.4,smoked or smokeless,factsheet
+current_tobacco_use,F,18+,0.2,smoked or smokeless,factsheet
+current_tobacco_use,T,18+,5.8,smoked or smokeless,factsheet
+gestational_diabetes_ever,F,18-29,0.8,ever-married females,100
+gestational_diabetes_ever,F,30-44,5.0,ever-married females,100
+gestational_diabetes_ever,F,45-59,9.4,ever-married females,100
+gestational_diabetes_ever,F,60+,9.6,ever-married females,100
+pregnancy_induced_hypertension_ever,F,18-29,3.5,ever-married females,94
+pregnancy_induced_hypertension_ever,F,30-44,2.7,ever-married females,94
+pregnancy_induced_hypertension_ever,F,45-59,6.3,ever-married females,94
+pregnancy_induced_hypertension_ever,F,60+,10.1,ever-married females,94
+consanguineous_marriage,T,18-29,45.3,% related to spouse among married/widowed,10
+consanguineous_marriage,T,30-44,44.5,% related to spouse among married/widowed,10
+consanguineous_marriage,T,45-59,48.9,% related to spouse among married/widowed,10
+consanguineous_marriage,T,60+,50.5,% related to spouse among married/widowed,10
+consanguineous_marriage,T,18+,47.0,% related to spouse among married/widowed,10
+first_cousin_among_related,T,18+,64.0,% first cousin among those related,10
+other_relation_among_related,T,18+,35.3,% other relation among those related,10

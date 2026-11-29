@@ -1,0 +1,66 @@
+group,key,label,population,n_denominator,n_cases,prevalence,ci_low,ci_high,active_prevalence,M,F,18-29|T,18-29|M,18-29|F,30-44|T,30-44|M,30-44|F,45-59|T,45-59|M,45-59|F,60+|T,60+|M,60+|F
+Cardiometabolic,hypertension,Hypertension,adult men & women,112,16,14.29,8.99,21.95,14.29,17.54,10.91,0.0,0.0,0.0,12.82,15.0,10.53,14.29,18.18,10.0,66.67,100.0,42.86
+Cardiometabolic,t2dm,Type 2 diabetes,adult men & women,112,15,13.39,8.29,20.93,13.39,10.53,16.36,0.0,0.0,0.0,15.38,5.0,26.32,23.81,27.27,20.0,33.33,40.0,28.57
+Cardiometabolic,t1dm,Type 1 diabetes,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cardiometabolic,prediabetes,Prediabetes,adult men & women,112,6,5.36,2.48,11.2,5.36,3.51,7.27,0.0,0.0,0.0,2.56,0.0,5.26,9.52,9.09,10.0,25.0,20.0,28.57
+Cardiometabolic,dyslipidaemia,Hyperlipidaemia / dyslipidaemia,adult men & women,112,22,19.64,13.34,27.95,19.64,12.28,27.27,0.0,0.0,0.0,17.95,10.0,26.32,38.1,27.27,50.0,58.33,40.0,71.43
+Cardiometabolic,hypertriglyceridaemia,Hypertriglyceridaemia,adult men & women,112,15,13.39,8.29,20.93,13.39,10.53,16.36,0.0,0.0,0.0,15.38,5.0,26.32,23.81,27.27,20.0,33.33,40.0,28.57
+Cardiometabolic,metabolic_syndrome,Metabolic syndrome,adult men & women,112,17,15.18,9.7,22.97,15.18,12.28,18.18,0.0,0.0,0.0,15.38,5.0,26.32,28.57,36.36,20.0,41.67,40.0,42.86
+Cardiometabolic,obesity_dx,Obesity (BMI 30+ finding recorded),adult men & women,112,39,34.82,26.63,44.01,34.82,31.58,38.18,22.5,23.81,21.05,33.33,30.0,36.84,47.62,36.36,60.0,58.33,60.0,57.14
+Cardiometabolic,ihd,Ischaemic heart disease (incl. MI),adult men & women,112,2,1.79,0.49,6.28,1.79,1.75,1.82,0.0,0.0,0.0,0.0,0.0,0.0,4.76,9.09,0.0,8.33,0.0,14.29
+Cardiometabolic,mi,Myocardial infarction (ever),adult men & women,112,1,0.89,0.16,4.88,0.89,1.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,4.76,9.09,0.0,0.0,0.0,0.0
+Cardiometabolic,stroke,Stroke,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cardiometabolic,heart_failure,Heart failure,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cardiometabolic,af,Atrial fibrillation,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cardiometabolic,ckd,Chronic kidney disease (any stage),adult men & women,112,8,7.14,3.66,13.46,6.25,7.02,7.27,0.0,0.0,0.0,5.13,10.0,0.0,9.52,9.09,10.0,33.33,20.0,42.86
+Cardiometabolic,ckd3,Chronic kidney disease stage 3-5,adult men & women,112,3,2.68,0.92,7.58,1.79,0.0,5.45,0.0,0.0,0.0,0.0,0.0,0.0,4.76,0.0,10.0,16.67,0.0,28.57
+Liver,masld,Fatty liver (steatosis / MASLD),adult men & women,112,9,8.04,4.29,14.57,8.04,8.77,7.27,0.0,0.0,0.0,2.56,5.0,0.0,23.81,27.27,20.0,25.0,20.0,28.57
+Liver,hbv,Chronic hepatitis B,adult men & women,112,2,1.79,0.49,6.28,1.79,1.75,1.82,0.0,0.0,0.0,2.56,0.0,5.26,4.76,9.09,0.0,0.0,0.0,0.0
+Liver,hcv,Chronic hepatitis C,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Liver,cirrhosis,Cirrhosis of liver,adult men & women,112,2,1.79,0.49,6.28,1.79,1.75,1.82,0.0,0.0,0.0,2.56,0.0,5.26,4.76,9.09,0.0,0.0,0.0,0.0
+Blood,ida,Iron-deficiency anaemia,adult men & women,112,31,27.68,20.24,36.6,0.0,17.54,38.18,17.5,14.29,21.05,41.03,25.0,57.89,23.81,9.09,40.0,25.0,20.0,28.57
+Blood,anaemia_any,Anaemia (any type),adult men & women,112,57,50.89,41.76,59.97,16.96,35.09,67.27,22.5,14.29,31.58,58.97,40.0,78.95,66.67,45.45,90.0,91.67,80.0,100.0
+Blood,sct,Sickle-cell trait,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Blood,scd,Sickle-cell disease (HbSS / HbS-beta-thal),adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Blood,btt,Beta-thalassaemia trait (minor),adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Blood,btm,Beta-thalassaemia major,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Blood,alpha_thal,Alpha-thalassaemia,adult men & women,112,4,3.57,1.4,8.82,3.57,1.75,5.45,2.5,0.0,5.26,5.13,0.0,10.53,4.76,9.09,0.0,0.0,0.0,0.0
+Blood,g6pd,G6PD deficiency,adult men & women,112,8,7.14,3.66,13.46,7.14,14.04,0.0,2.5,4.76,0.0,7.69,15.0,0.0,9.52,18.18,0.0,16.67,40.0,0.0
+"Immune, allergy & respiratory",asthma,Asthma,adult men & women,112,5,4.46,1.92,10.03,1.79,8.77,0.0,5.0,9.52,0.0,5.13,10.0,0.0,4.76,9.09,0.0,0.0,0.0,0.0
+"Immune, allergy & respiratory",copd,COPD (emphysema / chronic bronchitis),adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Immune, allergy & respiratory",allergic_rhinitis,Allergic rhinitis,adult men & women,112,15,13.39,8.29,20.93,0.0,14.04,12.73,10.0,9.52,10.53,20.51,20.0,21.05,14.29,18.18,10.0,0.0,0.0,0.0
+"Immune, allergy & respiratory",atopic_dermatitis,Atopic dermatitis,adult men & women,112,7,6.25,3.06,12.34,1.79,3.51,9.09,0.0,0.0,0.0,15.38,10.0,21.05,0.0,0.0,0.0,8.33,0.0,14.29
+"Immune, allergy & respiratory",ra,Rheumatoid arthritis,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Immune, allergy & respiratory",sle,Systemic lupus erythematosus,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Immune, allergy & respiratory",ms,Multiple sclerosis,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Immune, allergy & respiratory",psoriasis,Psoriasis,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Immune, allergy & respiratory",ibd,Inflammatory bowel disease,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Immune, allergy & respiratory",coeliac,Coeliac disease,adult men & women,112,1,0.89,0.16,4.88,0.89,1.75,0.0,0.0,0.0,0.0,2.56,5.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+"Immune, allergy & respiratory",hypothyroid,Hypothyroidism,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mental & neurological,depression,Depression (MDD / major depression),adult men & women,112,3,2.68,0.92,7.58,2.68,1.75,3.64,0.0,0.0,0.0,2.56,5.0,0.0,4.76,0.0,10.0,8.33,0.0,14.29
+Mental & neurological,anxiety,Generalised anxiety disorder,adult men & women,112,1,0.89,0.16,4.88,0.89,0.0,1.82,0.0,0.0,0.0,2.56,0.0,5.26,0.0,0.0,0.0,0.0,0.0,0.0
+Mental & neurological,bipolar,Bipolar disorder,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mental & neurological,epilepsy,Epilepsy / seizure disorder,adult men & women,112,3,2.68,0.92,7.58,2.68,3.51,1.82,0.0,0.0,0.0,7.69,10.0,5.26,0.0,0.0,0.0,0.0,0.0,0.0
+Mental & neurological,dementia,Dementia (Alzheimer's),adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Mental & neurological,migraine,Migraine,adult men & women,112,23,20.54,14.09,28.93,20.54,15.79,25.45,7.5,9.52,5.26,33.33,30.0,36.84,28.57,9.09,50.0,8.33,0.0,14.29
+Mental & neurological,parkinson,Parkinson's disease,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cancer,cancer_any,Any malignant neoplasm,adult men & women,112,2,1.79,0.49,6.28,0.89,0.0,3.64,0.0,0.0,0.0,2.56,0.0,5.26,0.0,0.0,0.0,8.33,0.0,14.29
+Cancer,ca_breast,Breast cancer,adult men & women,112,1,0.89,0.16,4.88,0.89,0.0,1.82,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.33,0.0,14.29
+Cancer,ca_colorectal,Colorectal cancer,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cancer,ca_lung,Lung cancer,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cancer,ca_prostate,Prostate cancer,adult men,57,0,0.0,0.0,6.31,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,
+Cancer,ca_thyroid,Thyroid cancer,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cancer,ca_lymphoma,Lymphoma (Hodgkin & non-Hodgkin),adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cancer,ca_leukaemia,Leukaemia,adult men & women,112,1,0.89,0.16,4.88,0.0,0.0,1.82,0.0,0.0,0.0,2.56,0.0,5.26,0.0,0.0,0.0,0.0,0.0,0.0
+Cancer,ca_stomach,Stomach cancer,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cancer,ca_liver,Liver cancer,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Cancer,ca_gyn,Ovarian / cervical cancer,adult women,55,0,0.0,0.0,6.53,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0
+Other chronic,vitd,Vitamin D deficiency,adult men & women,112,29,25.89,18.68,34.71,0.0,19.3,32.73,12.5,9.52,15.79,23.08,15.0,31.58,38.1,27.27,50.0,58.33,60.0,57.14
+Other chronic,osteoporosis,Osteoporosis,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Other chronic,osteoarthritis,Osteoarthritis,adult men & women,112,6,5.36,2.48,11.2,5.36,3.51,7.27,0.0,0.0,0.0,5.13,5.0,5.26,4.76,9.09,0.0,25.0,0.0,42.86
+Other chronic,gout,Gout,adult men & women,112,1,0.89,0.16,4.88,0.89,1.75,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,8.33,20.0,0.0
+Other chronic,gerd,Gastro-oesophageal reflux disease,adult men & women,112,3,2.68,0.92,7.58,2.68,3.51,1.82,2.5,4.76,0.0,2.56,5.0,0.0,4.76,0.0,10.0,0.0,0.0,0.0
+Other chronic,glaucoma,Glaucoma,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Other chronic,osa,Obstructive sleep apnoea,adult men & women,112,4,3.57,1.4,8.82,3.57,1.75,5.45,0.0,0.0,0.0,2.56,0.0,5.26,14.29,9.09,20.0,0.0,0.0,0.0
+Other chronic,gallstones,Gallstones,adult men & women,112,0,0.0,0.0,3.32,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+Other chronic,pcos,Polycystic ovary syndrome,adult women,55,5,9.09,3.95,19.58,9.09,,9.09,5.26,,5.26,10.53,,10.53,20.0,,20.0,0.0,,0.0

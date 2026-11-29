@@ -1,0 +1,23 @@
+# Oman National Expanded Programme on Immunization (EPI), antigen-level.
+# Coverage in Oman is ~99-100% (MOH Health Facts 2025: BCG 100%, OPV3 98.9%,
+# DPT3 99.7%, Measles 99.2%, HepB3 99.7%) so every eligible child is vaccinated.
+# first_available = year the antigen entered the Oman EPI (B/D where uncertain).
+# Oman delivers DTaP/Hib/HepB/IPV as a combined hexavalent product; Synthea
+# records antigens separately (one immunization row per antigen).
+schedule:
+  bcg:      {cvx: 19,  display: "BCG",                                  at_months: [0],                    first_available: 1981}
+  hepb:     {cvx: "08", display: "Hep B, adolescent or pediatric",      at_months: [0, 2, 4, 6],           first_available: 1990}
+  opv:      {cvx: "02", display: "OPV",                                 at_months: [0, 2, 4, 6, 18, 72],   first_available: 1981}
+  ipv:      {cvx: 10,  display: "IPV",                                  at_months: [2, 4],                 first_available: 2015}
+  dtap:     {cvx: 20,  display: "DTaP",                                 at_months: [2, 4, 6, 18, 72],      first_available: 1981}
+  hib:      {cvx: 49,  display: "Hib (PRP-OMP)",                        at_months: [2, 4, 6, 18],          first_available: 2001}
+  pcv13:    {cvx: 133, display: "Pneumococcal conjugate PCV 13",        at_months: [2, 4, 6, 12],          first_available: 2008}
+  rv_mono:  {cvx: 119, display: "rotavirus, monovalent",                at_months: [2, 4],                 first_available: 2015}
+  mmr:      {cvx: "03", display: "MMR",                                 at_months: [12, 18],               first_available: 1997}
+  var:      {cvx: 21,  display: "varicella",                            at_months: [12],                   first_available: 2010}
+  hepa:     {cvx: 83,  display: "Hep A, ped/adol, 2 dose",              at_months: [18, 24],               first_available: 2010}
+  td:       {cvx: 113, display: "Td (adult) preservative free",         at_months: [144, 264, 384, 504, 624], first_available: 1992}
+  ppsv23:   {cvx: 33,  display: "pneumococcal polysaccharide vaccine, 23 valent", at_months: [780],       first_available: 2010}
+  flu:      {cvx: 140, display: "Influenza, seasonal, injectable, preservative free",
+             at_months: [720, 732, 744, 756, 768, 780, 792, 804, 816, 828, 840, 852, 864, 876, 888, 900, 912, 924, 936, 948, 960],
+             first_available: 2009, remark: "Annual seasonal influenza for adults 60+ (MOH high-risk policy)"}

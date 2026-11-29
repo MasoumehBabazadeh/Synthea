@@ -1,0 +1,109 @@
+# ===========================================================================
+# Cancer incidence - Oman National Cancer Registry (MOH), Omani nationals
+# ===========================================================================
+# Age/sex-specific incidence = pooled 2020 + 2021 incident cases (Tables 14-15)
+# / (2 x 2021 Omani population, Table 1).  Cumulative risk by age:
+#     cum(a) = 1 - exp(-sum_{groups < a} 5 * rate_group)
+# drives the onset curve of each cancer module (diagnosis at onset = registry
+# definition).  Post-diagnosis mortality uses 5-year relative survival (C:
+# CONCORD-3 / GCC registries) so that prevalence among the living is realistic.
+# ===========================================================================
+registry:
+  cases: [data/raw/cancer_registry_2020_cases_by_site_age_sex.csv,
+          data/raw/cancer_registry_2021_cases_by_site_age_sex.csv]
+  population: data/raw/population_omani_2021_by_age_sex.csv
+  years_pooled: 2
+
+# Cancers generated with the chronic-condition template
+generated:
+  oman_thyroid_cancer:
+    sites: [Thyroid]
+    condition: {code: "363478007", display: "Malignant neoplasm of thyroid gland (disorder)"}
+    survival_5y: 0.97
+    workup:
+      - kind: imaging
+        procedure: {code: "709979004", display: "Doppler ultrasonography of artery (procedure)"}
+        body_site: {code: "51345006", display: "Carotid body structure (body structure)"}
+        modality: {system: DICOM-DCM, code: US, display: Ultrasound}
+        title: "Ultrasound Multiframe Image Storage"
+        sop_class: {system: DICOM-SOP, code: "1.2.840.10008.5.1.4.1.1.3.1", display: "Ultrasound Multiframe Image Storage"}
+  oman_lymphoma_nhl:
+    sites: [Non-Hodgkin lymphoma]
+    condition: {code: "118601006", display: "Non-Hodgkin's lymphoma (clinical) (disorder)"}
+    survival_5y: 0.65
+  oman_hodgkin_lymphoma:
+    sites: [Hodgkin disease]
+    condition: {code: "118599009", display: "Hodgkin's disease (disorder)"}
+    survival_5y: 0.85
+  oman_lymphoid_leukaemia:
+    sites: [Lymphoid leukaemia]
+    condition: {code: "91857003", display: "Acute lymphoid leukemia (disorder)"}
+    survival_5y: 0.75
+  oman_brain_cancer:
+    sites: ["Brain, nervous system"]
+    condition: {code: "428061005", display: "Malignant neoplasm of brain (disorder)"}
+    survival_5y: 0.35
+    workup:
+      - kind: imaging
+        procedure: {code: "303653007", display: "Computed tomography of head (procedure)"}
+        body_site: {code: "69536005", display: "Head structure (body structure)"}
+        modality: {system: DICOM-DCM, code: CT, display: Computed Tomography}
+        title: "CT Image Storage"
+        sop_class: {system: DICOM-SOP, code: "1.2.840.10008.5.1.4.1.1.2", display: "CT Image Storage"}
+  oman_stomach_cancer:
+    sites: [Stomach]
+    condition: {code: "363349007", display: "Malignant neoplasm of stomach (disorder)"}
+    survival_5y: 0.30
+  oman_liver_cancer:
+    sites: [Liver]
+    condition: {code: "93870000", display: "Malignant neoplasm of liver (disorder)"}
+    survival_5y: 0.15
+  oman_ovarian_cancer:
+    sites: [Ovary]
+    condition: {code: "363443007", display: "Malignant neoplasm of ovary (disorder)"}
+    survival_5y: 0.45
+  oman_cervical_cancer:
+    sites: [Cervix uteri]
+    condition: {code: "363354003", display: "Malignant neoplasm of cervix uteri (disorder)"}
+    survival_5y: 0.65
+  oman_kidney_cancer:
+    sites: [Kidney]
+    condition: {code: "363518003", display: "Malignant tumor of kidney (disorder)"}
+    survival_5y: 0.70
+  oman_bladder_cancer:
+    sites: [Bladder]
+    condition: {code: "399326009", display: "Malignant neoplasm of urinary bladder (disorder)"}
+    survival_5y: 0.70
+  oman_pancreatic_cancer:
+    sites: [Pancreas]
+    condition: {code: "363418001", display: "Malignant tumor of pancreas (disorder)"}
+    survival_5y: 0.10
+  oman_multiple_myeloma:
+    sites: [Multiple myeloma]
+    condition: {code: "109989006", display: "Multiple myeloma (disorder)"}
+    survival_5y: 0.50
+
+common_workup:
+  - kind: procedure
+    code: "86273004"
+    display: "Biopsy (procedure)"
+  - kind: imaging
+    procedure: {code: "418023006", display: "Computed tomography of chest, abdomen and pelvis (procedure)"}
+    body_site: {code: "732167000", display: "Entire chest and abdomen and pelvis (body structure)"}
+    modality: {system: DICOM-DCM, code: CT, display: Computed Tomography}
+    title: "CT Image Storage"
+    sop_class: {system: DICOM-SOP, code: "1.2.840.10008.5.1.4.1.1.2", display: "CT Image Storage"}
+common_careplan:
+  code: {code: "736252007", display: "Cancer care plan (record artifact)"}
+
+# Upstream Synthea cancer modules re-parameterised from the registry
+stock:
+  breast_cancer:
+    sites: [Breast]
+    sex: F
+  colorectal_cancer:
+    sites: [Colon, Rectum]
+  lung_cancer:
+    sites: ["Trachea, bronchus and lung"]
+  acute_myeloid_leukemia:
+    sites: [Myeloid leukaemia]

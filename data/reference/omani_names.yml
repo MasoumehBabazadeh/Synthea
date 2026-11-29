@@ -1,0 +1,38 @@
+# Common Omani given names and family (tribal) names, romanised.
+# Used to replace Synthea's US name lists. Middle name = father's given name
+# (Omani naming convention: Given + Father + [Grandfather] + Family/Tribe).
+male: [Mohammed, Ahmed, Ali, Abdullah, Said, Salim, Khalid, Hamad, Sultan, Saif,
+  Nasser, Hilal, Khalfan, Rashid, Hamood, Saleh, Sulaiman, Yousuf, Ibrahim, Hamed,
+  Abdulaziz, Abdulrahman, Majid, Mubarak, Juma, Talal, Badr, Faisal, Fahad, Azzan,
+  Tariq, Qais, Haitham, Omar, Othman, Hassan, Hussain, Mahmood, Mustafa, Issa,
+  Musallam, Marhoon, Humaid, Zahran, Nabhan, Ghalib, Hilal, Sami, Waleed, Yaqoob,
+  Ismail, Idris, Anwar, Adil, Amer, Asaad, Bader, Fahd, Firas, Ghassan,
+  Habib, Harib, Jaber, Jamal, Kamal, Khamis, Mansoor, Marwan, Mazin, Moosa,
+  Muhanna, Murad, Nasr, Nawaf, Rayan, Riyadh, Saad, Sabri, Salem, Shihab,
+  Suhail, Thani, Turki, Walid, Yahya, Zakariya, Ziyad, Mazen, Ayman, Abdulmalik,
+  Abdulhakim, Aflah, Al Muntasir, Muadh, Hareth, Luay, Nizar, Rawas, Shaikhan, Hamdan]
+female: [Fatma, Aisha, Maryam, Zainab, Khadija, Shamsa, Salma, Muna, Huda, Amal,
+  Asma, Noor, Laila, Sara, Hind, Badriya, Thuraya, Moza, Shaikha, Zuwaina,
+  Raya, Nawal, Iman, Ibtisam, Hanan, Rahma, Halima, Samira, Saida, Jamila,
+  Najla, Amna, Ruqaya, Hafsa, Latifa, Muneera, Nadia, Nada, Reem, Rawan,
+  Shatha, Shurooq, Wafa, Widad, Yusra, Zahra, Zakiya, Azza, Bushra, Ghaliya,
+  Hajar, Hiba, Intisar, Jawaher, Kawthar, Lubna, Maha, Manal, Marwa, Malak,
+  Nasra, Nusaiba, Rashida, Rayya, Safiya, Sakina, Salha, Sharifa, Sumaya, Taghreed,
+  Thurayya, Turkiya, Wardah, Wasan, Yamna, Zahira, Afra, Alya, Anfal, Arwa,
+  Batool, Dana, Ghada, Hessa, Jumana, Kholood, Lamya, Majda, Mai, Mayyan,
+  Nashwa, Raghad, Rana, Rasha, Saba, Sawsan, Sheikha, Tahani, Wijdan, Yasmeen]
+family: [Al Balushi, Al Busaidi, Al Hinai, Al Harthy, Al Kindi, Al Maamari, Al Saadi,
+  Al Riyami, Al Rawahi, Al Mamari, Al Shukaili, Al Habsi, Al Abri, Al Amri,
+  Al Hashmi, Al Jabri, Al Kalbani, Al Khusaibi, Al Lamki, Al Maskari, Al Mahrouqi,
+  Al Mughairi, Al Nabhani, Al Naabi, Al Qasmi, Al Rashdi, Al Rawas, Al Shanfari,
+  Al Siyabi, Al Wahaibi, Al Ghafri, Al Ghassani, Al Hadhrami, Al Hosni, Al Ismaili,
+  Al Jahwari, Al Kharusi, Al Maawali, Al Mahri, Al Mandhari, Al Marhoobi, Al Mukhaini,
+  Al Musalhi, Al Nadabi, Al Rahbi, Al Ruqaishi, Al Sinani, Al Subhi, Al Toubi,
+  Al Yahyai, Al Zadjali, Al Zakwani, Al Aufi, Al Badi, Al Bahri, Al Battashi,
+  Al Farsi, Al Fazari, Al Hajri, Al Hatmi, Al Hinaai, Al Jadidi, Al Kaabi,
+  Al Khatri, Al Mashani, Al Mawali, Al Mazrouai, Al Mukhtar, Al Owaisi, Al Qaraini,
+  Al Rasbi, Al Sawafi, Al Shaqsi, Al Shibli, Al Sulaimi, Al Tamimi, Al Wardi,
+  Al Kathiri, Al Amri Dhofari, Al Hikmani, Al Shahri, Bait Said, Al Ghaithi, Al Saqri]
+street:
+  type: [Street, Way, Road, Avenue]
+  secondary: [Building, Flat, Villa]

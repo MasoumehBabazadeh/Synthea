@@ -1,0 +1,1777 @@
+year,sex,site,age_group,cases
+2020,M,Lip,0-4,0
+2020,M,Lip,5-9,0
+2020,M,Lip,10-14,0
+2020,M,Lip,15-19,0
+2020,M,Lip,20-24,0
+2020,M,Lip,25-29,0
+2020,M,Lip,30-34,0
+2020,M,Lip,35-39,0
+2020,M,Lip,40-44,0
+2020,M,Lip,45-49,0
+2020,M,Lip,50-54,0
+2020,M,Lip,55-59,0
+2020,M,Lip,60-64,0
+2020,M,Lip,65-69,0
+2020,M,Lip,70-74,0
+2020,M,Lip,75+,0
+2020,M,Tongue,0-4,0
+2020,M,Tongue,5-9,0
+2020,M,Tongue,10-14,0
+2020,M,Tongue,15-19,0
+2020,M,Tongue,20-24,0
+2020,M,Tongue,25-29,0
+2020,M,Tongue,30-34,2
+2020,M,Tongue,35-39,1
+2020,M,Tongue,40-44,1
+2020,M,Tongue,45-49,1
+2020,M,Tongue,50-54,1
+2020,M,Tongue,55-59,0
+2020,M,Tongue,60-64,3
+2020,M,Tongue,65-69,0
+2020,M,Tongue,70-74,0
+2020,M,Tongue,75+,1
+2020,M,Mouth,0-4,0
+2020,M,Mouth,5-9,0
+2020,M,Mouth,10-14,0
+2020,M,Mouth,15-19,1
+2020,M,Mouth,20-24,0
+2020,M,Mouth,25-29,1
+2020,M,Mouth,30-34,1
+2020,M,Mouth,35-39,3
+2020,M,Mouth,40-44,1
+2020,M,Mouth,45-49,1
+2020,M,Mouth,50-54,1
+2020,M,Mouth,55-59,1
+2020,M,Mouth,60-64,2
+2020,M,Mouth,65-69,1
+2020,M,Mouth,70-74,2
+2020,M,Mouth,75+,0
+2020,M,Salivary glands,0-4,0
+2020,M,Salivary glands,5-9,0
+2020,M,Salivary glands,10-14,0
+2020,M,Salivary glands,15-19,0
+2020,M,Salivary glands,20-24,0
+2020,M,Salivary glands,25-29,0
+2020,M,Salivary glands,30-34,0
+2020,M,Salivary glands,35-39,0
+2020,M,Salivary glands,40-44,0
+2020,M,Salivary glands,45-49,0
+2020,M,Salivary glands,50-54,0
+2020,M,Salivary glands,55-59,0
+2020,M,Salivary glands,60-64,0
+2020,M,Salivary glands,65-69,0
+2020,M,Salivary glands,70-74,0
+2020,M,Salivary glands,75+,1
+2020,M,Tonsil,0-4,0
+2020,M,Tonsil,5-9,0
+2020,M,Tonsil,10-14,0
+2020,M,Tonsil,15-19,0
+2020,M,Tonsil,20-24,0
+2020,M,Tonsil,25-29,0
+2020,M,Tonsil,30-34,0
+2020,M,Tonsil,35-39,0
+2020,M,Tonsil,40-44,0
+2020,M,Tonsil,45-49,0
+2020,M,Tonsil,50-54,0
+2020,M,Tonsil,55-59,0
+2020,M,Tonsil,60-64,0
+2020,M,Tonsil,65-69,0
+2020,M,Tonsil,70-74,0
+2020,M,Tonsil,75+,0
+2020,M,Other oropharynx,0-4,0
+2020,M,Other oropharynx,5-9,0
+2020,M,Other oropharynx,10-14,0
+2020,M,Other oropharynx,15-19,1
+2020,M,Other oropharynx,20-24,0
+2020,M,Other oropharynx,25-29,0
+2020,M,Other oropharynx,30-34,0
+2020,M,Other oropharynx,35-39,0
+2020,M,Other oropharynx,40-44,1
+2020,M,Other oropharynx,45-49,0
+2020,M,Other oropharynx,50-54,0
+2020,M,Other oropharynx,55-59,0
+2020,M,Other oropharynx,60-64,0
+2020,M,Other oropharynx,65-69,2
+2020,M,Other oropharynx,70-74,0
+2020,M,Other oropharynx,75+,0
+2020,M,Nasopharynx,0-4,0
+2020,M,Nasopharynx,5-9,0
+2020,M,Nasopharynx,10-14,0
+2020,M,Nasopharynx,15-19,1
+2020,M,Nasopharynx,20-24,1
+2020,M,Nasopharynx,25-29,0
+2020,M,Nasopharynx,30-34,0
+2020,M,Nasopharynx,35-39,0
+2020,M,Nasopharynx,40-44,0
+2020,M,Nasopharynx,45-49,2
+2020,M,Nasopharynx,50-54,0
+2020,M,Nasopharynx,55-59,0
+2020,M,Nasopharynx,60-64,0
+2020,M,Nasopharynx,65-69,0
+2020,M,Nasopharynx,70-74,0
+2020,M,Nasopharynx,75+,1
+2020,M,Hypopharynx,0-4,0
+2020,M,Hypopharynx,5-9,0
+2020,M,Hypopharynx,10-14,0
+2020,M,Hypopharynx,15-19,0
+2020,M,Hypopharynx,20-24,0
+2020,M,Hypopharynx,25-29,0
+2020,M,Hypopharynx,30-34,1
+2020,M,Hypopharynx,35-39,0
+2020,M,Hypopharynx,40-44,0
+2020,M,Hypopharynx,45-49,0
+2020,M,Hypopharynx,50-54,0
+2020,M,Hypopharynx,55-59,0
+2020,M,Hypopharynx,60-64,0
+2020,M,Hypopharynx,65-69,0
+2020,M,Hypopharynx,70-74,0
+2020,M,Hypopharynx,75+,1
+2020,M,Pharynx unspecified,0-4,0
+2020,M,Pharynx unspecified,5-9,0
+2020,M,Pharynx unspecified,10-14,0
+2020,M,Pharynx unspecified,15-19,0
+2020,M,Pharynx unspecified,20-24,0
+2020,M,Pharynx unspecified,25-29,0
+2020,M,Pharynx unspecified,30-34,0
+2020,M,Pharynx unspecified,35-39,0
+2020,M,Pharynx unspecified,40-44,0
+2020,M,Pharynx unspecified,45-49,0
+2020,M,Pharynx unspecified,50-54,0
+2020,M,Pharynx unspecified,55-59,0
+2020,M,Pharynx unspecified,60-64,0
+2020,M,Pharynx unspecified,65-69,0
+2020,M,Pharynx unspecified,70-74,0
+2020,M,Pharynx unspecified,75+,0
+2020,M,Oesophagus,0-4,0
+2020,M,Oesophagus,5-9,0
+2020,M,Oesophagus,10-14,0
+2020,M,Oesophagus,15-19,0
+2020,M,Oesophagus,20-24,0
+2020,M,Oesophagus,25-29,0
+2020,M,Oesophagus,30-34,1
+2020,M,Oesophagus,35-39,0
+2020,M,Oesophagus,40-44,1
+2020,M,Oesophagus,45-49,2
+2020,M,Oesophagus,50-54,0
+2020,M,Oesophagus,55-59,3
+2020,M,Oesophagus,60-64,1
+2020,M,Oesophagus,65-69,1
+2020,M,Oesophagus,70-74,0
+2020,M,Oesophagus,75+,5
+2020,M,Stomach,0-4,0
+2020,M,Stomach,5-9,0
+2020,M,Stomach,10-14,0
+2020,M,Stomach,15-19,0
+2020,M,Stomach,20-24,0
+2020,M,Stomach,25-29,0
+2020,M,Stomach,30-34,1
+2020,M,Stomach,35-39,1
+2020,M,Stomach,40-44,2
+2020,M,Stomach,45-49,1
+2020,M,Stomach,50-54,1
+2020,M,Stomach,55-59,6
+2020,M,Stomach,60-64,1
+2020,M,Stomach,65-69,7
+2020,M,Stomach,70-74,6
+2020,M,Stomach,75+,19
+2020,M,Small intestine,0-4,0
+2020,M,Small intestine,5-9,0
+2020,M,Small intestine,10-14,0
+2020,M,Small intestine,15-19,0
+2020,M,Small intestine,20-24,0
+2020,M,Small intestine,25-29,0
+2020,M,Small intestine,30-34,0
+2020,M,Small intestine,35-39,0
+2020,M,Small intestine,40-44,0
+2020,M,Small intestine,45-49,0
+2020,M,Small intestine,50-54,0
+2020,M,Small intestine,55-59,0
+2020,M,Small intestine,60-64,1
+2020,M,Small intestine,65-69,1
+2020,M,Small intestine,70-74,3
+2020,M,Small intestine,75+,2
+2020,M,Colon,0-4,0
+2020,M,Colon,5-9,0
+2020,M,Colon,10-14,0
+2020,M,Colon,15-19,2
+2020,M,Colon,20-24,1
+2020,M,Colon,25-29,4
+2020,M,Colon,30-34,3
+2020,M,Colon,35-39,2
+2020,M,Colon,40-44,7
+2020,M,Colon,45-49,8
+2020,M,Colon,50-54,8
+2020,M,Colon,55-59,10
+2020,M,Colon,60-64,14
+2020,M,Colon,65-69,11
+2020,M,Colon,70-74,7
+2020,M,Colon,75+,13
+2020,M,Rectum,0-4,0
+2020,M,Rectum,5-9,0
+2020,M,Rectum,10-14,0
+2020,M,Rectum,15-19,0
+2020,M,Rectum,20-24,0
+2020,M,Rectum,25-29,1
+2020,M,Rectum,30-34,2
+2020,M,Rectum,35-39,1
+2020,M,Rectum,40-44,3
+2020,M,Rectum,45-49,3
+2020,M,Rectum,50-54,6
+2020,M,Rectum,55-59,3
+2020,M,Rectum,60-64,5
+2020,M,Rectum,65-69,3
+2020,M,Rectum,70-74,4
+2020,M,Rectum,75+,9
+2020,M,Anus,0-4,0
+2020,M,Anus,5-9,0
+2020,M,Anus,10-14,0
+2020,M,Anus,15-19,0
+2020,M,Anus,20-24,0
+2020,M,Anus,25-29,0
+2020,M,Anus,30-34,1
+2020,M,Anus,35-39,0
+2020,M,Anus,40-44,0
+2020,M,Anus,45-49,2
+2020,M,Anus,50-54,1
+2020,M,Anus,55-59,0
+2020,M,Anus,60-64,0
+2020,M,Anus,65-69,0
+2020,M,Anus,70-74,0
+2020,M,Anus,75+,0
+2020,M,Liver,0-4,2
+2020,M,Liver,5-9,0
+2020,M,Liver,10-14,0
+2020,M,Liver,15-19,0
+2020,M,Liver,20-24,0
+2020,M,Liver,25-29,0
+2020,M,Liver,30-34,1
+2020,M,Liver,35-39,0
+2020,M,Liver,40-44,2
+2020,M,Liver,45-49,0
+2020,M,Liver,50-54,5
+2020,M,Liver,55-59,5
+2020,M,Liver,60-64,4
+2020,M,Liver,65-69,8
+2020,M,Liver,70-74,5
+2020,M,Liver,75+,10
+2020,M,Gallbladder etc,0-4,0
+2020,M,Gallbladder etc,5-9,0
+2020,M,Gallbladder etc,10-14,0
+2020,M,Gallbladder etc,15-19,0
+2020,M,Gallbladder etc,20-24,0
+2020,M,Gallbladder etc,25-29,0
+2020,M,Gallbladder etc,30-34,0
+2020,M,Gallbladder etc,35-39,0
+2020,M,Gallbladder etc,40-44,0
+2020,M,Gallbladder etc,45-49,2
+2020,M,Gallbladder etc,50-54,1
+2020,M,Gallbladder etc,55-59,0
+2020,M,Gallbladder etc,60-64,0
+2020,M,Gallbladder etc,65-69,2
+2020,M,Gallbladder etc,70-74,0
+2020,M,Gallbladder etc,75+,1
+2020,M,Pancreas,0-4,0
+2020,M,Pancreas,5-9,0
+2020,M,Pancreas,10-14,0
+2020,M,Pancreas,15-19,0
+2020,M,Pancreas,20-24,0
+2020,M,Pancreas,25-29,0
+2020,M,Pancreas,30-34,0
+2020,M,Pancreas,35-39,0
+2020,M,Pancreas,40-44,0
+2020,M,Pancreas,45-49,1
+2020,M,Pancreas,50-54,3
+2020,M,Pancreas,55-59,2
+2020,M,Pancreas,60-64,0
+2020,M,Pancreas,65-69,2
+2020,M,Pancreas,70-74,3
+2020,M,Pancreas,75+,6
+2020,M,"Nose, sinuses etc",0-4,0
+2020,M,"Nose, sinuses etc",5-9,0
+2020,M,"Nose, sinuses etc",10-14,0
+2020,M,"Nose, sinuses etc",15-19,0
+2020,M,"Nose, sinuses etc",20-24,0
+2020,M,"Nose, sinuses etc",25-29,0
+2020,M,"Nose, sinuses etc",30-34,0
+2020,M,"Nose, sinuses etc",35-39,1
+2020,M,"Nose, sinuses etc",40-44,0
+2020,M,"Nose, sinuses etc",45-49,0
+2020,M,"Nose, sinuses etc",50-54,0
+2020,M,"Nose, sinuses etc",55-59,0
+2020,M,"Nose, sinuses etc",60-64,1
+2020,M,"Nose, sinuses etc",65-69,0
+2020,M,"Nose, sinuses etc",70-74,1
+2020,M,"Nose, sinuses etc",75+,0
+2020,M,Larynx,0-4,0
+2020,M,Larynx,5-9,0
+2020,M,Larynx,10-14,0
+2020,M,Larynx,15-19,0
+2020,M,Larynx,20-24,0
+2020,M,Larynx,25-29,0
+2020,M,Larynx,30-34,0
+2020,M,Larynx,35-39,0
+2020,M,Larynx,40-44,0
+2020,M,Larynx,45-49,1
+2020,M,Larynx,50-54,3
+2020,M,Larynx,55-59,3
+2020,M,Larynx,60-64,1
+2020,M,Larynx,65-69,4
+2020,M,Larynx,70-74,1
+2020,M,Larynx,75+,0
+2020,M,"Trachea, bronchus and lung",0-4,0
+2020,M,"Trachea, bronchus and lung",5-9,0
+2020,M,"Trachea, bronchus and lung",10-14,0
+2020,M,"Trachea, bronchus and lung",15-19,0
+2020,M,"Trachea, bronchus and lung",20-24,0
+2020,M,"Trachea, bronchus and lung",25-29,0
+2020,M,"Trachea, bronchus and lung",30-34,1
+2020,M,"Trachea, bronchus and lung",35-39,3
+2020,M,"Trachea, bronchus and lung",40-44,1
+2020,M,"Trachea, bronchus and lung",45-49,0
+2020,M,"Trachea, bronchus and lung",50-54,1
+2020,M,"Trachea, bronchus and lung",55-59,4
+2020,M,"Trachea, bronchus and lung",60-64,8
+2020,M,"Trachea, bronchus and lung",65-69,7
+2020,M,"Trachea, bronchus and lung",70-74,15
+2020,M,"Trachea, bronchus and lung",75+,11
+2020,M,Other thoracic organs,0-4,0
+2020,M,Other thoracic organs,5-9,0
+2020,M,Other thoracic organs,10-14,0
+2020,M,Other thoracic organs,15-19,0
+2020,M,Other thoracic organs,20-24,0
+2020,M,Other thoracic organs,25-29,0
+2020,M,Other thoracic organs,30-34,0
+2020,M,Other thoracic organs,35-39,1
+2020,M,Other thoracic organs,40-44,0
+2020,M,Other thoracic organs,45-49,0
+2020,M,Other thoracic organs,50-54,0
+2020,M,Other thoracic organs,55-59,1
+2020,M,Other thoracic organs,60-64,1
+2020,M,Other thoracic organs,65-69,0
+2020,M,Other thoracic organs,70-74,0
+2020,M,Other thoracic organs,75+,0
+2020,M,Bone,0-4,0
+2020,M,Bone,5-9,1
+2020,M,Bone,10-14,1
+2020,M,Bone,15-19,2
+2020,M,Bone,20-24,0
+2020,M,Bone,25-29,0
+2020,M,Bone,30-34,0
+2020,M,Bone,35-39,0
+2020,M,Bone,40-44,1
+2020,M,Bone,45-49,0
+2020,M,Bone,50-54,0
+2020,M,Bone,55-59,0
+2020,M,Bone,60-64,0
+2020,M,Bone,65-69,0
+2020,M,Bone,70-74,0
+2020,M,Bone,75+,0
+2020,M,Melanoma of skin,0-4,0
+2020,M,Melanoma of skin,5-9,0
+2020,M,Melanoma of skin,10-14,0
+2020,M,Melanoma of skin,15-19,0
+2020,M,Melanoma of skin,20-24,0
+2020,M,Melanoma of skin,25-29,0
+2020,M,Melanoma of skin,30-34,0
+2020,M,Melanoma of skin,35-39,0
+2020,M,Melanoma of skin,40-44,0
+2020,M,Melanoma of skin,45-49,0
+2020,M,Melanoma of skin,50-54,0
+2020,M,Melanoma of skin,55-59,0
+2020,M,Melanoma of skin,60-64,0
+2020,M,Melanoma of skin,65-69,1
+2020,M,Melanoma of skin,70-74,0
+2020,M,Melanoma of skin,75+,0
+2020,M,Other skin,0-4,0
+2020,M,Other skin,5-9,0
+2020,M,Other skin,10-14,0
+2020,M,Other skin,15-19,0
+2020,M,Other skin,20-24,0
+2020,M,Other skin,25-29,1
+2020,M,Other skin,30-34,1
+2020,M,Other skin,35-39,1
+2020,M,Other skin,40-44,2
+2020,M,Other skin,45-49,3
+2020,M,Other skin,50-54,0
+2020,M,Other skin,55-59,2
+2020,M,Other skin,60-64,5
+2020,M,Other skin,65-69,2
+2020,M,Other skin,70-74,4
+2020,M,Other skin,75+,11
+2020,M,Mesothelioma,0-4,0
+2020,M,Mesothelioma,5-9,0
+2020,M,Mesothelioma,10-14,0
+2020,M,Mesothelioma,15-19,0
+2020,M,Mesothelioma,20-24,0
+2020,M,Mesothelioma,25-29,0
+2020,M,Mesothelioma,30-34,0
+2020,M,Mesothelioma,35-39,0
+2020,M,Mesothelioma,40-44,0
+2020,M,Mesothelioma,45-49,0
+2020,M,Mesothelioma,50-54,0
+2020,M,Mesothelioma,55-59,0
+2020,M,Mesothelioma,60-64,0
+2020,M,Mesothelioma,65-69,1
+2020,M,Mesothelioma,70-74,0
+2020,M,Mesothelioma,75+,0
+2020,M,Kaposi sarcoma,0-4,0
+2020,M,Kaposi sarcoma,5-9,0
+2020,M,Kaposi sarcoma,10-14,0
+2020,M,Kaposi sarcoma,15-19,0
+2020,M,Kaposi sarcoma,20-24,0
+2020,M,Kaposi sarcoma,25-29,0
+2020,M,Kaposi sarcoma,30-34,1
+2020,M,Kaposi sarcoma,35-39,0
+2020,M,Kaposi sarcoma,40-44,0
+2020,M,Kaposi sarcoma,45-49,0
+2020,M,Kaposi sarcoma,50-54,0
+2020,M,Kaposi sarcoma,55-59,0
+2020,M,Kaposi sarcoma,60-64,0
+2020,M,Kaposi sarcoma,65-69,0
+2020,M,Kaposi sarcoma,70-74,0
+2020,M,Kaposi sarcoma,75+,0
+2020,M,Connective and soft tissue,0-4,3
+2020,M,Connective and soft tissue,5-9,1
+2020,M,Connective and soft tissue,10-14,0
+2020,M,Connective and soft tissue,15-19,0
+2020,M,Connective and soft tissue,20-24,0
+2020,M,Connective and soft tissue,25-29,1
+2020,M,Connective and soft tissue,30-34,1
+2020,M,Connective and soft tissue,35-39,0
+2020,M,Connective and soft tissue,40-44,3
+2020,M,Connective and soft tissue,45-49,2
+2020,M,Connective and soft tissue,50-54,1
+2020,M,Connective and soft tissue,55-59,0
+2020,M,Connective and soft tissue,60-64,0
+2020,M,Connective and soft tissue,65-69,1
+2020,M,Connective and soft tissue,70-74,1
+2020,M,Connective and soft tissue,75+,2
+2020,M,Breast,0-4,0
+2020,M,Breast,5-9,0
+2020,M,Breast,10-14,0
+2020,M,Breast,15-19,0
+2020,M,Breast,20-24,0
+2020,M,Breast,25-29,0
+2020,M,Breast,30-34,1
+2020,M,Breast,35-39,1
+2020,M,Breast,40-44,0
+2020,M,Breast,45-49,0
+2020,M,Breast,50-54,0
+2020,M,Breast,55-59,2
+2020,M,Breast,60-64,1
+2020,M,Breast,65-69,1
+2020,M,Breast,70-74,5
+2020,M,Breast,75+,0
+2020,M,Penis,0-4,0
+2020,M,Penis,5-9,0
+2020,M,Penis,10-14,0
+2020,M,Penis,15-19,0
+2020,M,Penis,20-24,0
+2020,M,Penis,25-29,0
+2020,M,Penis,30-34,0
+2020,M,Penis,35-39,0
+2020,M,Penis,40-44,0
+2020,M,Penis,45-49,0
+2020,M,Penis,50-54,0
+2020,M,Penis,55-59,0
+2020,M,Penis,60-64,0
+2020,M,Penis,65-69,0
+2020,M,Penis,70-74,0
+2020,M,Penis,75+,2
+2020,M,Prostate,0-4,0
+2020,M,Prostate,5-9,0
+2020,M,Prostate,10-14,0
+2020,M,Prostate,15-19,0
+2020,M,Prostate,20-24,0
+2020,M,Prostate,25-29,0
+2020,M,Prostate,30-34,0
+2020,M,Prostate,35-39,0
+2020,M,Prostate,40-44,0
+2020,M,Prostate,45-49,0
+2020,M,Prostate,50-54,1
+2020,M,Prostate,55-59,9
+2020,M,Prostate,60-64,14
+2020,M,Prostate,65-69,9
+2020,M,Prostate,70-74,9
+2020,M,Prostate,75+,29
+2020,M,Testis,0-4,3
+2020,M,Testis,5-9,1
+2020,M,Testis,10-14,0
+2020,M,Testis,15-19,1
+2020,M,Testis,20-24,3
+2020,M,Testis,25-29,5
+2020,M,Testis,30-34,5
+2020,M,Testis,35-39,1
+2020,M,Testis,40-44,0
+2020,M,Testis,45-49,0
+2020,M,Testis,50-54,0
+2020,M,Testis,55-59,1
+2020,M,Testis,60-64,1
+2020,M,Testis,65-69,0
+2020,M,Testis,70-74,0
+2020,M,Testis,75+,0
+2020,M,Other male genital organs,0-4,0
+2020,M,Other male genital organs,5-9,0
+2020,M,Other male genital organs,10-14,0
+2020,M,Other male genital organs,15-19,0
+2020,M,Other male genital organs,20-24,0
+2020,M,Other male genital organs,25-29,0
+2020,M,Other male genital organs,30-34,0
+2020,M,Other male genital organs,35-39,0
+2020,M,Other male genital organs,40-44,0
+2020,M,Other male genital organs,45-49,0
+2020,M,Other male genital organs,50-54,0
+2020,M,Other male genital organs,55-59,0
+2020,M,Other male genital organs,60-64,0
+2020,M,Other male genital organs,65-69,0
+2020,M,Other male genital organs,70-74,0
+2020,M,Other male genital organs,75+,0
+2020,M,Kidney,0-4,1
+2020,M,Kidney,5-9,0
+2020,M,Kidney,10-14,0
+2020,M,Kidney,15-19,0
+2020,M,Kidney,20-24,0
+2020,M,Kidney,25-29,0
+2020,M,Kidney,30-34,1
+2020,M,Kidney,35-39,1
+2020,M,Kidney,40-44,0
+2020,M,Kidney,45-49,0
+2020,M,Kidney,50-54,1
+2020,M,Kidney,55-59,1
+2020,M,Kidney,60-64,4
+2020,M,Kidney,65-69,2
+2020,M,Kidney,70-74,0
+2020,M,Kidney,75+,0
+2020,M,Renal pelvis,0-4,0
+2020,M,Renal pelvis,5-9,0
+2020,M,Renal pelvis,10-14,0
+2020,M,Renal pelvis,15-19,0
+2020,M,Renal pelvis,20-24,0
+2020,M,Renal pelvis,25-29,0
+2020,M,Renal pelvis,30-34,0
+2020,M,Renal pelvis,35-39,0
+2020,M,Renal pelvis,40-44,0
+2020,M,Renal pelvis,45-49,0
+2020,M,Renal pelvis,50-54,0
+2020,M,Renal pelvis,55-59,0
+2020,M,Renal pelvis,60-64,0
+2020,M,Renal pelvis,65-69,0
+2020,M,Renal pelvis,70-74,0
+2020,M,Renal pelvis,75+,0
+2020,M,Ureter,0-4,0
+2020,M,Ureter,5-9,0
+2020,M,Ureter,10-14,0
+2020,M,Ureter,15-19,0
+2020,M,Ureter,20-24,0
+2020,M,Ureter,25-29,0
+2020,M,Ureter,30-34,0
+2020,M,Ureter,35-39,0
+2020,M,Ureter,40-44,0
+2020,M,Ureter,45-49,0
+2020,M,Ureter,50-54,0
+2020,M,Ureter,55-59,0
+2020,M,Ureter,60-64,0
+2020,M,Ureter,65-69,0
+2020,M,Ureter,70-74,0
+2020,M,Ureter,75+,0
+2020,M,Bladder,0-4,0
+2020,M,Bladder,5-9,0
+2020,M,Bladder,10-14,0
+2020,M,Bladder,15-19,0
+2020,M,Bladder,20-24,1
+2020,M,Bladder,25-29,0
+2020,M,Bladder,30-34,1
+2020,M,Bladder,35-39,0
+2020,M,Bladder,40-44,2
+2020,M,Bladder,45-49,3
+2020,M,Bladder,50-54,1
+2020,M,Bladder,55-59,7
+2020,M,Bladder,60-64,5
+2020,M,Bladder,65-69,4
+2020,M,Bladder,70-74,4
+2020,M,Bladder,75+,18
+2020,M,Other urinary organs,0-4,0
+2020,M,Other urinary organs,5-9,0
+2020,M,Other urinary organs,10-14,0
+2020,M,Other urinary organs,15-19,0
+2020,M,Other urinary organs,20-24,0
+2020,M,Other urinary organs,25-29,0
+2020,M,Other urinary organs,30-34,0
+2020,M,Other urinary organs,35-39,0
+2020,M,Other urinary organs,40-44,0
+2020,M,Other urinary organs,45-49,0
+2020,M,Other urinary organs,50-54,0
+2020,M,Other urinary organs,55-59,0
+2020,M,Other urinary organs,60-64,0
+2020,M,Other urinary organs,65-69,0
+2020,M,Other urinary organs,70-74,0
+2020,M,Other urinary organs,75+,0
+2020,M,Eye,0-4,2
+2020,M,Eye,5-9,0
+2020,M,Eye,10-14,0
+2020,M,Eye,15-19,0
+2020,M,Eye,20-24,0
+2020,M,Eye,25-29,0
+2020,M,Eye,30-34,0
+2020,M,Eye,35-39,0
+2020,M,Eye,40-44,0
+2020,M,Eye,45-49,0
+2020,M,Eye,50-54,0
+2020,M,Eye,55-59,0
+2020,M,Eye,60-64,0
+2020,M,Eye,65-69,0
+2020,M,Eye,70-74,0
+2020,M,Eye,75+,0
+2020,M,"Brain, nervous system",0-4,4
+2020,M,"Brain, nervous system",5-9,4
+2020,M,"Brain, nervous system",10-14,2
+2020,M,"Brain, nervous system",15-19,0
+2020,M,"Brain, nervous system",20-24,4
+2020,M,"Brain, nervous system",25-29,2
+2020,M,"Brain, nervous system",30-34,3
+2020,M,"Brain, nervous system",35-39,2
+2020,M,"Brain, nervous system",40-44,7
+2020,M,"Brain, nervous system",45-49,2
+2020,M,"Brain, nervous system",50-54,2
+2020,M,"Brain, nervous system",55-59,2
+2020,M,"Brain, nervous system",60-64,1
+2020,M,"Brain, nervous system",65-69,3
+2020,M,"Brain, nervous system",70-74,2
+2020,M,"Brain, nervous system",75+,0
+2020,M,Thyroid,0-4,0
+2020,M,Thyroid,5-9,2
+2020,M,Thyroid,10-14,1
+2020,M,Thyroid,15-19,0
+2020,M,Thyroid,20-24,4
+2020,M,Thyroid,25-29,6
+2020,M,Thyroid,30-34,6
+2020,M,Thyroid,35-39,15
+2020,M,Thyroid,40-44,7
+2020,M,Thyroid,45-49,6
+2020,M,Thyroid,50-54,3
+2020,M,Thyroid,55-59,1
+2020,M,Thyroid,60-64,1
+2020,M,Thyroid,65-69,2
+2020,M,Thyroid,70-74,3
+2020,M,Thyroid,75+,0
+2020,M,Adrenal gland,0-4,6
+2020,M,Adrenal gland,5-9,0
+2020,M,Adrenal gland,10-14,0
+2020,M,Adrenal gland,15-19,0
+2020,M,Adrenal gland,20-24,0
+2020,M,Adrenal gland,25-29,0
+2020,M,Adrenal gland,30-34,0
+2020,M,Adrenal gland,35-39,0
+2020,M,Adrenal gland,40-44,0
+2020,M,Adrenal gland,45-49,0
+2020,M,Adrenal gland,50-54,0
+2020,M,Adrenal gland,55-59,0
+2020,M,Adrenal gland,60-64,0
+2020,M,Adrenal gland,65-69,0
+2020,M,Adrenal gland,70-74,0
+2020,M,Adrenal gland,75+,0
+2020,M,Other endocrine,0-4,0
+2020,M,Other endocrine,5-9,0
+2020,M,Other endocrine,10-14,0
+2020,M,Other endocrine,15-19,0
+2020,M,Other endocrine,20-24,0
+2020,M,Other endocrine,25-29,0
+2020,M,Other endocrine,30-34,0
+2020,M,Other endocrine,35-39,0
+2020,M,Other endocrine,40-44,0
+2020,M,Other endocrine,45-49,0
+2020,M,Other endocrine,50-54,0
+2020,M,Other endocrine,55-59,0
+2020,M,Other endocrine,60-64,0
+2020,M,Other endocrine,65-69,0
+2020,M,Other endocrine,70-74,0
+2020,M,Other endocrine,75+,0
+2020,M,Hodgkin disease,0-4,1
+2020,M,Hodgkin disease,5-9,1
+2020,M,Hodgkin disease,10-14,3
+2020,M,Hodgkin disease,15-19,2
+2020,M,Hodgkin disease,20-24,5
+2020,M,Hodgkin disease,25-29,2
+2020,M,Hodgkin disease,30-34,6
+2020,M,Hodgkin disease,35-39,3
+2020,M,Hodgkin disease,40-44,1
+2020,M,Hodgkin disease,45-49,6
+2020,M,Hodgkin disease,50-54,2
+2020,M,Hodgkin disease,55-59,3
+2020,M,Hodgkin disease,60-64,0
+2020,M,Hodgkin disease,65-69,0
+2020,M,Hodgkin disease,70-74,0
+2020,M,Hodgkin disease,75+,0
+2020,M,Non-Hodgkin lymphoma,0-4,2
+2020,M,Non-Hodgkin lymphoma,5-9,2
+2020,M,Non-Hodgkin lymphoma,10-14,1
+2020,M,Non-Hodgkin lymphoma,15-19,2
+2020,M,Non-Hodgkin lymphoma,20-24,1
+2020,M,Non-Hodgkin lymphoma,25-29,3
+2020,M,Non-Hodgkin lymphoma,30-34,3
+2020,M,Non-Hodgkin lymphoma,35-39,7
+2020,M,Non-Hodgkin lymphoma,40-44,7
+2020,M,Non-Hodgkin lymphoma,45-49,5
+2020,M,Non-Hodgkin lymphoma,50-54,3
+2020,M,Non-Hodgkin lymphoma,55-59,9
+2020,M,Non-Hodgkin lymphoma,60-64,6
+2020,M,Non-Hodgkin lymphoma,65-69,11
+2020,M,Non-Hodgkin lymphoma,70-74,2
+2020,M,Non-Hodgkin lymphoma,75+,12
+2020,M,Immunoproliferative diseases,0-4,0
+2020,M,Immunoproliferative diseases,5-9,0
+2020,M,Immunoproliferative diseases,10-14,0
+2020,M,Immunoproliferative diseases,15-19,0
+2020,M,Immunoproliferative diseases,20-24,0
+2020,M,Immunoproliferative diseases,25-29,0
+2020,M,Immunoproliferative diseases,30-34,1
+2020,M,Immunoproliferative diseases,35-39,0
+2020,M,Immunoproliferative diseases,40-44,1
+2020,M,Immunoproliferative diseases,45-49,0
+2020,M,Immunoproliferative diseases,50-54,0
+2020,M,Immunoproliferative diseases,55-59,0
+2020,M,Immunoproliferative diseases,60-64,0
+2020,M,Immunoproliferative diseases,65-69,0
+2020,M,Immunoproliferative diseases,70-74,3
+2020,M,Immunoproliferative diseases,75+,0
+2020,M,Multiple myeloma,0-4,0
+2020,M,Multiple myeloma,5-9,0
+2020,M,Multiple myeloma,10-14,0
+2020,M,Multiple myeloma,15-19,0
+2020,M,Multiple myeloma,20-24,0
+2020,M,Multiple myeloma,25-29,0
+2020,M,Multiple myeloma,30-34,1
+2020,M,Multiple myeloma,35-39,1
+2020,M,Multiple myeloma,40-44,2
+2020,M,Multiple myeloma,45-49,4
+2020,M,Multiple myeloma,50-54,1
+2020,M,Multiple myeloma,55-59,1
+2020,M,Multiple myeloma,60-64,4
+2020,M,Multiple myeloma,65-69,1
+2020,M,Multiple myeloma,70-74,4
+2020,M,Multiple myeloma,75+,4
+2020,M,Lymphoid leukaemia,0-4,10
+2020,M,Lymphoid leukaemia,5-9,4
+2020,M,Lymphoid leukaemia,10-14,2
+2020,M,Lymphoid leukaemia,15-19,4
+2020,M,Lymphoid leukaemia,20-24,0
+2020,M,Lymphoid leukaemia,25-29,2
+2020,M,Lymphoid leukaemia,30-34,3
+2020,M,Lymphoid leukaemia,35-39,0
+2020,M,Lymphoid leukaemia,40-44,0
+2020,M,Lymphoid leukaemia,45-49,0
+2020,M,Lymphoid leukaemia,50-54,0
+2020,M,Lymphoid leukaemia,55-59,1
+2020,M,Lymphoid leukaemia,60-64,1
+2020,M,Lymphoid leukaemia,65-69,0
+2020,M,Lymphoid leukaemia,70-74,1
+2020,M,Lymphoid leukaemia,75+,1
+2020,M,Myeloid leukaemia,0-4,2
+2020,M,Myeloid leukaemia,5-9,2
+2020,M,Myeloid leukaemia,10-14,3
+2020,M,Myeloid leukaemia,15-19,3
+2020,M,Myeloid leukaemia,20-24,2
+2020,M,Myeloid leukaemia,25-29,3
+2020,M,Myeloid leukaemia,30-34,3
+2020,M,Myeloid leukaemia,35-39,1
+2020,M,Myeloid leukaemia,40-44,2
+2020,M,Myeloid leukaemia,45-49,2
+2020,M,Myeloid leukaemia,50-54,1
+2020,M,Myeloid leukaemia,55-59,3
+2020,M,Myeloid leukaemia,60-64,0
+2020,M,Myeloid leukaemia,65-69,3
+2020,M,Myeloid leukaemia,70-74,3
+2020,M,Myeloid leukaemia,75+,2
+2020,M,Leukaemia unspecified,0-4,6
+2020,M,Leukaemia unspecified,5-9,4
+2020,M,Leukaemia unspecified,10-14,1
+2020,M,Leukaemia unspecified,15-19,2
+2020,M,Leukaemia unspecified,20-24,0
+2020,M,Leukaemia unspecified,25-29,0
+2020,M,Leukaemia unspecified,30-34,0
+2020,M,Leukaemia unspecified,35-39,0
+2020,M,Leukaemia unspecified,40-44,1
+2020,M,Leukaemia unspecified,45-49,0
+2020,M,Leukaemia unspecified,50-54,0
+2020,M,Leukaemia unspecified,55-59,0
+2020,M,Leukaemia unspecified,60-64,0
+2020,M,Leukaemia unspecified,65-69,0
+2020,M,Leukaemia unspecified,70-74,0
+2020,M,Leukaemia unspecified,75+,0
+2020,M,Myeloproliferative disorders,0-4,0
+2020,M,Myeloproliferative disorders,5-9,0
+2020,M,Myeloproliferative disorders,10-14,0
+2020,M,Myeloproliferative disorders,15-19,0
+2020,M,Myeloproliferative disorders,20-24,0
+2020,M,Myeloproliferative disorders,25-29,0
+2020,M,Myeloproliferative disorders,30-34,0
+2020,M,Myeloproliferative disorders,35-39,0
+2020,M,Myeloproliferative disorders,40-44,0
+2020,M,Myeloproliferative disorders,45-49,1
+2020,M,Myeloproliferative disorders,50-54,0
+2020,M,Myeloproliferative disorders,55-59,0
+2020,M,Myeloproliferative disorders,60-64,0
+2020,M,Myeloproliferative disorders,65-69,0
+2020,M,Myeloproliferative disorders,70-74,0
+2020,M,Myeloproliferative disorders,75+,0
+2020,M,Myelodysplastic syndromes,0-4,0
+2020,M,Myelodysplastic syndromes,5-9,0
+2020,M,Myelodysplastic syndromes,10-14,0
+2020,M,Myelodysplastic syndromes,15-19,0
+2020,M,Myelodysplastic syndromes,20-24,0
+2020,M,Myelodysplastic syndromes,25-29,0
+2020,M,Myelodysplastic syndromes,30-34,0
+2020,M,Myelodysplastic syndromes,35-39,0
+2020,M,Myelodysplastic syndromes,40-44,0
+2020,M,Myelodysplastic syndromes,45-49,0
+2020,M,Myelodysplastic syndromes,50-54,0
+2020,M,Myelodysplastic syndromes,55-59,0
+2020,M,Myelodysplastic syndromes,60-64,0
+2020,M,Myelodysplastic syndromes,65-69,0
+2020,M,Myelodysplastic syndromes,70-74,0
+2020,M,Myelodysplastic syndromes,75+,0
+2020,M,Other and unspecified,0-4,1
+2020,M,Other and unspecified,5-9,0
+2020,M,Other and unspecified,10-14,0
+2020,M,Other and unspecified,15-19,0
+2020,M,Other and unspecified,20-24,0
+2020,M,Other and unspecified,25-29,0
+2020,M,Other and unspecified,30-34,0
+2020,M,Other and unspecified,35-39,2
+2020,M,Other and unspecified,40-44,0
+2020,M,Other and unspecified,45-49,1
+2020,M,Other and unspecified,50-54,3
+2020,M,Other and unspecified,55-59,2
+2020,M,Other and unspecified,60-64,2
+2020,M,Other and unspecified,65-69,1
+2020,M,Other and unspecified,70-74,2
+2020,M,Other and unspecified,75+,3
+2020,M,All sites,0-4,43
+2020,M,All sites,5-9,22
+2020,M,All sites,10-14,14
+2020,M,All sites,15-19,21
+2020,M,All sites,20-24,22
+2020,M,All sites,25-29,31
+2020,M,All sites,30-34,51
+2020,M,All sites,35-39,48
+2020,M,All sites,40-44,55
+2020,M,All sites,45-49,59
+2020,M,All sites,50-54,50
+2020,M,All sites,55-59,82
+2020,M,All sites,60-64,87
+2020,M,All sites,65-69,91
+2020,M,All sites,70-74,90
+2020,M,All sites,75+,164
+2020,F,Lip,0-4,0
+2020,F,Lip,5-9,0
+2020,F,Lip,10-14,0
+2020,F,Lip,15-19,0
+2020,F,Lip,20-24,0
+2020,F,Lip,25-29,0
+2020,F,Lip,30-34,0
+2020,F,Lip,35-39,0
+2020,F,Lip,40-44,0
+2020,F,Lip,45-49,0
+2020,F,Lip,50-54,0
+2020,F,Lip,55-59,0
+2020,F,Lip,60-64,0
+2020,F,Lip,65-69,0
+2020,F,Lip,70-74,0
+2020,F,Lip,75+,0
+2020,F,Tongue,0-4,0
+2020,F,Tongue,5-9,0
+2020,F,Tongue,10-14,0
+2020,F,Tongue,15-19,0
+2020,F,Tongue,20-24,0
+2020,F,Tongue,25-29,0
+2020,F,Tongue,30-34,1
+2020,F,Tongue,35-39,0
+2020,F,Tongue,40-44,1
+2020,F,Tongue,45-49,0
+2020,F,Tongue,50-54,0
+2020,F,Tongue,55-59,0
+2020,F,Tongue,60-64,4
+2020,F,Tongue,65-69,2
+2020,F,Tongue,70-74,1
+2020,F,Tongue,75+,0
+2020,F,Mouth,0-4,0
+2020,F,Mouth,5-9,0
+2020,F,Mouth,10-14,0
+2020,F,Mouth,15-19,0
+2020,F,Mouth,20-24,0
+2020,F,Mouth,25-29,0
+2020,F,Mouth,30-34,0
+2020,F,Mouth,35-39,1
+2020,F,Mouth,40-44,1
+2020,F,Mouth,45-49,0
+2020,F,Mouth,50-54,0
+2020,F,Mouth,55-59,0
+2020,F,Mouth,60-64,0
+2020,F,Mouth,65-69,1
+2020,F,Mouth,70-74,0
+2020,F,Mouth,75+,3
+2020,F,Salivary glands,0-4,0
+2020,F,Salivary glands,5-9,0
+2020,F,Salivary glands,10-14,0
+2020,F,Salivary glands,15-19,0
+2020,F,Salivary glands,20-24,0
+2020,F,Salivary glands,25-29,0
+2020,F,Salivary glands,30-34,0
+2020,F,Salivary glands,35-39,0
+2020,F,Salivary glands,40-44,0
+2020,F,Salivary glands,45-49,0
+2020,F,Salivary glands,50-54,0
+2020,F,Salivary glands,55-59,0
+2020,F,Salivary glands,60-64,0
+2020,F,Salivary glands,65-69,0
+2020,F,Salivary glands,70-74,0
+2020,F,Salivary glands,75+,0
+2020,F,Tonsil,0-4,0
+2020,F,Tonsil,5-9,0
+2020,F,Tonsil,10-14,0
+2020,F,Tonsil,15-19,0
+2020,F,Tonsil,20-24,0
+2020,F,Tonsil,25-29,0
+2020,F,Tonsil,30-34,0
+2020,F,Tonsil,35-39,0
+2020,F,Tonsil,40-44,0
+2020,F,Tonsil,45-49,0
+2020,F,Tonsil,50-54,0
+2020,F,Tonsil,55-59,0
+2020,F,Tonsil,60-64,0
+2020,F,Tonsil,65-69,0
+2020,F,Tonsil,70-74,0
+2020,F,Tonsil,75+,0
+2020,F,Other oropharynx,0-4,0
+2020,F,Other oropharynx,5-9,0
+2020,F,Other oropharynx,10-14,0
+2020,F,Other oropharynx,15-19,0
+2020,F,Other oropharynx,20-24,0
+2020,F,Other oropharynx,25-29,0
+2020,F,Other oropharynx,30-34,0
+2020,F,Other oropharynx,35-39,0
+2020,F,Other oropharynx,40-44,0
+2020,F,Other oropharynx,45-49,0
+2020,F,Other oropharynx,50-54,1
+2020,F,Other oropharynx,55-59,0
+2020,F,Other oropharynx,60-64,0
+2020,F,Other oropharynx,65-69,0
+2020,F,Other oropharynx,70-74,1
+2020,F,Other oropharynx,75+,0
+2020,F,Nasopharynx,0-4,0
+2020,F,Nasopharynx,5-9,0
+2020,F,Nasopharynx,10-14,0
+2020,F,Nasopharynx,15-19,1
+2020,F,Nasopharynx,20-24,0
+2020,F,Nasopharynx,25-29,0
+2020,F,Nasopharynx,30-34,0
+2020,F,Nasopharynx,35-39,1
+2020,F,Nasopharynx,40-44,0
+2020,F,Nasopharynx,45-49,1
+2020,F,Nasopharynx,50-54,2
+2020,F,Nasopharynx,55-59,0
+2020,F,Nasopharynx,60-64,0
+2020,F,Nasopharynx,65-69,0
+2020,F,Nasopharynx,70-74,0
+2020,F,Nasopharynx,75+,0
+2020,F,Hypopharynx,0-4,0
+2020,F,Hypopharynx,5-9,0
+2020,F,Hypopharynx,10-14,0
+2020,F,Hypopharynx,15-19,0
+2020,F,Hypopharynx,20-24,0
+2020,F,Hypopharynx,25-29,0
+2020,F,Hypopharynx,30-34,0
+2020,F,Hypopharynx,35-39,0
+2020,F,Hypopharynx,40-44,1
+2020,F,Hypopharynx,45-49,0
+2020,F,Hypopharynx,50-54,0
+2020,F,Hypopharynx,55-59,0
+2020,F,Hypopharynx,60-64,0
+2020,F,Hypopharynx,65-69,0
+2020,F,Hypopharynx,70-74,0
+2020,F,Hypopharynx,75+,0
+2020,F,Pharynx unspecified,0-4,0
+2020,F,Pharynx unspecified,5-9,0
+2020,F,Pharynx unspecified,10-14,0
+2020,F,Pharynx unspecified,15-19,0
+2020,F,Pharynx unspecified,20-24,0
+2020,F,Pharynx unspecified,25-29,0
+2020,F,Pharynx unspecified,30-34,0
+2020,F,Pharynx unspecified,35-39,0
+2020,F,Pharynx unspecified,40-44,0
+2020,F,Pharynx unspecified,45-49,0
+2020,F,Pharynx unspecified,50-54,0
+2020,F,Pharynx unspecified,55-59,0
+2020,F,Pharynx unspecified,60-64,0
+2020,F,Pharynx unspecified,65-69,1
+2020,F,Pharynx unspecified,70-74,0
+2020,F,Pharynx unspecified,75+,0
+2020,F,Oesophagus,0-4,0
+2020,F,Oesophagus,5-9,0
+2020,F,Oesophagus,10-14,0
+2020,F,Oesophagus,15-19,0
+2020,F,Oesophagus,20-24,0
+2020,F,Oesophagus,25-29,0
+2020,F,Oesophagus,30-34,0
+2020,F,Oesophagus,35-39,0
+2020,F,Oesophagus,40-44,1
+2020,F,Oesophagus,45-49,0
+2020,F,Oesophagus,50-54,0
+2020,F,Oesophagus,55-59,1
+2020,F,Oesophagus,60-64,0
+2020,F,Oesophagus,65-69,1
+2020,F,Oesophagus,70-74,0
+2020,F,Oesophagus,75+,1
+2020,F,Stomach,0-4,0
+2020,F,Stomach,5-9,0
+2020,F,Stomach,10-14,0
+2020,F,Stomach,15-19,0
+2020,F,Stomach,20-24,0
+2020,F,Stomach,25-29,2
+2020,F,Stomach,30-34,3
+2020,F,Stomach,35-39,1
+2020,F,Stomach,40-44,4
+2020,F,Stomach,45-49,3
+2020,F,Stomach,50-54,1
+2020,F,Stomach,55-59,1
+2020,F,Stomach,60-64,2
+2020,F,Stomach,65-69,4
+2020,F,Stomach,70-74,4
+2020,F,Stomach,75+,3
+2020,F,Small intestine,0-4,0
+2020,F,Small intestine,5-9,0
+2020,F,Small intestine,10-14,0
+2020,F,Small intestine,15-19,0
+2020,F,Small intestine,20-24,0
+2020,F,Small intestine,25-29,0
+2020,F,Small intestine,30-34,1
+2020,F,Small intestine,35-39,0
+2020,F,Small intestine,40-44,0
+2020,F,Small intestine,45-49,1
+2020,F,Small intestine,50-54,0
+2020,F,Small intestine,55-59,0
+2020,F,Small intestine,60-64,1
+2020,F,Small intestine,65-69,2
+2020,F,Small intestine,70-74,0
+2020,F,Small intestine,75+,0
+2020,F,Colon,0-4,0
+2020,F,Colon,5-9,0
+2020,F,Colon,10-14,0
+2020,F,Colon,15-19,0
+2020,F,Colon,20-24,0
+2020,F,Colon,25-29,3
+2020,F,Colon,30-34,1
+2020,F,Colon,35-39,4
+2020,F,Colon,40-44,7
+2020,F,Colon,45-49,9
+2020,F,Colon,50-54,13
+2020,F,Colon,55-59,8
+2020,F,Colon,60-64,12
+2020,F,Colon,65-69,8
+2020,F,Colon,70-74,8
+2020,F,Colon,75+,5
+2020,F,Rectum,0-4,0
+2020,F,Rectum,5-9,0
+2020,F,Rectum,10-14,0
+2020,F,Rectum,15-19,0
+2020,F,Rectum,20-24,0
+2020,F,Rectum,25-29,0
+2020,F,Rectum,30-34,0
+2020,F,Rectum,35-39,0
+2020,F,Rectum,40-44,4
+2020,F,Rectum,45-49,5
+2020,F,Rectum,50-54,6
+2020,F,Rectum,55-59,5
+2020,F,Rectum,60-64,2
+2020,F,Rectum,65-69,3
+2020,F,Rectum,70-74,0
+2020,F,Rectum,75+,1
+2020,F,Anus,0-4,0
+2020,F,Anus,5-9,0
+2020,F,Anus,10-14,0
+2020,F,Anus,15-19,0
+2020,F,Anus,20-24,0
+2020,F,Anus,25-29,0
+2020,F,Anus,30-34,0
+2020,F,Anus,35-39,0
+2020,F,Anus,40-44,0
+2020,F,Anus,45-49,0
+2020,F,Anus,50-54,0
+2020,F,Anus,55-59,0
+2020,F,Anus,60-64,0
+2020,F,Anus,65-69,0
+2020,F,Anus,70-74,0
+2020,F,Anus,75+,0
+2020,F,Gallbladder etc,0-4,0
+2020,F,Gallbladder etc,5-9,0
+2020,F,Gallbladder etc,10-14,0
+2020,F,Gallbladder etc,15-19,0
+2020,F,Gallbladder etc,20-24,0
+2020,F,Gallbladder etc,25-29,0
+2020,F,Gallbladder etc,30-34,0
+2020,F,Gallbladder etc,35-39,0
+2020,F,Gallbladder etc,40-44,1
+2020,F,Gallbladder etc,45-49,0
+2020,F,Gallbladder etc,50-54,0
+2020,F,Gallbladder etc,55-59,0
+2020,F,Gallbladder etc,60-64,2
+2020,F,Gallbladder etc,65-69,0
+2020,F,Gallbladder etc,70-74,1
+2020,F,Gallbladder etc,75+,2
+2020,F,Pancreas,0-4,0
+2020,F,Pancreas,5-9,0
+2020,F,Pancreas,10-14,0
+2020,F,Pancreas,15-19,0
+2020,F,Pancreas,20-24,0
+2020,F,Pancreas,25-29,0
+2020,F,Pancreas,30-34,0
+2020,F,Pancreas,35-39,0
+2020,F,Pancreas,40-44,1
+2020,F,Pancreas,45-49,1
+2020,F,Pancreas,50-54,0
+2020,F,Pancreas,55-59,3
+2020,F,Pancreas,60-64,1
+2020,F,Pancreas,65-69,5
+2020,F,Pancreas,70-74,1
+2020,F,Pancreas,75+,3
+2020,F,"Nose, sinuses etc",0-4,0
+2020,F,"Nose, sinuses etc",5-9,0
+2020,F,"Nose, sinuses etc",10-14,0
+2020,F,"Nose, sinuses etc",15-19,0
+2020,F,"Nose, sinuses etc",20-24,0
+2020,F,"Nose, sinuses etc",25-29,0
+2020,F,"Nose, sinuses etc",30-34,0
+2020,F,"Nose, sinuses etc",35-39,0
+2020,F,"Nose, sinuses etc",40-44,0
+2020,F,"Nose, sinuses etc",45-49,0
+2020,F,"Nose, sinuses etc",50-54,0
+2020,F,"Nose, sinuses etc",55-59,0
+2020,F,"Nose, sinuses etc",60-64,1
+2020,F,"Nose, sinuses etc",65-69,0
+2020,F,"Nose, sinuses etc",70-74,0
+2020,F,"Nose, sinuses etc",75+,0
+2020,F,Larynx,0-4,0
+2020,F,Larynx,5-9,0
+2020,F,Larynx,10-14,0
+2020,F,Larynx,15-19,0
+2020,F,Larynx,20-24,0
+2020,F,Larynx,25-29,0
+2020,F,Larynx,30-34,0
+2020,F,Larynx,35-39,0
+2020,F,Larynx,40-44,0
+2020,F,Larynx,45-49,0
+2020,F,Larynx,50-54,0
+2020,F,Larynx,55-59,0
+2020,F,Larynx,60-64,0
+2020,F,Larynx,65-69,0
+2020,F,Larynx,70-74,0
+2020,F,Larynx,75+,0
+2020,F,"Trachea, bronchus and lung",0-4,0
+2020,F,"Trachea, bronchus and lung",5-9,0
+2020,F,"Trachea, bronchus and lung",10-14,0
+2020,F,"Trachea, bronchus and lung",15-19,0
+2020,F,"Trachea, bronchus and lung",20-24,1
+2020,F,"Trachea, bronchus and lung",25-29,0
+2020,F,"Trachea, bronchus and lung",30-34,0
+2020,F,"Trachea, bronchus and lung",35-39,0
+2020,F,"Trachea, bronchus and lung",40-44,1
+2020,F,"Trachea, bronchus and lung",45-49,2
+2020,F,"Trachea, bronchus and lung",50-54,2
+2020,F,"Trachea, bronchus and lung",55-59,1
+2020,F,"Trachea, bronchus and lung",60-64,3
+2020,F,"Trachea, bronchus and lung",65-69,4
+2020,F,"Trachea, bronchus and lung",70-74,2
+2020,F,"Trachea, bronchus and lung",75+,4
+2020,F,Other thoracic organs,0-4,0
+2020,F,Other thoracic organs,5-9,0
+2020,F,Other thoracic organs,10-14,0
+2020,F,Other thoracic organs,15-19,1
+2020,F,Other thoracic organs,20-24,0
+2020,F,Other thoracic organs,25-29,0
+2020,F,Other thoracic organs,30-34,0
+2020,F,Other thoracic organs,35-39,0
+2020,F,Other thoracic organs,40-44,0
+2020,F,Other thoracic organs,45-49,0
+2020,F,Other thoracic organs,50-54,0
+2020,F,Other thoracic organs,55-59,0
+2020,F,Other thoracic organs,60-64,0
+2020,F,Other thoracic organs,65-69,1
+2020,F,Other thoracic organs,70-74,0
+2020,F,Other thoracic organs,75+,0
+2020,F,Bone,0-4,0
+2020,F,Bone,5-9,0
+2020,F,Bone,10-14,2
+2020,F,Bone,15-19,6
+2020,F,Bone,20-24,0
+2020,F,Bone,25-29,2
+2020,F,Bone,30-34,1
+2020,F,Bone,35-39,1
+2020,F,Bone,40-44,1
+2020,F,Bone,45-49,1
+2020,F,Bone,50-54,1
+2020,F,Bone,55-59,1
+2020,F,Bone,60-64,0
+2020,F,Bone,65-69,1
+2020,F,Bone,70-74,0
+2020,F,Bone,75+,0
+2020,F,Melanoma of skin,0-4,0
+2020,F,Melanoma of skin,5-9,0
+2020,F,Melanoma of skin,10-14,0
+2020,F,Melanoma of skin,15-19,0
+2020,F,Melanoma of skin,20-24,0
+2020,F,Melanoma of skin,25-29,0
+2020,F,Melanoma of skin,30-34,0
+2020,F,Melanoma of skin,35-39,0
+2020,F,Melanoma of skin,40-44,0
+2020,F,Melanoma of skin,45-49,0
+2020,F,Melanoma of skin,50-54,0
+2020,F,Melanoma of skin,55-59,0
+2020,F,Melanoma of skin,60-64,0
+2020,F,Melanoma of skin,65-69,0
+2020,F,Melanoma of skin,70-74,0
+2020,F,Melanoma of skin,75+,0
+2020,F,Other skin,0-4,0
+2020,F,Other skin,5-9,0
+2020,F,Other skin,10-14,0
+2020,F,Other skin,15-19,0
+2020,F,Other skin,20-24,1
+2020,F,Other skin,25-29,2
+2020,F,Other skin,30-34,0
+2020,F,Other skin,35-39,0
+2020,F,Other skin,40-44,2
+2020,F,Other skin,45-49,2
+2020,F,Other skin,50-54,3
+2020,F,Other skin,55-59,0
+2020,F,Other skin,60-64,3
+2020,F,Other skin,65-69,4
+2020,F,Other skin,70-74,2
+2020,F,Other skin,75+,9
+2020,F,Mesothelioma,0-4,0
+2020,F,Mesothelioma,5-9,0
+2020,F,Mesothelioma,10-14,0
+2020,F,Mesothelioma,15-19,0
+2020,F,Mesothelioma,20-24,0
+2020,F,Mesothelioma,25-29,0
+2020,F,Mesothelioma,30-34,0
+2020,F,Mesothelioma,35-39,0
+2020,F,Mesothelioma,40-44,0
+2020,F,Mesothelioma,45-49,1
+2020,F,Mesothelioma,50-54,0
+2020,F,Mesothelioma,55-59,0
+2020,F,Mesothelioma,60-64,1
+2020,F,Mesothelioma,65-69,1
+2020,F,Mesothelioma,70-74,0
+2020,F,Mesothelioma,75+,0
+2020,F,Kaposi sarcoma,0-4,0
+2020,F,Kaposi sarcoma,5-9,0
+2020,F,Kaposi sarcoma,10-14,0
+2020,F,Kaposi sarcoma,15-19,0
+2020,F,Kaposi sarcoma,20-24,0
+2020,F,Kaposi sarcoma,25-29,0
+2020,F,Kaposi sarcoma,30-34,0
+2020,F,Kaposi sarcoma,35-39,0
+2020,F,Kaposi sarcoma,40-44,0
+2020,F,Kaposi sarcoma,45-49,0
+2020,F,Kaposi sarcoma,50-54,0
+2020,F,Kaposi sarcoma,55-59,0
+2020,F,Kaposi sarcoma,60-64,0
+2020,F,Kaposi sarcoma,65-69,0
+2020,F,Kaposi sarcoma,70-74,0
+2020,F,Kaposi sarcoma,75+,0
+2020,F,Connective and soft tissue,0-4,1
+2020,F,Connective and soft tissue,5-9,0
+2020,F,Connective and soft tissue,10-14,1
+2020,F,Connective and soft tissue,15-19,0
+2020,F,Connective and soft tissue,20-24,1
+2020,F,Connective and soft tissue,25-29,0
+2020,F,Connective and soft tissue,30-34,0
+2020,F,Connective and soft tissue,35-39,1
+2020,F,Connective and soft tissue,40-44,0
+2020,F,Connective and soft tissue,45-49,0
+2020,F,Connective and soft tissue,50-54,1
+2020,F,Connective and soft tissue,55-59,1
+2020,F,Connective and soft tissue,60-64,1
+2020,F,Connective and soft tissue,65-69,0
+2020,F,Connective and soft tissue,70-74,1
+2020,F,Connective and soft tissue,75+,0
+2020,F,Breast,0-4,0
+2020,F,Breast,5-9,0
+2020,F,Breast,10-14,0
+2020,F,Breast,15-19,0
+2020,F,Breast,20-24,3
+2020,F,Breast,25-29,10
+2020,F,Breast,30-34,17
+2020,F,Breast,35-39,43
+2020,F,Breast,40-44,51
+2020,F,Breast,45-49,25
+2020,F,Breast,50-54,29
+2020,F,Breast,55-59,26
+2020,F,Breast,60-64,19
+2020,F,Breast,65-69,16
+2020,F,Breast,70-74,14
+2020,F,Breast,75+,13
+2020,F,Vulva,0-4,0
+2020,F,Vulva,5-9,0
+2020,F,Vulva,10-14,0
+2020,F,Vulva,15-19,0
+2020,F,Vulva,20-24,0
+2020,F,Vulva,25-29,0
+2020,F,Vulva,30-34,0
+2020,F,Vulva,35-39,0
+2020,F,Vulva,40-44,0
+2020,F,Vulva,45-49,0
+2020,F,Vulva,50-54,1
+2020,F,Vulva,55-59,0
+2020,F,Vulva,60-64,0
+2020,F,Vulva,65-69,0
+2020,F,Vulva,70-74,0
+2020,F,Vulva,75+,0
+2020,F,Vagina,0-4,0
+2020,F,Vagina,5-9,0
+2020,F,Vagina,10-14,0
+2020,F,Vagina,15-19,0
+2020,F,Vagina,20-24,0
+2020,F,Vagina,25-29,0
+2020,F,Vagina,30-34,0
+2020,F,Vagina,35-39,1
+2020,F,Vagina,40-44,0
+2020,F,Vagina,45-49,0
+2020,F,Vagina,50-54,0
+2020,F,Vagina,55-59,0
+2020,F,Vagina,60-64,0
+2020,F,Vagina,65-69,0
+2020,F,Vagina,70-74,0
+2020,F,Vagina,75+,0
+2020,F,Cervix uteri,0-4,0
+2020,F,Cervix uteri,5-9,0
+2020,F,Cervix uteri,10-14,0
+2020,F,Cervix uteri,15-19,0
+2020,F,Cervix uteri,20-24,0
+2020,F,Cervix uteri,25-29,2
+2020,F,Cervix uteri,30-34,3
+2020,F,Cervix uteri,35-39,1
+2020,F,Cervix uteri,40-44,1
+2020,F,Cervix uteri,45-49,1
+2020,F,Cervix uteri,50-54,6
+2020,F,Cervix uteri,55-59,3
+2020,F,Cervix uteri,60-64,5
+2020,F,Cervix uteri,65-69,3
+2020,F,Cervix uteri,70-74,1
+2020,F,Cervix uteri,75+,4
+2020,F,Corpus uteri,0-4,0
+2020,F,Corpus uteri,5-9,0
+2020,F,Corpus uteri,10-14,0
+2020,F,Corpus uteri,15-19,0
+2020,F,Corpus uteri,20-24,0
+2020,F,Corpus uteri,25-29,1
+2020,F,Corpus uteri,30-34,3
+2020,F,Corpus uteri,35-39,2
+2020,F,Corpus uteri,40-44,3
+2020,F,Corpus uteri,45-49,3
+2020,F,Corpus uteri,50-54,2
+2020,F,Corpus uteri,55-59,1
+2020,F,Corpus uteri,60-64,9
+2020,F,Corpus uteri,65-69,3
+2020,F,Corpus uteri,70-74,3
+2020,F,Corpus uteri,75+,0
+2020,F,Uterus unspecified,0-4,0
+2020,F,Uterus unspecified,5-9,0
+2020,F,Uterus unspecified,10-14,0
+2020,F,Uterus unspecified,15-19,0
+2020,F,Uterus unspecified,20-24,0
+2020,F,Uterus unspecified,25-29,0
+2020,F,Uterus unspecified,30-34,0
+2020,F,Uterus unspecified,35-39,0
+2020,F,Uterus unspecified,40-44,0
+2020,F,Uterus unspecified,45-49,0
+2020,F,Uterus unspecified,50-54,7
+2020,F,Uterus unspecified,55-59,2
+2020,F,Uterus unspecified,60-64,0
+2020,F,Uterus unspecified,65-69,0
+2020,F,Uterus unspecified,70-74,2
+2020,F,Uterus unspecified,75+,1
+2020,F,Ovary,0-4,0
+2020,F,Ovary,5-9,1
+2020,F,Ovary,10-14,0
+2020,F,Ovary,15-19,3
+2020,F,Ovary,20-24,1
+2020,F,Ovary,25-29,1
+2020,F,Ovary,30-34,1
+2020,F,Ovary,35-39,2
+2020,F,Ovary,40-44,3
+2020,F,Ovary,45-49,3
+2020,F,Ovary,50-54,3
+2020,F,Ovary,55-59,4
+2020,F,Ovary,60-64,2
+2020,F,Ovary,65-69,4
+2020,F,Ovary,70-74,5
+2020,F,Ovary,75+,2
+2020,F,Other female genital organs,0-4,0
+2020,F,Other female genital organs,5-9,0
+2020,F,Other female genital organs,10-14,0
+2020,F,Other female genital organs,15-19,1
+2020,F,Other female genital organs,20-24,0
+2020,F,Other female genital organs,25-29,0
+2020,F,Other female genital organs,30-34,0
+2020,F,Other female genital organs,35-39,0
+2020,F,Other female genital organs,40-44,0
+2020,F,Other female genital organs,45-49,0
+2020,F,Other female genital organs,50-54,0
+2020,F,Other female genital organs,55-59,0
+2020,F,Other female genital organs,60-64,0
+2020,F,Other female genital organs,65-69,0
+2020,F,Other female genital organs,70-74,0
+2020,F,Other female genital organs,75+,0
+2020,F,Placenta,0-4,0
+2020,F,Placenta,5-9,0
+2020,F,Placenta,10-14,0
+2020,F,Placenta,15-19,0
+2020,F,Placenta,20-24,0
+2020,F,Placenta,25-29,0
+2020,F,Placenta,30-34,1
+2020,F,Placenta,35-39,1
+2020,F,Placenta,40-44,0
+2020,F,Placenta,45-49,0
+2020,F,Placenta,50-54,0
+2020,F,Placenta,55-59,0
+2020,F,Placenta,60-64,0
+2020,F,Placenta,65-69,0
+2020,F,Placenta,70-74,0
+2020,F,Placenta,75+,0
+2020,F,Kidney,0-4,2
+2020,F,Kidney,5-9,1
+2020,F,Kidney,10-14,0
+2020,F,Kidney,15-19,0
+2020,F,Kidney,20-24,0
+2020,F,Kidney,25-29,0
+2020,F,Kidney,30-34,1
+2020,F,Kidney,35-39,3
+2020,F,Kidney,40-44,0
+2020,F,Kidney,45-49,1
+2020,F,Kidney,50-54,3
+2020,F,Kidney,55-59,1
+2020,F,Kidney,60-64,1
+2020,F,Kidney,65-69,1
+2020,F,Kidney,70-74,0
+2020,F,Kidney,75+,2
+2020,F,Renal pelvis,0-4,0
+2020,F,Renal pelvis,5-9,0
+2020,F,Renal pelvis,10-14,0
+2020,F,Renal pelvis,15-19,0
+2020,F,Renal pelvis,20-24,0
+2020,F,Renal pelvis,25-29,0
+2020,F,Renal pelvis,30-34,0
+2020,F,Renal pelvis,35-39,0
+2020,F,Renal pelvis,40-44,0
+2020,F,Renal pelvis,45-49,0
+2020,F,Renal pelvis,50-54,0
+2020,F,Renal pelvis,55-59,0
+2020,F,Renal pelvis,60-64,0
+2020,F,Renal pelvis,65-69,0
+2020,F,Renal pelvis,70-74,0
+2020,F,Renal pelvis,75+,0
+2020,F,Ureter,0-4,0
+2020,F,Ureter,5-9,0
+2020,F,Ureter,10-14,0
+2020,F,Ureter,15-19,0
+2020,F,Ureter,20-24,0
+2020,F,Ureter,25-29,0
+2020,F,Ureter,30-34,0
+2020,F,Ureter,35-39,0
+2020,F,Ureter,40-44,0
+2020,F,Ureter,45-49,0
+2020,F,Ureter,50-54,0
+2020,F,Ureter,55-59,0
+2020,F,Ureter,60-64,0
+2020,F,Ureter,65-69,0
+2020,F,Ureter,70-74,0
+2020,F,Ureter,75+,0
+2020,F,Bladder,0-4,0
+2020,F,Bladder,5-9,0
+2020,F,Bladder,10-14,0
+2020,F,Bladder,15-19,0
+2020,F,Bladder,20-24,0
+2020,F,Bladder,25-29,0
+2020,F,Bladder,30-34,0
+2020,F,Bladder,35-39,0
+2020,F,Bladder,40-44,0
+2020,F,Bladder,45-49,0
+2020,F,Bladder,50-54,2
+2020,F,Bladder,55-59,1
+2020,F,Bladder,60-64,1
+2020,F,Bladder,65-69,0
+2020,F,Bladder,70-74,2
+2020,F,Bladder,75+,3
+2020,F,Other urinary organs,0-4,0
+2020,F,Other urinary organs,5-9,0
+2020,F,Other urinary organs,10-14,0
+2020,F,Other urinary organs,15-19,0
+2020,F,Other urinary organs,20-24,0
+2020,F,Other urinary organs,25-29,0
+2020,F,Other urinary organs,30-34,0
+2020,F,Other urinary organs,35-39,0
+2020,F,Other urinary organs,40-44,0
+2020,F,Other urinary organs,45-49,0
+2020,F,Other urinary organs,50-54,0
+2020,F,Other urinary organs,55-59,0
+2020,F,Other urinary organs,60-64,0
+2020,F,Other urinary organs,65-69,0
+2020,F,Other urinary organs,70-74,0
+2020,F,Other urinary organs,75+,0
+2020,F,Eye,0-4,1
+2020,F,Eye,5-9,0
+2020,F,Eye,10-14,0
+2020,F,Eye,15-19,0
+2020,F,Eye,20-24,0
+2020,F,Eye,25-29,0
+2020,F,Eye,30-34,0
+2020,F,Eye,35-39,0
+2020,F,Eye,40-44,0
+2020,F,Eye,45-49,0
+2020,F,Eye,50-54,0
+2020,F,Eye,55-59,0
+2020,F,Eye,60-64,0
+2020,F,Eye,65-69,0
+2020,F,Eye,70-74,1
+2020,F,Eye,75+,0
+2020,F,"Brain, nervous system",0-4,1
+2020,F,"Brain, nervous system",5-9,5
+2020,F,"Brain, nervous system",10-14,2
+2020,F,"Brain, nervous system",15-19,1
+2020,F,"Brain, nervous system",20-24,0
+2020,F,"Brain, nervous system",25-29,3
+2020,F,"Brain, nervous system",30-34,4
+2020,F,"Brain, nervous system",35-39,2
+2020,F,"Brain, nervous system",40-44,5
+2020,F,"Brain, nervous system",45-49,2
+2020,F,"Brain, nervous system",50-54,10
+2020,F,"Brain, nervous system",55-59,4
+2020,F,"Brain, nervous system",60-64,3
+2020,F,"Brain, nervous system",65-69,3
+2020,F,"Brain, nervous system",70-74,1
+2020,F,"Brain, nervous system",75+,2
+2020,F,Thyroid,0-4,0
+2020,F,Thyroid,5-9,1
+2020,F,Thyroid,10-14,1
+2020,F,Thyroid,15-19,8
+2020,F,Thyroid,20-24,8
+2020,F,Thyroid,25-29,30
+2020,F,Thyroid,30-34,36
+2020,F,Thyroid,35-39,30
+2020,F,Thyroid,40-44,16
+2020,F,Thyroid,45-49,14
+2020,F,Thyroid,50-54,15
+2020,F,Thyroid,55-59,10
+2020,F,Thyroid,60-64,7
+2020,F,Thyroid,65-69,3
+2020,F,Thyroid,70-74,4
+2020,F,Thyroid,75+,3
+2020,F,Adrenal gland,0-4,1
+2020,F,Adrenal gland,5-9,0
+2020,F,Adrenal gland,10-14,0
+2020,F,Adrenal gland,15-19,0
+2020,F,Adrenal gland,20-24,0
+2020,F,Adrenal gland,25-29,0
+2020,F,Adrenal gland,30-34,0
+2020,F,Adrenal gland,35-39,0
+2020,F,Adrenal gland,40-44,0
+2020,F,Adrenal gland,45-49,0
+2020,F,Adrenal gland,50-54,0
+2020,F,Adrenal gland,55-59,0
+2020,F,Adrenal gland,60-64,0
+2020,F,Adrenal gland,65-69,1
+2020,F,Adrenal gland,70-74,0
+2020,F,Adrenal gland,75+,0
+2020,F,Other endocrine,0-4,0
+2020,F,Other endocrine,5-9,0
+2020,F,Other endocrine,10-14,1
+2020,F,Other endocrine,15-19,0
+2020,F,Other endocrine,20-24,0
+2020,F,Other endocrine,25-29,0
+2020,F,Other endocrine,30-34,0
+2020,F,Other endocrine,35-39,0
+2020,F,Other endocrine,40-44,0
+2020,F,Other endocrine,45-49,0
+2020,F,Other endocrine,50-54,0
+2020,F,Other endocrine,55-59,0
+2020,F,Other endocrine,60-64,0
+2020,F,Other endocrine,65-69,0
+2020,F,Other endocrine,70-74,0
+2020,F,Other endocrine,75+,0
+2020,F,Hodgkin disease,0-4,0
+2020,F,Hodgkin disease,5-9,0
+2020,F,Hodgkin disease,10-14,3
+2020,F,Hodgkin disease,15-19,4
+2020,F,Hodgkin disease,20-24,6
+2020,F,Hodgkin disease,25-29,3
+2020,F,Hodgkin disease,30-34,3
+2020,F,Hodgkin disease,35-39,3
+2020,F,Hodgkin disease,40-44,1
+2020,F,Hodgkin disease,45-49,0
+2020,F,Hodgkin disease,50-54,0
+2020,F,Hodgkin disease,55-59,0
+2020,F,Hodgkin disease,60-64,2
+2020,F,Hodgkin disease,65-69,0
+2020,F,Hodgkin disease,70-74,0
+2020,F,Hodgkin disease,75+,0
+2020,F,Non-Hodgkin lymphoma,0-4,2
+2020,F,Non-Hodgkin lymphoma,5-9,0
+2020,F,Non-Hodgkin lymphoma,10-14,2
+2020,F,Non-Hodgkin lymphoma,15-19,1
+2020,F,Non-Hodgkin lymphoma,20-24,1
+2020,F,Non-Hodgkin lymphoma,25-29,1
+2020,F,Non-Hodgkin lymphoma,30-34,3
+2020,F,Non-Hodgkin lymphoma,35-39,4
+2020,F,Non-Hodgkin lymphoma,40-44,0
+2020,F,Non-Hodgkin lymphoma,45-49,1
+2020,F,Non-Hodgkin lymphoma,50-54,1
+2020,F,Non-Hodgkin lymphoma,55-59,6
+2020,F,Non-Hodgkin lymphoma,60-64,7
+2020,F,Non-Hodgkin lymphoma,65-69,2
+2020,F,Non-Hodgkin lymphoma,70-74,3
+2020,F,Non-Hodgkin lymphoma,75+,8
+2020,F,Immunoproliferative diseases,0-4,0
+2020,F,Immunoproliferative diseases,5-9,0
+2020,F,Immunoproliferative diseases,10-14,0
+2020,F,Immunoproliferative diseases,15-19,0
+2020,F,Immunoproliferative diseases,20-24,0
+2020,F,Immunoproliferative diseases,25-29,0
+2020,F,Immunoproliferative diseases,30-34,0
+2020,F,Immunoproliferative diseases,35-39,0
+2020,F,Immunoproliferative diseases,40-44,0
+2020,F,Immunoproliferative diseases,45-49,0
+2020,F,Immunoproliferative diseases,50-54,0
+2020,F,Immunoproliferative diseases,55-59,0
+2020,F,Immunoproliferative diseases,60-64,0
+2020,F,Immunoproliferative diseases,65-69,0
+2020,F,Immunoproliferative diseases,70-74,0
+2020,F,Immunoproliferative diseases,75+,0
+2020,F,Multiple myeloma,0-4,0
+2020,F,Multiple myeloma,5-9,0
+2020,F,Multiple myeloma,10-14,0
+2020,F,Multiple myeloma,15-19,0
+2020,F,Multiple myeloma,20-24,0
+2020,F,Multiple myeloma,25-29,0
+2020,F,Multiple myeloma,30-34,0
+2020,F,Multiple myeloma,35-39,1
+2020,F,Multiple myeloma,40-44,1
+2020,F,Multiple myeloma,45-49,3
+2020,F,Multiple myeloma,50-54,1
+2020,F,Multiple myeloma,55-59,0
+2020,F,Multiple myeloma,60-64,0
+2020,F,Multiple myeloma,65-69,4
+2020,F,Multiple myeloma,70-74,1
+2020,F,Multiple myeloma,75+,1
+2020,F,Lymphoid leukaemia,0-4,7
+2020,F,Lymphoid leukaemia,5-9,3
+2020,F,Lymphoid leukaemia,10-14,3
+2020,F,Lymphoid leukaemia,15-19,1
+2020,F,Lymphoid leukaemia,20-24,1
+2020,F,Lymphoid leukaemia,25-29,0
+2020,F,Lymphoid leukaemia,30-34,0
+2020,F,Lymphoid leukaemia,35-39,0
+2020,F,Lymphoid leukaemia,40-44,0
+2020,F,Lymphoid leukaemia,45-49,3
+2020,F,Lymphoid leukaemia,50-54,0
+2020,F,Lymphoid leukaemia,55-59,1
+2020,F,Lymphoid leukaemia,60-64,0
+2020,F,Lymphoid leukaemia,65-69,0
+2020,F,Lymphoid leukaemia,70-74,0
+2020,F,Lymphoid leukaemia,75+,0
+2020,F,Myeloid leukaemia,0-4,0
+2020,F,Myeloid leukaemia,5-9,0
+2020,F,Myeloid leukaemia,10-14,1
+2020,F,Myeloid leukaemia,15-19,1
+2020,F,Myeloid leukaemia,20-24,0
+2020,F,Myeloid leukaemia,25-29,1
+2020,F,Myeloid leukaemia,30-34,3
+2020,F,Myeloid leukaemia,35-39,1
+2020,F,Myeloid leukaemia,40-44,2
+2020,F,Myeloid leukaemia,45-49,1
+2020,F,Myeloid leukaemia,50-54,0
+2020,F,Myeloid leukaemia,55-59,2
+2020,F,Myeloid leukaemia,60-64,0
+2020,F,Myeloid leukaemia,65-69,1
+2020,F,Myeloid leukaemia,70-74,0
+2020,F,Myeloid leukaemia,75+,1
+2020,F,Leukaemia unspecified,0-4,4
+2020,F,Leukaemia unspecified,5-9,0
+2020,F,Leukaemia unspecified,10-14,0
+2020,F,Leukaemia unspecified,15-19,1
+2020,F,Leukaemia unspecified,20-24,1
+2020,F,Leukaemia unspecified,25-29,1
+2020,F,Leukaemia unspecified,30-34,0
+2020,F,Leukaemia unspecified,35-39,0
+2020,F,Leukaemia unspecified,40-44,0
+2020,F,Leukaemia unspecified,45-49,0
+2020,F,Leukaemia unspecified,50-54,0
+2020,F,Leukaemia unspecified,55-59,0
+2020,F,Leukaemia unspecified,60-64,0
+2020,F,Leukaemia unspecified,65-69,0
+2020,F,Leukaemia unspecified,70-74,0
+2020,F,Leukaemia unspecified,75+,0
+2020,F,Myeloproliferative disorders,0-4,0
+2020,F,Myeloproliferative disorders,5-9,0
+2020,F,Myeloproliferative disorders,10-14,0
+2020,F,Myeloproliferative disorders,15-19,0
+2020,F,Myeloproliferative disorders,20-24,0
+2020,F,Myeloproliferative disorders,25-29,0
+2020,F,Myeloproliferative disorders,30-34,0
+2020,F,Myeloproliferative disorders,35-39,0
+2020,F,Myeloproliferative disorders,40-44,0
+2020,F,Myeloproliferative disorders,45-49,0
+2020,F,Myeloproliferative disorders,50-54,0
+2020,F,Myeloproliferative disorders,55-59,0
+2020,F,Myeloproliferative disorders,60-64,0
+2020,F,Myeloproliferative disorders,65-69,0
+2020,F,Myeloproliferative disorders,70-74,0
+2020,F,Myeloproliferative disorders,75+,0
+2020,F,Myelodysplastic syndromes,0-4,0
+2020,F,Myelodysplastic syndromes,5-9,0
+2020,F,Myelodysplastic syndromes,10-14,0
+2020,F,Myelodysplastic syndromes,15-19,0
+2020,F,Myelodysplastic syndromes,20-24,0
+2020,F,Myelodysplastic syndromes,25-29,0
+2020,F,Myelodysplastic syndromes,30-34,0
+2020,F,Myelodysplastic syndromes,35-39,0
+2020,F,Myelodysplastic syndromes,40-44,0
+2020,F,Myelodysplastic syndromes,45-49,0
+2020,F,Myelodysplastic syndromes,50-54,0
+2020,F,Myelodysplastic syndromes,55-59,0
+2020,F,Myelodysplastic syndromes,60-64,0
+2020,F,Myelodysplastic syndromes,65-69,0
+2020,F,Myelodysplastic syndromes,70-74,0
+2020,F,Myelodysplastic syndromes,75+,0
+2020,F,Other and unspecified,0-4,0
+2020,F,Other and unspecified,5-9,0
+2020,F,Other and unspecified,10-14,0
+2020,F,Other and unspecified,15-19,0
+2020,F,Other and unspecified,20-24,0
+2020,F,Other and unspecified,25-29,1
+2020,F,Other and unspecified,30-34,1
+2020,F,Other and unspecified,35-39,0
+2020,F,Other and unspecified,40-44,2
+2020,F,Other and unspecified,45-49,3
+2020,F,Other and unspecified,50-54,3
+2020,F,Other and unspecified,55-59,0
+2020,F,Other and unspecified,60-64,2
+2020,F,Other and unspecified,65-69,2
+2020,F,Other and unspecified,70-74,3
+2020,F,Other and unspecified,75+,1
+2020,F,All sites,0-4,19
+2020,F,All sites,5-9,11
+2020,F,All sites,10-14,16
+2020,F,All sites,15-19,29
+2020,F,All sites,20-24,24
+2020,F,All sites,25-29,63
+2020,F,All sites,30-34,83
+2020,F,All sites,35-39,104
+2020,F,All sites,40-44,110
+2020,F,All sites,45-49,86
+2020,F,All sites,50-54,119
+2020,F,All sites,55-59,83
+2020,F,All sites,60-64,92
+2020,F,All sites,65-69,86
+2020,F,All sites,70-74,64
+2020,F,All sites,75+,75

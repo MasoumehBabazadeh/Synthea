@@ -1,0 +1,166 @@
+# ===========================================================================
+# Treatment of every upstream Synthea top-level module for the Omani setting
+# ===========================================================================
+# action:
+#   keep     - no Oman evidence that the upstream (US) parameterisation is
+#              materially different (acute infections, dental, injuries...)
+#   disable  - concept does not exist / not practised in Oman
+#   tune     - declarative patch operations (omansynth/build/patching.py)
+#   oman     - replaced by a structural Oman patch or generated module
+#              (see cardiometabolic.yaml, cancers.yaml, genetics.yaml)
+# Upstream modules not listed here are kept unchanged (see docs/MODULES.md for
+# the generated full inventory).
+# ===========================================================================
+disable:
+  veteran.json: "No US-military veteran population in Oman"
+  veteran_hyperlipidemia.json: "US-veteran pathway (Oman dyslipidaemia handled by oman_dyslipidemia)"
+  veteran_lung_cancer.json: "US-veteran pathway"
+  veteran_mdd.json: "US-veteran pathway (depression handled by major_depressive_disorder)"
+  veteran_prostate_cancer.json: "US-veteran pathway (prostate cancer handled by prostate_cancer + registry)"
+  veteran_ptsd.json: "US-veteran pathway"
+  veteran_self_harm.json: "US-veteran pathway"
+  veteran_substance_abuse_conditions.json: "US-veteran pathway"
+  veteran_substance_abuse_treatment.json: "US-veteran pathway"
+  mTBI.json: "Only triggered for US veterans"
+  homelessness.json: "Homelessness is negligible among Omani citizens (social-welfare housing)"
+  mend_program.json: "US MEND paediatric weight-management programme is not offered in Oman"
+  encounter/sdoh_hrsn.json: "US CMS AHC-HRSN social-needs questionnaire is not part of MOH primary care"
+  encounter/hark_screening.json: "HARK intimate-partner-violence questionnaire is not routine in MOH primary care"
+
+tune:
+  encounter/substance_use_screening.json:
+    why: "STEPS 2025 Omani: 99.0% lifetime alcohol abstainers, 0.2% current drinkers; illicit drug use rare"
+    source: "A: STEPS 2025 fact sheet (Omani)"
+    ops:
+      - {op: scale, to: Unhealthy, factor: 0.03}
+      - {op: scale, to: Positive, factor: 0.08}
+      - {op: scale, to: "Risky Activity", factor: 0.04}
+  attention_deficit_disorder.json:
+    why: "US ADHD diagnosis rates (13% boys) far exceed Oman clinical diagnosis (~2-3%)"
+    source: "B: Al-Sharbati et al. 2008 (Oman school survey 7.8% symptomatic; low diagnosis); D: diagnosed fraction"
+    ops: [{op: scale, to: Delay_Until_ADHD, factor: 0.22}]
+  epilepsy.json:
+    why: "Active epilepsy ~0.6% in GCC versus upstream ~1.1% coded epilepsy + 2.4% seizure disorder"
+    source: "C: Al Rajeh 2001; Benamer & Grosset 2009 (Arab-world epilepsy prevalence 2.3-6.5/1000)"
+    ops: [{op: scale, to: [Ages_0_1, Ages_1_10, Ages_10_15, Ages_15_55, Ages_55_Plus], factor: 0.45}]
+  rheumatoid_arthritis.json:
+    why: "RA prevalence 0.2-0.3% in GCC versus ~1% upstream"
+    source: "C: Almoallim et al. 2021 (Saudi RA 0.22%); Oman rheumatology registry"
+    ops: [{op: scale, to: Delay_Until_Arthritis, factor: 0.3}]
+  osteoporosis.json:
+    why: "Coded osteoporosis lower (DXA access, younger population); postmenopausal osteoporosis 20-35% in GCC"
+    source: "C: Sadat-Ali 2012; Oman Al-Kindi 2018 hospital DXA series; D: coding fraction"
+    ops: [{op: scale, to: [Onset_Age_60, Onset_Age_70, Onset_Age_80, Onset_Age_90], factor: 0.6}]
+  gout.json:
+    why: "Gout less common in GCC (low alcohol intake)"
+    source: "C: GBD 2021 North Africa & Middle East gout prevalence ~0.4%"
+    ops: [{op: scale, to: Delay_Until_Gout, factor: 0.5}]
+  self_harm.json:
+    why: "Oman suicide mortality ~1-2/100,000 vs US 14/100,000"
+    source: "C: WHO Global Health Estimates 2019 (Oman age-standardised suicide rate 1.6/100k)"
+    ops: [{op: scale, to: Attempted_Suicide_Incidence_By_Age, factor: 0.15}]
+  opioid_addiction.json:
+    why: "Opioid misuse / addiction is rare in Oman; opioids tightly controlled"
+    source: "C: UNODC World Drug Report 2024 (GCC); D"
+    ops: [{op: scale, to: [Enter_Directed_Use, Misuse], factor: 0.1, states: [General_Population]}]
+  injuries.json:
+    why: "Firearm injuries are very rare in Oman"
+    source: "C: WHO; D"
+    ops: [{op: scale, to: Gunshot_Injury, factor: 0.05}]
+  pregnancy.json:
+    why: "Elective termination of pregnancy is illegal in Oman (permitted only to save the mother's life)"
+    source: "A: Omani Penal Code (Royal Decree 7/2018) art. 315-318"
+    ops: [{op: scale, to: End_Initial_Visit_Towards_Abortion, factor: 0.0}]
+  hiv_diagnosis.json:
+    why: "Oman HIV prevalence <0.1% (221 new notifications in 2025 for 5.4M residents)"
+    source: "A: MOH Health Facts 2025 notifiable diseases; C: UNAIDS 2024"
+    # lookup-table transitions reference state names, so the gate *is* the named state
+    ops:
+      - {op: set_state, state: Oman_HIV_Diagnosed_Later, definition: {type: SetAttribute, attribute: hiv_infection, value: true, direct_transition: "Diagnosis Later Years"}}
+      - {op: set_state, state: Diagnosed_Later_Years, definition: {type: Simple, distributed_transition: [{transition: Oman_HIV_Diagnosed_Later, distribution: 0.15}, {transition: Wait_Until_Next_Diagnosis_Check, distribution: 0.85}]}}
+      - {op: set_state, state: Oman_HIV_Diagnosed_Early, definition: {type: SetAttribute, attribute: hiv_infection, value: true, direct_transition: "Diagnosis Early Years"}}
+      - {op: set_state, state: Diagnosed_Early_Years, definition: {type: Simple, distributed_transition: [{transition: Oman_HIV_Diagnosed_Early, distribution: 0.15}, {transition: Wait_Until_Next_Diagnosis_Check, distribution: 0.85}]}}
+  cystic_fibrosis.json:
+    why: "CF is rare among Omanis (distinct Arab mutation spectrum; ~1/10,000 births)"
+    source: "B/C: Al-Mahroos 1998; Banjar 2003 (Arabian Peninsula CF incidence)"
+    ops: [{op: scale, to: Cystic_Fibrosis, factor: 0.3}]
+  anemia___unknown_etiology.json:
+    why: "Iron-deficiency and haemoglobinopathy anaemias are generated by Oman modules; keep a residual unknown-aetiology anaemia"
+    source: "D"
+    ops: [{op: scale, to: [Delay_0_14, Delay_15-49, Delay_50_79, Delay_80_85], factor: 0.2}]
+  colorectal_cancer.json:
+    why: "No population colonoscopy screening in Oman; CRC incidence (registry) lower than US"
+    source: "A: Oman Cancer Registry 2020-21; B: no national CRC screening programme"
+    ops:
+      - {op: scale, to: Routine_Colonoscopy_Guard, factor: 0.12, states: [Delay_For_Smoking_History]}
+      - {op: scale, to: Delay_Until_Symptoms_Start, factor: 1.0, states: [Delay_For_Smoking_History], calibrate: colorectal_cancer}
+  lung_cancer.json:
+    why: "Registry lung-cancer risk lower than US even after smoking prevalence adjustment"
+    source: "A: Oman Cancer Registry 2020-21"
+    ops: [{op: thin, to: Onset_Lung_Cancer, factor: 0.6, states: ["Lung Cancer Probabilities"], calibrate: lung_cancer}]
+  acute_myeloid_leukemia.json:
+    why: "Registry myeloid leukaemia risk (lifetime ~0.4%)"
+    source: "A: Oman Cancer Registry 2020-21"
+    ops: [{op: scale, to: Cancerous, factor: 0.8, calibrate: acute_myeloid_leukemia}]
+  sexual_activity.json:
+    why: "Sexual activity in Oman begins with marriage (median age at first marriage ~25 F / ~28 M)"
+    source: "A: NCSI marriage statistics 2023; C: Oman MICS 2014"
+    ops:
+      - op: set_state
+        state: Female_Sexual_Activity
+        definition:
+          type: Delay
+          exact: {quantity: 1, unit: years}
+          complex_transition:
+            - {condition: {condition_type: Age, operator: "<", quantity: 18, unit: years}, distributions: [{transition: Sexually_Active, distribution: 0.02}, {transition: Not_Sexually_Active, distribution: 0.98}]}
+            - {condition: {condition_type: Age, operator: "<", quantity: 22, unit: years}, distributions: [{transition: Sexually_Active, distribution: 0.20}, {transition: Not_Sexually_Active, distribution: 0.80}]}
+            - {condition: {condition_type: Age, operator: "<", quantity: 26, unit: years}, distributions: [{transition: Sexually_Active, distribution: 0.50}, {transition: Not_Sexually_Active, distribution: 0.50}]}
+            - {condition: {condition_type: Age, operator: "<", quantity: 30, unit: years}, distributions: [{transition: Sexually_Active, distribution: 0.75}, {transition: Not_Sexually_Active, distribution: 0.25}]}
+            - {condition: {condition_type: Age, operator: "<", quantity: 50, unit: years}, distributions: [{transition: Sexually_Active, distribution: 0.88}, {transition: Not_Sexually_Active, distribution: 0.12}]}
+            - {distributions: [{transition: Sexually_Active, distribution: 0.70}, {transition: Not_Sexually_Active, distribution: 0.30}]}
+      - op: set_state
+        state: Male_Sexual_Activity
+        definition:
+          type: Delay
+          exact: {quantity: 1, unit: years}
+          complex_transition:
+            - {condition: {condition_type: Age, operator: "<", quantity: 20, unit: years}, distributions: [{transition: Sexually_Active, distribution: 0.02}, {transition: Not_Sexually_Active, distribution: 0.98}]}
+            - {condition: {condition_type: Age, operator: "<", quantity: 25, unit: years}, distributions: [{transition: Sexually_Active, distribution: 0.20}, {transition: Not_Sexually_Active, distribution: 0.80}]}
+            - {condition: {condition_type: Age, operator: "<", quantity: 30, unit: years}, distributions: [{transition: Sexually_Active, distribution: 0.55}, {transition: Not_Sexually_Active, distribution: 0.45}]}
+            - {condition: {condition_type: Age, operator: "<", quantity: 35, unit: years}, distributions: [{transition: Sexually_Active, distribution: 0.80}, {transition: Not_Sexually_Active, distribution: 0.20}]}
+            - {condition: {condition_type: Age, operator: "<", quantity: 60, unit: years}, distributions: [{transition: Sexually_Active, distribution: 0.90}, {transition: Not_Sexually_Active, distribution: 0.10}]}
+            - {distributions: [{transition: Sexually_Active, distribution: 0.70}, {transition: Not_Sexually_Active, distribution: 0.30}]}
+  asthma.json:
+    why: "Oman ISAAC: current wheeze 6-7y ~10%, 13-14y ~8-9%; STEPS 2025 adults ever-diagnosed asthma/COPD 3.9%"
+    source: "B: Al-Riyami et al. 2003 (ISAAC Oman); A: STEPS 2025 p.112"
+    ops:
+      - {op: scale, to: Asthma_Incidence, factor: 0.8, calibrate: asthma}
+      - {op: set, state: Childhood_Asthma_May_Subside, to: Childhood_Asthma_Becomes_Lifelong_Asthma, value: 0.45}
+  dementia.json:
+    why: "Lower coded dementia prevalence in GCC (diagnosis gap, family care)"
+    source: "C: Alzheimer's Disease International MENA report; D"
+    ops: [{op: scale, to: AlzheimersGene, factor: 0.6}]
+  hypothyroidism.json:
+    why: "Hypothyroidism in GCC women 5-8% (iodine sufficiency, autoimmune)"
+    source: "C: Saudi/UAE thyroid surveys; Oman MOH NCD clinic data"
+    ops: [{op: scale, to: "Hypothyroid symptom", factor: 1.1}]
+  chronic_kidney_disease.json:
+    why: "Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded"
+    source: "C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); D: coding of early CKD"
+    ops:
+      - {op: scale, to: "Set_CKD_1 Damage", factor: 0.35, states: [Nephropathy_Progression], when: {condition_type: Attribute, attribute: ckd, operator: "==", value: 0}, calibrate: ckd}
+      - {op: scale, to: "Set_CKD_1 Damage", factor: 0.35, states: [Nephropathy_Progression], when: {condition_type: And}, calibrate: ckd}
+  encounter/anxiety_screening.json:
+    why: "Upstream GAD-7 positivity (US 14-23%) far above Omani anxiety prevalence; screening not routine in MOH primary care"
+    source: "C: GCC/MENA anxiety prevalence 3-6% (WMH surveys); D"
+    ops: [{op: scale, to: "Has Anxiety", factor: 0.25}]
+  contraceptives.json:
+    why: "Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8)"
+    source: "A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users)"
+    ops:
+      - {op: set, state: Young_Contraceptive_Use, to: Using_No_Contraceptive, value: 0.65}
+      - {op: set, state: Mid_Contraceptive_Use, to: Using_No_Contraceptive, value: 0.62}
+      - {op: set, state: Mature_Contraceptive_Use, to: Using_No_Contraceptive, value: 0.55}
+      - {op: scale, to: Using_Sterilization, factor: 0.12, states: [Mid_Contraceptive_Use, Mature_Contraceptive_Use]}
+      - {op: scale, to: Delay_For_Male_Sterilization, factor: 0.05, states: [Select_For_Male_Sterilization]}
+

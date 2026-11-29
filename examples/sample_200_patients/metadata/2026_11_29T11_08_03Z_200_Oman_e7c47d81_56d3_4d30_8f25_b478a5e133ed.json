@@ -1,0 +1,19 @@
+{
+  "runID": "e7c47d81-56d3-4d30-8f25-b478a5e133ed",
+  "seed": 42,
+  "clinicianSeed": 42,
+  "referenceTime": "20251231",
+  "endTime": "20260101",
+  "version": "0857400\n",
+  "patientCount": 198,
+  "providerCount": 186,
+  "payerCount": 4,
+  "javaVersion": "21.0.13.1",
+  "generate.thread_pool_size": -1,
+  "generatorThreads": 2,
+  "runStartTime": "2026-11-29T11:08:03Z",
+  "runTimeInSeconds": 31,
+  "exporter.years_of_history": "0",
+  "state": "Oman",
+  "modules": "*"
+}

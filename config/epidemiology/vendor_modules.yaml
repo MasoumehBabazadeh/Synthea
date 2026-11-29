@@ -1,0 +1,126 @@
+# ===========================================================================
+# Vendored TIET-AI modules: Oman onset + undiagnosed model
+# ===========================================================================
+# Each entry replaces the module's generic Initial/Onset_Age_* block with an
+# Oman-specific onset curve (cumulative probability by age, by sex, optional
+# birth cohorts) and a diagnosis model; clinical states are unchanged.
+# Truth attribute = oman_true_<module>; diagnosis = the module's own
+# ConditionOnset attribute.
+# ===========================================================================
+
+major_depressive_disorder:
+  sources:
+    - "A: STEPS 2025 Omani - depressive episode in last 12 months 7.1% (M 5.9%, F 8.2%); only 10.1% received antidepressants, 9.4% counselling"
+    - "D: lifetime curve chosen so that 12-month episode prevalence ~7%; coded diagnosis limited to help-seekers"
+  onset:
+    ages:   [12, 18, 30, 45, 60, 85]
+    male:   [0.0, 0.020, 0.055, 0.080, 0.095, 0.10]
+    female: [0.0, 0.030, 0.080, 0.115, 0.135, 0.145]
+  diagnosis: {at_onset: 0.04, annual: {">=12": 0.012}}
+
+generalized_anxiety_disorder:
+  sources: ["C: GCC/MENA community surveys - GAD 12-month 2-5%; low help-seeking (Al-Sinawi 2012 Oman primary care)"]
+  onset:
+    ages:   [12, 25, 40, 55, 70]
+    male:   [0.0, 0.015, 0.030, 0.040, 0.045]
+    female: [0.0, 0.025, 0.050, 0.065, 0.070]
+  diagnosis: {at_onset: 0.10, annual: {">=12": 0.02}}
+
+bipolar_disorder:
+  sources: ["C: WMH surveys MENA - lifetime bipolar I/II ~0.6-1.0%"]
+  onset:
+    ages:   [15, 25, 35, 50]
+    male:   [0.0, 0.0035, 0.0055, 0.0065]
+    female: [0.0, 0.0035, 0.0055, 0.0065]
+  diagnosis: {at_onset: 0.5, annual: {">=15": 0.15}}
+
+hepatitis_b:
+  sources:
+    - "B: Oman HBsAg carriage 2-7% before universal infant HBV vaccination (introduced 1990); <0.5% in vaccinated cohorts"
+    - "A: MOH Health Facts 2025 - HepB3 coverage 99.7%; blood-donor anti-HBc positivity 0.12%"
+  onset:
+    ages:   [0, 10, 40]
+    male:   [0.0, 0.0020, 0.0025]
+    female: [0.0, 0.0015, 0.0020]
+    cohorts:
+      - {born_before: 1990, ages: [0, 10, 40], male: [0.0, 0.025, 0.028], female: [0.0, 0.020, 0.023]}
+  diagnosis: {at_onset: 0.0, annual: {"<15": 0.005, "<45": 0.05, ">=45": 0.04}}
+
+hepatitis_c:
+  sources: ["C: EMRO excluding Egypt/Pakistan - anti-HCV 0.3-1%; Oman blood donors ~0.4% (B)"]
+  onset:
+    ages:   [15, 30, 45, 60]
+    male:   [0.0, 0.002, 0.005, 0.006]
+    female: [0.0, 0.0015, 0.0035, 0.004]
+  diagnosis: {at_onset: 0.05, annual: {">=15": 0.06}}
+
+cirrhosis:
+  sources: ["C: GBD 2021 Oman - cirrhosis & chronic liver disease prevalence ~0.15-0.25% (MASLD/HBV dominant aetiology)"]
+  onset:
+    ages:   [35, 50, 65, 85]
+    male:   [0.0, 0.0012, 0.0035, 0.0060]
+    female: [0.0, 0.0008, 0.0025, 0.0045]
+  diagnosis: {at_onset: 0.6, annual: {">=35": 0.25}}
+
+multiple_sclerosis:
+  sources: ["B: Oman MS prevalence 26-38 per 100,000 (Al-Asmi et al. 2016-2022), F:M ~2:1, onset 20-40"]
+  onset:
+    ages:   [15, 25, 35, 45, 60]
+    male:   [0.0, 0.00010, 0.00022, 0.00030, 0.00034]
+    female: [0.0, 0.00022, 0.00048, 0.00062, 0.00068]
+  diagnosis: {at_onset: 0.5, annual: {">=15": 0.4}}
+
+inflammatory_bowel_disease:
+  sources: ["B/C: Oman & GCC IBD prevalence ~30-60 per 100,000, rising (Al-Shamsi 2019; Mosli 2021)"]
+  onset:
+    ages:   [10, 20, 30, 45, 65]
+    male:   [0.0, 0.00012, 0.00030, 0.00045, 0.00055]
+    female: [0.0, 0.00010, 0.00026, 0.00040, 0.00050]
+  diagnosis: {at_onset: 0.4, annual: {">=10": 0.35}}
+
+psoriasis:
+  sources: ["C: GCC dermatology surveys - psoriasis 0.8-1.8% (Saudi Arabia, UAE)"]
+  onset:
+    ages:   [10, 30, 45, 60, 75]
+    male:   [0.0, 0.006, 0.010, 0.013, 0.015]
+    female: [0.0, 0.005, 0.009, 0.012, 0.014]
+  diagnosis: {at_onset: 0.4, annual: {">=10": 0.12}}
+
+gerd:
+  sources: ["C: GCC GERD symptom prevalence 20-30% (Saudi, UAE); coded GERD ~30-40% of symptomatic"]
+  onset:
+    ages:   [15, 30, 45, 60, 80]
+    male:   [0.0, 0.07, 0.14, 0.19, 0.21]
+    female: [0.0, 0.08, 0.16, 0.21, 0.23]
+  diagnosis: {at_onset: 0.12, annual: {">=15": 0.03}}
+
+glaucoma:
+  sources: ["B: Oman National Glaucoma Survey (Khandekar et al. 2008) - glaucoma 4.75% of adults 30+, ~50% undiagnosed"]
+  onset:
+    ages:   [40, 55, 70, 85]
+    male:   [0.0, 0.015, 0.045, 0.080]
+    female: [0.0, 0.013, 0.040, 0.075]
+  diagnosis: {at_onset: 0.05, annual: {">=40": 0.07}}
+
+migraine:
+  sources: ["C: Global Burden of Disease / MENA - migraine F 12-15%, M 5-7%; diagnosed ~40%"]
+  onset:
+    ages:   [10, 20, 30, 40, 50]
+    male:   [0.0, 0.025, 0.040, 0.050, 0.055]
+    female: [0.0, 0.060, 0.100, 0.120, 0.130]
+  diagnosis: {at_onset: 0.2, annual: {">=10": 0.05}}
+
+parkinsons_disease:
+  sources: ["C: GBD 2021 MENA - Parkinson's prevalence ~0.5-1% of 60+"]
+  onset:
+    ages:   [50, 60, 70, 80, 90]
+    male:   [0.0, 0.002, 0.006, 0.013, 0.022]
+    female: [0.0, 0.0015, 0.0045, 0.010, 0.017]
+  diagnosis: {at_onset: 0.6, annual: {">=50": 0.3}}
+
+prostate_cancer:
+  registry_site: Prostate     # onset derived from Oman Cancer Registry (see cancers.yaml)
+  diagnosis: {at_onset: 1.0}
+
+pneumonia:
+  keep_upstream_onset: true   # acute lower-respiratory infection; no Oman-specific curve

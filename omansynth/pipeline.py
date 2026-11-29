@@ -1,0 +1,133 @@
+"""End-to-end pipeline: build Oman resources -> run Synthea -> post-process -> validate."""
+from __future__ import annotations
+
+import json
+import shutil
+import time
+from dataclasses import dataclass, field
+from pathlib import Path
+
+import yaml
+
+from .paths import BUILD, CONFIG, EPI, ROOT
+from .build.engine import ensure_jar, ext_jar, run_synthea
+from .build.modules import build_modules, load_factors
+from .build.overlay import build_overlay
+from .build.properties import ALL_CSV, write_properties
+from . import postprocess
+
+
+@dataclass
+class RunConfig:
+    population: int = 1000
+    seed: int = 2025
+    clinician_seed: int = 2025
+    scope: str = "omani"
+    reference_date: str | None = "20251231"
+    include_deceased: bool = False
+    years_of_history: int = 0
+    output_dir: str = "output"
+    java_heap: str = "4g"
+    formats: list = field(default_factory=lambda: ["csv"])
+    csv_files: object = "all"
+    ground_truth: bool = True
+    relabel_nationality: bool = True
+    validate: bool = True
+    dashboard: bool = True
+    factors_file: str | None = None
+
+    @classmethod
+    def from_yaml(cls, path: Path | None = None, **overrides) -> "RunConfig":
+        cfg = yaml.safe_load(open(path or CONFIG / "pipeline.yaml"))
+        merged = {**cfg["run"], **cfg["export"]}
+        merged.update({k: v for k, v in overrides.items() if v is not None})
+        known = {f for f in cls.__dataclass_fields__}
+        return cls(**{k: v for k, v in merged.items() if k in known})
+
+
+def ground_truth_attributes() -> list[str]:
+    """Every attribute that encodes TRUE status (incl. undiagnosed) or genotype."""
+    attrs = ["hypertension", "hypertension_dx", "diabetes", "prediabetes", "oman_dm_detected",
+             "diabetes_stage", "smoker", "alcoholic", "ckd",
+             "oman_parental_consanguinity", "oman_hbb_genotype", "oman_hba_genotype",
+             "oman_g6pd_status"]
+    for key, spec in yaml.safe_load(open(EPI / "chronic_conditions.yaml")).items():
+        a = spec.get("attribute", key)
+        attrs += [a, f"{a}_dx"]
+    for key in yaml.safe_load(open(EPI / "cancers.yaml"))["generated"]:
+        attrs += [key, f"{key}_dx"]
+    for key, spec in yaml.safe_load(open(EPI / "vendor_modules.yaml")).items():
+        if not spec.get("keep_upstream_onset"):
+            attrs.append(f"oman_true_{key}")
+    attrs += ["oman_sickle_cell_trait", "oman_sickle_cell_trait_dx", "oman_sickle_cell_disease",
+              "oman_sickle_cell_disease_dx", "oman_beta_thal_trait", "oman_beta_thal_trait_dx",
+              "oman_beta_thal_major", "oman_beta_thal_major_dx", "oman_alpha_thal_trait",
+              "oman_alpha_thal_trait_dx", "oman_hbh_disease", "oman_g6pd_deficiency",
+              "oman_g6pd_deficiency_dx"]
+    seen, out = set(), []
+    for a in attrs:
+        if a not in seen:
+            seen.add(a)
+            out.append(a)
+    return out
+
+
+def build(cfg: RunConfig, workdir: Path) -> tuple[Path, Path]:
+    ensure_jar()
+    overlay = build_overlay(workdir / "overlay", cfg.scope)
+    factors = load_factors(Path(cfg.factors_file) if cfg.factors_file else None)
+    manifest = build_modules(workdir / "modules", factors)
+    with open(workdir / "module_manifest.json", "w") as f:
+        json.dump(manifest, f, indent=1, sort_keys=True)
+    return overlay, workdir / "modules"
+
+
+def run(cfg: RunConfig) -> dict:
+    t0 = time.time()
+    out = Path(cfg.output_dir)
+    out = out if out.is_absolute() else ROOT / out
+    workdir = BUILD / f"run_{cfg.scope}_{cfg.seed}"
+    if workdir.exists():
+        shutil.rmtree(workdir)
+    overlay, modules = build(cfg, workdir)
+    if out.exists():
+        shutil.rmtree(out)
+    props = write_properties(workdir / "synthea.properties", output_dir=out.resolve(),
+                             formats=cfg.formats, csv_files="all",
+                             include_deceased=cfg.include_deceased,
+                             years_of_history=cfg.years_of_history,
+                             ground_truth_attributes=ground_truth_attributes()
+                             if cfg.ground_truth else None)
+    # Oman smoking cessation dynamics (Lifecycle reads these from the properties)
+    tob = yaml.safe_load(open(EPI / "cardiometabolic.yaml"))["tobacco"]
+    with open(props, "a") as f:
+        f.write(f"lifecycle.quit_smoking.baseline = {tob['quit_probability_per_week']}\n")
+        f.write("lifecycle.quit_smoking.timestep_delta = 0.0\n")
+    if not ext_jar().exists():
+        print("[pipeline] WARNING: java/oman-synthea-ext.jar missing - run java/build.sh to "
+              "enable the ground-truth export")
+    rc = run_synthea(overlay=overlay.resolve(), modules_dir=modules.resolve(),
+                     properties=props.resolve(), population=cfg.population, seed=cfg.seed,
+                     clinician_seed=cfg.clinician_seed, reference_date=cfg.reference_date,
+                     heap=cfg.java_heap, log_file=out / "synthea_run.log")
+    if rc != 0:
+        raise RuntimeError(f"Synthea exited with code {rc}; see {out / 'synthea_run.log'}")
+    csv_dir = out / "csv"
+    summary = {"population": cfg.population, "seed": cfg.seed, "scope": cfg.scope,
+               "reference_date": cfg.reference_date, "output": str(out)}
+    if csv_dir.exists():
+        postprocess.finalize_csv(csv_dir, cfg)
+        if cfg.validate and cfg.reference_date:
+            from .analysis.validate import write_report
+            summary["validation"] = write_report(csv_dir, cfg.reference_date, out / "validation",
+                                                 cfg.scope)
+        if cfg.dashboard:
+            from .analysis.dashboard import write_dashboard
+            summary["dashboard"] = str(write_dashboard(
+                csv_dir, out / "dashboard" / "epidemiology_dashboard.html"))
+        postprocess.filter_csv(csv_dir, cfg.csv_files)
+    shutil.copy(workdir / "module_manifest.json", out / "module_manifest.json")
+    summary["seconds"] = round(time.time() - t0, 1)
+    with open(out / "run_summary.json", "w") as f:
+        json.dump(summary, f, indent=2)
+    return summary

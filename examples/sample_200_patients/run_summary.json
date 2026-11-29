@@ -1,0 +1,14 @@
+{
+  "population": 200,
+  "seed": 42,
+  "scope": "omani",
+  "reference_date": "20251231",
+  "output": "examples/sample_200_patients",
+  "validation": {
+    "weighted_mean_abs_error_pp": 6.72,
+    "median_rel_error": 0.316,
+    "n_comparisons": 116
+  },
+  "dashboard": "examples/sample_200_patients/dashboard/epidemiology_dashboard.html",
+  "seconds": 44.4
+}

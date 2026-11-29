@@ -1,0 +1,45 @@
+name,governorate,wilayat,lat,lon,beds,level
+Royal Hospital,Muscat,Bawshar,23.5880,58.4210,630,tertiary
+Khoula Hospital,Muscat,Muttrah,23.5990,58.4610,510,tertiary
+Al Nahdha Hospital,Muscat,Muscat,23.5960,58.4390,180,tertiary
+Sultan Qaboos University Hospital,Muscat,As Seeb,23.5900,58.1700,700,tertiary
+Al Masarra Hospital,Muscat,Bawshar,23.5930,58.4060,190,tertiary
+Ibn Sina Hospital,Muscat,Bawshar,23.6060,58.3480,60,secondary
+As Seeb Hospital,Muscat,As Seeb,23.6650,58.1630,150,secondary
+Al Amrat Hospital,Muscat,Al Amrat,23.5200,58.4950,80,secondary
+Qurayyat Hospital,Muscat,Qurayyat,23.2640,58.9150,60,secondary
+Royal Oman Police Hospital,Muscat,As Seeb,23.5860,58.2900,120,secondary
+Sohar Hospital,North Al Batinah,Sohar,24.3560,56.7300,520,tertiary
+Shinas Hospital,North Al Batinah,Shinas,24.7470,56.4600,60,secondary
+Saham Hospital,North Al Batinah,Saham,24.1740,56.8850,80,secondary
+Al Khaburah Hospital,North Al Batinah,Al Khaburah,23.9700,57.1000,80,secondary
+As Suwayq Hospital,North Al Batinah,As Suwayq,23.8460,57.4400,100,secondary
+Liwa Hospital,North Al Batinah,Liwa,24.5300,56.5650,40,secondary
+Ar Rustaq Hospital,South Al Batinah,Ar Rustaq,23.3920,57.4250,280,tertiary
+Barka Hospital,South Al Batinah,Barka,23.6800,57.8800,80,secondary
+Nakhal Hospital,South Al Batinah,Nakhal,23.3940,57.8300,30,secondary
+Al Musanaah Hospital,South Al Batinah,Al Musanaah,23.7500,57.6300,40,secondary
+Nizwa Hospital,Ad Dakhiliyah,Nizwa,22.9300,57.5430,350,tertiary
+Bahla Hospital,Ad Dakhiliyah,Bahla,22.9640,57.3000,90,secondary
+Samail Hospital,Ad Dakhiliyah,Samail,23.3000,57.9500,90,secondary
+Izki Hospital,Ad Dakhiliyah,Izki,22.9300,57.7700,40,secondary
+Adam Hospital,Ad Dakhiliyah,Adam,22.3800,57.5300,30,secondary
+Al Hamra Hospital,Ad Dakhiliyah,Al Hamra,23.1200,57.2900,30,secondary
+Sultan Qaboos Hospital,Dhofar,Salalah,17.0230,54.0730,500,tertiary
+Salalah Mother and Child Hospital,Dhofar,Salalah,17.0400,54.1300,150,secondary
+Taqah Hospital,Dhofar,Taqah,17.0400,54.4000,30,secondary
+Mirbat Hospital,Dhofar,Mirbat,16.9900,54.6900,30,secondary
+Thumrait Hospital,Dhofar,Thumrait,17.6660,54.0270,30,secondary
+Ibra Hospital,North Ash Sharqiyah,Ibra,22.6880,58.5400,250,tertiary
+Al Mudaybi Hospital,North Ash Sharqiyah,Al Mudaybi,22.5700,58.1200,40,secondary
+Sinaw Hospital,North Ash Sharqiyah,Sinaw,22.5000,58.0300,40,secondary
+Sur Hospital,South Ash Sharqiyah,Sur,22.5600,59.5000,300,tertiary
+Jaalan Bani Bu Ali Hospital,South Ash Sharqiyah,Jaalan Bani Bu Ali,22.0000,59.3300,80,secondary
+Masirah Hospital,South Ash Sharqiyah,Masirah,20.6700,58.8800,20,secondary
+Ibri Hospital,Ad Dhahirah,Ibri,23.2300,56.5000,300,tertiary
+Yanqul Hospital,Ad Dhahirah,Yanqul,23.5870,56.5390,30,secondary
+Al Buraimi Hospital,Al Buraimi,Al Buraimi,24.2400,55.8000,200,tertiary
+Khasab Hospital,Musandam,Khasab,26.1800,56.2500,90,secondary
+Daba Hospital,Musandam,Daba,25.6200,56.2600,40,secondary
+Haima Hospital,Al Wusta,Haima,19.9580,56.2750,30,secondary
+Ad Duqm Hospital,Al Wusta,Ad Duqm,19.6600,57.7000,30,secondary

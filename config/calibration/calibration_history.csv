@@ -1,0 +1,17 @@
+iteration,key,ratio,old,new
+1,asthma,0.8241,0.6572,0.5629
+1,cardiovascular,1.2521,1.608,1.9249
+1,ckd,1.6297,1.7357,2.5654
+1,hypertension,0.9862,0.8033,0.7944
+1,oman_dyslipidemia,1.0709,0.9306,0.983
+1,oman_iron_deficiency_anemia,0.9087,0.9772,0.9051
+1,oman_masld,0.9547,1.1999,1.1563
+1,type2_diabetes,1.1086,0.9157,0.9944
+2,asthma,0.9536,0.5629,0.5419
+2,cardiovascular,0.8888,1.9249,1.7517
+2,ckd,1.0339,2.5654,2.6347
+2,hypertension,0.9866,0.7944,0.7859
+2,oman_dyslipidemia,1.0219,0.983,1.0002
+2,oman_iron_deficiency_anemia,1.0129,0.9051,0.9144
+2,oman_masld,0.9829,1.1563,1.1404
+2,type2_diabetes,0.9858,0.9944,0.9831

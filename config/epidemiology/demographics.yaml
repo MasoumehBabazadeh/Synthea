@@ -1,0 +1,67 @@
+# Population structure of the Sultanate of Oman.
+# Evidence tiers: A = Oman official statistic (NCSI/MOH), B = Oman peer-reviewed,
+# C = GCC/MENA estimate, D = modelling assumption (documented).
+population_2025:
+  omani_total: 3039349        # A  MOH Health Facts 2025 (NCSI mid-2025)
+  non_omani_total: 2320208    # A  MOH Health Facts 2025
+  source: "MOH Health Facts leaflet 2025, Population (mid-year) table"
+age_sex:
+  omani: data/derived/population_omani_2025_by_age_sex.csv   # A (derived, see METHODS 2)
+  non_omani: data/reference/population_non_omani_2025_estimate.csv  # D (shape), A (total)
+sex_ratio_at_birth_omani: 1.0335   # A  31,467 M / 30,447 F live births 2025 (MOH B&D Facts)
+# Synthea race is used only as a nationality carrier (relabelled on export):
+#   WHITE = Omani national ; ASIAN = South-Asian/Filipino expatriate ;
+#   BLACK = African expatriate ; NATIVE = Arab / other expatriate        (D)
+expatriate_origin_mix:
+  asian: 0.85                   # India, Bangladesh, Pakistan, Philippines (NCSI 2025)
+  black: 0.04                   # East Africa
+  native: 0.11                  # Egypt, Sudan, Yemen, Jordan, Europe & other
+# Omani population share by governorate.
+# Derived from 2021 NCSI Omani denominators (Cancer Registry 2021, Table 2) - tier A.
+governorate_share_omani:
+  - {governorate: Muscat,              share: 0.1974}
+  - {governorate: North Al Batinah,    share: 0.2010}
+  - {governorate: Ad Dakhiliyah,       share: 0.1338}
+  - {governorate: South Al Batinah,    share: 0.1289}
+  - {governorate: Dhofar,              share: 0.0786}
+  - {governorate: South Ash Sharqiyah, share: 0.0827}
+  - {governorate: North Ash Sharqiyah, share: 0.0703}
+  - {governorate: Ad Dhahirah,         share: 0.0593}
+  - {governorate: Al Buraimi,          share: 0.0264}
+  - {governorate: Musandam,            share: 0.0124}
+  - {governorate: Al Wusta,            share: 0.0091}
+# Household income in Synthea's USD-thousand buckets (C/D: Oman GNI per capita
+# 7,493 OMR ~ USD 19.5k, MOH Health Facts 2025; household size ~7).
+household_income_usd_thousands:
+  "00..10": 0.04
+  "10..15": 0.05
+  "15..25": 0.13
+  "25..35": 0.16
+  "35..50": 0.20
+  "50..75": 0.19
+  "75..100": 0.10
+  "100..150": 0.08
+  "150..200": 0.03
+  "200..999": 0.02
+# Adult education (STEPS 2025 Omani: mean 10.4 years schooling, 13.5 in 18-29,
+# 2.6 in 60+) mapped to Synthea categories (B/D)
+education_adults:
+  less_than_hs: 0.34
+  hs_degree: 0.36
+  some_college: 0.10
+  bs_degree: 0.20
+social_determinants:          # governorate-level probabilities (C/D)
+  food_insecurity: 0.06
+  severe_housing_cost_burden: 0.05
+  unemployed: 0.05
+  no_vehicle_access: 0.04
+  uninsured: 0.0              # MOH covers all citizens
+foreign_birthplaces:          # used only for expatriates
+  arabic: ["Cairo,Cairo,EG", "Sanaa,Amanat Al Asimah,YE", "Amman,Amman,JO"]
+  hindi: ["Thiruvananthapuram,Kerala,IN", "Kochi,Kerala,IN", "Mumbai,Maharashtra,IN"]
+  bengali: ["Dhaka,Dhaka,BD", "Chittagong,Chittagong,BD"]
+  urdu: ["Karachi,Sindh,PK", "Lahore,Punjab,PK"]
+  tagalog: ["Manila,Metro Manila,PH"]
+  english: ["London,England,GB"]
+  spanish: ["Madrid,Madrid,ES"]
+  other: ["Kathmandu,Bagmati,NP", "Colombo,Western,LK"]

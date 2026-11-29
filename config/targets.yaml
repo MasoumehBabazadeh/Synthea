@@ -1,0 +1,138 @@
+# ===========================================================================
+# Validation & calibration targets
+# ===========================================================================
+# Prevalence = share of LIVING patients at the reference date, within the
+# indicator's population (age band x sex), with the measure positive.
+#
+# measure types
+#   condition : a condition with one of `codes` was ever recorded (START <= ref)
+#   active    : ... and still active at reference date (no STOP or STOP > ref)
+#   truth     : ground-truth attribute is present (true disease incl. undiagnosed)
+#   genotype  : ground-truth attribute equals one of `values`
+#   bmi       : latest BMI observation (LOINC 39156-5) compared with `op` `value`
+#
+# target sources
+#   steps: <indicator>  -> data/raw/steps2025_omani_indicators.csv (age 18-29/30-44/45-59/60+, M/F)
+#   values: {...}       -> explicit targets with citation
+# calibrate: <factor key> -> config/calibration/factors.yaml entry adjusted by
+#   `python -m omansynth calibrate` (multiplicative, damped).
+# weight: importance in the composite score (default 1)
+# ===========================================================================
+age_bands: {"18-29": [18, 29], "30-44": [30, 44], "45-59": [45, 59], "60+": [60, 200]}
+
+indicators:
+  # ---------------- cardiometabolic (STEPS 2025, Omani) ----------------------
+  obesity:
+    measure: {type: bmi, op: ">=", value: 30}
+    steps: obesity
+    weight: 3
+  overweight_or_obese:
+    measure: {type: bmi, op: ">=", value: 25}
+    steps: overweight_or_obese
+    weight: 2
+  hypertension_total:
+    measure: {type: truth, attribute: hypertension}
+    steps: hypertension_total_incl_prev_dx
+    calibrate: hypertension
+    weight: 3
+  hypertension_diagnosed:
+    measure: {type: condition, codes: ["59621000"]}
+    steps: hypertension_diagnosed
+    weight: 3
+  diabetes_total:
+    measure: {type: truth, attribute: diabetes}
+    steps: diabetes_total_incl_prev_dx
+    calibrate: type2_diabetes
+    weight: 3
+  diabetes_diagnosed:
+    measure: {type: condition, codes: ["44054006", "46635009"]}
+    steps: diabetes_diagnosed
+    weight: 3
+  dyslipidemia_total:
+    measure: {type: truth, attribute: oman_dyslipidemia}
+    steps: raised_cholesterol_incl_prev_dx
+    calibrate: oman_dyslipidemia
+    weight: 2
+  dyslipidemia_diagnosed:
+    measure: {type: condition, codes: ["55822004"]}
+    steps: raised_cholesterol_diagnosed
+    weight: 2
+  cvd_history:
+    measure: {type: condition, codes: ["22298006", "399211009", "401303003", "401314000", "414545008", "230690007"]}
+    steps: cvd_history
+    calibrate: cardiovascular
+    weight: 2
+  chronic_respiratory_disease:
+    measure: {type: condition, codes: ["195967001", "233678006", "185086009", "87433001"]}
+    steps: chronic_respiratory_disease_diagnosed
+    calibrate: asthma
+    weight: 1
+  ckd_coded_adults:
+    measure: {type: condition, codes: ["431855005", "431856006", "433144002", "431857002", "46177005"]}
+    values: {adults: 8.0}
+    source: "C: GBD 2021 Oman all-stage CKD ~9% of adults (approximate); MOH 2,842 on dialysis (A)"
+    calibrate: ckd
+  current_smoking:
+    measure: {type: genotype, attribute: smoker, values: ["true"]}
+    steps: current_smoking
+    weight: 1
+
+  # ---------------- inherited blood disorders (B) ----------------------------
+  sickle_cell_trait_true:
+    measure: {type: genotype, attribute: oman_hbb_genotype, values: [AS]}
+    values: {all_ages: 5.7}
+    source: "B: Al-Riyami & Ebrahim 2003; Alkindi 2010 (4.8-6.0%)"
+  sickle_cell_disease:
+    measure: {type: genotype, attribute: oman_hbb_genotype, values: [SS, SB]}
+    values: {all_ages: 0.25}
+    source: "B: 0.2-0.3% (Al Zeedi & Al Abri 2021)"
+  beta_thal_trait_true:
+    measure: {type: genotype, attribute: oman_hbb_genotype, values: [AB]}
+    values: {all_ages: 2.3}
+    source: "B: 2.0-2.6%"
+  g6pd_deficiency_male:
+    measure: {type: genotype, attribute: oman_g6pd_status, values: [deficient]}
+    values: {all_ages_M: 25.0}
+    source: "B: ~25-27% of Omani males"
+  consanguinity_parents:
+    measure: {type: genotype, attribute: oman_parental_consanguinity, values: [first_cousin, second_cousin_or_distant]}
+    values: {all_ages: 47.0}
+    source: "A: STEPS 2025 (47.0% related to spouse)"
+
+  # ---------------- liver (C) -------------------------------------------------
+  masld_true_adults:
+    measure: {type: truth, attribute: oman_masld}
+    values: {adults: 32.0}
+    source: "C: MENA NAFLD 32-36% (Younossi)"
+    calibrate: oman_masld
+  hepatitis_b_true_adults:
+    measure: {type: truth, attribute: oman_true_hepatitis_b}
+    values: {adults: 1.4}
+    source: "B: cohort-weighted HBsAg (pre-1990 cohorts 2-3%, vaccinated <0.3%)"
+
+  # ---------------- other chronic (B/C) ---------------------------------------
+  iron_deficiency_anemia_female_15_49:
+    measure: {type: condition, codes: ["87522002"]}
+    values: {F_15_49: 30.0}
+    source: "A: Oman National Nutrition Survey 2017 (anaemia WRA ~28-30%); ever-diagnosed"
+    calibrate: oman_iron_deficiency_anemia
+  asthma_children_6_14:
+    measure: {type: condition, codes: ["195967001", "233678006"]}
+    values: {children_6_14: 6.5}
+    source: "B: Oman ISAAC (Al-Riyami 2003): current wheeze 6-7y 10.5%, physician-diagnosed asthma ~6-7%"
+  type1_diabetes_under20:
+    measure: {type: condition, codes: ["46635009"]}
+    values: {under_20: 0.12}
+    source: "B/C: Oman T1D incidence 2.5-7/100k; IDF MENA"
+  multiple_sclerosis:
+    measure: {type: condition, codes: ["24700007"]}
+    values: {all_ages: 0.03}
+    source: "B: Oman MS 26-38 per 100,000"
+  depression_diagnosed_adults:
+    measure: {type: condition, codes: ["370143000"]}
+    values: {adults: 1.5}
+    source: "A/D: STEPS 2025 episode 7.1% with ~10% treated -> ~1-2% coded"
+  breast_cancer_women_30plus:
+    measure: {type: condition, codes: ["254837009"]}
+    values: {F_30plus: 0.9}
+    source: "A: Oman NCR cumulative incidence x survival (derived)"

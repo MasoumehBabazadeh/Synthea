@@ -1,0 +1,28 @@
+# ---------------------------------------------------------------------------
+# Oman Synthetic EHR pipeline - run configuration
+# Every value can be overridden from the CLI (see `python -m omansynth --help`).
+# ---------------------------------------------------------------------------
+run:
+  population: 1000          # number of LIVING patients to generate
+  seed: 2025                # simulation seed (reproducible)
+  clinician_seed: 2025
+  scope: omani              # omani | non_omani | total  (Omani nationals by default)
+  reference_date: "20251231" # simulation end / "today" (YYYYMMDD). Fixed for reproducibility.
+  include_deceased: false   # also export patients who died before reference date
+  years_of_history: 0       # 0 = full lifetime longitudinal record
+  output_dir: output        # relative to repository root unless absolute
+  java_heap: 4g
+
+export:
+  # "csv" (default) or "all" (CSV + FHIR R4 + C-CDA + text) or an explicit list
+  formats: [csv]
+  # CSV tables to write: "all" or a subset of Synthea table names
+  csv_files: all
+  ground_truth: true        # write ground_truth_conditions.csv (true vs diagnosed status)
+  relabel_nationality: true # replace Synthea race/ethnicity labels with nationality
+
+engine:
+  synthea_commit: "0857400"   # synthetichealth/synthea master @ 2026-11-25
+  jar_name: synthea-with-dependencies.jar
+  jar_url: https://github.com/synthetichealth/synthea/releases/download/master-branch-latest/synthea-with-dependencies.jar
+  jar_sha256: 1f3db1eba5fc4bb0808e1eab7a863801ddf77887ab71705f142ea9092390c15f

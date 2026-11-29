@@ -1,0 +1,63 @@
+governorate,wilayat,weight_in_governorate,lat,lon,postal_code
+Muscat,Muscat,0.06,23.6139,58.5922,113
+Muscat,Muttrah,0.10,23.6170,58.5640,114
+Muscat,Bawshar,0.25,23.5550,58.4000,112
+Muscat,As Seeb,0.42,23.6700,58.1890,111
+Muscat,Al Amrat,0.12,23.5200,58.5000,116
+Muscat,Qurayyat,0.05,23.2640,58.9180,131
+North Al Batinah,Sohar,0.28,24.3470,56.7090,311
+North Al Batinah,Shinas,0.12,24.7430,56.4650,324
+North Al Batinah,Liwa,0.07,24.5310,56.5660,322
+North Al Batinah,Saham,0.20,24.1720,56.8880,319
+North Al Batinah,Al Khaburah,0.15,23.9710,57.0980,326
+North Al Batinah,As Suwayq,0.18,23.8490,57.4380,315
+South Al Batinah,Ar Rustaq,0.28,23.3910,57.4240,329
+South Al Batinah,Al Awabi,0.04,23.3030,57.5300,330
+South Al Batinah,Nakhal,0.07,23.3940,57.8280,323
+South Al Batinah,Wadi Al Maawil,0.05,23.4500,57.7900,327
+South Al Batinah,Barka,0.40,23.7070,57.8890,320
+South Al Batinah,Al Musanaah,0.16,23.7510,57.6280,328
+Ad Dakhiliyah,Nizwa,0.25,22.9330,57.5300,611
+Ad Dakhiliyah,Bahla,0.16,22.9640,57.2970,612
+Ad Dakhiliyah,Manah,0.06,22.8000,57.6000,615
+Ad Dakhiliyah,Al Hamra,0.06,23.1200,57.2900,616
+Ad Dakhiliyah,Adam,0.06,22.3790,57.5270,618
+Ad Dakhiliyah,Izki,0.13,22.9330,57.7670,614
+Ad Dakhiliyah,Samail,0.19,23.3030,57.9480,620
+Ad Dakhiliyah,Bidbid,0.09,23.4080,58.1270,621
+Dhofar,Salalah,0.70,17.0190,54.0890,211
+Dhofar,Taqah,0.07,17.0390,54.4000,212
+Dhofar,Mirbat,0.05,16.9890,54.6920,213
+Dhofar,Rakhyut,0.01,16.7400,53.4200,215
+Dhofar,Thumrait,0.04,17.6660,54.0270,214
+Dhofar,Dhalkut,0.01,16.7100,53.2500,216
+Dhofar,Al Mazyunah,0.02,17.8500,52.6600,217
+Dhofar,Muqshin,0.01,19.5600,54.8800,218
+Dhofar,Shalim and the Hallaniyat Islands,0.02,17.9500,55.6500,219
+Dhofar,Sadah,0.03,17.0500,55.0700,220
+North Ash Sharqiyah,Ibra,0.20,22.6900,58.5330,413
+North Ash Sharqiyah,Al Mudaybi,0.22,22.5700,58.1200,414
+North Ash Sharqiyah,Bidiyah,0.08,22.4500,58.8000,419
+North Ash Sharqiyah,Al Qabil,0.08,22.5700,58.6900,417
+North Ash Sharqiyah,Wadi Bani Khalid,0.06,22.5900,59.0900,418
+North Ash Sharqiyah,Dima Wa At Taiyyin,0.10,22.9500,58.6200,415
+North Ash Sharqiyah,Sinaw,0.10,22.5000,58.0300,416
+South Ash Sharqiyah,Sur,0.35,22.5670,59.5290,411
+South Ash Sharqiyah,Al Kamil Wal Wafi,0.12,22.2100,59.2000,412
+South Ash Sharqiyah,Jaalan Bani Bu Hassan,0.20,22.0800,59.3300,421
+South Ash Sharqiyah,Jaalan Bani Bu Ali,0.25,22.0000,59.3300,422
+South Ash Sharqiyah,Masirah,0.05,20.6700,58.8800,425
+Ad Dhahirah,Ibri,0.65,23.2260,56.5160,511
+Ad Dhahirah,Yanqul,0.15,23.5870,56.5390,516
+Ad Dhahirah,Dhank,0.20,23.5480,56.2560,515
+Al Buraimi,Al Buraimi,0.80,24.2500,55.7930,512
+Al Buraimi,Mahdah,0.08,24.3800,55.9700,513
+Al Buraimi,As Sunaynah,0.12,23.6700,55.9900,514
+Musandam,Khasab,0.60,26.1800,56.2470,811
+Musandam,Bukha,0.13,26.1400,56.1500,812
+Musandam,Daba,0.22,25.6160,56.2610,813
+Musandam,Madha,0.05,25.2800,56.3300,814
+Al Wusta,Haima,0.30,19.9580,56.2750,711
+Al Wusta,Mahout,0.40,20.5500,58.1500,712
+Al Wusta,Ad Duqm,0.20,19.6600,57.7000,713
+Al Wusta,Al Jazer,0.10,18.8800,57.2500,714
