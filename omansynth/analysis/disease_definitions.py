@@ -43,8 +43,6 @@ DISEASES: dict[str, list[tuple[str, str, dict]]] = {
     ],
     "Blood": [
         ("ida", "Iron-deficiency anaemia", {"codes": ["87522002"]}),
-        ("anaemia_any", "Anaemia (any type)",
-         {"keywords": ["anemia", "anaemia"], "exclude": ["sickle"]}),
         ("sct", "Sickle-cell trait", {"codes": ["16402000"]}),
         ("scd", "Sickle-cell disease (HbSS / HbS-beta-thal)",
          {"codes": ["127040003", "417357006"]}),
