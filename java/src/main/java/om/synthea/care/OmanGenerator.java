@@ -1,0 +1,95 @@
+package om.synthea.care;
+
+import com.google.gson.Gson;
+import java.io.File;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.time.LocalDate;
+import java.time.ZoneOffset;
+import java.time.format.DateTimeFormatter;
+import org.mitre.synthea.engine.Generator;
+import org.mitre.synthea.helpers.Config;
+import org.mitre.synthea.world.agents.Person;
+import org.mitre.synthea.world.concepts.HealthRecord;
+import java.util.HashSet;
+import java.util.Set;
+import java.util.UUID;
+
+/** The normal Synthea generator with one additional, patient-local module. */
+public final class OmanGenerator extends Generator {
+  private final CareModule.Settings settings;
+
+  private OmanGenerator(GeneratorOptions options, CareModule.Settings settings) {
+    super(options);
+    this.settings = settings;
+    settings.prepare(options.clinicianSeed);
+  }
+
+  // Upstream currentEncounter(time) falls back to the most recent visit even
+  // after it ends. Keep specialist visits visible in history but never make them
+  // the fallback target for unrelated renewals from another disease module.
+  static final class CareRecord extends HealthRecord {
+    final transient Set<UUID> closedVisits = new HashSet<>();
+
+    CareRecord(Person p) {
+      super(p);
+      HealthRecord base = p.record;
+      encounters = base.encounters;
+      present = base.present;
+      provider = base.provider;
+      death = base.death;
+      demographicsAtRecordCreation = base.demographicsAtRecordCreation;
+    }
+
+    @Override
+    public Encounter currentEncounter(long time) {
+      Encounter result = super.currentEncounter(time);
+      if (result != null && closedVisits.contains(result.uuid)) {
+        for (int i = encounters.size() - 1; i >= 0; i--) {
+          Encounter e = encounters.get(i);
+          if (e.start <= time && !closedVisits.contains(e.uuid)) {
+            return e;
+          }
+        }
+      }
+      return result;
+    }
+  }
+
+  @Override
+  public void updatePerson(Person person) {
+    if (person.currentModules.stream().noneMatch(CareModule.class::isInstance)) {
+      if (person.hasMultipleRecords || person.lossOfCareEnabled) {
+        throw new IllegalStateException("Oman care requires a unified health record");
+      }
+      person.record = person.defaultRecord = new CareRecord(person);
+      person.currentModules.add(new CareModule(settings, stop));
+    }
+    super.updatePerson(person);
+  }
+
+  // Load configuration before initializing Generator and its static dependencies.
+  public static final class Launcher {
+    public static void main(String[] args) throws Exception {
+      Config.load(new File(args[0]));
+      GeneratorOptions options = new GeneratorOptions();
+      options.state = "Oman";
+      options.localModuleDir = new File(args[1]);
+      options.population = Integer.parseInt(args[2]);
+      options.seed = Long.parseLong(args[3]);
+      options.clinicianSeed = Long.parseLong(args[4]);
+      if (!args[5].isEmpty()) {
+        LocalDate date = LocalDate.parse(args[5], DateTimeFormatter.BASIC_ISO_DATE);
+        options.referenceTime = date.atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli();
+        options.endTime = date.plusDays(1).atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli();
+      }
+      CareModule.Settings settings = new Gson().fromJson(
+          Files.readString(Path.of(args[6])), CareModule.Settings.class);
+      OmanGenerator generator = new OmanGenerator(options, settings);
+      generator.run();
+      if (generator.stats.get("alive").get() != options.population) {
+        throw new IllegalStateException("Incomplete population. Inspect the earlier engine errors.");
+      }
+    }
+  }
+}

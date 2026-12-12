@@ -1,0 +1,211 @@
+{
+  "attendance": 1.0,
+  "education_attendance_delta": 0.0,
+  "retry_days": 28,
+  "medication_review": true,
+  "pathways": [
+    {
+      "name": "Diabetes",
+      "codes": [
+        "44054006",
+        "46635009"
+      ],
+      "visits": [
+        {
+          "role": "Diabetes nurse",
+          "specialty": "CLINICAL NURSE SPECIALIST",
+          "site": "PRIMARY",
+          "service": "Self-management education",
+          "delay_days": 7,
+          "repeat_days": 180
+        },
+        {
+          "role": "Registered dietitian",
+          "specialty": "REGISTERED DIETITIAN OR NUTRITION PROFESSIONAL",
+          "site": "PRIMARY",
+          "service": "Diabetes nutrition consultation",
+          "delay_days": 14,
+          "repeat_days": 365
+        },
+        {
+          "role": "Endocrinologist",
+          "specialty": "ENDOCRINOLOGY",
+          "site": "HOSPITAL",
+          "service": "Diabetes medical review",
+          "delay_days": 28,
+          "repeat_days": 365
+        },
+        {
+          "role": "Ophthalmologist",
+          "specialty": "OPHTHALMOLOGY",
+          "site": "HOSPITAL",
+          "service": "Diabetic eye assessment",
+          "delay_days": 90,
+          "repeat_days": 365
+        }
+      ]
+    },
+    {
+      "name": "Diabetic kidney disease",
+      "requires_any": ["44054006", "46635009"],
+      "codes": [
+        "127013003"
+      ],
+      "visits": [
+        {
+          "role": "Nephrologist",
+          "specialty": "NEPHROLOGY",
+          "site": "HOSPITAL",
+          "service": "Kidney assessment",
+          "delay_days": 30,
+          "repeat_days": 365
+        }
+      ]
+    },
+    {
+      "name": "Chronic kidney disease stages 3 to 5",
+      "codes": [
+        "433144002",
+        "431857001",
+        "433146000",
+        "46177005"
+      ],
+      "visits": [
+        {
+          "role": "Nephrologist",
+          "specialty": "NEPHROLOGY",
+          "site": "HOSPITAL",
+          "service": "Renal review",
+          "delay_days": 21,
+          "repeat_days": 180
+        },
+        {
+          "role": "Renal nurse",
+          "specialty": "CLINICAL NURSE SPECIALIST",
+          "site": "PRIMARY",
+          "service": "Kidney care education",
+          "delay_days": 35,
+          "repeat_days": 365
+        }
+      ]
+    },
+    {
+      "name": "Hypertension",
+      "codes": [
+        "59621000"
+      ],
+      "visits": [
+        {
+          "role": "Primary care nurse",
+          "specialty": "CLINICAL NURSE SPECIALIST",
+          "site": "PRIMARY",
+          "service": "Blood pressure follow-up",
+          "delay_days": 14,
+          "repeat_days": 180
+        }
+      ]
+    },
+    {
+      "name": "Asthma",
+      "codes": [
+        "195967001",
+        "233678006"
+      ],
+      "visits": [
+        {
+          "role": "Respiratory nurse",
+          "specialty": "CLINICAL NURSE SPECIALIST",
+          "site": "PRIMARY",
+          "service": "Inhaler technique and action plan",
+          "delay_days": 14,
+          "repeat_days": 365
+        }
+      ]
+    },
+    {
+      "name": "Coeliac disease",
+      "codes": [
+        "396331005"
+      ],
+      "visits": [
+        {
+          "role": "Registered dietitian",
+          "specialty": "REGISTERED DIETITIAN OR NUTRITION PROFESSIONAL",
+          "site": "PRIMARY",
+          "service": "Gluten-free nutrition consultation",
+          "delay_days": 14,
+          "repeat_days": 365
+        }
+      ]
+    },
+    {
+      "name": "Cirrhosis",
+      "codes": [
+        "19943007"
+      ],
+      "visits": [
+        {
+          "role": "Hepatologist",
+          "specialty": "GASTROENTEROLOGY",
+          "site": "HOSPITAL",
+          "service": "Liver review",
+          "delay_days": 21,
+          "repeat_days": 180
+        }
+      ]
+    },
+    {
+      "name": "Epilepsy",
+      "codes": [
+        "84757009"
+      ],
+      "visits": [
+        {
+          "role": "Neurologist",
+          "specialty": "NEUROLOGY",
+          "site": "HOSPITAL",
+          "service": "Seizure management review",
+          "delay_days": 14,
+          "repeat_days": 365
+        }
+      ]
+    },
+    {
+      "name": "Cancer",
+      "codes": [
+        "254837009",
+        "363478007",
+        "118601006",
+        "118599009",
+        "91857003",
+        "428061005",
+        "363349007",
+        "93870000",
+        "363443007",
+        "363354003",
+        "363518003",
+        "399326009",
+        "363418001",
+        "109989006"
+      ],
+      "visits": [
+        {
+          "role": "Oncologist",
+          "specialty": "MEDICAL ONCOLOGY",
+          "site": "HOSPITAL",
+          "service": "Oncology consultation",
+          "delay_days": 7,
+          "repeat_days": 0
+        },
+        {
+          "role": "Oncology nurse",
+          "specialty": "CLINICAL NURSE SPECIALIST",
+          "site": "PRIMARY",
+          "service": "Care coordination",
+          "delay_days": 10,
+          "repeat_days": 0
+        }
+      ]
+    }
+  ]
+}

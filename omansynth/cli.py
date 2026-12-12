@@ -36,10 +36,12 @@ def _common(p: argparse.ArgumentParser) -> None:
     g = p.add_argument_group("output")
     g.add_argument("--output-dir", help="where results go; a previous run there is replaced "
                    "[output]")
-    g.add_argument("--formats", nargs="+", help="csv | fhir | ccda | text | json | all [csv]")
+    g.add_argument("--formats", nargs="+", help="csv | fhir | ccda | text | json | all [all]")
     g.add_argument("--csv-files", nargs="+",
                    help="keep only these CSV tables, e.g. patients conditions [all]")
     g = p.add_argument_group("optional steps (all on by default; skip to save time)")
+    g.add_argument("--no-care-teams", action="store_true",
+                   help="use the original Synthea generator without the specialist module")
     g.add_argument("--no-ground-truth", action="store_true",
                    help="skip ground_truth_*.csv (true vs diagnosed status)")
     g.add_argument("--no-validate", action="store_true",
@@ -63,6 +65,8 @@ def _cfg(a) -> RunConfig:
     cfg = RunConfig.from_yaml(a.config, **over)
     if a.clinician_seed is None and a.seed is not None:
         cfg.clinician_seed = a.seed
+    if a.no_care_teams:
+        cfg.care_teams = False
     if a.no_ground_truth:
         cfg.ground_truth = False
     if a.no_validate:

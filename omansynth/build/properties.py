@@ -5,7 +5,7 @@ from pathlib import Path
 
 ALL_CSV = ["allergies", "careplans", "claims", "claims_transactions", "conditions",
            "devices", "encounters", "imaging_studies", "immunizations", "medications",
-           "observations", "organizations", "patients", "payer_transitions", "payers",
+           "observations", "organizations", "patients", "patient_expenses", "payer_transitions", "payers",
            "procedures", "providers", "supplies"]
 
 
@@ -20,13 +20,15 @@ def write_properties(path: Path, *, output_dir: Path, formats: list[str], csv_fi
         "exporter.years_of_history": years_of_history,
         "exporter.csv.export": "true" if (want_all or "csv" in fmt) else "false",
         "exporter.csv.folder_per_run": "false",
-        "exporter.csv.excluded_files": "patient_expenses.csv",
+        "exporter.csv.excluded_files": "",
+        "exporter.use_uuid_filenames": "true",
+        "generate.thread_pool_size": 1,
         "exporter.fhir.export": "true" if (want_all or "fhir" in fmt) else "false",
         "exporter.hospital.fhir.export": "true" if (want_all or "fhir" in fmt) else "false",
         "exporter.practitioner.fhir.export": "true" if (want_all or "fhir" in fmt) else "false",
         "exporter.ccda.export": "true" if (want_all or "ccda" in fmt) else "false",
         "exporter.text.export": "true" if (want_all or "text" in fmt) else "false",
-        "exporter.json.export": "true" if "json" in fmt else "false",
+        "exporter.json.export": "true" if want_all or "json" in fmt else "false",
         "exporter.metadata.export": "true",
         "exporter.enable_custom_exporters": "true",
         # ---- generation -----------------------------------------------------
@@ -45,6 +47,12 @@ def write_properties(path: Path, *, output_dir: Path, formats: list[str], csv_fi
         "oman.ground_truth.enabled": "true" if ground_truth_attributes else "false",
         "oman.ground_truth.attributes": ",".join(ground_truth_attributes or []),
     }
+    if want_all:
+        for setting in ("json.include_module_history", "groups.fhir.export",
+                        "text.per_encounter_export", "clinical_note.export",
+                        "symptoms.csv.export", "symptoms.text.export",
+                        "csv.include_quality_of_life_observations"):
+            props["exporter." + setting] = "true"
     if csv_files != "all":
         props["exporter.csv.included_files"] = ",".join(f"{c}.csv" for c in csv_files)
     path.parent.mkdir(parents=True, exist_ok=True)

@@ -50,6 +50,8 @@ def calibrate(cfg, iterations: int = 3, seeds=(101,), damping: float = 0.8,
             c = copy.deepcopy(cfg)
             c.seed = c.clinician_seed = seed
             c.validate = False
+            c.formats = ["csv"]
+            c.dashboard = False
             c.output_dir = str(Path("build") / f"calib_{seed}")
             _write(factors_path, factors, note=f"iteration {it} (in progress)")
             summary = run(c)

@@ -12,10 +12,11 @@ run:
   years_of_history: 0       # 0 = full lifetime longitudinal record
   output_dir: output        # relative to repository root unless absolute
   java_heap: 4g
+  care_teams: true         # native referrals, clinician visits and billing
 
 export:
-  # "csv" (default) or "all" (CSV + FHIR R4 + C-CDA + text) or an explicit list
-  formats: [csv]
+  # Use [csv] for compact runs. [all] includes per-encounter documents and JSON history.
+  formats: [all]
   # CSV tables to write: "all" or a subset of Synthea table names
   csv_files: all
   ground_truth: true        # write ground_truth_conditions.csv (true vs diagnosed status)

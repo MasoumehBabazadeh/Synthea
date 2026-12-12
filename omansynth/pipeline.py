@@ -14,7 +14,7 @@ from .build.engine import ensure_jar, ext_jar, run_synthea
 from .build.modules import build_modules, load_factors
 from .build.overlay import build_overlay
 from .build.properties import ALL_CSV, write_properties
-from . import postprocess
+from . import care, postprocess
 
 
 @dataclass
@@ -32,6 +32,7 @@ class RunConfig:
     csv_files: object = "all"
     ground_truth: bool = True
     relabel_nationality: bool = True
+    care_teams: bool = True
     validate: bool = True
     dashboard: bool = True
     factors_file: str | None = None
@@ -77,6 +78,11 @@ def build(cfg: RunConfig, workdir: Path) -> tuple[Path, Path]:
     overlay = build_overlay(workdir / "overlay", cfg.scope)
     factors = load_factors(Path(cfg.factors_file) if cfg.factors_file else None)
     manifest = build_modules(workdir / "modules", factors)
+    if cfg.care_teams:
+        shutil.copy(CONFIG / "care_pathways.json", workdir / "care_pathways.json")
+        manifest["Oman multidisciplinary care"] = {
+            "action": "native", "source": "config/care_pathways.json",
+            "why": "Diagnosis-triggered specialist referrals and follow-up"}
     with open(workdir / "module_manifest.json", "w") as f:
         json.dump(manifest, f, indent=1, sort_keys=True)
     return overlay, workdir / "modules"
@@ -90,6 +96,8 @@ def run(cfg: RunConfig) -> dict:
     if workdir.exists():
         shutil.rmtree(workdir)
     overlay, modules = build(cfg, workdir)
+    if cfg.care_teams and not ext_jar().is_file():
+        raise RuntimeError("Missing Oman simulation extension. Run java/build.sh.")
     if out.exists() and any(out.iterdir()):
         # Only ever wipe a folder that is recognisably a previous omansynth output.
         if not ((out / "run_summary.json").exists() or (out / "synthea_run.log").exists()):
@@ -113,13 +121,20 @@ def run(cfg: RunConfig) -> dict:
     rc = run_synthea(overlay=overlay.resolve(), modules_dir=modules.resolve(),
                      properties=props.resolve(), population=cfg.population, seed=cfg.seed,
                      clinician_seed=cfg.clinician_seed, reference_date=cfg.reference_date,
+                     care_pathways=workdir / "care_pathways.json" if cfg.care_teams else None,
                      heap=cfg.java_heap, log_file=out / "synthea_run.log")
     if rc != 0:
         raise RuntimeError(f"Synthea exited with code {rc}; see {out / 'synthea_run.log'}")
     csv_dir = out / "csv"
     summary = {"population": cfg.population, "seed": cfg.seed, "scope": cfg.scope,
                "reference_date": cfg.reference_date, "output": str(out)}
-    if csv_dir.exists():
+    summary["exported_patients"] = care.check_exports(out, cfg)
+    if cfg.care_teams:
+        shutil.copy(workdir / "care_pathways.json", out / "care_pathways.json")
+        summary["care"] = care.export_care(out, cfg.formats)
+        if summary["care"].get("patients", 0) != summary["exported_patients"]:
+            raise RuntimeError("Missing patient care records. Inspect synthea_run.log.")
+    if csv_dir.exists() and (csv_dir / "patients.csv").is_file():
         postprocess.finalize_csv(csv_dir, cfg)
         if cfg.validate and cfg.reference_date:
             from .analysis.validate import write_report

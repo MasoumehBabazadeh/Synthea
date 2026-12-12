@@ -25,6 +25,12 @@ re-parameterised end-to-end with the most recent Omani data:
   veterans, homelessness, US social-needs questionnaires...) or replaced -
   see [docs/MODULES.md](docs/MODULES.md).
 
+**Care teams are enabled by default.** Diagnosed patients can see named nurses,
+dietitians and specialist physicians during simulation. Start with
+[care teams and referral settings](docs/CARE_TEAMS.md) for the nine example
+pathways, attendance assumptions, clinical effects and joins. The schedules
+are illustrative and have not been calibrated to Omani referral rates.
+
 All CSV tables are produced, including `allergies`, `careplans`, `devices`,
 `imaging_studies`, `immunizations`, `procedures`, `supplies`, plus
 `ground_truth_attributes.csv` / `ground_truth_conditions.csv`.
@@ -40,16 +46,18 @@ All CSV tables are produced, including `allergies`, `careplans`, `devices`,
 java -version                                  # must say 17 or higher
 git clone https://github.com/MasoumehBabazadeh/Synthea.git && cd Synthea
 pip install -r requirements.txt                # pyyaml, pandas, numpy
-python -m omansynth run --population 1000 --seed 1
+python -m omansynth run --population 30 --seed 42 --formats all
 ```
 
 That single command builds the Oman setup, runs Synthea, post-processes,
-validates and writes the dashboard. 1,000 patients take a minute or two.
+validates and writes the dashboard. Full exports can use hundreds of MB for
+30 people. For large populations use `--formats csv` to retain all tables
+without generating thousands of individual documents.
 Run it from the repository folder; `pip install -e .` also gives you an
 `omansynth` command that works from anywhere.
 
-The first run downloads the pinned Synthea release jar (~200 MB) into
-`engine/` and checks its SHA-256. To use a jar you already have, set
+The first run downloads the latest Synthea release jar (~200 MB) into
+`engine/` and warns if its SHA-256 differs from the reference build. To use a jar you already have, set
 `SYNTHEA_JAR=/path/to/synthea-with-dependencies.jar`.
 
 Output goes to `output/` (a previous run there is replaced; a non-empty
@@ -57,7 +65,11 @@ folder that is not an omansynth output is never deleted):
 
 ```
 output/
-  csv/                       Synthea CSV tables (+ ground truth)
+  csv/                       native tables, care teams, referrals and ground truth
+  care_events.ndjson         patient-level referral and encounter IDs
+  care_pathways.json         care scenario used for this run
+  fhir/  json/  ccda/        R4 bundles, module histories and clinical documents
+  notes/  symptoms/  text/  text_encounters/
   validation/                validation_report.md, validation_prevalence.csv,
                              validation_population_pyramid.csv
   dashboard/                 epidemiology_dashboard.html (+ .json, disease_prevalence_adults.csv)
@@ -71,7 +83,7 @@ output/
 | step | needed? | why / when |
 |---|---|---|
 | `python -m omansynth run` | **yes** | the only command needed to make data |
-| `java/build.sh` | no | the ground-truth exporter jar is prebuilt in `java/` (needs a JDK, not just a JRE) |
+| `java/build.sh` | no | the simulation and exporter jar is prebuilt in `java/` (needs a JDK, not just a JRE) |
 | `python -m omansynth calibrate` | no | factors are already fitted in `config/calibration/factors.yaml`; rerun only after changing epidemiology YAMLs |
 | `python -m omansynth prepare-data` | no | `data/derived/` is committed; rerun only after editing `data/raw/` |
 | `python -m omansynth build` | no | `run` builds automatically; use it only to inspect the generated modules |
@@ -101,6 +113,10 @@ C = GCC/MENA, D = assumption). [docs/PARAMETERS.md](docs/PARAMETERS.md) lists th
 
 ### Where are the modules?
 
+The Java [care module](java/src/main/java/om/synthea/care/CareModule.java)
+runs alongside the stock and locally generated disease modules. Edit
+[care_pathways.json](config/care_pathways.json) to change referral rules.
+
 Modules come from three places and are combined at build time:
 
 1. **Upstream Synthea modules** are inside the pinned jar, not in this repo. Each one is
@@ -126,7 +142,8 @@ same files are in `build/run_<scope>_<seed>/modules/`. Each run's
 | `-p/--population N` | number of living patients | 1000 |
 | `-s/--seed N` | random seed (reproducible) | 2025 |
 | `--scope omani\|non_omani\|total` | Omani nationals, expatriates or whole resident population | omani |
-| `--formats csv` / `--formats all` / `--formats csv fhir` | export formats (`all` = CSV + FHIR R4 + C-CDA + text) | csv |
+| `--formats csv` / `--formats all` / `--formats csv fhir` | export formats including notes, symptoms, JSON history, CSV, text, FHIR R4 and C-CDA | all |
+| `--no-care-teams` | disable specialist simulation | care teams enabled |
 | `--csv-files patients conditions ...` | keep only some CSV tables | all |
 | `--reference-date YYYYMMDD` | ages anchored and simulation stopped here | 20251231 |
 | `--include-deceased` | also export patients who died | off |
@@ -146,20 +163,22 @@ python -m omansynth build                               # only write overlay + m
 python -m omansynth calibrate -p 4000 --iterations 2    # refit calibration factors
 python -m omansynth prepare-data                        # re-derive the 2025 population pyramid
 python scripts/generate_docs.py                         # regenerate docs/PARAMETERS.md & MODULES.md
-java/build.sh                                           # rebuild the ground-truth exporter jar
+java/build.sh                                           # rebuild the simulation and exporter jar
 ```
 
 Several datasets for averaging: run with different seeds, e.g.
-`for s in 1 2 3 4 5; do python -m omansynth run -p 5000 -s $s --output-dir output/seed_$s; done`.
+`for s in 1 2 3 4 5; do python -m omansynth run --formats csv -p 5000 -s $s --output-dir output/seed_$s; done`.
 
-### Validation snapshot
+### Validation snapshot before specialist simulation
 
 Three independent datasets of 4,000 living Omani patients (seeds 1-3) against
 116 age-sex-specific targets (STEPS 2025 Omani, MOH, Cancer Registry,
 genetic surveys): weighted mean absolute error **2.0-2.3 percentage points**,
 mean absolute error 1.6 pp, median 1.1 pp; population pyramid within ~0.3 pp
 in every 5-year band.  Full tables: [docs/VALIDATION.md](docs/VALIDATION.md).
-A 200-patient sample of the output is in `examples/sample_200_patients/`.
+The original `examples/sample_200_patients/` contains 198 exported patients.
+These historical results predate the care module. Validate new populations
+against the targets before making prevalence comparisons.
 
 ### Epidemiological check dashboard
 
@@ -203,17 +222,16 @@ config/*.yaml  data/raw (official tables)
    properties.py   synthea.properties (exports, ground-truth attributes)
       |
       v
- Synthea (pinned jar) + java/oman-synthea-ext.jar (ground-truth exporter)
+ Synthea + java/oman-synthea-ext.jar (care module and patient exporters)
       |
       v
  postprocess.py (nationality labels, tidy ground truth) -> analysis/validate.py (report)
                                                          -> analysis/dashboard.py (HTML check)
 ```
 
-Nothing in the upstream Synthea jar is modified: Oman resources are placed
-ahead of the jar on the classpath, Oman modules are passed with `-d`, and
-every change to an upstream module is a declarative, documented operation
-(`config/epidemiology/module_tuning.yaml`, `cardiometabolic.yaml`).
+The extension loads Oman resources ahead of the upstream jar on the classpath.
+The generator loads local disease modules and adds a patient-specific care
+module before the first simulation step. See [care teams](docs/CARE_TEAMS.md).
 
 * [docs/METHODS.md](docs/METHODS.md) - methodology, data sources, evidence tiers, limitations
 * [docs/PARAMETERS.md](docs/PARAMETERS.md) - every parameter with its source (generated)
@@ -230,7 +248,7 @@ data/derived/      2025 Omani population pyramid
 data/reference/    wilayats, MOH hospitals, Omani names, expatriate age structure
 modules/vendor/    15 TIET-AI (PySynthea) modules, Apache-2.0, unmodified
 omansynth/         Python package (build/, analysis/, data_prep/, pipeline, cli)
-java/              ground-truth PatientExporter (source + prebuilt jar)
+java/              care simulation and exporters (source + prebuilt jar)
 scripts/           data extraction & documentation helpers
 tests/             unit tests (pytest)
 docs/              methods, parameters, modules, validation, translations
