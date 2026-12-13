@@ -8,11 +8,11 @@ python -m omansynth run -p 200 -s 42 --formats csv --output-dir output/tables
 python -m omansynth run -p 200 -s 42 --formats csv --no-care-teams --output-dir output/baseline
 ```
 
-The third command runs the upstream generator with the Oman disease modules and no added care pathway. Use separate output folders. The original example under `examples/sample_200_patients` predates this feature and contains 198 exported patients. Regenerate to see specialist records.
+The third command retains the Oman population generator and disease modules while disabling specialist simulation. Use separate output folders. The original example under `examples/sample_200_patients` predates this feature and contains 198 exported patients. Regenerate to see specialist records.
 
 ## What runs inside Synthea
 
-`OmanGenerator` extends the upstream Generator. Its updatePerson method attaches a new CareModule to each patient's currentModules before the simulation loop. Each step follows Synthea's disease modules. The module looks for an active chart condition attached to a real diagnosis encounter. It creates a referral once per episode and role. A hidden disease attribute or isolated risk factor cannot trigger the diabetes pathway. Diabetic kidney referrals also require an active recorded type 1 or type 2 diagnosis. The upstream modules can still record kidney disease earlier.
+`OmanGenerator` extends the upstream Generator. Its updatePerson method attaches a new CareModule to each patient's currentModules before the simulation loop. Each step follows Synthea's disease modules. The module looks for an active chart condition attached to a real diagnosis encounter. It applies referral_probability once per eligible episode and role. The default is 1. The exporter also records the diagnosis encounter and available clinician for conditions without a referral. A hidden disease attribute or isolated risk factor cannot trigger the diabetes pathway. Diabetic kidney referrals also require an active recorded type 1 or type 2 diagnosis. The upstream modules can still record kidney disease earlier.
 
 The module chooses the nearest available health centre or hospital of the configured type by coordinate distance. Each participating facility has at least one clinician per configured specialty. The module expands the GP and nursing pools using ministry workforce ratios. A stable patient and specialty hash selects the clinician within each pool. The Synthea nursing specialty is a proxy for all nursing staff. Staff have distinct Synthea identifiers, names, specialties and organizations. These names and simulated NPIs do not identify actual staff. A provider can have zero visits. Facility and provider utilization follows Synthea's own counting rules.
 
@@ -22,19 +22,50 @@ Every visit records its purpose as a reason-for-visit observation. Dietetics mea
 
 ## Editable scenarios
 
-Edit [care_pathways.json](../config/care_pathways.json). The run copies the configuration to its output. No Java rebuild is needed for scheduling changes.
+Edit [care_pathways.json](../config/care_pathways.json). The run copies the configuration to its output. No Java rebuild is needed for scheduling changes. The table lists the default roles. See the JSON for exact diagnosis codes, probabilities and timing. The transport_attendance_delta setting modifies attendance for people without vehicle access and defaults to zero.
 
 | Pathway | Care roles |
 |---|---|
-| Type 1 or type 2 diabetes | Diabetes nurse, registered dietitian, endocrinologist, ophthalmologist |
-| Diabetic kidney disease | Nephrologist after charted diabetes |
-| CKD stages 3 to 5 | Nephrologist and renal nurse |
+| Diabetes | Diabetes nurse, Registered dietitian, Endocrinologist, Ophthalmologist |
+| Diabetic kidney disease | Nephrologist |
+| Chronic kidney disease stages 3 to 5 | Nephrologist, Renal nurse |
 | Hypertension | Primary care nurse |
 | Asthma | Respiratory nurse |
 | Coeliac disease | Registered dietitian |
 | Cirrhosis | Hepatologist |
 | Epilepsy | Neurologist |
-| Selected cancers | Oncologist and oncology nurse |
+| Cancer | Oncologist, Oncology nurse |
+| Coronary disease | Cardiologist |
+| Heart failure | Cardiologist |
+| Atrial fibrillation | Cardiologist |
+| Valvular heart disease | Cardiologist |
+| Stroke | Neurologist |
+| Parkinson disease | Neurologist |
+| Multiple sclerosis | Neurologist |
+| Migraine | Neurologist |
+| Dementia | Community nurse |
+| Chronic respiratory disease | Pulmonologist |
+| Sleep apnoea | Pulmonologist |
+| Pneumonia | Respiratory nurse |
+| Chronic viral hepatitis | Hepatologist |
+| Inflammatory bowel disease | Gastroenterologist |
+| Reflux disease | Gastroenterologist |
+| MASLD | Registered dietitian |
+| Dyslipidaemia | Registered dietitian |
+| Obesity | Registered dietitian |
+| Haemoglobin disorders | Haematologist |
+| G6PD deficiency | Genetics nurse |
+| Iron deficiency anaemia | Primary care nurse |
+| Glaucoma | Ophthalmologist |
+| Psoriasis | Dermatologist |
+| Inflammatory joint disease | Rheumatologist |
+| Bone and joint disease | Orthopaedic specialist |
+| Depression and anxiety | Psychiatrist |
+| Bipolar disorder | Psychiatrist |
+| Polycystic ovary syndrome | Gynaecologist |
+| HIV | Infectious disease specialist |
+| Developmental support | Community nurse |
+| Early chronic kidney disease | Renal nurse |
 
 For diabetes the initial targets are 7, 14, 28 and 90 days after recognition, respectively. A zero repeat interval means one visit. A follow-up is scheduled from the previous completed visit. A resolving condition stops future appointments. An order can remain pending when the record ends. The default attendance rate is 0.777. Hospital appointments use a lookup by elapsed days from booking, and an explicit visit-level attendance value takes precedence. Remove the hospital bands and visit overrides to use a single rate for all appointments. A missed visit is rebooked after retry_days. The default education_attendance_delta is zero. A positive value increases diabetes attendance after nurse education, capped at 1. Medication review can be disabled with medication_review.
 

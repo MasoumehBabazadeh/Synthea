@@ -65,3 +65,16 @@ foreign_birthplaces:          # used only for expatriates
   english: ["London,England,GB"]
   spanish: ["Madrid,Madrid,ES"]
   other: ["Kathmandu,Bagmati,NP", "Colombo,Western,LK"]
+
+# Weighted characteristics of respondents to the general healthy eating questionnaire.
+# Source: MOH Nutrition-Related Knowledge, Attitudes and Practices Survey, 2023
+# p. 38, Table 11, 1,084 Omani adults aged 19–60.
+# https://www.moh.gov.om/media/fhtfl200/nutrition-related-knowledge-attitudes-and-practices-survey-2023-sultanate-of-oman.pdf
+adult_survey:
+  min_age: 19
+  max_age: 60
+  education_pct: {primary: 3.7, elementary: 10.8, secondary: 49.2, diploma: 15.6, bachelors_plus: 20.7}
+  household_income_omr_pct: {under_200: 18.4, 200_499_omr: 32.5, 500_999_omr: 19.3, 1000_plus: 11.2, unknown: 18.5}
+# Region-specific overrides may replace individual national proxy probabilities.
+# Keys must match the names in data/reference/wilayats.csv.
+social_by_governorate: {}

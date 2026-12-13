@@ -41,7 +41,7 @@ def _common(p: argparse.ArgumentParser) -> None:
                    help="keep only these CSV tables, e.g. patients conditions [all]")
     g = p.add_argument_group("optional steps (all on by default; skip to save time)")
     g.add_argument("--no-care-teams", action="store_true",
-                   help="use the original Synthea generator without the specialist module")
+                   help="keep population localization and skip the care module")
     g.add_argument("--no-ground-truth", action="store_true",
                    help="skip ground_truth_*.csv (true vs diagnosed status)")
     g.add_argument("--no-validate", action="store_true",
@@ -49,6 +49,8 @@ def _common(p: argparse.ArgumentParser) -> None:
     g.add_argument("--no-dashboard", action="store_true",
                    help="skip the HTML epidemiology dashboard")
     g = p.add_argument_group("advanced")
+    g.add_argument("--module-source", choices=["synthea", "tietai"],
+                   help="preferred source for shared GMF modules (default synthea)")
     g.add_argument("--config", type=Path, help="alternative pipeline YAML "
                    "[config/pipeline.yaml]")
     g.add_argument("--java-heap", help="Java max heap, raise for big populations [4g]")
@@ -57,7 +59,7 @@ def _common(p: argparse.ArgumentParser) -> None:
 
 
 def _cfg(a) -> RunConfig:
-    over = dict(population=a.population, seed=a.seed, clinician_seed=a.clinician_seed,
+    over = dict(module_source=a.module_source, population=a.population, seed=a.seed, clinician_seed=a.clinician_seed,
                 scope=a.scope, reference_date=a.reference_date, output_dir=a.output_dir,
                 formats=a.formats, csv_files=a.csv_files, include_deceased=a.include_deceased,
                 years_of_history=a.years_of_history, java_heap=a.java_heap,
@@ -83,6 +85,7 @@ def main(argv=None) -> int:
     r = sub.add_parser("run", help="build + simulate + post-process + validate + dashboard "
                        "(the only command most users need)")
     _common(r)
+    r.add_argument("--batch-size", type=int, help="split into separate CSV cohorts with distinct seeds")
     b = sub.add_parser("build", help="only write the Oman overlay and all modules to "
                        "build/manual/ (to inspect them; not needed before run)")
     _common(b)
@@ -105,7 +108,9 @@ def main(argv=None) -> int:
     a = ap.parse_args(argv)
 
     if a.cmd == "run":
-        print(json.dumps(run(_cfg(a)), indent=2))
+        from .batches import run_batches
+        result = run(_cfg(a)) if a.batch_size is None else run_batches(_cfg(a), a.batch_size)
+        print(json.dumps(result, indent=2))
     elif a.cmd == "build":
         cfg = _cfg(a)
         ov, mods = build(cfg, BUILD / "manual")

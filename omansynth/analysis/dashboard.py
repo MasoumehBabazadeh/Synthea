@@ -70,7 +70,8 @@ class Data:
         alive = p["DEATH"].isna() | (p["DEATH"] > self.ref)
         self.deceased = p[~alive]
         p = p[alive].copy()
-        p["AGE"] = ((self.ref - p["BIRTH"]).dt.days / 365.25).astype(int)
+        from .prevalence import attained_age
+        p["AGE"] = attained_age(p["BIRTH"], self.ref)
         p = p[p["AGE"] >= 0]
         self.p = p.set_index("Id")
         self.adults = self.p[self.p["AGE"] >= 18]
@@ -415,7 +416,19 @@ def allergies(d: Data) -> dict:
 # --------------------------------------------------------------------------- #
 def compute(csv_dir: Path, reference_date: str | None = None) -> dict:
     d = Data(csv_dir, reference_date)
-    out = {"meta": {"source": Path(csv_dir).name,
+    coverage = d.dir.parent / "localization" / "coverage.json"
+    local = json.loads(coverage.read_text()) if coverage.exists() else None
+    if local and (local["reference_date"] != str(d.ref.date()) or local["n"] != len(d.p)):
+        local = None
+    report = d.dir.parent / "validation" / "validation_prevalence.csv"
+    if local and report.is_file():
+        from .validate import score
+        targets = pd.read_csv(report).dropna(subset=["simulated"])
+        if not targets.empty:
+            local["fit"] = score(targets)
+            local["targets"] = json.loads(targets.sort_values(
+                "abs_error_pp", ascending=False).to_json(orient="records"))
+    out = {"localization": local, "meta": {"source": Path(csv_dir).name,
                     "reference_date": str(d.ref.date()),
                     "generated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
                     "adult_definition": "living patients aged 18+ at the reference date",

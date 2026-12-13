@@ -41,6 +41,8 @@ def fhir_links(file: Path, patient: str, rows: list[dict]) -> None:
         if r["closed"]:
             period["end"] = stamp(r["closed"])
         reason = [{"coding": [{"system": "http://snomed.info/sct", "code": r["code"]}]}]
+        if not r.get("system", "SNOMED-CT").upper().startswith("SNOMED"):
+            reason = [{"text": r["pathway"]}]
         origin = encounters.get(r["origin"])
         requester = (origin["participant"][0]["individual"]
                      if origin and origin.get("participant") else None)
@@ -55,6 +57,8 @@ def fhir_links(file: Path, patient: str, rows: list[dict]) -> None:
                 team["encounter"] = {"reference": "urn:uuid:" + r["origin"]}
             teams[r["team"]] = team
             append(team)
+        if "referral" not in r:
+            continue
         seen = r["encounters"]
         order = dict(resourceType="ServiceRequest", id=r["referral"], intent="order",
                      status="completed" if seen else ("revoked" if r["closed"] else "active"),
@@ -101,21 +105,24 @@ def export_care(out: Path, formats: list[str]) -> dict:
         trace = stack.enter_context((out / "care_events.ndjson").open(encoding="utf8"))
         for line in trace:
             obj = json.loads(line)
-            pid, rows = obj["patient"], obj["referrals"]
+            pid, rows = obj["patient"], obj["referrals"] + obj.get("diagnoses", [])
             stats["patients"] += 1
             if want_fhir and rows:
                 fhir_links(out / "fhir" / (pid + ".json"), pid, rows)
             teams = set()
             for r in rows:
-                team, rid, code = r["team"], r["referral"], r["code"]
+                team, rid, code = r["team"], r.get("referral"), r["code"]
                 start, stop = stamp(r["ordered"]), stamp(r["closed"])
-                visit, seen = r["visit"], r["encounters"]
                 if team not in teams:
                     teams.add(team)
                     emit("care_teams", team, pid, r["pathway"], code, r["origin"], start, stop)
                     if r["referrer"]:
                         emit("care_team_members", team, pid, "Diagnosing clinician",
                              r["referrer"], start, stop)
+                if rid is None:
+                    stats["diagnosis_only_teams"] += 1
+                    continue
+                visit, seen = r["visit"], r["encounters"]
                 if seen:
                     emit("care_team_members", team, pid, visit["role"], r["provider"],
                          stamp(r["times"][seen[0]]), stop)

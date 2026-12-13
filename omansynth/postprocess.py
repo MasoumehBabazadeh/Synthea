@@ -94,12 +94,12 @@ def ground_truth_long(csv_dir: Path) -> None:
         if spec["truth"] not in gt.columns:
             continue
         col = gt[spec["truth"]]
-        true_ids = col[col.notna() & (col.str.lower() != "false")].index
+        true_ids = set(col[col.notna() & (col.str.lower() != "false")].index)
         dx = first[first.index.get_level_values("CODE").isin(spec["codes"])]
         dx_first = dx.groupby(level="PATIENT").min()
         ids = set(true_ids) | set(dx_first.index)
         for pid in ids:
-            rows.append((pid, key, pid in set(true_ids), pid in dx_first.index,
+            rows.append((pid, key, pid in true_ids, pid in dx_first.index,
                          dx_first.get(pid, "")))
     out = pd.DataFrame(rows, columns=["PATIENT", "CONDITION", "TRUE_STATUS",
                                       "RECORDED_IN_EHR", "FIRST_RECORDED"])

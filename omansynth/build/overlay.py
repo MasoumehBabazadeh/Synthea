@@ -151,13 +151,20 @@ def write_geography(root: Path) -> None:
         for i, r in enumerate(wil, start=1):
             w.writerow([r["postal_code"], r["wilayat"], STATE_ABBR, r["lat"], r["lon"],
                         f"99{i:03d}", r["governorate"].upper(), f"99{i:03d}", "99.0"])
-    sd = yaml.safe_load(open(EPI / "demographics.yaml"))["social_determinants"]
+    config = yaml.safe_load((EPI / "demographics.yaml").read_text())
+    default = config["social_determinants"]
+    overrides = config.get("social_by_governorate", {})
     govs = sorted({r["governorate"] for r in wil})
+    if set(overrides) - set(govs):
+        raise ValueError("Unknown SDOH governorate")
     with open(geo / "sdoh.csv", "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["FIPS_CODE", "COUNTY_CODE", "COUNTY", "ST", "STATE", "FOOD_INSECURITY",
                     "SEVERE_HOUSING_COST_BURDEN", "UNEMPLOYED", "NO_VEHICLE_ACCESS", "UNINSURED"])
         for i, g in enumerate(govs, start=1):
+            sd = {**default, **overrides.get(g, {})}
+            if sd.keys() != default.keys() or not all(0 <= x <= 1 for x in sd.values()):
+                raise ValueError(f"Invalid social determinant for {g}")
             w.writerow([f"99{i:03d}", f"{i:03d}", g, STATE_ABBR, STATE.upper(),
                         sd["food_insecurity"], sd["severe_housing_cost_burden"],
                         sd["unemployed"], sd["no_vehicle_access"], sd["uninsured"]])

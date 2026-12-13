@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import hashlib
 import shutil
 import time
 from dataclasses import dataclass, field
@@ -13,6 +14,7 @@ from .paths import BUILD, CONFIG, EPI, ROOT
 from .build.engine import engine_identity, ensure_jar, ext_jar, run_synthea
 from .build.modules import build_modules, load_factors
 from .build.overlay import build_overlay
+from .build.population import population_profile
 from .build.properties import ALL_CSV, write_properties
 from . import care, postprocess
 
@@ -35,6 +37,7 @@ class RunConfig:
     care_teams: bool = True
     validate: bool = True
     dashboard: bool = True
+    module_source: str = "synthea"
     care_repeat_scale: float | None = None
     factors_file: str | None = None
 
@@ -78,7 +81,9 @@ def build(cfg: RunConfig, workdir: Path) -> tuple[Path, Path]:
     ensure_jar()
     overlay = build_overlay(workdir / "overlay", cfg.scope)
     factors = load_factors(Path(cfg.factors_file) if cfg.factors_file else None)
-    manifest = build_modules(workdir / "modules", factors)
+    manifest = build_modules(workdir / "modules", factors, cfg.module_source)
+    (workdir / "applied_factors.json").write_text(json.dumps(factors, sort_keys=True, indent=2))
+    (workdir / "population_profile.json").write_text(json.dumps(population_profile(cfg.scope)))
     if cfg.care_teams:
         shutil.copy(CONFIG / "care_pathways.json", workdir / "care_pathways.json")
         if cfg.care_repeat_scale is not None:
@@ -98,11 +103,12 @@ def run(cfg: RunConfig) -> dict:
     t0 = time.time()
     out = Path(cfg.output_dir)
     out = out if out.is_absolute() else ROOT / out
-    workdir = BUILD / f"run_{cfg.scope}_{cfg.seed}"
+    token = hashlib.sha256(str(out.resolve()).encode()).hexdigest()[:12]
+    workdir = BUILD / f"run_{cfg.scope}_{cfg.seed}_{token}"
     if workdir.exists():
         shutil.rmtree(workdir)
     overlay, modules = build(cfg, workdir)
-    if cfg.care_teams and not ext_jar().is_file():
+    if not ext_jar().is_file():
         raise RuntimeError("Missing Oman simulation extension. Run java/build.sh.")
     if out.exists() and any(out.iterdir()):
         # Only ever wipe a folder that is recognisably a previous omansynth output.
@@ -121,9 +127,6 @@ def run(cfg: RunConfig) -> dict:
     with open(props, "a") as f:
         f.write(f"lifecycle.quit_smoking.baseline = {tob['quit_probability_per_week']}\n")
         f.write("lifecycle.quit_smoking.timestep_delta = 0.0\n")
-    if not ext_jar().exists():
-        print("[pipeline] WARNING: java/oman-synthea-ext.jar missing - run java/build.sh to "
-              "enable the ground-truth export")
     rc = run_synthea(overlay=overlay.resolve(), modules_dir=modules.resolve(),
                      properties=props.resolve(), population=cfg.population, seed=cfg.seed,
                      clinician_seed=cfg.clinician_seed, reference_date=cfg.reference_date,
@@ -135,6 +138,9 @@ def run(cfg: RunConfig) -> dict:
     summary = {"population": cfg.population, "seed": cfg.seed, "scope": cfg.scope,
                "reference_date": cfg.reference_date, "output": str(out)}
     summary["engine"] = engine_identity()
+    summary["module_source"] = cfg.module_source
+    shutil.copy(workdir / "applied_factors.json", out / "applied_factors.json")
+    shutil.copy(workdir / "population_profile.json", out / "population_profile.json")
     summary["clinician_seed"] = cfg.clinician_seed
     (out / "engine.json").write_text(json.dumps(summary["engine"], indent=2))
     summary["exported_patients"] = care.check_exports(out, cfg)
@@ -146,6 +152,11 @@ def run(cfg: RunConfig) -> dict:
             raise RuntimeError("Missing patient care records. Inspect synthea_run.log.")
     if csv_dir.exists() and (csv_dir / "patients.csv").is_file():
         postprocess.finalize_csv(csv_dir, cfg)
+        if cfg.reference_date:
+            from .analysis.localization import summarize
+            manifest = json.loads((workdir / "module_manifest.json").read_text())
+            summary["localization"] = summarize(out, cfg.reference_date, manifest,
+                                                 cfg.scope, cfg.module_source)
         if cfg.validate and cfg.reference_date:
             from .analysis.validate import write_report
             summary["validation"] = write_report(csv_dir, cfg.reference_date, out / "validation",

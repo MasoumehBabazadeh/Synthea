@@ -40,10 +40,36 @@ public final class CareExporter implements PatientExporter {
           rows.add(r);
         }
       }
+      // Conditions without a referral still have a diagnosing encounter. Do
+      // not infer additional participants or create billable follow-ups.
+      Set<String> linked = new HashSet<>();
+      rows.forEach(r -> linked.add(r.team));
+      List<Map<String, Object>> diagnoses = new ArrayList<>();
+      for (var e : p.record.encounters) {
+        for (var dx : e.conditions) {
+          if (dx.codes.isEmpty() || "314529007".equals(dx.codes.get(0).code)) {
+            continue;
+          }
+          String team = CareModule.id("oman-team-" + dx.uuid);
+          if (!linked.add(team)) {
+            continue;
+          }
+          var code = dx.codes.get(0);
+          long closed = dx.stop;
+          if (p.attributes.get(Person.DEATHDATE) instanceof Long death && death <= stopTime
+              && (closed == 0 || death < closed)) {
+            closed = death;
+          }
+          diagnoses.add(Map.of("team", team, "origin", e.uuid.toString(),
+              "pathway", Objects.toString(code.display, code.code), "code", code.code,
+              "system", Objects.toString(code.system, ""), "ordered", dx.start,
+              "closed", closed, "referrer", e.clinician == null ? "" : e.clinician.getResourceID()));
+        }
+      }
       Path file = Path.of(Config.get("exporter.baseDirectory"), "care_events.ndjson");
       try {
         Files.writeString(file, JSON.toJson(Map.of("patient", p.attributes.get(Person.ID),
-            "referrals", rows)) + "\n", StandardOpenOption.CREATE, StandardOpenOption.APPEND);
+            "referrals", rows, "diagnoses", diagnoses)) + "\n", StandardOpenOption.CREATE, StandardOpenOption.APPEND);
       } catch (IOException e) {
         throw new UncheckedIOException(e);
       }

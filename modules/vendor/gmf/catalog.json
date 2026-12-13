@@ -1,0 +1,1018 @@
+{
+ "synthea": "0857400eacbbecc5a67c7d05740efa227d22db39",
+ "tietai": "e0977c49e6c8d4063e501d49d5ef3dd81953f1ac",
+ "modules": {
+  "AIS_From_School_Screening_to_SOSORT_Recommendations.json": {
+   "synthea": "1cb2c3e5fde7c71a575352eb0313471d7a7348b7"
+  },
+  "acute_myeloid_leukemia.json": {
+   "synthea": "da4470c473c088d031990251a46a352c1ca1b51d",
+   "tietai": "7486ac42b21dc7a945e3befb3924c722a3e4aab9"
+  },
+  "allergic_rhinitis.json": {
+   "synthea": "b4d217a24d29e6784d4425f08b94ca32a945dcf2",
+   "tietai": "b4d217a24d29e6784d4425f08b94ca32a945dcf2"
+  },
+  "allergies.json": {
+   "synthea": "1309eedfb390766b9f667559584a5a46e433ca83",
+   "tietai": "1309eedfb390766b9f667559584a5a46e433ca83"
+  },
+  "allergies/allergy_panel.json": {
+   "synthea": "e8ffa46950b11b613a34281deae57fa03b425471",
+   "tietai": "e8ffa46950b11b613a34281deae57fa03b425471"
+  },
+  "allergies/drug_allergy_incidence.json": {
+   "synthea": "a6d1f61e479117b7e53de805d90597a0a7ecdffb",
+   "tietai": "a6d1f61e479117b7e53de805d90597a0a7ecdffb"
+  },
+  "allergies/environmental_allergy_incidence.json": {
+   "synthea": "2d179c612da351912348e30622babdc83be06317",
+   "tietai": "2d179c612da351912348e30622babdc83be06317"
+  },
+  "allergies/food_allergy_incidence.json": {
+   "synthea": "58dfc28bac0f3919e1969b5e933826236e1d617b",
+   "tietai": "58dfc28bac0f3919e1969b5e933826236e1d617b"
+  },
+  "allergies/immunotherapy.json": {
+   "synthea": "c8a28e267ad5124861079edd38f8a92e7373f5cd",
+   "tietai": "c8a28e267ad5124861079edd38f8a92e7373f5cd"
+  },
+  "allergies/outgrow_env_allergies.json": {
+   "synthea": "3bdeedfe7db23bc1d80dd32b5d94a974c2254043",
+   "tietai": "3bdeedfe7db23bc1d80dd32b5d94a974c2254043"
+  },
+  "allergies/outgrow_food_allergies.json": {
+   "synthea": "8a431dd01143e2e755476b971824ce7f383fc564",
+   "tietai": "8a431dd01143e2e755476b971824ce7f383fc564"
+  },
+  "allergies/severe_allergic_reaction.json": {
+   "synthea": "c48116258627a89387c73b49df4fd804f0716eff",
+   "tietai": "c48116258627a89387c73b49df4fd804f0716eff"
+  },
+  "anemia/anemia_sub.json": {
+   "synthea": "8f19dcb4ebc579e30937509801ddd9c81bc0b89b",
+   "tietai": "5d2ed387d0fff45ff2573d1e72bd98d13d83b74d"
+  },
+  "anemia___unknown_etiology.json": {
+   "synthea": "f90cdc211c9cdca303a26b669b848e41f6c31d03",
+   "tietai": "f90cdc211c9cdca303a26b669b848e41f6c31d03"
+  },
+  "appendicitis.json": {
+   "synthea": "06e1b84771856cb5fc5ccd9d000f32c6ae449b82",
+   "tietai": "06e1b84771856cb5fc5ccd9d000f32c6ae449b82"
+  },
+  "asthma.json": {
+   "synthea": "53b3c5e7104c36686f8360774543a3d9d03e78dd",
+   "tietai": "2e6e2b331f6a5f6ad9b6c58c5402fcd13b7b1117"
+  },
+  "atopy.json": {
+   "synthea": "627077e83ee14fe65a18a1f3ae48dbd3a8c834f6",
+   "tietai": "627077e83ee14fe65a18a1f3ae48dbd3a8c834f6"
+  },
+  "atrial_fibrillation.json": {
+   "synthea": "5e6627375f3c59dd4c47b2e6b9408a44f466773a",
+   "tietai": "70ea5e85cc2cf1db4a510bc60b7b00841dd23014"
+  },
+  "attention_deficit_disorder.json": {
+   "synthea": "afe6792ad5c7b1c9d41325b72afbaba0c1836790",
+   "tietai": "afe6792ad5c7b1c9d41325b72afbaba0c1836790"
+  },
+  "bone_marrow_transplant.json": {
+   "synthea": "63dccc7a92f5d6ef23c763237f58bead5cfdce78",
+   "tietai": "07e7550fb51dc41da6cda60ce20dc03e2e9d7c9a"
+  },
+  "breast_cancer.json": {
+   "synthea": "5f82b3694371746b0cddd9f342a2541bbef7b676",
+   "tietai": "5f82b3694371746b0cddd9f342a2541bbef7b676"
+  },
+  "breast_cancer/chemotherapy_breast.json": {
+   "synthea": "acfc987eaed324db4d22b395acfc760be0ff6070",
+   "tietai": "acfc987eaed324db4d22b395acfc760be0ff6070"
+  },
+  "breast_cancer/hormone_diagnosis.json": {
+   "synthea": "ea0400f5bfdc4ff4d43b77703be1408902e5b2ca",
+   "tietai": "a30b449424abb6de74fb42cec356d836b108d4f2"
+  },
+  "breast_cancer/hormonetherapy_breast.json": {
+   "synthea": "332c2f0c77372296dc0f594cde84fb03bf787bee",
+   "tietai": "8f7c4153ba7a9aab6f5237077dc33992c110b393"
+  },
+  "breast_cancer/surgery_therapy_breast.json": {
+   "synthea": "278b246d41ce2f45cbb02a8b9b488912834d87df",
+   "tietai": "278b246d41ce2f45cbb02a8b9b488912834d87df"
+  },
+  "breast_cancer/tnm_diagnosis.json": {
+   "synthea": "f67ca77b2d8efa0cdaea3b994a1b690d5c53c5a1",
+   "tietai": "f67ca77b2d8efa0cdaea3b994a1b690d5c53c5a1"
+  },
+  "bronchitis.json": {
+   "synthea": "fb534bdb5e88f65a8bdfe204ab2ae27c7d095337",
+   "tietai": "fb534bdb5e88f65a8bdfe204ab2ae27c7d095337"
+  },
+  "cerebral_palsy.json": {
+   "synthea": "61ed5644d1b428317adf8449a2fd15dc0c85842b",
+   "tietai": "e435b0155d9b498a14d302b7ceaca3307881f0fa"
+  },
+  "chronic_kidney_disease.json": {
+   "synthea": "78dd55d3ce796193fa360ecfbe0b952e3fc05593",
+   "tietai": "78dd55d3ce796193fa360ecfbe0b952e3fc05593"
+  },
+  "colorectal_cancer.json": {
+   "synthea": "15957ea02e751ec3f8f56586c0b59e8bc3854ee1",
+   "tietai": "afe61d07c4b146838ad45c1b2ac7558a53d9b383"
+  },
+  "congestive_heart_failure.json": {
+   "synthea": "38688d23eff403393e061bbe3067efe5642b86ab",
+   "tietai": "38688d23eff403393e061bbe3067efe5642b86ab"
+  },
+  "contraceptive_maintenance.json": {
+   "synthea": "fe3a0adc07d6d07c53bf7d0e0257032c2569fa8f",
+   "tietai": "939c6a0fac955b7aa41620f5b426d72cc790ea08"
+  },
+  "contraceptives.json": {
+   "synthea": "25264d7fcf6f986b9fff30885c3e77382b5c1c1e",
+   "tietai": "25264d7fcf6f986b9fff30885c3e77382b5c1c1e"
+  },
+  "contraceptives/clear_contraceptive.json": {
+   "synthea": "9f47bdb786e0f4091f7796d607e84fac84f7a23e",
+   "tietai": "9f47bdb786e0f4091f7796d607e84fac84f7a23e"
+  },
+  "contraceptives/female_sterilization.json": {
+   "synthea": "9e59ed0479a47163cc886b106b87dd06ca51ea97",
+   "tietai": "9e59ed0479a47163cc886b106b87dd06ca51ea97"
+  },
+  "contraceptives/implant_contraceptive.json": {
+   "synthea": "f7f319076278327f1ec1b1a4d66196b8470b788a",
+   "tietai": "1b1b05d01561d504f5d4d94f73ad43c722724fec"
+  },
+  "contraceptives/injectable_contraceptive.json": {
+   "synthea": "8e0eceb6166df907c5ca2fb459a94ed391b5684b",
+   "tietai": "8e0eceb6166df907c5ca2fb459a94ed391b5684b"
+  },
+  "contraceptives/intrauterine_device.json": {
+   "synthea": "339930f2f257b9da8b2abdc64c6bc963e35414ec",
+   "tietai": "b7a75a239c392bf377a4acb9eafbdbc79d00f1f1"
+  },
+  "contraceptives/male_sterilization.json": {
+   "synthea": "9fcd404148aac4ce56ddf44a42cc4fc914b3e57d",
+   "tietai": "9fcd404148aac4ce56ddf44a42cc4fc914b3e57d"
+  },
+  "contraceptives/oral_contraceptive.json": {
+   "synthea": "570df5e8cf4be96f10a43e931d115a3340e8675b",
+   "tietai": "2d2f61ed14d514d57b4a8710826186615e115e45"
+  },
+  "contraceptives/patch_contraceptive.json": {
+   "synthea": "5047d4d5eec611c2daabe2b09a6930f60764cf6a",
+   "tietai": "5047d4d5eec611c2daabe2b09a6930f60764cf6a"
+  },
+  "contraceptives/ring_contraceptive.json": {
+   "synthea": "772ecb576f9d26ea660777a740be28a4c41330b4",
+   "tietai": "7c4d557eaf4100c8d75bb30d1d30fb52a91593b9"
+  },
+  "copd.json": {
+   "synthea": "aa1d4a5b928ff4b0d70320bd0471c4c1a385a28b",
+   "tietai": "7b4fe742512df961a7d0a2c57add99af3591578b"
+  },
+  "covid19.json": {
+   "synthea": "eba1ddc55edf5a79a00f47a0932da5099ef05caa",
+   "tietai": "eba1ddc55edf5a79a00f47a0932da5099ef05caa"
+  },
+  "covid19/admission.json": {
+   "synthea": "cbe02fafd27c17927a0012b35378517136e9f139",
+   "tietai": "cbe02fafd27c17927a0012b35378517136e9f139"
+  },
+  "covid19/determine_risk.json": {
+   "synthea": "e255346df57c15bbcb79fe2fc5529820379147f2",
+   "tietai": "e255346df57c15bbcb79fe2fc5529820379147f2"
+  },
+  "covid19/diagnose_bacterial_infection.json": {
+   "synthea": "47eb6fbb25f39d572104341b99a6ca14e6e07a87",
+   "tietai": "47eb6fbb25f39d572104341b99a6ca14e6e07a87"
+  },
+  "covid19/diagnose_blood_clot.json": {
+   "synthea": "74b12d70feea3b7b07bd7caa8dcd37212b2112f7",
+   "tietai": "74b12d70feea3b7b07bd7caa8dcd37212b2112f7"
+  },
+  "covid19/end_outcomes.json": {
+   "synthea": "7c7b1b0a842d18a410126b5fff05d709df685bec",
+   "tietai": "7c7b1b0a842d18a410126b5fff05d709df685bec"
+  },
+  "covid19/end_symptoms.json": {
+   "synthea": "53030613c05cbb057a247bbdb6017643da9fee0a",
+   "tietai": "7a5415ee0d1335da24e89602b8de0629eeb94e10"
+  },
+  "covid19/infection.json": {
+   "synthea": "8f2aeb14191cf4b692fbdbb356013ab8f3a14502",
+   "tietai": "e7fc7432f9b132f3efa98551b3b98f2a7a2aa8fc"
+  },
+  "covid19/measurements_daily.json": {
+   "synthea": "8f0f0c67b8e76f585fd75aca612fc28a9a989251",
+   "tietai": "40a14c01bba374176947ab99dd5b17deba350dee"
+  },
+  "covid19/measurements_frequent.json": {
+   "synthea": "8a4414649b298011f4f4282f0e5746ad5dfcf2d0",
+   "tietai": "8a4414649b298011f4f4282f0e5746ad5dfcf2d0"
+  },
+  "covid19/measurements_vitals.json": {
+   "synthea": "eacdd204944f5a38bc10d71d0fd27d60bf8ddfe1",
+   "tietai": "eacdd204944f5a38bc10d71d0fd27d60bf8ddfe1"
+  },
+  "covid19/medications.json": {
+   "synthea": "c8019a01fe1c9165993a89b53607d49c485ff068",
+   "tietai": "c15610046d918111043e3426dae9129544a7a780"
+  },
+  "covid19/nonsurvivor_lab_values.json": {
+   "synthea": "87e1a65abf2f280d9e4b327c24e66704191cad3e",
+   "tietai": "87e1a65abf2f280d9e4b327c24e66704191cad3e"
+  },
+  "covid19/outcomes.json": {
+   "synthea": "05bad3adce1119f99d56d16b6554fc72785107d9",
+   "tietai": "05bad3adce1119f99d56d16b6554fc72785107d9"
+  },
+  "covid19/supplies_hospitalization.json": {
+   "synthea": "129c8801ed6d000b5ec716b02cda1d3356cef2cf",
+   "tietai": "129c8801ed6d000b5ec716b02cda1d3356cef2cf"
+  },
+  "covid19/supplies_icu.json": {
+   "synthea": "8e5edba316df0a4d1019009e0cd84c1cc1936a68",
+   "tietai": "8e5edba316df0a4d1019009e0cd84c1cc1936a68"
+  },
+  "covid19/supplies_intubation.json": {
+   "synthea": "21b5101194b61b41ab0bcc007bf0fde77d802150",
+   "tietai": "21b5101194b61b41ab0bcc007bf0fde77d802150"
+  },
+  "covid19/survivor_lab_values.json": {
+   "synthea": "33536193ad2907547962292624f4dcb4e5a50a59",
+   "tietai": "33536193ad2907547962292624f4dcb4e5a50a59"
+  },
+  "covid19/symptoms.json": {
+   "synthea": "93c796acfdb57949d57b082722a0217d76dcacba",
+   "tietai": "d962060a6913d79f63ab9b18a2d1e5afa3f54080"
+  },
+  "covid19/treat_blood_clot.json": {
+   "synthea": "2617aa263bdea81f2707eac2c2f321987d7f4279",
+   "tietai": "2617aa263bdea81f2707eac2c2f321987d7f4279"
+  },
+  "cystic_fibrosis.json": {
+   "synthea": "da28bf56c4f2b8c662b55d03cc65653e86dad8c8",
+   "tietai": "ba4afb495146e90e2639b410fd3a694a54d10668"
+  },
+  "dementia.json": {
+   "synthea": "46e78c1aad1c2e510ba4150799cf78e6e539e69c",
+   "tietai": "46e78c1aad1c2e510ba4150799cf78e6e539e69c"
+  },
+  "dental_and_oral_examination.json": {
+   "synthea": "54209232f57a5500bcdfb0317108cd8cea9f5094",
+   "tietai": "54209232f57a5500bcdfb0317108cd8cea9f5094"
+  },
+  "dentures.json": {
+   "synthea": "09c91b1e2c93f751b2a79d77d29f32cef26404ec",
+   "tietai": "09c91b1e2c93f751b2a79d77d29f32cef26404ec"
+  },
+  "dermatitis.json": {
+   "synthea": "7646ae78020076b81fa1891222b1a9e0e4f67ade",
+   "tietai": "7646ae78020076b81fa1891222b1a9e0e4f67ade"
+  },
+  "dermatitis/early_moderate_eczema_obs.json": {
+   "synthea": "0bbfc21f90d9608caed7c99797a10ea48dc8e136",
+   "tietai": "0bbfc21f90d9608caed7c99797a10ea48dc8e136"
+  },
+  "dermatitis/early_severe_eczema_obs.json": {
+   "synthea": "8baa5f6282f540b06239edfaba2321c4cd98bfd8",
+   "tietai": "8baa5f6282f540b06239edfaba2321c4cd98bfd8"
+  },
+  "dermatitis/mid_moderate_eczema_obs.json": {
+   "synthea": "946b08201451b55529c5acb7847920f96c7cdf21",
+   "tietai": "946b08201451b55529c5acb7847920f96c7cdf21"
+  },
+  "dermatitis/mid_severe_eczema_obs.json": {
+   "synthea": "9b7953b3d182545e171e41896f848eb1533bbf8d",
+   "tietai": "9b7953b3d182545e171e41896f848eb1533bbf8d"
+  },
+  "dermatitis/moderate_cd_obs.json": {
+   "synthea": "3eae8d539fb300e482356a0f01abb8224a19101f",
+   "tietai": "3eae8d539fb300e482356a0f01abb8224a19101f"
+  },
+  "dermatitis/severe_cd_obs.json": {
+   "synthea": "a76d840d6be090b260d2f20a1c8c0e5c7261257c",
+   "tietai": "a76d840d6be090b260d2f20a1c8c0e5c7261257c"
+  },
+  "diabetic_retinopathy_treatment.json": {
+   "synthea": "077b4dce1d4c85334671cb1d5b16c9ebf42131b5",
+   "tietai": "6430c3a88ee841ee9ea17ac1f20e9103fa6a45a0"
+  },
+  "dialysis.json": {
+   "synthea": "65e7979fcbb2d1868a0f1e4f985cc73722609e84",
+   "tietai": "c12740d7f45533aeb562103e46c0f8be1fdd5f6e"
+  },
+  "dme/wheelchair.json": {
+   "synthea": "7c32d520c1cd78927881b96f0ef5ba3f5444da33",
+   "tietai": "7c32d520c1cd78927881b96f0ef5ba3f5444da33"
+  },
+  "dme/wheelchair_end.json": {
+   "synthea": "16b1911a971e08f2414cd0d39f30306a084b4711",
+   "tietai": "16b1911a971e08f2414cd0d39f30306a084b4711"
+  },
+  "ear_infections.json": {
+   "synthea": "e42c7634210b8bc860f0dc12bb93e45c2d653063",
+   "tietai": "e42c7634210b8bc860f0dc12bb93e45c2d653063"
+  },
+  "encounter/anxiety_screening.json": {
+   "synthea": "a15bd98988cf142abf3c44b45557c1d9f650420d",
+   "tietai": "a15bd98988cf142abf3c44b45557c1d9f650420d"
+  },
+  "encounter/depression_screening.json": {
+   "synthea": "309f88ea770c097e095801bf4337bf46d6056eec",
+   "tietai": "309f88ea770c097e095801bf4337bf46d6056eec"
+  },
+  "encounter/fall_risk_screening.json": {
+   "synthea": "a912a2de38dee2cf46b7579e1de508d34fa07db6",
+   "tietai": "a912a2de38dee2cf46b7579e1de508d34fa07db6"
+  },
+  "encounter/hark_screening.json": {
+   "synthea": "896000a416ddce799ec1e8c66c94db83a9cd1784",
+   "tietai": "896000a416ddce799ec1e8c66c94db83a9cd1784"
+  },
+  "encounter/hospital_basic_labs.json": {
+   "synthea": "6334b1d1e4044b7956f67fbf7229968794f29d46",
+   "tietai": "01be173a55be5ec21840ccae8dfd39cd00eb5d00"
+  },
+  "encounter/sdoh_hrsn.json": {
+   "synthea": "61b9be434eb3ebdf68116888556aec024cc6219d",
+   "tietai": "a73eeabe5aa9ea05cf77d949c0ddbd29875daa13"
+  },
+  "encounter/substance_use_screening.json": {
+   "synthea": "8781790679088dbc8fce1d9b8984f3903a750537",
+   "tietai": "6b57e024ccc7865b76d2c2d6417acb083dd760bb"
+  },
+  "encounter/vitals.json": {
+   "synthea": "caf9b7375c692b3a0ccb5e8a2735247840c49000",
+   "tietai": "caf9b7375c692b3a0ccb5e8a2735247840c49000"
+  },
+  "epilepsy.json": {
+   "synthea": "b843b8725eb40aad9fe5de75b23088b219d6cacb",
+   "tietai": "b843b8725eb40aad9fe5de75b23088b219d6cacb"
+  },
+  "eye/intraocular_pressure.json": {
+   "synthea": "0178dc4dd9c139f2bc50b01128dfc21c3c16dc1b",
+   "tietai": "0178dc4dd9c139f2bc50b01128dfc21c3c16dc1b"
+  },
+  "eye/ophthalmic_progression.json": {
+   "synthea": "236cffb53523e31b21c7a3b8016a3a2a7a37c180",
+   "tietai": "236cffb53523e31b21c7a3b8016a3a2a7a37c180"
+  },
+  "eye/ophthalmic_tomography.json": {
+   "synthea": "d75e4cb7942c771af26f336f63ae9069b67c4f8b",
+   "tietai": "d75e4cb7942c771af26f336f63ae9069b67c4f8b"
+  },
+  "eye/visual_acuity.json": {
+   "synthea": "1c2f86d93a0a4bd614bb3c62b00a7af5799bb3c0",
+   "tietai": "1c2f86d93a0a4bd614bb3c62b00a7af5799bb3c0"
+  },
+  "female_reproduction.json": {
+   "synthea": "22d6facae39869ddb6af64876b9a4e3084bef3ca",
+   "tietai": "ec8cbc9f0af4c5c9d3e8fc80211abeafa6ab0b88"
+  },
+  "fibromyalgia.json": {
+   "synthea": "b16e1eb8eeee829a9225bd8a319ca703120195ac",
+   "tietai": "b16e1eb8eeee829a9225bd8a319ca703120195ac"
+  },
+  "food_allergies.json": {
+   "synthea": "cdd5e12b6e9f1e68d2a400152029f9f976bc3208",
+   "tietai": "cdd5e12b6e9f1e68d2a400152029f9f976bc3208"
+  },
+  "gallstones.json": {
+   "synthea": "e9f0874bf2e25d09f9b5d9024ffc1d18798a2dca",
+   "tietai": "06a4acfa8c1a8bc8932c81e234c4708e52f5aaf7"
+  },
+  "gout.json": {
+   "synthea": "18a9033470e45a916f1e25ae6a0e046133404ba1",
+   "tietai": "590bfdce0ea515502064f1fdcdb59ba8b04b3df4"
+  },
+  "heart/acs_anticoagulant.json": {
+   "synthea": "98c7e6e223ffa8d62ed099ee5ed23d982e4d289f",
+   "tietai": "fa7340a56a70ed40856f428ab48ed29db1578a9e"
+  },
+  "heart/acs_antiplatelet.json": {
+   "synthea": "b1c23d06e7a6857c95d87af8408aba8e2d06c466",
+   "tietai": "b1c23d06e7a6857c95d87af8408aba8e2d06c466"
+  },
+  "heart/acs_arrival_medications.json": {
+   "synthea": "4ba4560adfec8423fa6de318f9d8010f5514b678",
+   "tietai": "4ba4560adfec8423fa6de318f9d8010f5514b678"
+  },
+  "heart/acs_discharge_meds.json": {
+   "synthea": "4ff1d7ff7bf935c9df0931af14d7fd866ab73c36",
+   "tietai": "4ff1d7ff7bf935c9df0931af14d7fd866ab73c36"
+  },
+  "heart/avrr/antithrombotic.json": {
+   "synthea": "fb718718f4baac0240ed59639de440e741d526d7",
+   "tietai": "2499a1355570e0e3f9d6d073f537642dcced3975"
+  },
+  "heart/avrr/avrr_referral.json": {
+   "synthea": "a76c15d71256f5bc8c89e0cc4ee64ac5cbda5ec4",
+   "tietai": "a76c15d71256f5bc8c89e0cc4ee64ac5cbda5ec4"
+  },
+  "heart/avrr/intraop_meds_blood.json": {
+   "synthea": "d2d1baea19103467cc21dea912120bc57eceeaa8",
+   "tietai": "d2d1baea19103467cc21dea912120bc57eceeaa8"
+  },
+  "heart/avrr/outcomes.json": {
+   "synthea": "5f4d3fb3ad49ab471275a4fbc7e4ebd03c31ad8f",
+   "tietai": "5f4d3fb3ad49ab471275a4fbc7e4ebd03c31ad8f"
+  },
+  "heart/avrr/preoperative.json": {
+   "synthea": "0255038f48882ceb165b96da04e8ff7cd5c46e67",
+   "tietai": "0255038f48882ceb165b96da04e8ff7cd5c46e67"
+  },
+  "heart/avrr/savrr_operation.json": {
+   "synthea": "cfb1e1f32060aef9ce371593eac7a9d387a27209",
+   "tietai": "cfb1e1f32060aef9ce371593eac7a9d387a27209"
+  },
+  "heart/avrr/savrr_postop.json": {
+   "synthea": "f11b24b33c9648cc3c2a94afc510f1862b82a22e",
+   "tietai": "f11b24b33c9648cc3c2a94afc510f1862b82a22e"
+  },
+  "heart/avrr/sequence.json": {
+   "synthea": "9864830a2bd28d790d225c21c91378293de43170",
+   "tietai": "9864830a2bd28d790d225c21c91378293de43170"
+  },
+  "heart/cabg/cabg_referral.json": {
+   "synthea": "b8e116c87d4fbc501595063320aaeb2dc9ccfa05",
+   "tietai": "94bed0b14e56b89873dadf3c355596134814b929"
+  },
+  "heart/cabg/details.json": {
+   "synthea": "c7298b033d2f6873f891081ad48c9dc83d98e630",
+   "tietai": "c7298b033d2f6873f891081ad48c9dc83d98e630"
+  },
+  "heart/cabg/icu_meds_devices.json": {
+   "synthea": "247e380a0695a73bee59255bb7fbac714938c5c9",
+   "tietai": "247e380a0695a73bee59255bb7fbac714938c5c9"
+  },
+  "heart/cabg/labs_common.json": {
+   "synthea": "7b51114fd4d44814fb8f1f15bb81f8ee93183323",
+   "tietai": "93f8cea89c20cb6aee23a2ee8a596252e0dc3c05"
+  },
+  "heart/cabg/operation.json": {
+   "synthea": "23028fba74fbe178f9940c7265dd1fb61f8f6808",
+   "tietai": "23028fba74fbe178f9940c7265dd1fb61f8f6808"
+  },
+  "heart/cabg/or_intraop.json": {
+   "synthea": "74e35505a12d586c6c17915118fd43bfa66892ab",
+   "tietai": "74e35505a12d586c6c17915118fd43bfa66892ab"
+  },
+  "heart/cabg/or_labs_meds.json": {
+   "synthea": "81c23396a58f0eea1fa77781bd928c6d12c013d6",
+   "tietai": "81c23396a58f0eea1fa77781bd928c6d12c013d6"
+  },
+  "heart/cabg/outcomes.json": {
+   "synthea": "fc45c3e5d57bd97be968786241cd1aa96a58fb2c",
+   "tietai": "fc45c3e5d57bd97be968786241cd1aa96a58fb2c"
+  },
+  "heart/cabg/postop.json": {
+   "synthea": "4282599bc6ac0bcfc87ac14359300b63d8cf4817",
+   "tietai": "4282599bc6ac0bcfc87ac14359300b63d8cf4817"
+  },
+  "heart/cabg/postop_blood.json": {
+   "synthea": "a8f0711e7563a6bb67df910bff4d737d2a89055d",
+   "tietai": "a8f0711e7563a6bb67df910bff4d737d2a89055d"
+  },
+  "heart/cabg/preoperative.json": {
+   "synthea": "617d792ca8407cb8befb70e509e4bb63da48dfaa",
+   "tietai": "f6844a7e12dbf41cfb8be7b1098ed887a6c182ac"
+  },
+  "heart/cabg_sequence.json": {
+   "synthea": "5d9e2f5a319ad3ac04d31db23cbbbb3a617b4df6",
+   "tietai": "5d9e2f5a319ad3ac04d31db23cbbbb3a617b4df6"
+  },
+  "heart/cardiac_labs.json": {
+   "synthea": "c187440ce4fbbe52ea9c0eb63c96ea9324aae9bd",
+   "tietai": "05ea38c6b83b04d3ff045220d0d4ab5feb32b6f7"
+  },
+  "heart/chf_lab_work.json": {
+   "synthea": "e022093c317384cadaa2453f70f7c91cced68730",
+   "tietai": "8956311a2763d348e7bdc18b9af93e1f2cd25bb4"
+  },
+  "heart/chf_lvad.json": {
+   "synthea": "eda46588a25545087ab8a2b9775e3c6ef1938f99",
+   "tietai": "eda46588a25545087ab8a2b9775e3c6ef1938f99"
+  },
+  "heart/chf_meds.json": {
+   "synthea": "31350fa9415f8a29d2f6dc3ff06c2539bc3fca5d",
+   "tietai": "31350fa9415f8a29d2f6dc3ff06c2539bc3fca5d"
+  },
+  "heart/chf_meds_hfmef.json": {
+   "synthea": "36288b61488992d5eab738ec3976837e21757c15",
+   "tietai": "f58160f760f57f77ac1fd9b11de0abcb735a2700"
+  },
+  "heart/chf_meds_hfref_nyha2.json": {
+   "synthea": "a33b5f912894ba473488230faa54b0b3d6354162",
+   "tietai": "20394c115c1e9536d62feda2c736d87013ba8cbe"
+  },
+  "heart/chf_meds_hfref_nyha3.json": {
+   "synthea": "567fe6db7cef6d6c82e38838d7c85d51c6b3140a",
+   "tietai": "ba61fff7c833880f5bcfd9b7e815d49a40fec848"
+  },
+  "heart/chf_meds_hfref_nyha4.json": {
+   "synthea": "d563c6bf1b2491b9e045f4a69faa793b1118f264",
+   "tietai": "1b20e9a013611054072379c18d12be708f8efede"
+  },
+  "heart/chf_nyha_panel.json": {
+   "synthea": "cf9681824585008ab5b1fcef94bd227b99d6f7fa",
+   "tietai": "cf9681824585008ab5b1fcef94bd227b99d6f7fa"
+  },
+  "heart/chf_transplant.json": {
+   "synthea": "5ecf0cfec5810fae11ea60fb57ee82c13e86ff1c",
+   "tietai": "5ecf0cfec5810fae11ea60fb57ee82c13e86ff1c"
+  },
+  "heart/nsteacs_pathway.json": {
+   "synthea": "d9da2376623054520851fbe3fe3df0698dff13bb",
+   "tietai": "e374ae2158b2b82953fec3f457508724cff9a4e0"
+  },
+  "heart/operative_status.json": {
+   "synthea": "e0d3f218504c6c2d947f77d20a7f7cc264eb327c",
+   "tietai": "e0d3f218504c6c2d947f77d20a7f7cc264eb327c"
+  },
+  "heart/or_blood.json": {
+   "synthea": "f8e1403653af2ed52609badba412bf0f8d9e2066",
+   "tietai": "f8e1403653af2ed52609badba412bf0f8d9e2066"
+  },
+  "heart/savrepair/operative_status.json": {
+   "synthea": "000c0212328ec969c6bec0a3cd60507a8757b44d",
+   "tietai": "000c0212328ec969c6bec0a3cd60507a8757b44d"
+  },
+  "heart/savreplace/operative_status.json": {
+   "synthea": "53b82d854dfb59c641688dfeef08e7c83f7b908d",
+   "tietai": "53b82d854dfb59c641688dfeef08e7c83f7b908d"
+  },
+  "heart/stemi_fibrinolytic.json": {
+   "synthea": "5c799eaf6c9238e096be65042315b7fd747c2caf",
+   "tietai": "5c799eaf6c9238e096be65042315b7fd747c2caf"
+  },
+  "heart/stemi_pathway.json": {
+   "synthea": "f5b46572a4092c16b068005505b641d1f94e30b5",
+   "tietai": "677e29a5c2f4c6dccdfa40c19ac592d8c2167573"
+  },
+  "heart/tavr/alt_access.json": {
+   "synthea": "cb256c0e011c35ad880916618cf185fd9d89e822",
+   "tietai": "cb256c0e011c35ad880916618cf185fd9d89e822"
+  },
+  "heart/tavr/operation.json": {
+   "synthea": "69306b2f806d40174be6e606dfbf570eea17697e",
+   "tietai": "69306b2f806d40174be6e606dfbf570eea17697e"
+  },
+  "heart/tavr/operative_status.json": {
+   "synthea": "d5207182c7bbdd3ddcead0130cca57c7322bfd14",
+   "tietai": "d5207182c7bbdd3ddcead0130cca57c7322bfd14"
+  },
+  "heart/tavr/outcomes.json": {
+   "synthea": "7a0668c15f8ca147dad551820121a2f8482ac86e",
+   "tietai": "7a0668c15f8ca147dad551820121a2f8482ac86e"
+  },
+  "heart/tavr/postop.json": {
+   "synthea": "6407c7b32dd87e871990e1bb9d883a3add684792",
+   "tietai": "6407c7b32dd87e871990e1bb9d883a3add684792"
+  },
+  "heart/vhd_risks.json": {
+   "synthea": "ce3a78278efab812643731b9e968938b2855ef71",
+   "tietai": "ce3a78278efab812643731b9e968938b2855ef71"
+  },
+  "hiv/art_sequence.json": {
+   "synthea": "5efa43fb0a97a962e040f0f20357feba15d0bb03",
+   "tietai": "5efa43fb0a97a962e040f0f20357feba15d0bb03"
+  },
+  "hiv/art_sequence_1987_1994.json": {
+   "synthea": "7036525f4dfba84dda99dd5e5a9e777be116d5ef",
+   "tietai": "7036525f4dfba84dda99dd5e5a9e777be116d5ef"
+  },
+  "hiv/art_sequence_1995_1996.json": {
+   "synthea": "a8a601a189ef6b717d3df850d6ad9dbbba776232",
+   "tietai": "a8a601a189ef6b717d3df850d6ad9dbbba776232"
+  },
+  "hiv/art_sequence_1997_2002.json": {
+   "synthea": "398f9b49cfde21248a4782d79f84aa088ede6f75",
+   "tietai": "398f9b49cfde21248a4782d79f84aa088ede6f75"
+  },
+  "hiv/art_sequence_2003_2005.json": {
+   "synthea": "f502e0fa675fb94fe0aa55f51dc74402d4e77c9f",
+   "tietai": "f502e0fa675fb94fe0aa55f51dc74402d4e77c9f"
+  },
+  "hiv/art_sequence_2006_2014.json": {
+   "synthea": "90b512094e5763f3bc603174c7ea710eae7447ac",
+   "tietai": "90b512094e5763f3bc603174c7ea710eae7447ac"
+  },
+  "hiv/art_sequence_2015.json": {
+   "synthea": "e1a639725a5f767a173743bde40a33e0a28fbe30",
+   "tietai": "9dff2efec1e1263e2839724f964204ddca5795ff"
+  },
+  "hiv/hiv_baseline.json": {
+   "synthea": "c83c33c9a24368323149822649189a8a698f9229",
+   "tietai": "9ae28733f30fe9a2ef2642edd55432a9b8a0819d"
+  },
+  "hiv/hiv_cd4.json": {
+   "synthea": "d9191c1fe1186ed466d195c00e7bfee3dca000e7",
+   "tietai": "d9191c1fe1186ed466d195c00e7bfee3dca000e7"
+  },
+  "hiv/hiv_oi_prophylaxis.json": {
+   "synthea": "bc1e3ff36d2cffbe02caa53d631cf3971ae14481",
+   "tietai": "bc1e3ff36d2cffbe02caa53d631cf3971ae14481"
+  },
+  "hiv/hiv_screening.json": {
+   "synthea": "2135177fcd66849c5a0d675746800a2899a566de",
+   "tietai": "2135177fcd66849c5a0d675746800a2899a566de"
+  },
+  "hiv/hiv_viral_load.json": {
+   "synthea": "12c450d6530cee4bc940fcf8ea895a58a3d53b66",
+   "tietai": "12c450d6530cee4bc940fcf8ea895a58a3d53b66"
+  },
+  "hiv/stop_all_art_meds.json": {
+   "synthea": "a7c2939367248bda27f3ec6aa666c73791a4dfce",
+   "tietai": "e90afe5ba20f738131fad4d4972bedfe79dc67d3"
+  },
+  "hiv_care.json": {
+   "synthea": "af2315b79aa3fd38d3a221252ccdb3fe3f0c932c",
+   "tietai": "af2315b79aa3fd38d3a221252ccdb3fe3f0c932c"
+  },
+  "hiv_diagnosis.json": {
+   "synthea": "4bf4913405ada9b9645b9a661c278a0f5e7926ad",
+   "tietai": "4bf4913405ada9b9645b9a661c278a0f5e7926ad"
+  },
+  "home_health_treatment.json": {
+   "synthea": "89d6ae0f43477c886bf20ab07f26e19f77b8c921",
+   "tietai": "89d6ae0f43477c886bf20ab07f26e19f77b8c921"
+  },
+  "home_hospice_snf.json": {
+   "synthea": "bab7240a94cab7809405e5613663b7e53fb2d2e0",
+   "tietai": "bab7240a94cab7809405e5613663b7e53fb2d2e0"
+  },
+  "homelessness.json": {
+   "synthea": "b7266d1c52da998c0aac7cfb95f3a07ac81f5e78",
+   "tietai": "af4b0363b98c947043885e5f12719ae9213868e7"
+  },
+  "hospice_treatment.json": {
+   "synthea": "49f9bfc8464953e80c4e1cf079f94225038f2dc6",
+   "tietai": "49f9bfc8464953e80c4e1cf079f94225038f2dc6"
+  },
+  "hypertension.json": {
+   "synthea": "2342339fc7f420ccf31a53c2dd5183e42788efc8",
+   "tietai": "1e81c1f78b2856b552ba163d89af804aea0801c7"
+  },
+  "hypothyroidism.json": {
+   "synthea": "e037d2f0c5a96f8e81b3054c28a0bf8a61e14a75",
+   "tietai": "e037d2f0c5a96f8e81b3054c28a0bf8a61e14a75"
+  },
+  "injuries.json": {
+   "synthea": "81b7fe51ce0deaf9c4c298879216af1bf95087d0",
+   "tietai": "81b7fe51ce0deaf9c4c298879216af1bf95087d0"
+  },
+  "injuries/broken_jaw.json": {
+   "synthea": "1b67f5d7ff024a30d7f3a609618a41c1fee8b094",
+   "tietai": "1b67f5d7ff024a30d7f3a609618a41c1fee8b094"
+  },
+  "kidney_transplant.json": {
+   "synthea": "fd4fe85c96d518481f75a9d778183975f5d38273",
+   "tietai": "aea07eb0296b243b0c8484ad51dba10df6cf5a6b"
+  },
+  "lung_cancer.json": {
+   "synthea": "a0a51a2daf2494cc2eb650411cad43e6b4a4caa8",
+   "tietai": "202bd1c4f74e809be41043a510b4b36a6a65b322"
+  },
+  "lung_cancer/lung_cancer_probabilities.json": {
+   "synthea": "d026948e35a4c926195de7e7dd2aca3e402be23c",
+   "tietai": "d026948e35a4c926195de7e7dd2aca3e402be23c"
+  },
+  "lupus.json": {
+   "synthea": "6b9735b5e1652cb779397bc1c4ad18b5ff1cf5dd",
+   "tietai": "6b9735b5e1652cb779397bc1c4ad18b5ff1cf5dd"
+  },
+  "mTBI.json": {
+   "synthea": "2377e41d3ea43025bd263d022ccae47220ed91b6",
+   "tietai": "2377e41d3ea43025bd263d022ccae47220ed91b6"
+  },
+  "med_rec.json": {
+   "synthea": "670c37be94610acc2f743fdfc6588ea0d5ecec0c",
+   "tietai": "670c37be94610acc2f743fdfc6588ea0d5ecec0c"
+  },
+  "medications/ace_arb.json": {
+   "synthea": "2a2a0b25304d9b88e4edd91db1b5d17e1f096101",
+   "tietai": "2a2a0b25304d9b88e4edd91db1b5d17e1f096101"
+  },
+  "medications/beta_blocker.json": {
+   "synthea": "3bbda6460144690628d6af9881b01976c0ef91ec",
+   "tietai": "3bbda6460144690628d6af9881b01976c0ef91ec"
+  },
+  "medications/ear_infection_antibiotic.json": {
+   "synthea": "095ca13395e75ac5caf560b5dfe2b5c23eb7043a",
+   "tietai": "0063a380af75f6b00d9ccf6715b66a90033979b8"
+  },
+  "medications/emergency_inhaler.json": {
+   "synthea": "5f1da197b1aeebfef086284ae74d19f1d9862b19",
+   "tietai": "5f1da197b1aeebfef086284ae74d19f1d9862b19"
+  },
+  "medications/hypertension_medication.json": {
+   "synthea": "749d4cec8b991df1735be6ff711fd838f0e6e443",
+   "tietai": "749d4cec8b991df1735be6ff711fd838f0e6e443"
+  },
+  "medications/maintenance_inhaler.json": {
+   "synthea": "a481a34485f7e20b39592b659af34a2a517c119a",
+   "tietai": "a481a34485f7e20b39592b659af34a2a517c119a"
+  },
+  "medications/moderate_opioid_pain_reliever.json": {
+   "synthea": "370dddcf1f7ffccae1791ccde2fba6ea7992f058",
+   "tietai": "370dddcf1f7ffccae1791ccde2fba6ea7992f058"
+  },
+  "medications/otc_antihistamine.json": {
+   "synthea": "49017821d6408922d0b739b0e2c5ba2e40a250d7",
+   "tietai": "49017821d6408922d0b739b0e2c5ba2e40a250d7"
+  },
+  "medications/otc_pain_reliever.json": {
+   "synthea": "98b432e4465925d6e255dc3a1540ed6bfac47632",
+   "tietai": "98b432e4465925d6e255dc3a1540ed6bfac47632"
+  },
+  "medications/statin.json": {
+   "synthea": "4e75313c7a0be1ac97b9401795f3f7abcd9baf9e",
+   "tietai": "4e75313c7a0be1ac97b9401795f3f7abcd9baf9e"
+  },
+  "medications/strong_opioid_pain_reliever.json": {
+   "synthea": "bd80970e7691a9bca9217347a6f0e9a9617cd79f",
+   "tietai": "bd80970e7691a9bca9217347a6f0e9a9617cd79f"
+  },
+  "mend_program.json": {
+   "synthea": "f8e00c5c74c6626c175bbe23c06222ce2d50858a",
+   "tietai": "f8e00c5c74c6626c175bbe23c06222ce2d50858a"
+  },
+  "metabolic_syndrome/amputations.json": {
+   "synthea": "3417a4fd44da6a1b1af3d5ba4acdbe12321c05d2",
+   "tietai": "3417a4fd44da6a1b1af3d5ba4acdbe12321c05d2"
+  },
+  "metabolic_syndrome/diabetic_retinopathy_diagnoses.json": {
+   "synthea": "0bd6105826a854c51964dedd6a4f730b986628c6",
+   "tietai": "7d7cf82dcb32a8831d0c98d2e6985bcec99960f7"
+  },
+  "metabolic_syndrome/diabetic_retinopathy_progression.json": {
+   "synthea": "f7cdf97821cc369da324a972917b3b10b1c71dfe",
+   "tietai": "f7cdf97821cc369da324a972917b3b10b1c71dfe"
+  },
+  "metabolic_syndrome/dme_supplies.json": {
+   "synthea": "3985a5920fa1968180fdcc27029a3f85e5d670d8",
+   "tietai": "3985a5920fa1968180fdcc27029a3f85e5d670d8"
+  },
+  "metabolic_syndrome/kidney_conditions.json": {
+   "synthea": "77c63f826ee6878f72843e77bb83355b12d74a8a",
+   "tietai": "bba7077b67c506044218464711696ce9acafdee3"
+  },
+  "metabolic_syndrome/medications.json": {
+   "synthea": "b8de59aa9f13fb396c50a78fac904a94ea59214e",
+   "tietai": "b8de59aa9f13fb396c50a78fac904a94ea59214e"
+  },
+  "metabolic_syndrome_care.json": {
+   "synthea": "ef91e2d3855f98b4274debda1f477d07f923e299",
+   "tietai": "477f14f39a619aaa1ba3f686c80a687879d4fe5f"
+  },
+  "metabolic_syndrome_disease.json": {
+   "synthea": "a035f7292e6ce40b5e600e28c44d0aa16ee05dd3",
+   "tietai": "fe49da3138276f703cf2d828a78eff212b7fc267"
+  },
+  "myocardial_infarction.json": {
+   "synthea": "e6382ab505e64c5ac7e5f4276f9e31b5cff0cf7f",
+   "tietai": "e6382ab505e64c5ac7e5f4276f9e31b5cff0cf7f"
+  },
+  "opioid_addiction.json": {
+   "synthea": "eb951232e0bb3e3b3ef06bb491153290b6213584",
+   "tietai": "eb951232e0bb3e3b3ef06bb491153290b6213584"
+  },
+  "osteoarthritis.json": {
+   "synthea": "631013a96668abbf077325a4dda0f73d7ce99619",
+   "tietai": "631013a96668abbf077325a4dda0f73d7ce99619"
+  },
+  "osteoporosis.json": {
+   "synthea": "eb0b15c4bb950d9542e00abd44c607264a33121c",
+   "tietai": "eb0b15c4bb950d9542e00abd44c607264a33121c"
+  },
+  "pregnancy.json": {
+   "synthea": "0306287499bfb8d265c510aa0aae778df9931097",
+   "tietai": "1cf4205a52167fdc27f591f71751adb7b19dd519"
+  },
+  "prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json": {
+   "synthea": "95bb49a47ad85aca74d94989d860dece59d17081",
+   "tietai": "0c167bd1e1efa715e63267d4df210a664e2baddc"
+  },
+  "rheumatoid_arthritis.json": {
+   "synthea": "7e7cb584bccd44f4ca1b88c090b8a3af3896194a",
+   "tietai": "7e7cb584bccd44f4ca1b88c090b8a3af3896194a"
+  },
+  "self_harm.json": {
+   "synthea": "b835adb38c8258414e2a9810047802d58c7a7961",
+   "tietai": "577c5482130a95879b897f4aec500acfe791b44d"
+  },
+  "sepsis.json": {
+   "synthea": "7a7803966caad82e2afba4b1f96272cad297296a",
+   "tietai": "ad4f21b065cbd6a717a66db71393133f42e650b9"
+  },
+  "sexual_activity.json": {
+   "synthea": "cdd67fcb467fc1f59ba6dcba231bc054c33cf939",
+   "tietai": "cdd67fcb467fc1f59ba6dcba231bc054c33cf939"
+  },
+  "sinusitis.json": {
+   "synthea": "5b5c2369c0612554abb4e28a1007e300a129c55f",
+   "tietai": "5b5c2369c0612554abb4e28a1007e300a129c55f"
+  },
+  "sleep_apnea.json": {
+   "synthea": "06a7003f41df5d546c02b7fae4500ee81ee9da76",
+   "tietai": "06a7003f41df5d546c02b7fae4500ee81ee9da76"
+  },
+  "snf/skilled_nursing_facility.json": {
+   "synthea": "3049db726b113bf490a884f4d9245925a3b90127",
+   "tietai": "3049db726b113bf490a884f4d9245925a3b90127"
+  },
+  "sore_throat.json": {
+   "synthea": "f5fab317aa00e1ad39409755d7746a7d191fec8a",
+   "tietai": "211029570523d4d385f1d683939655de9cb8a8f0"
+  },
+  "spina_bifida.json": {
+   "synthea": "19fffac529b21cc6c42772ccc178653a922062a2",
+   "tietai": "19fffac529b21cc6c42772ccc178653a922062a2"
+  },
+  "stable_ischemic_heart_disease.json": {
+   "synthea": "9cb928be96e61ecf2b30fb21e61ae429d8c15cda",
+   "tietai": "9cb928be96e61ecf2b30fb21e61ae429d8c15cda"
+  },
+  "stroke.json": {
+   "synthea": "39a942c2f6533be60a3e6437a648250baf12bc55",
+   "tietai": "39a942c2f6533be60a3e6437a648250baf12bc55"
+  },
+  "surgery/general_anesthesia.json": {
+   "synthea": "0abd5d30b84289641551fc247aa855084b3452d6",
+   "tietai": "6746875df205c90bed6e8171a504d2d46ec4fa86"
+  },
+  "total_joint_replacement.json": {
+   "synthea": "5ebf9913485d507a14616807c25048666c0a45d5",
+   "tietai": "5ebf9913485d507a14616807c25048666c0a45d5"
+  },
+  "total_joint_replacement/functional_status_assessments.json": {
+   "synthea": "96ada6ef9e743f440108b4ea0076e99fbb492d5d",
+   "tietai": "96ada6ef9e743f440108b4ea0076e99fbb492d5d"
+  },
+  "trigger_bone_marrow_transplant.json": {
+   "synthea": "c00259d0757419ebf3c33bc705cc128995107c63",
+   "tietai": "c00259d0757419ebf3c33bc705cc128995107c63"
+  },
+  "urinary_tract_infections.json": {
+   "synthea": "3c8e37f408a439b1da652df7093e2092674e1b71",
+   "tietai": "3c8e37f408a439b1da652df7093e2092674e1b71"
+  },
+  "uti/abx_tx.json": {
+   "synthea": "e6372763f7afdd3f61562a9146793db9a5073280",
+   "tietai": "a397005d6c0188a3887e2379844c3de2d6d25edc"
+  },
+  "uti/ambulatory_eval.json": {
+   "synthea": "b2516558871dd7342d7513cf02e0a6dc85a38b8f",
+   "tietai": "b2516558871dd7342d7513cf02e0a6dc85a38b8f"
+  },
+  "uti/ambulatory_path.json": {
+   "synthea": "e0a6a1696a109ad23bc109d32068aaec4cad5b37",
+   "tietai": "e0a6a1696a109ad23bc109d32068aaec4cad5b37"
+  },
+  "uti/ed_bundle.json": {
+   "synthea": "6d1c3b082c09cc1a29b437d98efa10388dcf59ea",
+   "tietai": "1cb84145d1b2045abd5abc40b81e0b2036b364e1"
+  },
+  "uti/ed_eval.json": {
+   "synthea": "e26a15c8bdb847ffea168f4382c64898b98f6e59",
+   "tietai": "e26a15c8bdb847ffea168f4382c64898b98f6e59"
+  },
+  "uti/ed_path.json": {
+   "synthea": "9330e05ae1595e7700aaf4facc8267455e2d08f4",
+   "tietai": "9330e05ae1595e7700aaf4facc8267455e2d08f4"
+  },
+  "uti/gu_pregnancy_check.json": {
+   "synthea": "b9c4e967723d9361491f379be37d29fccc009bbd",
+   "tietai": "fb2893910666e7cd0888d3135ac7eefd5bd3c6a0"
+  },
+  "uti/hpi.json": {
+   "synthea": "5a64d10297aac0b1074e1486e17afb733ba181f9",
+   "tietai": "5a64d10297aac0b1074e1486e17afb733ba181f9"
+  },
+  "uti/lab_follow_up.json": {
+   "synthea": "3211cff60717c1904eb57074da88fe23ff42a57c",
+   "tietai": "3211cff60717c1904eb57074da88fe23ff42a57c"
+  },
+  "uti/labs.json": {
+   "synthea": "c754a60ccd8953068df9de2cf51c109e1834eaec",
+   "tietai": "ab129b39f12e88aaa6aee9d730f6c95f3b67a6c5"
+  },
+  "uti/telemed_path.json": {
+   "synthea": "ab67daac63a57f07f5247c7b23a91a12167a9257",
+   "tietai": "ab67daac63a57f07f5247c7b23a91a12167a9257"
+  },
+  "veteran.json": {
+   "synthea": "225c4c2fc2da0747fbfdd45220fc508d4fe3bb7d",
+   "tietai": "225c4c2fc2da0747fbfdd45220fc508d4fe3bb7d"
+  },
+  "veteran_hyperlipidemia.json": {
+   "synthea": "e93091fa246139757f1ddddfd0c7059907d5f4f1",
+   "tietai": "3bf06c9bd5fe6715e6272f92053eef4684015994"
+  },
+  "veteran_lung_cancer.json": {
+   "synthea": "55caa633aa44505e6ca18b44f57d3ca3ffd4d071",
+   "tietai": "6c65f413c3df310b5e4cfa7fc0bb3847ccc1cb8b"
+  },
+  "veteran_mdd.json": {
+   "synthea": "42a803271d89805bd96f731e4b5f8119fe4dab7d",
+   "tietai": "42a803271d89805bd96f731e4b5f8119fe4dab7d"
+  },
+  "veteran_prostate_cancer.json": {
+   "synthea": "865a1164e3722e3b8154abb216857bf63ed505a5",
+   "tietai": "9abb3cb264f770f9207a351c9a246c04a9e44210"
+  },
+  "veteran_ptsd.json": {
+   "synthea": "f7133435cf89457c63ec6e4985276d64da1b3f65",
+   "tietai": "dd57381f10dac67814d701ea91ccf0fe30341bcb"
+  },
+  "veteran_self_harm.json": {
+   "synthea": "3b38298578ad82154a472288c313379da29c6c27",
+   "tietai": "9f3ca90ff9838b1c43fcf1afe431fc13359665db"
+  },
+  "veteran_substance_abuse_conditions.json": {
+   "synthea": "844086991512c94e175e5330ee89779454eddcdb",
+   "tietai": "844086991512c94e175e5330ee89779454eddcdb"
+  },
+  "veteran_substance_abuse_treatment.json": {
+   "synthea": "65f0f770919af73d3d39465a112cb96f10747ba3",
+   "tietai": "b2f25da5f9ce218b543e0b484ce72e8fb5f58e2e"
+  },
+  "veterans/veteran_suicide_probabilities.json": {
+   "synthea": "65a73a6e06f6aaeea2b5212fa16d2bfd459f7e58",
+   "tietai": "65a73a6e06f6aaeea2b5212fa16d2bfd459f7e58"
+  },
+  "vhd_aortic.json": {
+   "synthea": "6866f0ba28cf2700d54befdf3cc0639b8b6ff636",
+   "tietai": "6866f0ba28cf2700d54befdf3cc0639b8b6ff636"
+  },
+  "vhd_mitral.json": {
+   "synthea": "1b6dd4a57ad435eecc26a44554867c808194d73b",
+   "tietai": "1b6dd4a57ad435eecc26a44554867c808194d73b"
+  },
+  "vhd_pulmonic.json": {
+   "synthea": "e394c06da2b8d1b467091d5ae442db2d98720953",
+   "tietai": "e394c06da2b8d1b467091d5ae442db2d98720953"
+  },
+  "vhd_tricuspid.json": {
+   "synthea": "6db75c896fdadf9160331221d49bdec13ed7ea6b",
+   "tietai": "6db75c896fdadf9160331221d49bdec13ed7ea6b"
+  },
+  "weight_loss/mend_week.json": {
+   "synthea": "71fe9975f8e3ed0ee897f66bdfddea32dad7b9fd",
+   "tietai": "71fe9975f8e3ed0ee897f66bdfddea32dad7b9fd"
+  },
+  "wellness_encounters.json": {
+   "synthea": "58ac766f13a8a4589793188b6d0e8f91193d3395",
+   "tietai": "2e0f37e7457330a51d08ac414fbbc32cc81c3ed1"
+  },
+  "bipolar_disorder.json": {
+   "tietai": "f44f87e373a0b067cf0580a8cedb81bc23568979"
+  },
+  "cirrhosis.json": {
+   "tietai": "8edb3b564c3379a483c9c8883ab1501738598abd"
+  },
+  "generalized_anxiety_disorder.json": {
+   "tietai": "bd503f587341f483e3e693e5c85a9671629e55a7"
+  },
+  "gerd.json": {
+   "tietai": "89d58a9b12ee5f89a5b714d38151e8ea56997ecb"
+  },
+  "glaucoma.json": {
+   "tietai": "fd6c899988f02a81bfb40ed31429b8d37d93f1c0"
+  },
+  "hepatitis_b.json": {
+   "tietai": "0931af918493a536bf31dd2f0a9fe77103c77a43"
+  },
+  "hepatitis_c.json": {
+   "tietai": "55597c715084deff50a40bf78fffa6d84dea91ef"
+  },
+  "inflammatory_bowel_disease.json": {
+   "tietai": "a12a31368b01afdf835f27bc62a1da8aacfccdee"
+  },
+  "major_depressive_disorder.json": {
+   "tietai": "4ffa8b184b6bb1206b59e0f52fafe8a307d553df"
+  },
+  "migraine.json": {
+   "tietai": "f9d3dce836f92fd62ce5d725b068f4b21100848c"
+  },
+  "multiple_sclerosis.json": {
+   "tietai": "15b49993ac4aa1f56db05307786ae1561b871c0d"
+  },
+  "parkinsons_disease.json": {
+   "tietai": "542a07bb3cb62233d4daaeb6fedab13738f9767c"
+  },
+  "pneumonia.json": {
+   "tietai": "1305fa0c4ec409d4c928c5734455a8baf5e1ce7e"
+  },
+  "prostate_cancer.json": {
+   "tietai": "fc296f5b57d42442720afada7ad70f736052f909"
+  },
+  "psoriasis.json": {
+   "tietai": "1ace9bc1260516be45e5fa97ecbb3af7c912990f"
+  }
+ }
+}

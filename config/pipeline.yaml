@@ -12,6 +12,7 @@ run:
   years_of_history: 0       # 0 = full lifetime longitudinal record
   output_dir: output        # relative to repository root unless absolute
   java_heap: 4g
+  module_source: synthea   # synthea | tietai, both include unique modules from either source
   care_teams: true         # native referrals, clinician visits and billing
 
 export:

@@ -25,6 +25,7 @@ public final class CareModule extends Module {
     String role, specialty, site, service;
     int delay_days, repeat_days;
     Double attendance;
+    double referral_probability = 1.0;
   }
 
   static final class Pathway {
@@ -35,7 +36,7 @@ public final class CareModule extends Module {
   }
 
   static final class Settings {
-    double attendance, education_attendance_delta;
+    double attendance, education_attendance_delta, transport_attendance_delta;
     double repeat_scale = 1;
     TreeMap<Integer, Double> hospital_attendance_by_wait = new TreeMap<>();
     Map<String, Integer> staffing;
@@ -63,6 +64,7 @@ public final class CareModule extends Module {
     void prepare(long seed) {
       if (!(attendance >= 0 && attendance <= 1 && education_attendance_delta >= 0
           && education_attendance_delta <= 1) || retry_days < 1
+          || Math.abs(transport_attendance_delta) > 1
           || !(repeat_scale > 0 && repeat_scale <= 10)
           || hospital_attendance_by_wait.entrySet().stream().anyMatch(e ->
               e.getKey() <= 0 || !(e.getValue() >= 0 && e.getValue() <= 1))) {
@@ -78,6 +80,7 @@ public final class CareModule extends Module {
         Set<String> roles = new HashSet<>();
         for (Visit visit : path.visits) {
           if ((visit.attendance != null && !(visit.attendance >= 0 && visit.attendance <= 1))
+              || !(visit.referral_probability >= 0 && visit.referral_probability <= 1)
               || visit.delay_days < 1 || visit.repeat_days < 0 || !roles.add(visit.role)
               || !Arrays.asList(ClinicianSpecialty.getSpecialties()).contains(visit.specialty)) {
             throw new IllegalArgumentException("Invalid visit in " + path.name + ": " + visit.role);
@@ -283,6 +286,9 @@ public final class CareModule extends Module {
     if (educated && isDiabetes(next.code)) {
       chance = Math.min(1, chance + settings.education_attendance_delta);
     }
+    if (Boolean.TRUE.equals(p.attributes.get("no_vehicle_access"))) {
+      chance = Math.max(0, Math.min(1, chance + settings.transport_attendance_delta));
+    }
     if (chance < 1 && p.rand() >= chance) {
       next.missed.add(time);
       next.due = time + settings.retry_days * DAY;
@@ -303,6 +309,12 @@ public final class CareModule extends Module {
 
   private void refer(Person p, Entry dx, Encounter origin, Pathway path, long time) {
     for (Visit visit : path.visits) {
+      // Separate, stable episode-level draw. Rejected referrals are never retried.
+      UUID draw = UUID.fromString(id(dx.uuid + "-" + visit.role));
+      double u = (draw.getMostSignificantBits() >>> 11) * 0x1.0p-53;
+      if (u >= visit.referral_probability) {
+        continue;
+      }
       Provider site = settings.sites.get(visit.site).stream()
           .min(Comparator.comparingDouble(o -> o.getLonLat().distanceSq(p.getLonLat())))
           .orElseThrow();

@@ -116,7 +116,14 @@ def test_native_care(tmp_path):
     cfg = RunConfig.from_yaml(population=30, clinician_seed=42, seed=42, formats=["all"],
                               output_dir=str(out), dashboard=False, validate=False)
     result = run(cfg)
-    assert result["exported_patients"] == 30
+    assert result["exported_patients"] == result["localization"]["sdoh_patients"] == 30
+    assert result["localization"]["pathways"] == 40
+    assert result["localization"]["route_codes"] == 94
+    with (out / "csv/sdoh.csv").open() as stream:
+        for row in csv.DictReader(stream):
+            assert row["NATIONALITY"] == "omani"
+            if row["HOUSEHOLD_INCOME_BAND_OMR"]:
+                assert 19 <= int(row["AGE"]) <= 60
     assert result["care"]["missed_visits"] > 0
     roster = result["care"]["roster"]
     assert abs(roster["gp"] / roster["specialists"] - 4157 / 3068) < 0.01

@@ -2,7 +2,10 @@
 
 Generates longitudinal synthetic electronic health records for the **Omani
 population** with [Synthea](https://github.com/synthetichealth/synthea),
-re-parameterised end-to-end with the most recent Omani data:
+using Oman-specific surveys, population data and explicit simulation assumptions.
+
+**[Start with the Oman localization guide](docs/OMAN_LOCALIZATION.md)** for the two GMF profiles, evidence, batch commands and validation results. Both profiles cover 257 distinct upstream JSON paths and add 29 Oman modules. Some upstream definitions are disabled by policy. Many clinical parameters still require local validation.
+
 
 * **Demography** - 2025 Omani age/sex pyramid (MOH Health Facts 2025 / NCSI),
   governorate & wilayat distribution, Omani names, MOH hospitals & health
@@ -10,7 +13,7 @@ re-parameterised end-to-end with the most recent Omani data:
 * **Cardiometabolic** - obesity/BMI, hypertension, type 2 diabetes &
   prediabetes, dyslipidaemia, CVD, CKD, tobacco - fitted to the **Oman WHO
   STEPS survey 2025 (Omani nationals)** by age band and sex.
-* **Undiagnosed disease** - every major chronic condition has an explicit
+* **Undiagnosed disease** - selected chronic conditions have an explicit
   undiagnosed phase (true onset -> detection) calibrated to Omani awareness
   rates; a ground-truth file holds the TRUE status next to the EHR record.
 * **Genetics & consanguinity** - parental relationship drawn from STEPS 2025
@@ -27,7 +30,7 @@ re-parameterised end-to-end with the most recent Omani data:
 
 **Care teams are enabled by default.** Diagnosed patients can see named nurses,
 dietitians and specialist physicians during simulation. Start with
-[care teams and referral settings](docs/CARE_TEAMS.md) for the nine example
+[care teams and referral settings](docs/CARE_TEAMS.md) for the 40 configured
 pathways, clinical effects and joins. See [care calibration](docs/CARE_CALIBRATION.md)
 for Omani staffing and attendance data, the interval experiment and its limits.
 
@@ -120,9 +123,11 @@ The Java [care module](java/src/main/java/om/synthea/care/CareModule.java)
 runs alongside the stock and locally generated disease modules. Edit
 [care_pathways.json](config/care_pathways.json) to change referral rules.
 
+The default profile prefers Synthea. Use `--module-source tietai` for the TIET-AI definitions at 71 differing shared paths. Both use the Java engine. Start with `--formats csv` for longitudinal records including sdoh.csv. The dashboard shows module provenance, code-level coverage, care history and available comparisons with Omani targets.
+
 Modules come from three places and are combined at build time:
 
-1. **Upstream Synthea modules** are inside the pinned jar, not in this repo. Each one is
+1. **Upstream Synthea modules** come from the engine and verified archives under `modules/vendor/gmf`. Each one is
    kept, tuned or disabled according to `config/epidemiology/module_tuning.yaml`.
 2. **Vendored TIET-AI modules:** `modules/vendor/tietai/*.json` (15 files, unmodified,
    Apache-2.0). Oman onset values are applied from `vendor_modules.yaml`.
@@ -134,9 +139,9 @@ To see the final JSON of every module that differs from upstream (tuned,
 replaced, generated or vendored), exactly as Synthea receives it, run
 `python -m omansynth build` and open `build/manual/modules/`. Upstream modules
 that are kept unchanged are read from the jar. After a `run` the
-same files are in `build/run_<scope>_<seed>/modules/`. Each run's
+same files are in `build/run_<scope>_<seed>_<hash>/modules/`. Each run's
 `module_manifest.json` records what was done to each module, and
-[docs/MODULES.md](docs/MODULES.md) is the full table with rationale and source.
+[docs/MODULES.md](docs/MODULES.md) summarizes the default inventory.
 
 ### Common options
 
@@ -250,7 +255,7 @@ config/            pipeline.yaml, targets.yaml, epidemiology/*.yaml, calibration
 data/raw/          numbers extracted from the official documents (STEPS 2025, MOH, NCSI, cancer registry)
 data/derived/      2025 Omani population pyramid
 data/reference/    wilayats, MOH hospitals, Omani names, expatriate age structure
-modules/vendor/    15 TIET-AI (PySynthea) modules, Apache-2.0, unmodified
+modules/vendor/    upstream GMF lock, verified variants and 15 TIET-AI additions
 omansynth/         Python package (build/, analysis/, data_prep/, pipeline, cli)
 java/              care simulation and exporters (source + prebuilt jar)
 scripts/           data extraction & documentation helpers

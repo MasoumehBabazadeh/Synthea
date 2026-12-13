@@ -80,15 +80,30 @@ def score(df: pd.DataFrame) -> dict:
 
 def write_report(csv_dir: Path, reference_date: str, out_dir: Path, scope: str = "omani") -> dict:
     cohort = Cohort(csv_dir, reference_date)
-    df = compare(cohort)
     out_dir.mkdir(parents=True, exist_ok=True)
+    # Never score an expatriate cohort against targets for citizens.
+    social = Path(csv_dir) / "sdoh.csv"
+    if social.exists():
+        frame = pd.read_csv(social, usecols=["PATIENT", "NATIONALITY"])
+        nationality = frame.set_index("PATIENT")["NATIONALITY"].reindex(cohort.patients.index)
+    else:
+        nationality = cohort.patients["ETHNICITY"]
+    if nationality.isin(["omani", "non_omani"]).any():
+        cohort.patients = cohort.patients[nationality == "omani"]
+    elif scope != "omani":
+        cohort.patients = cohort.patients.iloc[0:0]
+    if cohort.patients.empty:
+        msg = "No identifiable living Omani nationals. Citizen prevalence targets skipped."
+        (out_dir / "validation_report.md").write_text(msg + "\n")
+        return {"n_comparisons": 0, "reason": msg}
+    df = compare(cohort)
     df.to_csv(out_dir / "validation_prevalence.csv", index=False)
     pyr = pyramid_comparison(cohort) if scope == "omani" else pd.DataFrame()
     if not pyr.empty:
         pyr.to_csv(out_dir / "validation_population_pyramid.csv")
     s = score(df)
     lines = ["# Validation report", "",
-             f"* Living patients: {len(cohort.patients)}  (reference date {reference_date})",
+             f"* Living Omani nationals in comparison: {len(cohort.patients)}  (reference date {reference_date})",
              f"* Weighted mean absolute error: **{s['weighted_mean_abs_error_pp']} pp**; "
              f"median relative error {s['median_rel_error']:.1%} over {s['n_comparisons']} cells",
              "", "## Prevalence (%) - simulated vs target", "",
@@ -106,3 +121,22 @@ def write_report(csv_dir: Path, reference_date: str, out_dir: Path, scope: str =
                          f" {r['sim_F_pct']} |")
     (out_dir / "validation_report.md").write_text("\n".join(lines) + "\n")
     return s
+
+
+def pool_reports(root: Path, parts: list[dict]) -> dict:
+    """Pool each target by eligible denominator before scoring the whole population."""
+    files = [root / part["folder"] / "validation/validation_prevalence.csv" for part in parts]
+    frames = [pd.read_csv(path) for path in files if path.exists()]
+    if not frames:
+        return {"n_comparisons": 0}
+    data = pd.concat(frames, ignore_index=True)
+    keys = ["indicator", "sex", "age_group", "target", "weight", "source", "calibrate"]
+    data["positive_pct_n"] = data.simulated * data.n
+    grouped = data.groupby(keys, dropna=False, as_index=False)[["positive_pct_n", "n"]].sum()
+    grouped["simulated"] = grouped.pop("positive_pct_n") / grouped.n.where(grouped.n > 0)
+    grouped["abs_error_pp"] = (grouped.simulated - grouped.target).abs()
+    grouped["rel_error"] = grouped.abs_error_pp / grouped.target.where(grouped.target > 0)
+    out = root / "validation"
+    out.mkdir(exist_ok=True)
+    grouped.to_csv(out / "validation_prevalence.csv", index=False)
+    return score(grouped)

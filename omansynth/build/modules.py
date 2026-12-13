@@ -13,14 +13,13 @@ from typing import Any
 
 import yaml
 
-from ..paths import CALIBRATION, CUSTOM_MODULES, EPI, ROOT
+from ..paths import CALIBRATION, CUSTOM_MODULES, EPI
 from . import cancer, genetics, stock_patches
-from .engine import list_stock_modules, read_stock_resource
+from .catalog import resolve, describe
 from .patching import apply_ops, disabled_module, validate_module
 from .templates import _detection_block, _onset_block, chronic_module
 
 Json = dict[str, Any]
-VENDOR_DIR = ROOT / "modules" / "vendor" / "tietai"
 
 
 def _yaml(name: str) -> Json:
@@ -34,10 +33,6 @@ def load_factors(path: Path | None = None) -> dict[str, float]:
         return {}
     data = yaml.safe_load(open(path)) or {}
     return {k: float(v) for k, v in (data.get("factors") or {}).items()}
-
-
-def _stock(name: str) -> Json:
-    return json.loads(read_stock_resource(f"modules/{name}"))
 
 
 def replace_onset(module: Json, key: str, spec: Json, factor: float) -> Json:
@@ -59,11 +54,13 @@ def replace_onset(module: Json, key: str, spec: Json, factor: float) -> Json:
     return module
 
 
-def build_modules(out_dir: Path, factors: dict[str, float] | None = None) -> Json:
+def build_modules(out_dir: Path, factors: dict[str, float] | None = None,
+                  profile: str = "synthea") -> Json:
     factors = factors if factors is not None else load_factors()
     if out_dir.exists():
         shutil.rmtree(out_dir)
     out_dir.mkdir(parents=True)
+    stock, catalog, extras = resolve(profile)
     modules: dict[str, Json] = {}
     manifest: dict[str, Json] = {}
 
@@ -72,6 +69,14 @@ def build_modules(out_dir: Path, factors: dict[str, float] | None = None) -> Jso
         modules[rel] = mod
         manifest[rel] = {"action": action, "why": why, "source": source}
 
+    def _stock(rel):
+        return stock[rel]
+
+    for rel in extras:
+        reason = ("Duplicate inherited disease model superseded by Oman genetics"
+                  if rel == "oman_hereditary_conditions.json" else "Unpinned JAR module outside the catalog")
+        put(rel, disabled_module(rel, reason), "disable", reason)
+        catalog[rel] = {"base": "local-extra"}
     tuning = _yaml("module_tuning.yaml")
     # 1) disabled upstream modules
     for rel, why in tuning["disable"].items():
@@ -130,7 +135,7 @@ def build_modules(out_dir: Path, factors: dict[str, float] | None = None) -> Jso
             "A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys")
     # 7) vendored TIET-AI modules with Oman onset
     for key, spec in _yaml("vendor_modules.yaml").items():
-        mod = json.load(open(VENDOR_DIR / f"{key}.json"))
+        mod = stock[f"{key}.json"]
         if spec.get("keep_upstream_onset"):
             put(f"{key}.json", mod, "vendor", "TIET-AI module, upstream onset kept")
             continue
@@ -143,13 +148,33 @@ def build_modules(out_dir: Path, factors: dict[str, float] | None = None) -> Jso
     for path in sorted(CUSTOM_MODULES.glob("*.json")):
         put(path.name, json.load(open(path)), "custom", "hand-written Oman module")
 
+    # A common final layer for new ministry data across both GMF catalogs.
+    for rel, item in _yaml("local_overrides.yaml").items():
+        if rel not in stock and rel not in modules:
+            raise ValueError(f"Unknown module {rel}")
+        if manifest.get(rel, {}).get("action") == "disable":
+            raise ValueError(f"Resolve disabled module policy before overriding {rel}")
+        if not item.get("source") or not item.get("why") or not item.get("ops"):
+            raise ValueError(f"Missing evidence or operations for {rel}")
+        if item.get("expected_base") and item["expected_base"] != catalog.get(rel, {}).get("blob"):
+            raise ValueError(f"Unverified base for {rel}")
+        old = manifest.get(rel, {})
+        ops = [dict(op) for op in item["ops"]]
+        for op in ops:
+            if "calibrate" in op:
+                op["factor"] *= factors.get(op["calibrate"], 1.0)
+        put(rel, apply_ops(modules.get(rel, stock.get(rel)), ops), "local", item["why"],
+            item["source"])
+        manifest[rel]["previous"] = old
+    for rel, mod in stock.items():
+        if rel not in manifest:
+            manifest[rel] = {"action": "keep", "why": "No Oman-specific parameter override",
+                             "source": catalog[rel]["base"]}
+            if catalog[rel]["override"]:
+                modules[rel] = mod
+    describe({**stock, **modules}, manifest, catalog)
     for rel, mod in modules.items():
         dest = out_dir / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
-        with open(dest, "w") as f:
-            json.dump(mod, f, indent=1)
-    for rel in list_stock_modules():
-        if rel not in manifest and "/" not in rel:
-            manifest[rel] = {"action": "keep", "why": "no Oman-specific evidence of material "
-                             "difference (acute/universal condition)", "source": ""}
+        dest.write_text(json.dumps(mod, indent=1))
     return manifest

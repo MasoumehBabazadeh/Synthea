@@ -1,5 +1,7 @@
 # Oman care calibration
 
+This historical experiment used nine pathways. See [the current 40-pathway evaluation](OMAN_LOCALIZATION.md) for the expanded generator.
+
 ## Results
 
 Two independent confirmation seeds generated 2,000 living Omani patients at 31 December 2024. The validation population differs from the smaller dashboard example. These estimates apply to the tested engine build and Oman overlay.

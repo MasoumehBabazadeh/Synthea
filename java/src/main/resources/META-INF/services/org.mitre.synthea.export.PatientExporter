@@ -1,2 +1,3 @@
 om.synthea.export.GroundTruthExporter
 om.synthea.care.CareExporter
+om.synthea.export.SocialExporter

@@ -9,6 +9,8 @@ import java.time.ZoneOffset;
 import java.time.format.DateTimeFormatter;
 import org.mitre.synthea.engine.Generator;
 import org.mitre.synthea.helpers.Config;
+import org.mitre.synthea.helpers.RandomNumberGenerator;
+import java.util.Map;
 import org.mitre.synthea.world.agents.Person;
 import org.mitre.synthea.world.concepts.HealthRecord;
 import java.util.HashSet;
@@ -19,10 +21,25 @@ import java.util.UUID;
 public final class OmanGenerator extends Generator {
   private final CareModule.Settings settings;
 
-  private OmanGenerator(GeneratorOptions options, CareModule.Settings settings) {
+  private final PopulationProfile population;
+  private final long reference;
+
+  private OmanGenerator(GeneratorOptions options, CareModule.Settings settings,
+                        PopulationProfile population) {
     super(options);
+    this.population = population;
+    this.reference = options.referenceTime;
     this.settings = settings;
-    settings.prepare(options.clinicianSeed);
+    if (settings != null) {
+      settings.prepare(options.clinicianSeed);
+    }
+  }
+
+  @Override
+  public Map<String, Object> randomDemographics(RandomNumberGenerator rng) {
+    var attributes = super.randomDemographics(rng);
+    population.apply(attributes, rng, reference);
+    return attributes;
   }
 
   // Upstream currentEncounter(time) falls back to the most recent visit even
@@ -96,9 +113,18 @@ public final class OmanGenerator extends Generator {
         throw new IllegalStateException("Oman care requires a unified health record");
       }
       person.record = person.defaultRecord = new CareRecord(person);
-      person.currentModules.add(new CareModule(settings, stop));
+      if (settings != null) {
+        person.currentModules.add(new CareModule(settings, stop));
+      }
     }
     super.updatePerson(person);
+    // The upstream export clock adds a whole step after the last update.
+    // Bound the snapshot by the simulation end and existing coverage so the
+    // C-CDA summary cannot create a claim in a subsequent insurance period.
+    if (person.alive(stop - 1) && person.lastUpdated + timestep >= stop) {
+      long end = Math.min(stop, person.coverage.getLastPlanRecord().getStopTime());
+      person.lastUpdated = end - 1 - timestep;
+    }
   }
 
   // Load configuration before initializing Generator and its static dependencies.
@@ -116,11 +142,16 @@ public final class OmanGenerator extends Generator {
         options.referenceTime = date.atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli();
         options.endTime = date.plusDays(1).atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli();
       }
-      CareModule.Settings settings = new Gson().fromJson(
+      Config.set("oman.snapshot", Long.toString(options.endTime - 1));
+      CareModule.Settings settings = args[6].isEmpty() ? null : new Gson().fromJson(
           Files.readString(Path.of(args[6])), CareModule.Settings.class);
-      OmanGenerator generator = new OmanGenerator(options, settings);
+      PopulationProfile population = new Gson().fromJson(Files.readString(
+          Path.of(args[0]).resolveSibling("population_profile.json")), PopulationProfile.class);
+      OmanGenerator generator = new OmanGenerator(options, settings, population);
       Path output = Files.createDirectories(Path.of(Config.get("exporter.baseDirectory")));
-      Files.writeString(output.resolve("care_roster.json"), new Gson().toJson(settings.roster));
+      if (settings != null) {
+        Files.writeString(output.resolve("care_roster.json"), new Gson().toJson(settings.roster));
+      }
       generator.run();
       if (generator.stats.get("alive").get() != options.population) {
         throw new IllegalStateException("Incomplete population. Inspect the earlier engine errors.");

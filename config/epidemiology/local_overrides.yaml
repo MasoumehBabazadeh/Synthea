@@ -1,0 +1,5 @@
+# Extra Oman adjustments are applied after the built-in overlays. Each key is a
+# path from module_manifest.json, including submodules. Only add supported values.
+# Required per item: source, why, ops (same schema as module_tuning.yaml).
+# Set optional expected_base to a pinned Git blob SHA to restrict a change to one version.
+{}

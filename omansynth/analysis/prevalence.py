@@ -14,6 +14,13 @@ def to_dt(s: pd.Series) -> pd.Series:
     return pd.to_datetime(s, utc=True, errors="coerce", format="mixed").dt.tz_localize(None)
 
 
+def attained_age(birth, ref):
+    """Completed birthdays as of the reference date."""
+    pending = (birth.dt.month > ref.month) | (
+        (birth.dt.month == ref.month) & (birth.dt.day > ref.day))
+    return ref.year - birth.dt.year - pending.astype(int)
+
+
 class Cohort:
     """Living patients at the reference date with lazily-loaded measures."""
 
@@ -24,7 +31,8 @@ class Cohort:
                                                             "GENDER", "RACE", "ETHNICITY"])
         p = p[p["DEATHDATE"].isna() | (to_dt(p["DEATHDATE"]) > self.ref)]
         bd = to_dt(p["BIRTHDATE"])
-        p = p.assign(AGE=((self.ref - bd).dt.days // 365.25).astype(int))
+        p = p.assign(AGE=attained_age(bd, self.ref))
+        p = p[p["AGE"] >= 0]
         self.patients = p.set_index("Id")
         self._conditions = None
         self._truth = None

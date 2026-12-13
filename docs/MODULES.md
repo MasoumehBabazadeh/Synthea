@@ -1,139 +1,293 @@
 # Module inventory
 
-Every module loaded by the Oman build and what was done to it (generated from `module_manifest.json`).
+The Synthea profile uses these definitions. See [localization](OMAN_LOCALIZATION.md) for profile selection, counts and evidence limits. Inspect module_manifest.json in your output to check the actual build.
 
-| module | action | rationale | source |
-|---|---|---|---|
-| `oman_alpha_thalassemia.json` | new | Consanguinity-adjusted inherited blood disorders | A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys |
-| `oman_autism.json` | new | Oman Autism spectrum disorder | B: Al-Farsi et al. 2011 (Oman national registry 1.4/10,000 - under-ascertained); Al-Mamri 2019 Oman 0.2%; C: GCC school-based studies 0.3-1% |
-| `oman_beta_thalassemia.json` | new | Consanguinity-adjusted inherited blood disorders | A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys |
-| `oman_bladder_cancer.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_body_weight.json` | new | Person-specific adult weight gain (BMI spread) | A: STEPS 2025 BMI |
-| `oman_brain_cancer.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_celiac_disease.json` | new | Oman Coeliac disease | C: MENA seroprevalence ~1% (Barada 2010; Al-Hussaini 2017 Saudi children 1.5%); diagnosed fraction ~15% |
-| `oman_cervical_cancer.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_down_syndrome.json` | new | Oman Down syndrome | B: Oman birth-defects data - Down syndrome ~2.0-2.5 per 1,000 live births (high maternal age, high parity) |
-| `oman_dyslipidemia.json` | new | Oman Dyslipidaemia (raised total cholesterol) | A: Oman STEPS 2025 Omani databook p.159 (TC>=5.0 mmol/L or meds or previously diagnosed); A: STEPS 2025 p.103 (ever told raised cholesterol) -> diagnosed fraction; A: STEPS 2025 p. |
-| `oman_g6pd_deficiency.json` | new | Consanguinity-adjusted inherited blood disorders | A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys |
-| `oman_genetics.json` | new | Consanguinity-adjusted inherited blood disorders | A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys |
-| `oman_hodgkin_lymphoma.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_iron_deficiency_anemia.json` | new | Oman Iron-deficiency anaemia | A: Oman National Nutrition Survey 2017 (MOH/UNICEF): anaemia in women 15-49 ~28-30%, children 6-59 m ~25%; A: MOH Health Facts 2025 - anaemia 37 per 10,000 hospital discharges; blo |
-| `oman_kidney_cancer.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_lifestyle.json` | new | Oman tobacco / alcohol-dependence rates | A: STEPS 2025 |
-| `oman_liver_cancer.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_lymphoid_leukaemia.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_lymphoma_nhl.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_masld.json` | new | Oman Metabolic dysfunction-associated steatotic liver disease (NAFLD/MASLD) | C: Younossi et al. Hepatology 2016/2023 global meta-analysis - MENA NAFLD prevalence 32-36%; C: GCC hospital/primary-care ultrasound studies (Saudi Arabia, UAE, Oman) 25-45% of adu |
-| `oman_multiple_myeloma.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_ovarian_cancer.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_pancreatic_cancer.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_pcos.json` | new | Oman Polycystic ovary syndrome | C: GCC/MENA PCOS prevalence 8-16% of reproductive-age women (Rotterdam); Oman hospital data (Al-Busaidi); D: diagnosed ~45% (infertility / menstrual work-up) |
-| `oman_sickle_cell.json` | new | Consanguinity-adjusted inherited blood disorders | A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys |
-| `oman_stomach_cancer.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_thyroid_cancer.json` | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
-| `oman_type1_diabetes.json` | new | Oman Type 1 diabetes | B: Al-Yaarubi et al. 2014; Soliman 1996 - Oman T1D incidence 2.5-7/100,000 children <15y (rising); C: IDF Atlas 2025 MENA - T1D prevalence ~0.1-0.2% under 20 |
-| `oman_vitamin_d_deficiency.json` | new | Oman Vitamin D deficiency | B: Abiaka et al. 2013; Al-Kindi 2011 (Oman): 25(OH)D <50 nmol/L in 60-90% of Omani women and children; C: GCC systematic reviews (Bassil 2013; Chakhtoura 2018) - very high deficien |
-| `bipolar_disorder.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: WMH surveys MENA - lifetime bipolar I/II ~0.6-1.0% |
-| `cirrhosis.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GBD 2021 Oman - cirrhosis & chronic liver disease prevalence ~0.15-0.25% (MASLD/HBV dominant aetiology) |
-| `generalized_anxiety_disorder.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GCC/MENA community surveys - GAD 12-month 2-5%; low help-seeking (Al-Sinawi 2012 Oman primary care) |
-| `gerd.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GCC GERD symptom prevalence 20-30% (Saudi, UAE); coded GERD ~30-40% of symptomatic |
-| `glaucoma.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | B: Oman National Glaucoma Survey (Khandekar et al. 2008) - glaucoma 4.75% of adults 30+, ~50% undiagnosed |
-| `hepatitis_b.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | B: Oman HBsAg carriage 2-7% before universal infant HBV vaccination (introduced 1990); <0.5% in vaccinated cohorts; A: MOH Health Facts 2025 - HepB3 coverage 99.7%; blood-donor ant |
-| `hepatitis_c.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: EMRO excluding Egypt/Pakistan - anti-HCV 0.3-1%; Oman blood donors ~0.4% (B) |
-| `inflammatory_bowel_disease.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | B/C: Oman & GCC IBD prevalence ~30-60 per 100,000, rising (Al-Shamsi 2019; Mosli 2021) |
-| `major_depressive_disorder.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | A: STEPS 2025 Omani - depressive episode in last 12 months 7.1% (M 5.9%, F 8.2%); only 10.1% received antidepressants, 9.4% counselling; D: lifetime curve chosen so that 12-month e |
-| `migraine.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: Global Burden of Disease / MENA - migraine F 12-15%, M 5-7%; diagnosed ~40% |
-| `multiple_sclerosis.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | B: Oman MS prevalence 26-38 per 100,000 (Al-Asmi et al. 2016-2022), F:M ~2:1, onset 20-40 |
-| `parkinsons_disease.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GBD 2021 MENA - Parkinson's prevalence ~0.5-1% of 60+ |
-| `prostate_cancer.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model |  |
-| `psoriasis.json` | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GCC dermatology surveys - psoriasis 0.8-1.8% (Saudi Arabia, UAE) |
-| `atrial_fibrillation.json` | oman | US risk-equation events x0.900 | A: STEPS 2025 CVD history; C: GBD 2021 Oman |
-| `breast_cancer.json` | oman | Lifetime risk & onset age from Oman Cancer Registry | A: Oman NCR 2020-21 |
-| `hypertension.json` | oman | Onset fitted to STEPS 2025 + undiagnosed phase | A: STEPS 2025 |
-| `metabolic_syndrome_care.json` | oman | Undiagnosed-diabetes detection gate | A: STEPS 2025 awareness |
-| `metabolic_syndrome_disease.json` | oman | Diabetes/prediabetes onset fitted to STEPS 2025 | A: STEPS 2025 |
-| `myocardial_infarction.json` | oman | US risk-equation events x0.225 | A: STEPS 2025 CVD history; C: GBD 2021 Oman |
-| `stable_ischemic_heart_disease.json` | oman | US risk-equation events x0.075 | A: STEPS 2025 CVD history; C: GBD 2021 Oman |
-| `stroke.json` | oman | US risk-equation events x0.900 | A: STEPS 2025 CVD history; C: GBD 2021 Oman |
-| `acute_myeloid_leukemia.json` | tune | Registry myeloid leukaemia risk (lifetime ~0.4%) | A: Oman Cancer Registry 2020-21 |
-| `anemia___unknown_etiology.json` | tune | Iron-deficiency and haemoglobinopathy anaemias are generated by Oman modules; keep a residual unknown-aetiology anaemia | D |
-| `asthma.json` | tune | Oman ISAAC: current wheeze 6-7y ~10%, 13-14y ~8-9%; STEPS 2025 adults ever-diagnosed asthma/COPD 3.9% | B: Al-Riyami et al. 2003 (ISAAC Oman); A: STEPS 2025 p.112 |
-| `attention_deficit_disorder.json` | tune | US ADHD diagnosis rates (13% boys) far exceed Oman clinical diagnosis (~2-3%) | B: Al-Sharbati et al. 2008 (Oman school survey 7.8% symptomatic; low diagnosis); D: diagnosed fraction |
-| `chronic_kidney_disease.json` | tune | Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded | C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); D: coding of early CKD |
-| `colorectal_cancer.json` | tune | No population colonoscopy screening in Oman; CRC incidence (registry) lower than US | A: Oman Cancer Registry 2020-21; B: no national CRC screening programme |
-| `contraceptives.json` | tune | Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8) | A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users) |
-| `cystic_fibrosis.json` | tune | CF is rare among Omanis (distinct Arab mutation spectrum; ~1/10,000 births) | B/C: Al-Mahroos 1998; Banjar 2003 (Arabian Peninsula CF incidence) |
-| `dementia.json` | tune | Lower coded dementia prevalence in GCC (diagnosis gap, family care) | C: Alzheimer's Disease International MENA report; D |
-| `encounter/anxiety_screening.json` | tune | Upstream GAD-7 positivity (US 14-23%) far above Omani anxiety prevalence; screening not routine in MOH primary care | C: GCC/MENA anxiety prevalence 3-6% (WMH surveys); D |
-| `encounter/substance_use_screening.json` | tune | STEPS 2025 Omani: 99.0% lifetime alcohol abstainers, 0.2% current drinkers; illicit drug use rare | A: STEPS 2025 fact sheet (Omani) |
-| `epilepsy.json` | tune | Active epilepsy ~0.6% in GCC versus upstream ~1.1% coded epilepsy + 2.4% seizure disorder | C: Al Rajeh 2001; Benamer & Grosset 2009 (Arab-world epilepsy prevalence 2.3-6.5/1000) |
-| `gout.json` | tune | Gout less common in GCC (low alcohol intake) | C: GBD 2021 North Africa & Middle East gout prevalence ~0.4% |
-| `hiv_diagnosis.json` | tune | Oman HIV prevalence <0.1% (221 new notifications in 2025 for 5.4M residents) | A: MOH Health Facts 2025 notifiable diseases; C: UNAIDS 2024 |
-| `hypothyroidism.json` | tune | Hypothyroidism in GCC women 5-8% (iodine sufficiency, autoimmune) | C: Saudi/UAE thyroid surveys; Oman MOH NCD clinic data |
-| `injuries.json` | tune | Firearm injuries are very rare in Oman | C: WHO; D |
-| `lung_cancer.json` | tune | Registry lung-cancer risk lower than US even after smoking prevalence adjustment | A: Oman Cancer Registry 2020-21 |
-| `opioid_addiction.json` | tune | Opioid misuse / addiction is rare in Oman; opioids tightly controlled | C: UNODC World Drug Report 2024 (GCC); D |
-| `osteoporosis.json` | tune | Coded osteoporosis lower (DXA access, younger population); postmenopausal osteoporosis 20-35% in GCC | C: Sadat-Ali 2012; Oman Al-Kindi 2018 hospital DXA series; D: coding fraction |
-| `pregnancy.json` | tune | Elective termination of pregnancy is illegal in Oman (permitted only to save the mother's life) | A: Omani Penal Code (Royal Decree 7/2018) art. 315-318 |
-| `rheumatoid_arthritis.json` | tune | RA prevalence 0.2-0.3% in GCC versus ~1% upstream | C: Almoallim et al. 2021 (Saudi RA 0.22%); Oman rheumatology registry |
-| `self_harm.json` | tune | Oman suicide mortality ~1-2/100,000 vs US 14/100,000 | C: WHO Global Health Estimates 2019 (Oman age-standardised suicide rate 1.6/100k) |
-| `sexual_activity.json` | tune | Sexual activity in Oman begins with marriage (median age at first marriage ~25 F / ~28 M) | A: NCSI marriage statistics 2023; C: Oman MICS 2014 |
-| `encounter/hark_screening.json` | disable | HARK intimate-partner-violence questionnaire is not routine in MOH primary care |  |
-| `encounter/sdoh_hrsn.json` | disable | US CMS AHC-HRSN social-needs questionnaire is not part of MOH primary care |  |
-| `homelessness.json` | disable | Homelessness is negligible among Omani citizens (social-welfare housing) |  |
-| `mTBI.json` | disable | Only triggered for US veterans |  |
-| `mend_program.json` | disable | US MEND paediatric weight-management programme is not offered in Oman |  |
-| `veteran.json` | disable | No US-military veteran population in Oman |  |
-| `veteran_hyperlipidemia.json` | disable | US-veteran pathway (Oman dyslipidaemia handled by oman_dyslipidemia) |  |
-| `veteran_lung_cancer.json` | disable | US-veteran pathway |  |
-| `veteran_mdd.json` | disable | US-veteran pathway (depression handled by major_depressive_disorder) |  |
-| `veteran_prostate_cancer.json` | disable | US-veteran pathway (prostate cancer handled by prostate_cancer + registry) |  |
-| `veteran_ptsd.json` | disable | US-veteran pathway |  |
-| `veteran_self_harm.json` | disable | US-veteran pathway |  |
-| `veteran_substance_abuse_conditions.json` | disable | US-veteran pathway |  |
-| `veteran_substance_abuse_treatment.json` | disable | US-veteran pathway |  |
-| `pneumonia.json` | vendor | TIET-AI module, upstream onset kept |  |
-| `AIS_From_School_Screening_to_SOSORT_Recommendations.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `allergic_rhinitis.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `allergies.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `appendicitis.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `atopy.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `bone_marrow_transplant.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `bronchitis.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `cerebral_palsy.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `congestive_heart_failure.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `contraceptive_maintenance.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `copd.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `covid19.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `dental_and_oral_examination.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `dentures.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `dermatitis.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `diabetic_retinopathy_treatment.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `dialysis.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `ear_infections.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `female_reproduction.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `fibromyalgia.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `food_allergies.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `gallstones.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `hiv_care.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `home_health_treatment.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `home_hospice_snf.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `hospice_treatment.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `kidney_transplant.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `lupus.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `med_rec.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `osteoarthritis.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `sepsis.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `sinusitis.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `sleep_apnea.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `sore_throat.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `spina_bifida.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `total_joint_replacement.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `trigger_bone_marrow_transplant.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `urinary_tract_infections.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `vhd_aortic.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `vhd_mitral.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `vhd_pulmonic.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `vhd_tricuspid.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
-| `wellness_encounters.json` | keep | no Oman-specific evidence of material difference (acute/universal condition) |  |
+| Module | Base | Action | Reason | Source |
+|---|---|---|---|---|
+| `AIS_From_School_Screening_to_SOSORT_Recommendations.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `Oman multidisciplinary care` | oman | native | Diagnosis-triggered specialist referrals and follow-up | config/care_pathways.json |
+| `acute_myeloid_leukemia.json` | synthea | tune | Registry myeloid leukaemia risk (lifetime ~0.4%) | A: Oman Cancer Registry 2020-21 |
+| `allergic_rhinitis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `allergies.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `allergies/allergy_panel.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `allergies/drug_allergy_incidence.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `allergies/environmental_allergy_incidence.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `allergies/food_allergy_incidence.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `allergies/immunotherapy.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `allergies/outgrow_env_allergies.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `allergies/outgrow_food_allergies.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `allergies/severe_allergic_reaction.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `anemia/anemia_sub.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `anemia___unknown_etiology.json` | synthea | tune | Iron-deficiency and haemoglobinopathy anaemias are generated by Oman modules; keep a residual unknown-aetiology anaemia | D |
+| `appendicitis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `asthma.json` | synthea | tune | Oman ISAAC: current wheeze 6-7y ~10%, 13-14y ~8-9%; STEPS 2025 adults ever-diagnosed asthma/COPD 3.9% | B: Al-Riyami et al. 2003 (ISAAC Oman); A: STEPS 2025 p.112 |
+| `atopy.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `atrial_fibrillation.json` | synthea | oman | US risk-equation events x0.944 | A: STEPS 2025 CVD history; C: GBD 2021 Oman |
+| `attention_deficit_disorder.json` | synthea | tune | US ADHD diagnosis rates (13% boys) far exceed Oman clinical diagnosis (~2-3%) | B: Al-Sharbati et al. 2008 (Oman school survey 7.8% symptomatic; low diagnosis); D: diagnosed fraction |
+| `bipolar_disorder.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: WMH surveys MENA - lifetime bipolar I/II ~0.6-1.0% |
+| `bone_marrow_transplant.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `breast_cancer.json` | synthea | oman | Lifetime risk & onset age from Oman Cancer Registry | A: Oman NCR 2020-21 |
+| `breast_cancer/chemotherapy_breast.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `breast_cancer/hormone_diagnosis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `breast_cancer/hormonetherapy_breast.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `breast_cancer/surgery_therapy_breast.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `breast_cancer/tnm_diagnosis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `bronchitis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `cerebral_palsy.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `chronic_kidney_disease.json` | synthea | tune | Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded | C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); D: coding of early CKD |
+| `cirrhosis.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GBD 2021 Oman - cirrhosis & chronic liver disease prevalence ~0.15-0.25% (MASLD/HBV dominant aetiology) |
+| `colorectal_cancer.json` | synthea | tune | No population colonoscopy screening in Oman; CRC incidence (registry) lower than US | A: Oman Cancer Registry 2020-21; B: no national CRC screening programme |
+| `congestive_heart_failure.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `contraceptive_maintenance.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `contraceptives.json` | synthea | tune | Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8) | A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users) |
+| `contraceptives/clear_contraceptive.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `contraceptives/female_sterilization.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `contraceptives/implant_contraceptive.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `contraceptives/injectable_contraceptive.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `contraceptives/intrauterine_device.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `contraceptives/male_sterilization.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `contraceptives/oral_contraceptive.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `contraceptives/patch_contraceptive.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `contraceptives/ring_contraceptive.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `copd.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/admission.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/determine_risk.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/diagnose_bacterial_infection.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/diagnose_blood_clot.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/end_outcomes.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/end_symptoms.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/infection.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/measurements_daily.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/measurements_frequent.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/measurements_vitals.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/medications.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/nonsurvivor_lab_values.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/outcomes.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/supplies_hospitalization.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/supplies_icu.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/supplies_intubation.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/survivor_lab_values.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/symptoms.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `covid19/treat_blood_clot.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `cystic_fibrosis.json` | synthea | tune | CF is rare among Omanis (distinct Arab mutation spectrum; ~1/10,000 births) | B/C: Al-Mahroos 1998; Banjar 2003 (Arabian Peninsula CF incidence) |
+| `dementia.json` | synthea | tune | Lower coded dementia prevalence in GCC (diagnosis gap, family care) | C: Alzheimer's Disease International MENA report; D |
+| `dental_and_oral_examination.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dentures.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dermatitis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dermatitis/early_moderate_eczema_obs.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dermatitis/early_severe_eczema_obs.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dermatitis/mid_moderate_eczema_obs.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dermatitis/mid_severe_eczema_obs.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dermatitis/moderate_cd_obs.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dermatitis/severe_cd_obs.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `diabetic_retinopathy_treatment.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dialysis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dme/wheelchair.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dme/wheelchair_end.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `ear_infections.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `encounter/anxiety_screening.json` | synthea | tune | Upstream GAD-7 positivity (US 14-23%) far above Omani anxiety prevalence; screening not routine in MOH primary care | C: GCC/MENA anxiety prevalence 3-6% (WMH surveys); D |
+| `encounter/depression_screening.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `encounter/fall_risk_screening.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `encounter/hark_screening.json` | synthea | disable | HARK intimate-partner-violence questionnaire is not routine in MOH primary care |  |
+| `encounter/hospital_basic_labs.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `encounter/sdoh_hrsn.json` | synthea | disable | US CMS AHC-HRSN social-needs questionnaire is not part of MOH primary care |  |
+| `encounter/substance_use_screening.json` | synthea | tune | STEPS 2025 Omani: 99.0% lifetime alcohol abstainers, 0.2% current drinkers; illicit drug use rare | A: STEPS 2025 fact sheet (Omani) |
+| `encounter/vitals.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `epilepsy.json` | synthea | tune | Active epilepsy ~0.6% in GCC versus upstream ~1.1% coded epilepsy + 2.4% seizure disorder | C: Al Rajeh 2001; Benamer & Grosset 2009 (Arab-world epilepsy prevalence 2.3-6.5/1000) |
+| `eye/intraocular_pressure.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `eye/ophthalmic_progression.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `eye/ophthalmic_tomography.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `eye/visual_acuity.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `female_reproduction.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `fibromyalgia.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `food_allergies.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `gallstones.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `generalized_anxiety_disorder.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GCC/MENA community surveys - GAD 12-month 2-5%; low help-seeking (Al-Sinawi 2012 Oman primary care) |
+| `gerd.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GCC GERD symptom prevalence 20-30% (Saudi, UAE); coded GERD ~30-40% of symptomatic |
+| `glaucoma.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | B: Oman National Glaucoma Survey (Khandekar et al. 2008) - glaucoma 4.75% of adults 30+, ~50% undiagnosed |
+| `gout.json` | synthea | tune | Gout less common in GCC (low alcohol intake) | C: GBD 2021 North Africa & Middle East gout prevalence ~0.4% |
+| `heart/acs_anticoagulant.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/acs_antiplatelet.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/acs_arrival_medications.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/acs_discharge_meds.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/avrr/antithrombotic.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/avrr/avrr_referral.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/avrr/intraop_meds_blood.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/avrr/outcomes.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/avrr/preoperative.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/avrr/savrr_operation.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/avrr/savrr_postop.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/avrr/sequence.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/cabg_referral.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/details.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/icu_meds_devices.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/labs_common.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/operation.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/or_intraop.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/or_labs_meds.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/outcomes.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/postop.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/postop_blood.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg/preoperative.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cabg_sequence.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/cardiac_labs.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/chf_lab_work.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/chf_lvad.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/chf_meds.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/chf_meds_hfmef.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/chf_meds_hfref_nyha2.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/chf_meds_hfref_nyha3.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/chf_meds_hfref_nyha4.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/chf_nyha_panel.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/chf_transplant.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/nsteacs_pathway.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/operative_status.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/or_blood.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/savrepair/operative_status.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/savreplace/operative_status.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/stemi_fibrinolytic.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/stemi_pathway.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/tavr/alt_access.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/tavr/operation.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/tavr/operative_status.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/tavr/outcomes.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/tavr/postop.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `heart/vhd_risks.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hepatitis_b.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | B: Oman HBsAg carriage 2-7% before universal infant HBV vaccination (introduced 1990); <0.5% in vaccinated cohorts; A: MOH Health Facts 2025 - HepB3 coverage 99.7%; blood-donor anti-HBc positivity 0.12% |
+| `hepatitis_c.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: EMRO excluding Egypt/Pakistan - anti-HCV 0.3-1%; Oman blood donors ~0.4% (B) |
+| `hiv/art_sequence.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/art_sequence_1987_1994.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/art_sequence_1995_1996.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/art_sequence_1997_2002.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/art_sequence_2003_2005.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/art_sequence_2006_2014.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/art_sequence_2015.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/hiv_baseline.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/hiv_cd4.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/hiv_oi_prophylaxis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/hiv_screening.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/hiv_viral_load.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv/stop_all_art_meds.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv_care.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hiv_diagnosis.json` | synthea | tune | Oman HIV prevalence <0.1% (221 new notifications in 2025 for 5.4M residents) | A: MOH Health Facts 2025 notifiable diseases; C: UNAIDS 2024 |
+| `home_health_treatment.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `home_hospice_snf.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `homelessness.json` | synthea | disable | Homelessness is negligible among Omani citizens (social-welfare housing) |  |
+| `hospice_treatment.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `hypertension.json` | synthea | oman | Onset fitted to STEPS 2025 + undiagnosed phase | A: STEPS 2025 |
+| `hypothyroidism.json` | synthea | tune | Hypothyroidism in GCC women 5-8% (iodine sufficiency, autoimmune) | C: Saudi/UAE thyroid surveys; Oman MOH NCD clinic data |
+| `inflammatory_bowel_disease.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | B/C: Oman & GCC IBD prevalence ~30-60 per 100,000, rising (Al-Shamsi 2019; Mosli 2021) |
+| `injuries.json` | synthea | tune | Firearm injuries are very rare in Oman | C: WHO; D |
+| `injuries/broken_jaw.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `kidney_transplant.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `lung_cancer.json` | synthea | tune | Registry lung-cancer risk lower than US even after smoking prevalence adjustment | A: Oman Cancer Registry 2020-21 |
+| `lung_cancer/lung_cancer_probabilities.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `lupus.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `mTBI.json` | synthea | disable | Only triggered for US veterans |  |
+| `major_depressive_disorder.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | A: STEPS 2025 Omani - depressive episode in last 12 months 7.1% (M 5.9%, F 8.2%); only 10.1% received antidepressants, 9.4% counselling; D: lifetime curve chosen so that 12-month episode prevalence ~7%; coded diagnosis limited to help-seekers |
+| `med_rec.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/ace_arb.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/beta_blocker.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/ear_infection_antibiotic.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/emergency_inhaler.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/hypertension_medication.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/maintenance_inhaler.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/moderate_opioid_pain_reliever.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/otc_antihistamine.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/otc_pain_reliever.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/statin.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `medications/strong_opioid_pain_reliever.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `mend_program.json` | synthea | disable | US MEND paediatric weight-management programme is not offered in Oman |  |
+| `metabolic_syndrome/amputations.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `metabolic_syndrome/diabetic_retinopathy_diagnoses.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `metabolic_syndrome/diabetic_retinopathy_progression.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `metabolic_syndrome/dme_supplies.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `metabolic_syndrome/kidney_conditions.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `metabolic_syndrome/medications.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `metabolic_syndrome_care.json` | synthea | oman | Undiagnosed-diabetes detection gate | A: STEPS 2025 awareness |
+| `metabolic_syndrome_disease.json` | synthea | oman | Diabetes/prediabetes onset fitted to STEPS 2025 | A: STEPS 2025 |
+| `migraine.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: Global Burden of Disease / MENA - migraine F 12-15%, M 5-7%; diagnosed ~40% |
+| `multiple_sclerosis.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | B: Oman MS prevalence 26-38 per 100,000 (Al-Asmi et al. 2016-2022), F:M ~2:1, onset 20-40 |
+| `myocardial_infarction.json` | synthea | oman | US risk-equation events x0.236 | A: STEPS 2025 CVD history; C: GBD 2021 Oman |
+| `oman_alpha_thalassemia.json` | oman | new | Consanguinity-adjusted inherited blood disorders | A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys |
+| `oman_autism.json` | oman | new | Oman Autism spectrum disorder | B: Al-Farsi et al. 2011 (Oman national registry 1.4/10,000 - under-ascertained); Al-Mamri 2019 Oman 0.2%; C: GCC school-based studies 0.3-1% |
+| `oman_beta_thalassemia.json` | oman | new | Consanguinity-adjusted inherited blood disorders | A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys |
+| `oman_bladder_cancer.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_body_weight.json` | oman | new | Person-specific adult weight gain (BMI spread) | A: STEPS 2025 BMI |
+| `oman_brain_cancer.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_celiac_disease.json` | oman | new | Oman Coeliac disease | C: MENA seroprevalence ~1% (Barada 2010; Al-Hussaini 2017 Saudi children 1.5%); diagnosed fraction ~15% |
+| `oman_cervical_cancer.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_down_syndrome.json` | oman | new | Oman Down syndrome | B: Oman birth-defects data - Down syndrome ~2.0-2.5 per 1,000 live births (high maternal age, high parity) |
+| `oman_dyslipidemia.json` | oman | new | Oman Dyslipidaemia (raised total cholesterol) | A: Oman STEPS 2025 Omani databook p.159 (TC>=5.0 mmol/L or meds or previously diagnosed); A: STEPS 2025 p.103 (ever told raised cholesterol) -> diagnosed fraction; A: STEPS 2025 p.105 (60.3% of diagnosed on medication) |
+| `oman_g6pd_deficiency.json` | oman | new | Consanguinity-adjusted inherited blood disorders | A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys |
+| `oman_genetics.json` | oman | new | Consanguinity-adjusted inherited blood disorders | A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys |
+| `oman_hodgkin_lymphoma.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_iron_deficiency_anemia.json` | oman | new | Oman Iron-deficiency anaemia | A: Oman National Nutrition Survey 2017 (MOH/UNICEF): anaemia in women 15-49 ~28-30%, children 6-59 m ~25%; A: MOH Health Facts 2025 - anaemia 37 per 10,000 hospital discharges; blood diseases 7% of admissions; D: ~60% of anaemia iron-deficient; episodic with treatment resolution |
+| `oman_kidney_cancer.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_lifestyle.json` | oman | new | Oman tobacco / alcohol-dependence rates | A: STEPS 2025 |
+| `oman_liver_cancer.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_lymphoid_leukaemia.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_lymphoma_nhl.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_masld.json` | oman | new | Oman Metabolic dysfunction-associated steatotic liver disease (NAFLD/MASLD) | C: Younossi et al. Hepatology 2016/2023 global meta-analysis - MENA NAFLD prevalence 32-36%; C: GCC hospital/primary-care ultrasound studies (Saudi Arabia, UAE, Oman) 25-45% of adults; D: diagnosed fraction ~25% (mostly incidental abdominal ultrasound) |
+| `oman_multiple_myeloma.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_ovarian_cancer.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_pancreatic_cancer.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_pcos.json` | oman | new | Oman Polycystic ovary syndrome | C: GCC/MENA PCOS prevalence 8-16% of reproductive-age women (Rotterdam); Oman hospital data (Al-Busaidi); D: diagnosed ~45% (infertility / menstrual work-up) |
+| `oman_sickle_cell.json` | oman | new | Consanguinity-adjusted inherited blood disorders | A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys |
+| `oman_stomach_cancer.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_thyroid_cancer.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
+| `oman_type1_diabetes.json` | oman | new | Oman Type 1 diabetes | B: Al-Yaarubi et al. 2014; Soliman 1996 - Oman T1D incidence 2.5-7/100,000 children <15y (rising); C: IDF Atlas 2025 MENA - T1D prevalence ~0.1-0.2% under 20 |
+| `oman_vitamin_d_deficiency.json` | oman | new | Oman Vitamin D deficiency | B: Abiaka et al. 2013; Al-Kindi 2011 (Oman): 25(OH)D <50 nmol/L in 60-90% of Omani women and children; C: GCC systematic reviews (Bassil 2013; Chakhtoura 2018) - very high deficiency prevalence; D: coded diagnosis only after testing (~20-30% of deficient adults ever coded) |
+| `opioid_addiction.json` | synthea | tune | Opioid misuse / addiction is rare in Oman; opioids tightly controlled | C: UNODC World Drug Report 2024 (GCC); D |
+| `osteoarthritis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `osteoporosis.json` | synthea | tune | Coded osteoporosis lower (DXA access, younger population); postmenopausal osteoporosis 20-35% in GCC | C: Sadat-Ali 2012; Oman Al-Kindi 2018 hospital DXA series; D: coding fraction |
+| `parkinsons_disease.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GBD 2021 MENA - Parkinson's prevalence ~0.5-1% of 60+ |
+| `pneumonia.json` | tietai | vendor | TIET-AI module, upstream onset kept |  |
+| `pregnancy.json` | synthea | tune | Elective termination of pregnancy is illegal in Oman (permitted only to save the mother's life) | A: Omani Penal Code (Royal Decree 7/2018) art. 315-318 |
+| `prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `prostate_cancer.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model |  |
+| `psoriasis.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GCC dermatology surveys - psoriasis 0.8-1.8% (Saudi Arabia, UAE) |
+| `rheumatoid_arthritis.json` | synthea | tune | RA prevalence 0.2-0.3% in GCC versus ~1% upstream | C: Almoallim et al. 2021 (Saudi RA 0.22%); Oman rheumatology registry |
+| `self_harm.json` | synthea | tune | Oman suicide mortality ~1-2/100,000 vs US 14/100,000 | C: WHO Global Health Estimates 2019 (Oman age-standardised suicide rate 1.6/100k) |
+| `sepsis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `sexual_activity.json` | synthea | tune | Sexual activity in Oman begins with marriage (median age at first marriage ~25 F / ~28 M) | A: NCSI marriage statistics 2023; C: Oman MICS 2014 |
+| `sinusitis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `sleep_apnea.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `snf/skilled_nursing_facility.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `sore_throat.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `spina_bifida.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `stable_ischemic_heart_disease.json` | synthea | oman | US risk-equation events x0.079 | A: STEPS 2025 CVD history; C: GBD 2021 Oman |
+| `stroke.json` | synthea | oman | US risk-equation events x0.944 | A: STEPS 2025 CVD history; C: GBD 2021 Oman |
+| `surgery/general_anesthesia.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `total_joint_replacement.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `total_joint_replacement/functional_status_assessments.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `trigger_bone_marrow_transplant.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `urinary_tract_infections.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/abx_tx.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/ambulatory_eval.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/ambulatory_path.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/ed_bundle.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/ed_eval.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/ed_path.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/gu_pregnancy_check.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/hpi.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/lab_follow_up.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/labs.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `uti/telemed_path.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `veteran.json` | synthea | disable | No US-military veteran population in Oman |  |
+| `veteran_hyperlipidemia.json` | synthea | disable | US-veteran pathway (Oman dyslipidaemia handled by oman_dyslipidemia) |  |
+| `veteran_lung_cancer.json` | synthea | disable | US-veteran pathway |  |
+| `veteran_mdd.json` | synthea | disable | US-veteran pathway (depression handled by major_depressive_disorder) |  |
+| `veteran_prostate_cancer.json` | synthea | disable | US-veteran pathway (prostate cancer handled by prostate_cancer + registry) |  |
+| `veteran_ptsd.json` | synthea | disable | US-veteran pathway |  |
+| `veteran_self_harm.json` | synthea | disable | US-veteran pathway |  |
+| `veteran_substance_abuse_conditions.json` | synthea | disable | US-veteran pathway |  |
+| `veteran_substance_abuse_treatment.json` | synthea | disable | US-veteran pathway |  |
+| `veterans/veteran_suicide_probabilities.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `vhd_aortic.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `vhd_mitral.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `vhd_pulmonic.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `vhd_tricuspid.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `weight_loss/mend_week.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `wellness_encounters.json` | synthea | keep | No Oman-specific parameter override | synthea |

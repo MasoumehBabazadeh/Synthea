@@ -41,7 +41,11 @@ def _ratios(df: pd.DataFrame) -> dict[str, float]:
 def calibrate(cfg, iterations: int = 3, seeds=(101,), damping: float = 0.8,
               factors_path: Path | None = None) -> dict:
     from ..pipeline import run  # local import to avoid a cycle
-    factors_path = factors_path or CALIBRATION / "factors.yaml"
+    factors_path = Path(factors_path or cfg.factors_file or CALIBRATION / "factors.yaml")
+    if cfg.scope != "omani":
+        raise ValueError("The calibration targets apply to Omani nationals")
+    if not cfg.ground_truth:
+        raise ValueError("Calibration requires ground truth")
     factors = load_factors(factors_path)
     history = []
     for it in range(1, iterations + 1):
@@ -51,6 +55,8 @@ def calibrate(cfg, iterations: int = 3, seeds=(101,), damping: float = 0.8,
             c.seed = c.clinician_seed = seed
             c.validate = False
             c.formats = ["csv"]
+            c.csv_files = "all"
+            c.factors_file = str(factors_path)
             c.dashboard = False
             c.output_dir = str(Path("build") / f"calib_{seed}")
             _write(factors_path, factors, note=f"iteration {it} (in progress)")
@@ -58,8 +64,8 @@ def calibrate(cfg, iterations: int = 3, seeds=(101,), damping: float = 0.8,
             frames.append(compare(Cohort(Path(summary["output"]) / "csv", c.reference_date),
                                   load_targets()))
         df = pd.concat(frames)
-        df = df.groupby(["indicator", "sex", "age_group", "calibrate"], dropna=False).agg(
-            target=("target", "first"), simulated=("simulated", "mean"), n=("n", "sum")).reset_index()
+        # Each cell contributes its own denominator. Averaging unweighted
+        # per-seed percentages overweights small strata.
         ratios = _ratios(df)
         for key, r in ratios.items():
             old = factors.get(key, 1.0)
