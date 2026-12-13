@@ -10,6 +10,8 @@ Evidence labels identify official Omani statistics (A), Omani literature (B), re
 
 The 2025 population estimate starts from the 2021 Omani age and sex counts in the National Cancer Registry report. The [population script](../omansynth/data_prep/population.py) ages the cohorts using estimated survival, adds live births for 2022–2025 and adjusts the result to the 2025 broad age shares and total of 3,039,349 Omani nationals. The resulting [five-year age bands](../data/derived/population_omani_2025_by_age_sex.csv) are sampling inputs. Individual runs vary with sampling and survival.
 
+Within the open 85+ band the simulator gives each successive year 0.88 times the previous year's weight, ending at 100. This follows the projection's tail assumption for both citizens and expatriates. The cap describes the model's support. It does not estimate a maximum human lifespan. Birthdays use whole UTC calendar days. The social profile reports completed birthdays at the snapshot or death, whichever comes first.
+
 The reference tables cover 11 governorates, 62 wilayats and 44 hospitals. In the CSV export, `CITY` represents the wilayat and `COUNTY` the governorate. The simulated network adds primary care facilities. Payer and plan definitions approximate coverage. A plan in the configuration does not establish that a particular person received that coverage.
 
 See [population and social conditions](OMAN_LOCALIZATION.md#population-care-and-social-conditions) for nationality, geography, survey eligibility and assumptions about social determinants.
@@ -21,6 +23,14 @@ The model uses age- and sex-specific estimates from Oman STEPS 2025 to inform th
 * Hypertension and type 2 diabetes have separate onset and detection logic. Detection can occur later, including at wellness reviews for diabetes. The model compares recorded diagnoses with self-reported diagnosis targets.
 * The [anthropometry settings](../config/epidemiology/anthropometry.yaml) adjust adult weight gain and model additional relative changes at ages 20 and 35. Obesity measures use the latest eligible BMI observation.
 * The lifestyle module changes smoking and alcohol assumptions. Cardiovascular event probabilities use scaled upstream risk equations. Kidney disease progression also retains upstream assumptions.
+
+The [measurement module](../java/src/main/java/om/synthea/care/Measurements.java) applies the following simulation assumptions before export. These rules lack Omani clinical calibration.
+
+* The pinned engine subtracts fixed medication effects from HbA1c, including six percentage points for prandial insulin. The extension reconstructs the untreated draw, then models diminishing returns. If the patient's first simulated healthy value is F (fallback 5%), untreated HbA1c is F + H and the sum of active medication reductions is E, the target is F + H²/(H + E). The previous value approaches the target with a 30-day half-life during prediabetes and diabetes. The response curve, baseline and timing are assumptions. Do not infer drug effectiveness from these trajectories.
+* An incompatible lipid draw triggers a redraw of total cholesterol within the same engine stratum, retaining HDL and triglycerides. LDL still uses the engine's formula. High triglycerides limit its interpretation.
+* The generator skips weight shocks at ages 20 and 35 that would imply BMI outside 13–70 and updates BMI with weight. Simultaneous height and weight determine measured BMI. For paired blood pressures less than 10 mmHg apart or reversed, the simulator retains approximate mean arterial pressure and samples a pulse pressure around 40 mmHg (SD √89, restricted to 10–80). This can suppress real extremes.
+* Stage 5 clearance uses the kidney module's 5–14 interval. For simultaneous renal results in adults, the first eGFR drives paired creatinine through the inverse IDMS MDRD formula, using age and sex without a race coefficient. Some upstream modules label eGFR in mL/min instead of normalized units. These modeled pairs cannot validate clinical renal equations.
+* A backdated medication stop that precedes the current order becomes a cancellation at the order start. Same-instant medication records can also represent administrations.
 
 ## 4. Genetics and consanguinity
 
@@ -50,10 +60,16 @@ For CSV runs with validation enabled, inspect `validation/validation_report.md` 
 
 The dashboard calculates clinical measures from exported tables. The care and localization panels also read roster, module, engine and validation information. Wilson intervals reflect sampling uncertainty within a run. Compare multiple seeds to assess variation between runs.
 
+The [CSV audit](../omansynth/analysis/quality.py) checks patient and encounter keys, birth and death dates, completed age, social snapshot consistency, event dates, reversed periods, selected costs, finite numeric results, percentages, scores and units. It also compares blood pressure components, BMI and paired creatinine for the same patient, encounter and timestamp. A BMI difference greater than one point is a blocking error. Date-only records use calendar-day precision. Death certification and the associated cause-of-death observation may occur after death but must respect the snapshot.
+
+The `BANDS` table defines engineering review bands for selected measurements. These are not diagnostic thresholds. HbA1c (LOINC 4548-4) must be numeric and expressed in percent within 3–20 for this model. Other positive outliers generally trigger review. Numeric coverage and band coverage appear separately in `quality_summary.json`. Each issue identifies its source table and CSV record number, counting the header as row 1. One record can trigger multiple rules. The audit checks the tables present and cannot establish completeness or clinical validity.
+
+The upstream exporter dates annual QALY, DALY and QOLS scores on birthdays and checks the computer clock. For new runs with an explicit cutoff, future annual scores beyond death or the snapshot move to `validation/excluded_annual_scores.csv` when present. The separate audit command leaves input data intact. It reports clinical events outside their linked visit's calendar days for review. Check the specialist extract for stricter timing rules.
+
 ## 8. Known limitations
 
 * [Historical validation](VALIDATION.md) and comparisons with fitting targets cannot establish external validity. Rare conditions and small subgroups can have unstable estimates. Check subgroup denominators, comorbidity, missingness and outcomes against independent local data.
-* Medication effects can produce implausible HbA1c readings below 1%. Raw CSVs retain these results. The dashboard excludes affected latest adult results from HbA1c prevalence calculations. Check `run_summary.json` for counts and warnings.
+* Older exports can contain implausible HbA1c values, reversed blood pressure and inconsistent BMI. The dashboard excludes a failed latest HbA1c result without substituting an earlier value. Regenerate data before evaluation. The automatic record audit covers CSV exports. Other formats require their own validation.
 * Encounter links establish visit responsibility. Events can have later timestamps than the visit, and individual prescribers and laboratory performers require separate evidence. See the [specialty audit](CARE_TEAMS.md#audit-specialty-assignments).
 * Claim amounts use model units. Patient expenses and premiums can all be zero. Estimating household spending by condition requires local prices, benefit rules, payments and a method for allocating shared charges. Disability measures describe health loss separately.
 * Some upstream models retain international practice patterns. Native document formats may differ from localized CSV labels. Validate FHIR resources against the intended receiving system.

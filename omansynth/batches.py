@@ -19,7 +19,7 @@ def run_batches(cfg, batch_size):
     root.mkdir(exist_ok=True, parents=True)
     if any(root.iterdir()):
         raise ValueError("Provide a new empty batch output directory")
-    report = dict(requested_living=cfg.population, living=0, status="running",
+    report = dict(requested_living=cfg.population, living=0, status="running", quality={"errors": 0, "review": 0},
                   module_source=cfg.module_source, scope=cfg.scope, reference_date=cfg.reference_date,
                   clinician_seed=cfg.clinician_seed, partitions=[])
 
@@ -49,6 +49,8 @@ def run_batches(cfg, batch_size):
                     db.commit()
                     report["partitions"].append(dict(folder=name, seed=part.seed, living=size,
                                                      exported=result["exported_patients"]))
+                    for key in report["quality"]:
+                        report["quality"][key] += result["quality"][key]
                     report["living"] += size
                     save()
             finally:

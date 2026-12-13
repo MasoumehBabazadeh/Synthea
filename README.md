@@ -29,7 +29,7 @@ Open `output/sample/dashboard/epidemiology_dashboard.html` in a browser. The das
 | `csv/` | Patient histories, care teams, referrals, claims, social indicators and simulation truth |
 | `care_pathways.json`, `care_roster.json` | Referral rules, specialty assignments and synthetic staffing |
 | `localization/`, `module_manifest.json` | Recorded codes, co-occurrence and module provenance |
-| `validation/` | Comparisons with Omani targets and eligible denominators |
+| `validation/` | Row-level errors and review flags, plus optional comparisons with Omani targets |
 | `synthea_run.log` | Engine output and errors |
 
 ## Configure a run
@@ -50,9 +50,12 @@ Keep all CSV tables and the default full history for longitudinal joins. Join ev
 
 ## Inspect results and run tests
 
-These commands use the sample above. The dashboard and validation commands default to its saved reference date.
+CSV generation checks individual records before any optional table filtering. A blocking error stops the run and preserves the CSVs and report for inspection. `--no-validate` skips only the prevalence comparison. Review `validation/quality_summary.json` and `validation/quality_issues.csv` even when the run succeeds.
+
+Use `audit` to check an existing run, batch or CSV directory. It reads the saved cutoff or defaults to 31 December 2025. Use `--reference-date YYYYMMDD` for a different snapshot and `--out DIR` to keep a separate report. Exit code 1 indicates errors. Batch reports include separate issue lists for each partition. See [check definitions and limitations](docs/METHODS.md#7-calibration-and-validation).
 
 ```bash
+python -m omansynth audit output/sample
 python -m omansynth validate --csv output/sample/csv
 python -m omansynth dashboard --csv output/sample/csv
 python scripts/specialty_coverage.py output/sample > output/sample/specialty_coverage.csv
@@ -87,7 +90,7 @@ python scripts/generate_docs.py build/manual/module_manifest.json
 
 Use `python -m omansynth prepare-data` to regenerate the population pyramid after changing its source tables. Rebuild the extension with `bash java/build.sh` after Java source changes. This step requires a JDK.
 
-The legacy fixture in `examples/sample_200_patients/` contains 198 exported patients and predates the care module. Generate a new cohort for current results.
+The [example](examples/sample_200_patients/) contains 200 synthetic Omani nationals generated with seed 42 and CSV output. The repository compresses `claims_transactions.csv` with gzip to save space. The specialty audit reads it directly. Regenerate older cohorts to use the current simulation assumptions.
 
 ## Licence
 

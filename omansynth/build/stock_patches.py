@@ -219,9 +219,17 @@ def body_weight_module(p: Json) -> Json:
                 "distribution": {"kind": "GAUSSIAN",
                                  "parameters": {"mean": g["mean"], "standardDeviation": g["sd"]}},
                 "direct_transition": f"Apply_{stage}"}
-        st[f"Apply_{stage}"] = {"type": "VitalSign", "vital_sign": "Weight", "unit": "kg",
-                                "expression": "#{Weight} * (1.0 + #{oman_weight_shock})",
-                                "direct_transition": nxt}
+        # Reject extreme shock draws at their source and update BMI immediately.
+        change = "#{Weight} * (1.0 + #{oman_weight_shock})"
+        bmi = "10000.0 / (#{Height} * #{Height})"
+        st[f"Apply_{stage}"] = {
+            "type": "VitalSign", "vital_sign": "Weight", "unit": "kg",
+            "expression": (f"if ({change} * {bmi} >= 13.0 and {change} * {bmi} <= 70.0) "
+                           f"then {change} else #{{Weight}}"),
+            "direct_transition": f"Update_BMI_{stage}"}
+        st[f"Update_BMI_{stage}"] = {
+            "type": "VitalSign", "vital_sign": "BMI", "unit": "kg/m2",
+            "expression": "#{Weight} * " + bmi, "direct_transition": nxt}
     return {"name": "Oman Body Weight (person-specific adult weight change)", "gmf_version": 2,
             "remarks": ["Widens the adult BMI distribution to match STEPS 2025."],
             "states": st}

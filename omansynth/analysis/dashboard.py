@@ -25,6 +25,7 @@ import numpy as np
 import pandas as pd
 
 from .care_dashboard import care_stats
+from .quality import valid_hba1c
 from .disease_definitions import DISEASES, IMMUNIZATION_GROUPS, MEASURES, TRUTH
 from .prevalence import attained_age, run_metadata, snapshot_matches, to_dt as _dt
 
@@ -105,17 +106,23 @@ class Data:
         codes = {m["code"]: k for k, m in MEASURES.items()}
         keep = []
         for ch in pd.read_csv(self.dir / "observations.csv",
-                              usecols=["DATE", "PATIENT", "CODE", "VALUE"],
+                              usecols=lambda k: k in {"DATE", "PATIENT", "CODE", "VALUE", "UNITS"},
+                              keep_default_na=False,
                               dtype={"CODE": str, "VALUE": str}, chunksize=2_000_000):
             keep.append(ch[ch["CODE"].isin(codes)])
         o = pd.concat(keep) if keep else pd.DataFrame(columns=["DATE", "PATIENT", "CODE",
                                                                "VALUE"])
         o["DATE"] = _dt(o["DATE"])
-        o = o[(o["DATE"] < self.end) & o["PATIENT"].isin(self.p.index)].sort_values("DATE")
+        o = o[(o["DATE"] < self.end) & o["PATIENT"].isin(self.p.index)].sort_values("DATE", kind="stable")
         hb = o[o["CODE"] == MEASURES["hba1c"]["code"]]
-        low = pd.to_numeric(hb.VALUE, errors="coerce") < 1
-        self.hba1c_screen = {"readings": len(hb), "flagged": int(low.sum()),
-                             "patients": int(hb.loc[low, "PATIENT"].nunique())}
+        failures = hb.index[[not valid_hba1c(r.VALUE, getattr(r, "UNITS", "%"))
+                             for r in hb.itertuples()]]
+        self.hba1c_screen = {"readings": len(hb), "flagged": len(failures),
+                             "patients": int(hb.loc[failures, "PATIENT"].nunique())}
+        self.flagged_latest = hb.drop_duplicates("PATIENT", keep="last").loc[
+            lambda t: t.index.isin(failures), "PATIENT"]
+        # A failed latest test must not silently fall back to an earlier value.
+        o.loc[failures, "VALUE"] = ""
         out = {}
         for code, key in codes.items():
             last = o[o["CODE"] == code].groupby("PATIENT")["VALUE"].last()
@@ -261,10 +268,7 @@ def measured(d: Data) -> dict:
     a = d.adults
     bmi, sbp, dbp = obs["bmi"], obs["sbp"], obs["dbp"]
     hba1c, chol, smk = obs["hba1c"], obs["chol"], obs["smoking"]
-    # The engine can subtract medication effects beyond the simulated baseline.
-    # Screen the observed sub-1% artifact without substituting an earlier test.
-    flagged_hba1c = int((hba1c.reindex(a.index) < 1).sum())
-    hba1c = hba1c.where(hba1c >= 1)
+    flagged_hba1c = int(d.flagged_latest.isin(a.index).sum())
     defs = [
         ("underweight", "Underweight (BMI < 18.5)", bmi, lambda v: v < 18.5),
         ("overweight_obese", "Overweight or obese (BMI ≥ 25)", bmi, lambda v: v >= 25),
@@ -449,7 +453,11 @@ def compute(csv_dir: Path, reference_date: str | None = None) -> dict:
         care["targets"] = dict(care["targets"], visits=None)
     if care and not d.snapshot_matches:
         care["hidden"] = None
-    out = {"localization": local, "meta": {"source": Path(csv_dir).name,
+    quality_file = d.dir.parent / "validation" / "quality_summary.json"
+    quality = json.loads(quality_file.read_text()) if quality_file.is_file() else {}
+    if quality.get("reference_date") != str(d.ref.date()):
+        quality = {}
+    out = {"quality": quality, "localization": local, "meta": {"source": Path(csv_dir).name,
                     "reference_date": str(d.ref.date()),
                     "generated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
                     "adult_definition": "living patients aged 18+ at the reference date",

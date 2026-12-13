@@ -12,6 +12,10 @@ import sys
 
 import pandas as pd
 
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from omansynth.analysis.quality import valid_hba1c
+
 
 def partitions(root):
     manifest = root / "batches.json"
@@ -32,7 +36,7 @@ def linked_events(part, links, writer):
         if name in ("medications", "procedures"):
             columns.append("REASONCODE")
         if name == "observations":
-            columns.append("VALUE")
+            columns.extend(["VALUE", "UNITS"])
         for chunk in pd.read_csv(part / "csv" / (name + ".csv"), usecols=columns, dtype=str,
                                  keep_default_na=False, chunksize=100_000):
             subset = chunk[chunk.ENCOUNTER.isin(links.index)]
@@ -51,7 +55,7 @@ def linked_events(part, links, writer):
                 elif name == "observations":
                     if event.CODE == "29299-5":
                         continue
-                    if event.CODE == "4548-4" and not float(event.VALUE) >= 1:
+                    if event.CODE == "4548-4" and not valid_hba1c(event.VALUE, event.UNITS):
                         continue
                     evidence = "encounter_only"
                 else:
@@ -129,7 +133,10 @@ def summarize(root, writer=None):
                 or not enc.ORGANIZATION.isin(sites.index).all()):
             raise ValueError(f"Encounter clinician or facility mismatch in {part}")
         for name in ("claims", "claims_transactions"):
-            for chunk in pd.read_csv(part / "csv" / (name + ".csv"), dtype=str,
+            path = part / "csv" / (name + ".csv")
+            if not path.exists() and path.with_suffix(".csv.gz").exists():
+                path = path.with_suffix(".csv.gz")
+            for chunk in pd.read_csv(path, dtype=str,
                                      usecols=["PATIENTID", "PROVIDERID", "APPOINTMENTID"],
                                      keep_default_na=False, chunksize=100_000):
                 if not (chunk.PATIENTID.eq(chunk.APPOINTMENTID.map(enc.PATIENT))

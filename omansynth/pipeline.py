@@ -172,7 +172,14 @@ def run(cfg: RunConfig) -> dict:
     if csv_dir.exists() and (csv_dir / "patients.csv").is_file():
         from .analysis.quality import screen
         postprocess.finalize_csv(csv_dir, cfg)
-        summary["quality"] = screen(csv_dir)
+        if cfg.reference_date:
+            summary["excluded_annual_scores"] = postprocess.separate_future_scores(
+                csv_dir, cfg.reference_date)
+        summary["quality"] = screen(csv_dir, cfg.reference_date)
+        if summary["quality"]["errors"]:
+            summary["status"] = "failed_quality_checks"
+            (out / "run_summary.json").write_text(json.dumps(summary, indent=2))
+            raise ValueError(f"CSV quality checks failed. See {out / 'validation/quality_issues.csv'}")
         if cfg.reference_date:
             from .analysis.localization import summarize
             manifest = json.loads((workdir / "module_manifest.json").read_text())

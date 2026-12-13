@@ -18,7 +18,8 @@ final class PopulationProfile {
   }
 
   Map<String, Region> citizen;
-  double[] foreign_age, foreign_male;
+  double[] foreign_age, foreign_male, age85plus;
+  int max_age;
   Survey survey;
   Map<String, Double> income;
 
@@ -70,12 +71,12 @@ final class PopulationProfile {
       throw new IllegalArgumentException("Unknown governorate " + a.get(Person.COUNTY));
     }
     int band = draw(omani ? region.age : foreign_age, rng.rand());
-    int age = 5 * band + rng.randInt(band == 17 ? 26 : 5);
+    int age = band == 17 ? 85 + draw(age85plus, rng.rand()) : 5 * band + rng.randInt(5);
     a.put("target_age", age);
-    var date = Instant.ofEpochMilli(reference).atZone(ZoneOffset.UTC);
-    long upper = date.minusYears(age).toInstant().toEpochMilli();
-    long lower = date.minusYears(age + 1).toInstant().toEpochMilli();
-    a.put(Person.BIRTHDATE, upper - (long) (rng.rand() * (upper - lower)));
+    var date = Instant.ofEpochMilli(reference).atZone(ZoneOffset.UTC).toLocalDate();
+    long upper = date.minusYears(age).plusDays(1).atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli();
+    long lower = date.minusYears(age + 1).plusDays(1).atStartOfDay(ZoneOffset.UTC).toInstant().toEpochMilli();
+    a.put(Person.BIRTHDATE, upper - 1 - (long) (rng.rand() * (upper - lower)));
     a.put(Person.GENDER, rng.rand() < (omani ? region.male : foreign_male)[band] ? "M" : "F");
     a.put("oman_nationality", omani ? "omani" : "non_omani");
     if (omani && age >= survey.min_age && age <= survey.max_age) {

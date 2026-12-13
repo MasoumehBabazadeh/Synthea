@@ -4,6 +4,7 @@ from math import isclose
 
 import yaml
 
+from ..data_prep.population import MAX_AGE, TAIL_RATIO
 from ..paths import EPI, DATA_DERIVED, DATA_RAW, DATA_REF
 
 
@@ -55,7 +56,11 @@ def population_profile(scope):
             raise ValueError(f"Invalid survey distribution {key}")
     if [r["age_group"] for r in age] != [r["age_group"] for r in foreign] or len(age) != 18:
         raise ValueError("Population age bins disagree")
-    return dict(scope=scope, survey=survey, income=cfg["household_income_usd_thousands"],
+    # The published band has no single-year counts. Reuse the declining
+    # tail assumption from the population projection, without a pile-up at 100.
+    tail = [TAIL_RATIO ** i for i in range(MAX_AGE - 85 + 1)]
+    return dict(scope=scope, max_age=MAX_AGE, age85plus=[x / sum(tail) for x in tail],
+                survey=survey, income=cfg["household_income_usd_thousands"],
                 foreign_age=[float(r["share_of_non_omani"]) for r in foreign],
                 foreign_male=[float(r["male_share"]) for r in foreign],
                 citizen=fitted_male_share(age, regions))

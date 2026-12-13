@@ -104,7 +104,7 @@ python scripts/specialty_coverage.py output/tables --linked-events output/tables
 ```
 
 * `specialty_coverage.csv` groups results by SNOMED code. Patient counts are distinct within each code. Visit counts use primary reasons and scheduled visits across all roles. The last four columns compare diagnosis rows and explicit medication indications with the lead specialty across all settings. A difference may reflect shared care, a secondary diagnosis or care outside the routing rules.
-* `specialist_events.csv` selects encounters with a single linked team, the configured lead, a compatible reason and events within the visit. Condition dates have day precision. Medications and procedures require a matching indication. Observations marked `encounter_only` establish visit association. The extract excludes visit-reason observations and HbA1c below 1%. It is unsuitable for estimating prevalence or treatment rates.
+* `specialist_events.csv` selects encounters with a single linked team, the configured lead, a compatible reason and events within the visit. Condition dates have day precision. Medications and procedures require a matching indication. Observations marked `encounter_only` establish visit association. The extract excludes visit-reason observations and HbA1c that fails the 3–20% model check or has incompatible units. It is unsuitable for estimating prevalence or treatment rates.
 * Use `PARTITION`, `TABLE` and `DATA_ROW` to locate the original record. Data rows start at 1 after the header.
 
 The audit checks configured routing, clinician and facility links, and claim consistency. It cannot establish clinical appropriateness or individual authorship. See [test and rebuild instructions](../README.md#inspect-results-and-run-tests).

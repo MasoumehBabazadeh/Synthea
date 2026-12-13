@@ -534,8 +534,13 @@ function init(){
   const screen = D.measured.hba1c_screen;
   if (screen.flagged) {
     $("#qualityNote").textContent = "Review required. " + num(screen.flagged) + " of " +
-      num(screen.readings) + " HbA1c results fell below 1% in " + num(screen.patients) +
+      num(screen.readings) + " HbA1c results failed the 3–20% model check in " + num(screen.patients) +
       (screen.patients===1 ? " patient." : " patients.") + " Raw records retain these values. Avoid clinical glucose-control evaluation.";
+  }
+  if (D.quality?.errors || D.quality?.review) {
+    $("#qualityNote").textContent += " CSV audit found " + num(D.quality.errors) +
+      " errors and " + num(D.quality.review) +
+      " review flags. Check validation/quality_issues.csv before using encounter links or measurements.";
   }
   const tiles = [
     [num(k.living), "Living patients"], [num(k.deceased_in_file), "Deceased (in file)"],
@@ -701,7 +706,7 @@ function buildMeasured(){
   const M = D.measured;
   if (M.flagged_hba1c) {
     $("#meas .lead").textContent += " The HbA1c estimates exclude " + num(M.flagged_hba1c) +
-      " adults with a latest result below 1%. This screen flags a simulation artifact. Review medication effects before using HbA1c.";
+      " adults whose latest result failed the 3–20% model check. Review values and units before using HbA1c.";
   }
   card(document.querySelector('[data-chart="meas"]'), {title: "Risk-factor prevalence", note: "Adults, most recent value",
     legendHtml: DOTLEG, draw: W => dotplot(W, M.rows.map(r => ({...r, population: `${num(r.n_measured)} adults measured (${pct(r.coverage_pct)} coverage)`, n_cases: Math.round((r.prevalence || 0) * r.n_measured / 100), n_denominator: r.n_measured, active_prevalence: null})), Math.min(260, W * 0.5)),

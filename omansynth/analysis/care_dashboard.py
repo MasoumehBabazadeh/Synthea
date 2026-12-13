@@ -7,6 +7,8 @@ from pathlib import Path
 
 import pandas as pd
 
+from .quality import valid_hba1c
+
 OPD = {"ambulatory", "wellness", "outpatient"}
 LAB = {"4548-4": "HbA1c", "39156-5": "BMI", "8480-6": "SBP", "8462-4": "DBP"}
 BENCHMARKS = {"visits": 5.0, "gp_per_specialist": 4157 / 3068,
@@ -84,7 +86,7 @@ def care_stats(folder, living, reference):
     for r in rows(folder, "observations"):
         if r["ENCOUNTER"] in index and r["CODE"] in LAB and r["DATE"][:10] <= last:
             value = f"{LAB[r['CODE']]} {r['VALUE']} {r['UNITS']}".strip()
-            if r["CODE"] == "4548-4" and not float(r["VALUE"] or "nan") >= 1:
+            if r["CODE"] == "4548-4" and not valid_hba1c(r["VALUE"], r["UNITS"]):
                 value = "HbA1c flagged for review"
             index[r["ENCOUNTER"]]["labs"].append(value)
     diagnosed = {r["PATIENT"] for r in eligible("conditions", "START") if r["CODE"] == "44054006"}

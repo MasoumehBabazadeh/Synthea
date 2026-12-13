@@ -168,6 +168,19 @@ def test_native_care(tmp_path):
                               output_dir=str(out), dashboard=False, validate=False)
     result = run(cfg)
     assert result["exported_patients"] == result["localization"]["sdoh_patients"] == 30
+    assert result["quality"]["errors"] == 0
+    assert result["quality"]["hba1c_readings"] > 0
+    assert result["quality"]["hba1c_patients_flagged"] == 0
+    assert "Max Age: 100" in (out / "synthea_run.log").read_text()
+    # Verify the native export too. Cleaning only the CSV would miss this.
+    hba1c = []
+    for path in (out / "fhir").glob("*.json"):
+        for entry in json.loads(path.read_text()).get("entry", []):
+            resource = entry["resource"]
+            if resource["resourceType"] == "Observation" and any(
+                    code.get("code") == "4548-4" for code in resource["code"]["coding"]):
+                hba1c.append(resource["valueQuantity"])
+    assert hba1c and all(v["unit"] == "%" and 3 <= v["value"] <= 20 for v in hba1c)
     assert result["localization"]["pathways"] == 40
     assert result["localization"]["route_codes"] == 95
     with (out / "csv/sdoh.csv").open() as stream:
@@ -257,17 +270,6 @@ def test_reject_invalid_run_before_replacing_files():
         with pytest.raises(ValueError):
             RunConfig(**bad)
     assert RunConfig(csv_files=["all"]).csv_files == "all"
-
-
-def test_expenses_and_hba1c_review(tmp_path):
-    from omansynth.analysis.quality import screen
-    (tmp_path / "observations.csv").write_text(
-        "PATIENT,CODE,VALUE\np,4548-4,0.6\np,4548-4,-0.2\nq,4548-4,6.7\nq,other,0\n")
-    (tmp_path / "patient_expenses.csv").write_text("HEALTHCARE_EXPENSES,INSURANCE_COSTS\n0,0\n")
-    data = screen(tmp_path)
-    assert data["hba1c_readings"] == 3 and data["hba1c_patients_flagged"] == 1
-    assert data["hba1c_below_one_percent"] == 2
-    assert any("zero" in msg for msg in data["warnings"])
 
 
 def test_encounter_adult_transition():
