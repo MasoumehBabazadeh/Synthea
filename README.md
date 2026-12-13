@@ -16,7 +16,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 java -version
 export SYNTHEA_STRICT_SHA256=1
-python -m omansynth run -p 30 -s 42 --formats csv --output-dir output/sample
+python -m omansynth run -p 50 -s 42 --output-dir output/sample --reference-date 20261213
 ```
 
 The engine URL tracks an upstream release that can change. New downloads must match the SHA-256 in [pipeline.yaml](config/pipeline.yaml). Strict mode checks existing files too. If the download changes, set `SYNTHEA_JAR` to the absolute path of a matching JAR.
