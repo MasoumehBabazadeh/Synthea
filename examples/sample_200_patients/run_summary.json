@@ -4,11 +4,124 @@
   "scope": "omani",
   "reference_date": "20251231",
   "output": "examples/sample_200_patients",
+  "engine": {
+    "sha256": "1f3db1eba5fc4bb0808e1eab7a863801ddf77887ab71705f142ea9092390c15f",
+    "expected_sha256": "1f3db1eba5fc4bb0808e1eab7a863801ddf77887ab71705f142ea9092390c15f",
+    "matches_reference": true,
+    "extension_sha256": "14635e9edfdc019daf69bb116ce454b534b1a461223c1bf5f7d355da763e3160"
+  },
+  "module_source": "synthea",
+  "clinician_seed": 42,
+  "exported_patients": 200,
+  "care": {
+    "patients": 200,
+    "care_teams": 6095,
+    "care_team_members": 6530,
+    "referrals": 461,
+    "specialist_visits": 1928,
+    "missed_visits": 607,
+    "diagnosis_only_teams": 5809,
+    "team_encounter_links": 14879,
+    "visits_by_role": {
+      "Haematologist": 79,
+      "Endocrinologist": 237,
+      "Registered dietitian": 217,
+      "Internist": 41,
+      "Gynaecologist": 4,
+      "Primary care nurse": 396,
+      "Respiratory nurse": 111,
+      "Pulmonologist": 15,
+      "Diabetes nurse": 359,
+      "Ophthalmologist": 182,
+      "Cardiologist": 35,
+      "Nephrologist": 79,
+      "Renal nurse": 22,
+      "Orthopaedic specialist": 2,
+      "Hepatologist": 99,
+      "Community nurse": 6,
+      "Paediatrician": 7,
+      "Neurologist": 13,
+      "Rheumatologist": 7,
+      "Gastroenterologist": 1,
+      "Genetics nurse": 14,
+      "Oncologist": 1,
+      "Oncology nurse": 1
+    },
+    "roster": {
+      "dentists": 14,
+      "dietitians": 76,
+      "gp": 311,
+      "nurses": 1167,
+      "sites": 120,
+      "specialists": 219
+    }
+  },
+  "quality": {
+    "reference_date": "2025-12-31",
+    "errors": 0,
+    "review": 1247,
+    "counts": {
+      "outside_visit_day": 1247
+    },
+    "affected_patients": {
+      "outside_visit_day": 98
+    },
+    "checked": {
+      "patients": 200,
+      "sdoh": 200,
+      "encounters": 24359,
+      "conditions": 9595,
+      "medications": 8428,
+      "procedures": 64359,
+      "observations": 147394,
+      "immunizations": 4752,
+      "allergies": 329,
+      "devices": 1764,
+      "careplans": 1453,
+      "supplies": 7327,
+      "imaging_studies": 1691,
+      "patient_expenses": 5538
+    },
+    "max_age": 78,
+    "numeric": 129527,
+    "numeric_with_bands": 62965,
+    "hba1c_readings": 868,
+    "hba1c_below_one_percent": 0,
+    "hba1c_patients_flagged": 0,
+    "patient_expense_rows": 5538,
+    "warnings": [
+      "Synthetic data for technical evaluation. Clinical performance requires independent validation.",
+      "Claim costs use model units. Household spending in OMR cannot be inferred.",
+      "Every patient expense and insurance cost in this export is zero."
+    ]
+  },
+  "localization": {
+    "scope": "omani",
+    "profile": "synthea",
+    "n": 200,
+    "reference_date": "2025-12-31",
+    "actions": {
+      "keep": 197,
+      "native": 1,
+      "tune": 23,
+      "oman": 8,
+      "vendor+oman": 14,
+      "disable": 14,
+      "new": 29,
+      "vendor": 1
+    },
+    "sdoh_patients": 200,
+    "pathways": 40,
+    "route_codes": 95,
+    "observed_codes": 193,
+    "pair_count": 8072
+  },
   "validation": {
-    "weighted_mean_abs_error_pp": 6.72,
-    "median_rel_error": 0.316,
+    "weighted_mean_abs_error_pp": 7.399,
+    "median_rel_error": 0.406,
     "n_comparisons": 116
   },
   "dashboard": "examples/sample_200_patients/dashboard/epidemiology_dashboard.html",
-  "seconds": 44.4
+  "seconds": 109.4,
+  "excluded_annual_scores": 0
 }

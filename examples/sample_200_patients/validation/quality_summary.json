@@ -1,0 +1,39 @@
+{
+  "reference_date": "2025-12-31",
+  "errors": 0,
+  "review": 1247,
+  "counts": {
+    "outside_visit_day": 1247
+  },
+  "affected_patients": {
+    "outside_visit_day": 98
+  },
+  "checked": {
+    "patients": 200,
+    "sdoh": 200,
+    "encounters": 24359,
+    "conditions": 9595,
+    "medications": 8428,
+    "procedures": 64359,
+    "observations": 147394,
+    "immunizations": 4752,
+    "allergies": 329,
+    "devices": 1764,
+    "careplans": 1453,
+    "supplies": 7327,
+    "imaging_studies": 1691,
+    "patient_expenses": 5538
+  },
+  "max_age": 78,
+  "numeric": 129527,
+  "numeric_with_bands": 62965,
+  "hba1c_readings": 868,
+  "hba1c_below_one_percent": 0,
+  "hba1c_patients_flagged": 0,
+  "patient_expense_rows": 5538,
+  "warnings": [
+    "Synthetic data for technical evaluation. Clinical performance requires independent validation.",
+    "Claim costs use model units. Household spending in OMR cannot be inferred.",
+    "Every patient expense and insurance cost in this export is zero."
+  ]
+}
