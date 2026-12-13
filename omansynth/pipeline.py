@@ -10,7 +10,7 @@ from pathlib import Path
 import yaml
 
 from .paths import BUILD, CONFIG, EPI, ROOT
-from .build.engine import ensure_jar, ext_jar, run_synthea
+from .build.engine import engine_identity, ensure_jar, ext_jar, run_synthea
 from .build.modules import build_modules, load_factors
 from .build.overlay import build_overlay
 from .build.properties import ALL_CSV, write_properties
@@ -35,6 +35,7 @@ class RunConfig:
     care_teams: bool = True
     validate: bool = True
     dashboard: bool = True
+    care_repeat_scale: float | None = None
     factors_file: str | None = None
 
     @classmethod
@@ -80,6 +81,11 @@ def build(cfg: RunConfig, workdir: Path) -> tuple[Path, Path]:
     manifest = build_modules(workdir / "modules", factors)
     if cfg.care_teams:
         shutil.copy(CONFIG / "care_pathways.json", workdir / "care_pathways.json")
+        if cfg.care_repeat_scale is not None:
+            scenario = workdir / "care_pathways.json"
+            settings = json.loads(scenario.read_text())
+            settings["repeat_scale"] = cfg.care_repeat_scale
+            scenario.write_text(json.dumps(settings, indent=2))
         manifest["Oman multidisciplinary care"] = {
             "action": "native", "source": "config/care_pathways.json",
             "why": "Diagnosis-triggered specialist referrals and follow-up"}
@@ -128,10 +134,14 @@ def run(cfg: RunConfig) -> dict:
     csv_dir = out / "csv"
     summary = {"population": cfg.population, "seed": cfg.seed, "scope": cfg.scope,
                "reference_date": cfg.reference_date, "output": str(out)}
+    summary["engine"] = engine_identity()
+    summary["clinician_seed"] = cfg.clinician_seed
+    (out / "engine.json").write_text(json.dumps(summary["engine"], indent=2))
     summary["exported_patients"] = care.check_exports(out, cfg)
     if cfg.care_teams:
         shutil.copy(workdir / "care_pathways.json", out / "care_pathways.json")
         summary["care"] = care.export_care(out, cfg.formats)
+        summary["care"]["roster"] = json.loads((out / "care_roster.json").read_text())
         if summary["care"].get("patients", 0) != summary["exported_patients"]:
             raise RuntimeError("Missing patient care records. Inspect synthea_run.log.")
     if csv_dir.exists() and (csv_dir / "patients.csv").is_file():
@@ -143,7 +153,7 @@ def run(cfg: RunConfig) -> dict:
         if cfg.dashboard:
             from .analysis.dashboard import write_dashboard
             summary["dashboard"] = str(write_dashboard(
-                csv_dir, out / "dashboard" / "epidemiology_dashboard.html"))
+                csv_dir, out / "dashboard" / "epidemiology_dashboard.html", cfg.reference_date))
         postprocess.filter_csv(csv_dir, cfg.csv_files)
     shutil.copy(workdir / "module_manifest.json", out / "module_manifest.json")
     summary["seconds"] = round(time.time() - t0, 1)

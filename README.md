@@ -28,8 +28,8 @@ re-parameterised end-to-end with the most recent Omani data:
 **Care teams are enabled by default.** Diagnosed patients can see named nurses,
 dietitians and specialist physicians during simulation. Start with
 [care teams and referral settings](docs/CARE_TEAMS.md) for the nine example
-pathways, attendance assumptions, clinical effects and joins. The schedules
-are illustrative and have not been calibrated to Omani referral rates.
+pathways, clinical effects and joins. See [care calibration](docs/CARE_CALIBRATION.md)
+for Omani staffing and attendance data, the interval experiment and its limits.
 
 All CSV tables are produced, including `allergies`, `careplans`, `devices`,
 `imaging_studies`, `immunizations`, `procedures`, `supplies`, plus
@@ -57,7 +57,8 @@ Run it from the repository folder; `pip install -e .` also gives you an
 `omansynth` command that works from anywhere.
 
 The first run downloads the latest Synthea release jar (~200 MB) into
-`engine/` and warns if its SHA-256 differs from the reference build. To use a jar you already have, set
+`engine/` and checks the SHA-256 before installation. The release URL can change.
+For existing jars, enable strict verification with `SYNTHEA_STRICT_SHA256=1`. To use a jar you already have, set
 `SYNTHEA_JAR=/path/to/synthea-with-dependencies.jar`.
 
 Output goes to `output/` (a previous run there is replaced; a non-empty
@@ -66,6 +67,8 @@ folder that is not an omansynth output is never deleted):
 ```
 output/
   csv/                       native tables, care teams, referrals and ground truth
+  engine.json                actual and expected SHA-256 and extension hash
+  care_roster.json           network staffing totals including unused sites
   care_events.ndjson         patient-level referral and encounter IDs
   care_pathways.json         care scenario used for this run
   fhir/  json/  ccda/        R4 bundles, module histories and clinical documents
@@ -180,13 +183,14 @@ The original `examples/sample_200_patients/` contains 198 exported patients.
 These historical results predate the care module. Validate new populations
 against the targets before making prevalence comparisons.
 
-### Epidemiological check dashboard
+### Care and population dashboard
 
 Every `run` also writes `output/dashboard/epidemiology_dashboard.html`. It is one
-self-contained file that works offline. Every number in it is **recomputed from
-the exported CSVs** (patients, conditions, observations, encounters,
-immunizations, allergies, ground truth). It does not read the configuration or
-`targets.yaml`, so it is an independent check of what was actually generated.
+self-contained file that works offline. Filter visits by pathway, period, role and patient. The dashboard shows
+referrals, missed attempts, results, costs and type 2 diabetes dietitian reach.
+Clinical measures use the exported records. The benchmark panel also uses the
+network roster, engine metadata and labeled external comparisons. Older CSV
+exports without care tables retain the epidemiology views.
 It can be run on any Synthea CSV folder:
 
 ```bash

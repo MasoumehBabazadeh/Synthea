@@ -117,4 +117,54 @@ def test_native_care(tmp_path):
                               output_dir=str(out), dashboard=False, validate=False)
     result = run(cfg)
     assert result["exported_patients"] == 30
+    assert result["care"]["missed_visits"] > 0
+    roster = result["care"]["roster"]
+    assert abs(roster["gp"] / roster["specialists"] - 4157 / 3068) < 0.01
+    assert abs(roster["nurses"] / (roster["gp"] + roster["specialists"]) - 16837 / 7225) < 0.01
+    assert result["engine"] == json.loads((out / "engine.json").read_text())
     audit(out)
+
+
+def test_engine_guard(tmp_path, monkeypatch):
+    from omansynth.build.engine import engine_identity, ensure_jar
+    jar = tmp_path / "local.jar"
+    jar.write_bytes(b"unverified")
+    monkeypatch.setenv("SYNTHEA_JAR", str(jar))
+    monkeypatch.setenv("SYNTHEA_STRICT_SHA256", "1")
+    assert not engine_identity()["matches_reference"]
+    with pytest.raises(RuntimeError, match="SHA-256"):
+        ensure_jar()
+
+
+def test_pooled_care():
+    from omansynth.analysis.calibrate_care import pool
+    stats = pool([dict(n=10, visits=40, completed=2, missed=1),
+                  dict(n=30, visits=160, completed=6, missed=1)])
+    assert stats["per_person"] == 5 and stats["attendance"] == 80
+
+
+def test_care_history(tmp_path):
+    from omansynth.analysis.care_dashboard import care_stats
+
+    def table(name, data):
+        (tmp_path / (name + ".csv")).write_text(data)
+
+    assert care_stats(tmp_path, ["p"], "20241231") is None
+    table("care_teams", "Id,PATIENT,PATHWAY,START,STOP\nt,p,Diabetes,2023-01-01,\n")
+    table("referrals", "Id,TEAM,PATIENT,ORDERED,REFERRER,PROVIDER,ROLE,REASONCODE,SERVICE\n"
+          "a,t,p,2023-01-01,g,d,Registered dietitian,44054006,Nutrition\n"
+          "b,t,p,2024-12-30,g,n,Nurse,44054006,Education\n")
+    table("specialist_visits", "ENCOUNTER,PATIENT,START,TEAM,REFERRAL,PROVIDER,NAME,FACILITY\n"
+          "e,p,2024-12-31T22:00:00Z,t,a,d,D,Clinic\nf,p,2025-01-01,t,b,n,N,Clinic\n")
+    table("conditions", "PATIENT,START,CODE\np,2023-01-01,44054006\n")
+    table("missed_visits", "PATIENT,REFERRAL,DATE\np,a,2023-01-02\n")
+    table("encounters", "Id,PATIENT,START,ENCOUNTERCLASS,TOTAL_CLAIM_COST\n"
+          "e,p,2024-12-31,ambulatory,75\nx,p,2023-12-31,wellness,80\ny,p,2024-01-01,inpatient,200\n")
+    table("claims", "APPOINTMENTID\ne\ne\n")
+    data = care_stats(tmp_path, ["p"], "20241231")
+    assert data["opd"] == data["diagnosed"] == data["dietitian"] == 1
+    assert data["start"] == "2024-01-01"
+    seen, pending = data["orders"]
+    assert seen["missed"] == ["2023-01-02"]
+    assert seen["visits"][0]["cost"] == 75 and seen["visits"][0]["claims"] == 2
+    assert not pending["visits"] and not pending["missed"] and not pending["closed"]

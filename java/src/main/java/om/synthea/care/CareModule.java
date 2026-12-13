@@ -24,6 +24,7 @@ public final class CareModule extends Module {
   static final class Visit {
     String role, specialty, site, service;
     int delay_days, repeat_days;
+    Double attendance;
   }
 
   static final class Pathway {
@@ -35,6 +36,24 @@ public final class CareModule extends Module {
 
   static final class Settings {
     double attendance, education_attendance_delta;
+    double repeat_scale = 1;
+    TreeMap<Integer, Double> hospital_attendance_by_wait = new TreeMap<>();
+    Map<String, Integer> staffing;
+    final Map<String, Integer> roster = new TreeMap<>();
+
+    double probability(Referral r, long time) {
+      if (r.visit.attendance != null) {
+        return r.visit.attendance;
+      }
+      if ("HOSPITAL".equals(r.visit.site)) {
+        int wait = (int) ((time - r.booked) / DAY);
+        var band = hospital_attendance_by_wait.ceilingEntry(wait);
+        if (band != null) {
+          return band.getValue();
+        }
+      }
+      return attendance;
+    }
     int retry_days;
     boolean medication_review;
     List<Pathway> pathways;
@@ -43,7 +62,10 @@ public final class CareModule extends Module {
 
     void prepare(long seed) {
       if (!(attendance >= 0 && attendance <= 1 && education_attendance_delta >= 0
-          && education_attendance_delta <= 1) || retry_days < 1) {
+          && education_attendance_delta <= 1) || retry_days < 1
+          || !(repeat_scale > 0 && repeat_scale <= 10)
+          || hospital_attendance_by_wait.entrySet().stream().anyMatch(e ->
+              e.getKey() <= 0 || !(e.getValue() >= 0 && e.getValue() <= 1))) {
         throw new IllegalArgumentException("Invalid attendance or retry settings");
       }
       Map<String, Set<String>> staff = new TreeMap<>();
@@ -55,14 +77,15 @@ public final class CareModule extends Module {
         }
         Set<String> roles = new HashSet<>();
         for (Visit visit : path.visits) {
-          if (visit.delay_days < 1 || visit.repeat_days < 0 || !roles.add(visit.role)
+          if ((visit.attendance != null && !(visit.attendance >= 0 && visit.attendance <= 1))
+              || visit.delay_days < 1 || visit.repeat_days < 0 || !roles.add(visit.role)
               || !Arrays.asList(ClinicianSpecialty.getSpecialties()).contains(visit.specialty)) {
             throw new IllegalArgumentException("Invalid visit in " + path.name + ": " + visit.role);
           }
           staff.computeIfAbsent(visit.site, k -> new TreeSet<>()).add(visit.specialty);
         }
       }
-      // One distinct clinician per facility and specialty. Synthea's CSV loader reuses
+      // Start with a minimum of one clinician per configured specialty. Synthea's CSV loader reuses
       // the same numeric identifier for position zero in different specialties.
       List<Provider> facilities = new ArrayList<>(Provider.getProviderList());
       facilities.sort(Comparator.comparing(Provider::getResourceID));
@@ -83,6 +106,59 @@ public final class CareModule extends Module {
       if (!sites.keySet().containsAll(staff.keySet())) {
         throw new IllegalArgumentException("Missing facility type for requested care pathway");
       }
+      // Scale the workforce mix to the represented network, independent of sample size.
+      if (staffing != null) {
+        for (String key : List.of("gp", "specialists", "nurses")) {
+          if (staffing.getOrDefault(key, 0) <= 0) {
+            throw new IllegalArgumentException("Invalid staffing benchmark " + key);
+          }
+        }
+        List<Provider> network = facilities.stream().filter(o -> sites.containsKey(o.type.name())).toList();
+        String gp = ClinicianSpecialty.GENERAL_PRACTICE;
+        String rn = ClinicianSpecialty.CLINICAL_NURSE_SPECIALIST;
+        String rd = ClinicianSpecialty.REGISTERED_DIETITIAN_OR_NUTRITION_PROFESSIONAL;
+        int specialists = network.stream().flatMap(o -> o.clinicianMap.entrySet().stream())
+            .filter(e -> !Set.of(gp, rn, rd).contains(e.getKey()))
+            .mapToInt(e -> e.getValue().size()).sum();
+        int general = count(network, gp);
+        int target = (int) Math.round(specialists * (double) staffing.get("gp") / staffing.get("specialists"));
+        List<Provider> primary = sites.getOrDefault("PRIMARY", network);
+        for (int i = 0; i < target - general; i++) {
+          add(primary.get(i % primary.size()), gp, seed, index++);
+        }
+        general = count(network, gp);
+        int doctors = general + specialists;
+        int nurses = (int) Math.round(doctors * (double) staffing.get("nurses")
+            / (staffing.get("gp") + staffing.get("specialists")));
+        // Cumulative rounding preserves the network total across small sites.
+        int cumulative = 0;
+        for (Provider org : network) {
+          int before = cumulative;
+          org.clinicianMap.computeIfAbsent(rn, k -> new ArrayList<>());
+          cumulative += org.clinicianMap.entrySet().stream()
+              .filter(e -> !rn.equals(e.getKey()) && !rd.equals(e.getKey()))
+              .mapToInt(e -> e.getValue().size()).sum();
+          long slots = Math.round(cumulative * (double) nurses / Math.max(1, doctors))
+              - Math.round(before * (double) nurses / Math.max(1, doctors));
+          while (org.clinicianMap.get(rn).size() < slots) {
+            add(org, rn, seed, index++);
+          }
+        }
+        roster.put("sites", network.size());
+        roster.put("gp", general);
+        roster.put("specialists", specialists);
+        roster.put("nurses", count(network, rn));
+        roster.put("dietitians", count(network, rd));
+      }
+    }
+
+    private int count(List<Provider> orgs, String specialty) {
+      return orgs.stream().mapToInt(o -> o.clinicianMap.getOrDefault(specialty, new ArrayList<>()).size()).sum();
+    }
+
+    private void add(Provider site, String specialty, long seed, int index) {
+      site.clinicianMap.computeIfAbsent(specialty, k -> new ArrayList<>())
+          .add(clinician(site, specialty, seed, index));
     }
 
     private Clinician clinician(Provider org, String specialty, long seed, int id) {
@@ -121,7 +197,7 @@ public final class CareModule extends Module {
     final long ordered;
     long closed;
     final Map<String, Long> times = new LinkedHashMap<>();
-    transient long due;
+    transient long due, booked;
     final List<String> encounters = new ArrayList<>();
     final List<Long> missed = new ArrayList<>();
 
@@ -139,7 +215,7 @@ public final class CareModule extends Module {
       organization = c.getOrganization().getResourceID();
       providerName = (String) c.attributes.get(Clinician.NAME);
       facility = c.getOrganization().name;
-      ordered = time;
+      ordered = booked = time;
       due = time + visit.delay_days * DAY;
     }
   }
@@ -202,7 +278,8 @@ public final class CareModule extends Module {
     if (next == null) {
       return false;
     }
-    double chance = settings.attendance;
+    double chance = settings.probability(next, time);
+    next.booked = time;
     if (educated && isDiabetes(next.code)) {
       chance = Math.min(1, chance + settings.education_attendance_delta);
     }
@@ -215,7 +292,7 @@ public final class CareModule extends Module {
     if (next.visit.repeat_days == 0) {
       queue.remove(next);
     } else {
-      next.due = time + next.visit.repeat_days * DAY;
+      next.due = time + Math.max(1, Math.round(next.visit.repeat_days * settings.repeat_scale)) * DAY;
     }
     return false;
   }
@@ -229,7 +306,9 @@ public final class CareModule extends Module {
       Provider site = settings.sites.get(visit.site).stream()
           .min(Comparator.comparingDouble(o -> o.getLonLat().distanceSq(p.getLonLat())))
           .orElseThrow();
-      Clinician c = site.clinicianMap.get(visit.specialty).get(0);
+      List<Clinician> pool = site.clinicianMap.get(visit.specialty);
+      Clinician c = pool.get(Math.floorMod(Objects.hash(p.attributes.get(Person.ID),
+          visit.specialty), pool.size()));
       Referral r = new Referral(dx, origin, path, visit, time, c);
       referrals.add(r);
       queue.add(r);

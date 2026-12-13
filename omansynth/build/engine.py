@@ -27,6 +27,21 @@ def jar_path() -> Path:
     return Path(env) if env else ENGINE_DIR / cfg["jar_name"]
 
 
+def digest(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def engine_identity() -> dict:
+    actual = digest(jar_path())
+    expected = _engine_cfg()["jar_sha256"]
+    return {"sha256": actual, "expected_sha256": expected, "matches_reference": actual == expected,
+            "extension_sha256": digest(ext_jar()) if ext_jar().exists() else None}
+
+
 def ensure_jar(verify: bool = True) -> Path:
     """Download the pinned Synthea release jar if missing; verify SHA-256."""
     cfg = _engine_cfg()
@@ -37,13 +52,15 @@ def ensure_jar(verify: bool = True) -> Path:
         tmp = jar.with_suffix(".part")
         with urllib.request.urlopen(cfg["jar_url"]) as r, open(tmp, "wb") as f:
             shutil.copyfileobj(r, f)
+        if cfg.get("jar_sha256") and digest(tmp) != cfg["jar_sha256"]:
+            tmp.unlink()
+            raise RuntimeError("Release download failed checksum verification. "
+                               "Provide the reference jar via SYNTHEA_JAR.")
         tmp.rename(jar)
     if verify and cfg.get("jar_sha256"):
-        h = hashlib.sha256()
-        with open(jar, "rb") as f:
-            for chunk in iter(lambda: f.read(1 << 20), b""):
-                h.update(chunk)
-        if h.hexdigest() != cfg["jar_sha256"]:
+        if digest(jar) != cfg["jar_sha256"]:
+            if os.getenv("SYNTHEA_STRICT_SHA256") == "1":
+                raise RuntimeError("Synthea jar SHA-256 differs from the pinned release")
             print("[engine] WARNING: Synthea jar SHA-256 differs from the pinned release "
                   f"({cfg['synthea_commit']}). Module patches are validated against that "
                   "release; set SYNTHEA_JAR to the pinned jar for exact reproducibility.",

@@ -36,7 +36,7 @@ public final class CareExporter implements PatientExporter {
               .minusYears(options.yearsOfHistory).toInstant().toEpochMilli();
           r.missed.removeIf(t -> t < cutoff);
         }
-        if (retained.contains(r.origin) || !r.encounters.isEmpty()) {
+        if (retained.contains(r.origin) || !r.encounters.isEmpty() || !r.missed.isEmpty()) {
           rows.add(r);
         }
       }

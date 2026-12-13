@@ -1,5 +1,12 @@
 {
-  "attendance": 1.0,
+  "attendance": 0.777,
+  "hospital_attendance_by_wait": {
+    "30": 0.821, "60": 0.775, "90": 0.775, "120": 0.744, "2147483647": 0.713
+  },
+  "staffing": {
+    "gp": 4157, "specialists": 3068, "nurses": 16837
+  },
+  "repeat_scale": 1.0,
   "education_attendance_delta": 0.0,
   "retry_days": 28,
   "medication_review": true,
@@ -191,6 +198,7 @@
       "visits": [
         {
           "role": "Oncologist",
+          "attendance": 0.86,
           "specialty": "MEDICAL ONCOLOGY",
           "site": "HOSPITAL",
           "service": "Oncology consultation",

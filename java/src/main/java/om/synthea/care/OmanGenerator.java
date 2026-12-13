@@ -41,6 +41,39 @@ public final class OmanGenerator extends Generator {
       demographicsAtRecordCreation = base.demographicsAtRecordCreation;
     }
 
+    // Some SNOMED codes occur both as a procedure and as a care plan. Synthea
+    // indexes both by bare code in present. Keep the plan there while retaining
+    // every procedure on the original encounter and claim.
+    @Override
+    public Procedure procedure(long time, String code) {
+      Entry previous = present.get(code);
+      Procedure result = super.procedure(time, code);
+      if (previous instanceof CarePlan) {
+        present.put(code, previous);
+      }
+      return result;
+    }
+
+    @Override
+    public CarePlan careplanStart(long time, String code) {
+      if (present.get(code) instanceof Procedure) {
+        present.remove(code);
+      }
+      return super.careplanStart(time, code);
+    }
+
+    @Override
+    public boolean careplanActive(String code) {
+      return present.get(code) instanceof CarePlan && super.careplanActive(code);
+    }
+
+    @Override
+    public void careplanEnd(long time, String code, Code reason) {
+      if (present.get(code) instanceof CarePlan) {
+        super.careplanEnd(time, code, reason);
+      }
+    }
+
     @Override
     public Encounter currentEncounter(long time) {
       Encounter result = super.currentEncounter(time);
@@ -86,6 +119,8 @@ public final class OmanGenerator extends Generator {
       CareModule.Settings settings = new Gson().fromJson(
           Files.readString(Path.of(args[6])), CareModule.Settings.class);
       OmanGenerator generator = new OmanGenerator(options, settings);
+      Path output = Files.createDirectories(Path.of(Config.get("exporter.baseDirectory")));
+      Files.writeString(output.resolve("care_roster.json"), new Gson().toJson(settings.roster));
       generator.run();
       if (generator.stats.get("alive").get() != options.population) {
         throw new IllegalStateException("Incomplete population. Inspect the earlier engine errors.");

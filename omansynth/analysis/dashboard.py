@@ -3,7 +3,8 @@
     python -m omansynth dashboard --csv output/csv [--out output/dashboard.html]
                                   [--reference-date YYYYMMDD]
 
-Nothing is read from the pipeline configuration or the validation targets:
+The care panel also reads engine and roster metadata and labels external benchmarks.
+For epidemiology,
 denominators, prevalences, confidence intervals and distributions are all
 calculated from patients.csv, conditions.csv, observations.csv, encounters.csv,
 immunizations.csv, allergies.csv (and ground_truth_attributes.csv if present).
@@ -23,6 +24,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from .care_dashboard import care_stats
 from .disease_definitions import DISEASES, IMMUNIZATION_GROUPS, MEASURES, TRUTH
 
 ADULT_BANDS = [("18-29", 18, 29), ("30-44", 30, 44), ("45-59", 45, 59), ("60+", 60, 200)]
@@ -413,12 +415,13 @@ def allergies(d: Data) -> dict:
 # --------------------------------------------------------------------------- #
 def compute(csv_dir: Path, reference_date: str | None = None) -> dict:
     d = Data(csv_dir, reference_date)
-    out = {"meta": {"source": str(Path(csv_dir).resolve()),
+    out = {"meta": {"source": Path(csv_dir).name,
                     "reference_date": str(d.ref.date()),
                     "generated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
                     "adult_definition": "living patients aged 18+ at the reference date",
                     "prevalence_definition": "condition recorded on or before the reference "
                     "date (lifetime diagnosed); 'active' = no stop date"},
+           "care": care_stats(d.dir, d.p.index, d.ref),
            "demographics": demographics(d),
            "diseases": diseases(d),
            "measured": measured(d),
@@ -442,6 +445,6 @@ def write_dashboard(csv_dir: Path, out_html: Path | None = None,
     pd.DataFrame(stats["diseases"]).to_csv(out_html.with_name("disease_prevalence_adults.csv"),
                                            index=False)
     template = (Path(__file__).parent / "dashboard_template.html").read_text(encoding="utf-8")
-    html = template.replace("/*__DATA__*/null", json.dumps(stats, separators=(",", ":")))
+    html = template.replace("/*__DATA__*/null", json.dumps(stats, separators=(",", ":")).replace("<", "\\u003c"))
     out_html.write_text(html, encoding="utf-8")
     return out_html

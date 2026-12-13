@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Synthetic Oman EHR - epidemiological check</title>
+<title>Oman · Care and population health</title>
 <style>
 :root{
   --plane:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink2:#666666;
@@ -100,14 +100,44 @@ td.lbl{white-space:normal;min-width:200px}
 .defs code{font-size:11px;color:var(--ink2)}
 .flag{color:var(--warn);font-size:12px}
 .foot{color:var(--ink2);font-size:12px;border-top:1px solid var(--border);padding-top:12px}
+:root{--teal:#08786e;--plane:#f5f7f9;--ink:#142942;--ink2:#526579}
+:root[data-theme="dark"]{--teal:#56d6c5}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--teal:#56d6c5}}
+header h1{font-size:23px;letter-spacing:-.6px}
+nav{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;gap:15px}
+nav a:first-child,#care a,#care summary{color:var(--teal)}
+section,#benchmark{scroll-margin-top:65px}
+.ctTop{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+#care .filters{margin-bottom:10px}
+#care select{background:var(--surface);max-width:100%}
+#care h2{font-size:21px;letter-spacing:-.5px}
+#care .kpi:first-child{color:white;background:#105756;border-color:#105756}
+#care .kpi:first-child .l{color:#d0efea}
+.ctGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:14px;margin-top:14px}
+#ctBars,#ctHistory{max-height:290px;overflow:auto;scrollbar-width:thin}
+#ctBars button{width:100%;text-align:left;background:transparent;display:grid;grid-template-columns:minmax(110px,1.4fr) 1fr 54px;align-items:center;gap:8px;border:1px solid transparent;padding:6px;font-size:12px}
+#ctBars button[aria-pressed=true]{border-color:var(--teal);font-weight:650}
+#ctBars button:hover{background:var(--chip)}
+#ctBars b{text-align:right}
+#ctBars i{background:var(--teal);height:7px;border-radius:3px}
+#ctHistory article{border-left:3px solid var(--teal);padding:5px 10px;margin:6px 0 10px;font-size:13px}
+#ctHistory article.miss{border-color:var(--warn)}
+#ctHistory small{display:block;font-size:12px;color:var(--ink2)}
+#ctHistory time{float:right;color:var(--ink2);font-variant-numeric:tabular-nums}
+#ctDx{padding:10px 16px;border-left:3px solid var(--teal);background:var(--surface);font-size:13px}
+#ctRefs td:last-child,#ctRefs th:last-child{text-align:left;white-space:normal;min-width:175px}
+#benchmark .note{margin:8px 0}
+#benchmark details{cursor:pointer;font-size:12px;overflow-wrap:anywhere}
+@media(max-width:820px){.ctGrid,.g2,.g3{grid-template-columns:minmax(0,1fr)}main,header,nav{padding-left:14px;padding-right:14px}.card{overflow:auto}#ctTotals{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
 <header>
-  <h1>Synthetic Oman EHR &mdash; epidemiological check</h1>
+  <h1>Oman &nbsp; / &nbsp; Synthetic care and population health</h1>
   <div class="sub" id="meta"></div>
 </header>
 <nav>
+  <a href="#care" id="careLink" hidden>Care pathways</a>
   <a href="#demo">Demographics</a><a href="#dis">Adult disease prevalence</a>
   <a href="#age">Age profiles</a><a href="#meas">Measured risk factors</a>
   <a href="#truth">Undiagnosed</a><a href="#kids">Children</a><a href="#util">Utilisation &amp; allergies</a>
@@ -116,9 +146,41 @@ td.lbl{white-space:normal;min-width:200px}
   <button id="theme">Theme</button>
 </nav>
 <main>
+<section id="care" hidden>
+  <div class="ctTop">
+    <div><h2>Care pathways</h2><p class="lead">Follow a referral from diagnosis to a completed visit or a missed appointment.</p></div>
+    <div class="filters">
+      <label>Pathway <select id="ctPath"></select></label>
+      <label>Period <select id="ctPeriod"><option value="">Exported history</option><option value="year">Last 12 months</option></select></label>
+    </div>
+  </div>
+  <div id="ctTotals" class="kpis" aria-live="polite"></div>
+  <div class="ctGrid">
+    <div class="card">
+      <h3>Completed visits by role</h3>
+      <div class="note">Select a role to explore its patients. A return visit counts each time.</div>
+      <div id="ctBars"></div>
+    </div>
+    <div class="card">
+      <div class="ctTop"><h3>Patient history</h3><select id="ctPatient" aria-label="Patient"></select></div>
+      <div id="ctProfile" class="note"></div>
+      <div id="ctHistory" tabindex="0" aria-label="Appointment history"></div>
+    </div>
+  </div>
+  <p id="ctDx"></p>
+  <div class="card" id="benchmark">
+    <h3>Oman benchmarks · full cohort</h3>
+    <p class="note">The comparisons below stay fixed when you filter the visit history. The national outpatient figure covers Omani nationals in ministry clinics.</p>
+    <div id="ctRefs" class="tw"></div>
+    <p class="note" id="ctStaff"></p>
+    <p class="note">Sources include the <a href="https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf">2024 Ministry of Health report</a> (tables 4-6 and 7-8) and the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8375741/">Royal Hospital appointment study</a> (2014–18). Primary care attendance uses the hospital average as a proxy. Individual service intervals and dietitian coverage remain scenario choices.</p>
+    <details><summary id="ctEngine"></summary><div id="ctHashes"></div></details>
+  </div>
+</section>
+
 <section id="demo">
   <h2>Population structure</h2>
-  <p class="lead">Living patients at the reference date. Every figure on this page is calculated from the exported CSV files; nothing comes from the pipeline configuration or its validation targets.</p>
+  <p class="lead">Living patients at the reference date. Population and disease measures come from the exported patient records.</p>
   <div class="kpis" id="kpis"></div>
   <div class="grid g2" style="margin-top:16px">
     <div class="card" data-chart="pyramid"></div>
@@ -659,7 +721,98 @@ function buildDefs(){
   $("#deflist").innerHTML = h;
 }
 
-init(); renderDisease(); renderAge();
+function renderCare(c) {
+  if (!c) return;
+  $("#care").hidden = $("#careLink").hidden = false;
+  const path = $("#ctPath"), period = $("#ctPeriod"), patient = $("#ctPatient");
+  const unique = a => [...new Set(a)];
+  const total = (a, fn) => a.reduce((sum, v) => sum + fn(v), 0);
+  const option = (value, label) => '<option value="' + esc(value) + '">' + esc(label) + '</option>';
+  const rate = (n, d) => d ? pct(100 * n / d) : "–";
+  const paths = unique(c.orders.map(o => o.path)).sort();
+  path.innerHTML = option("", "All pathways") + paths.map(p => option(p,p)).join("");
+  let role = "", shown = [];
+  function history() {
+    const mine = shown.filter(o => o.patient === patient.value);
+    const events = mine.flatMap(o => [
+      ...o.visits.map(v => ({o, v, date:v.date})),
+      ...o.missed.map(date => ({o, date})),
+      ...(o.inPeriod ? [{o, date:o.ordered, referral:true}] : [])
+    ]).sort((a,b) => b.date.localeCompare(a.date));
+    $("#ctProfile").textContent = mine.length ? patient.value + " · " + unique(mine.map(o=>o.team)).length + " team(s)" : "No matching appointments or orders.";
+    $("#ctHistory").innerHTML = events.map(({o,v,date,referral}) => {
+      let title = referral ? "Referral · " + o.role : v ? o.role : "Missed · " + o.role;
+      const detail = referral ? [o.referrer && "Referred by " + o.referrer, o.service] :
+        [o.name, o.facility, o.service];
+      const billing = v ? [...v.labs, v.cost == null ? "" : "Claim cost " + v.cost.toFixed(2),
+        v.claims == null ? "" : num(v.claims) + " claim(s)"] : [];
+      return '<article class="' + (!v && !referral ? "miss" : "") + '"><time>' + esc(date)
+        + '</time><b>' + esc(title) + '</b><small>' + esc(detail.filter(Boolean).join(" · "))
+        + '</small><small>' + esc(billing.filter(Boolean).join(" · ")) + '</small></article>';
+    }).join("");
+    $("#ctHistory").scrollTop = 0;
+  }
+  function draw() {
+    const start = period.value ? c.start : "";
+    const keep = c.orders.filter(o => !path.value || o.path === path.value).map(o => ({
+      ...o, inPeriod:o.ordered >= start, visits:o.visits.filter(v => v.date >= start),
+      missed:o.missed.filter(date => date >= start)
+    })).filter(o => o.inPeriod || o.visits.length || o.missed.length);
+    const counts = new Map();
+    for (const o of keep) counts.set(o.role, (counts.get(o.role) || 0) + o.visits.length);
+    const bars = [...counts].sort((a,b) => b[1]-a[1]);
+    $("#ctBars").innerHTML = bars.map(([label,n]) =>
+      '<button aria-pressed="' + (role === label) + '"><span>' + esc(label)
+      + '</span><i style="width:' + (100*n/Math.max(1,bars[0][1])) + '%"></i><b>'
+      + num(n) + '</b></button>').join("") || "No activity in this period.";
+    document.querySelectorAll("#ctBars button").forEach((btn,i) => btn.onclick = () => {
+      role = role === bars[i][0] ? "" : bars[i][0]; draw();
+    });
+    shown = keep.filter(o => !role || o.role === role);
+    const visits = shown.flatMap(o=>o.visits), missed = total(shown,o=>o.missed.length);
+    const ordered = shown.filter(o => o.inPeriod);
+    const pending = ordered.filter(o => !o.closed && !o.visits.length).length;
+    const costs = visits.filter(v=>v.cost != null);
+    const cards = [
+      [num(visits.length),"Completed visits"], [num(missed),"Missed attempts"],
+      [rate(visits.length, visits.length+missed),"Attendance"],
+      [num(ordered.length),"Referrals ordered"], [num(pending),"Still awaiting first visit"],
+      [num(unique(shown.map(o=>o.team)).length),"Care teams"],
+      [num(unique(shown.filter(o=>o.visits.length).map(o=>o.provider)).length),"Clinicians seen"],
+      [costs.length && costs.length === visits.length ? num(Math.round(total(costs,v=>v.cost))) : "–","Claim cost · model units"]
+    ];
+    $("#ctTotals").innerHTML = cards.map(([v,l]) => '<div class="kpi"><div class="v">'+v+'</div><div class="l">'+l+'</div></div>').join("");
+    const previous = patient.value;
+    const ids = unique(shown.map(o=>o.patient)).sort();
+    patient.innerHTML = ids.map(id=>option(id,"Patient "+id.slice(0,8))).join("");
+    if (ids.includes(previous)) patient.value = previous;
+    history();
+  }
+  path.onchange = period.onchange = () => { role = ""; draw(); };
+  patient.onchange = history;
+  draw();
+  $("#ctDx").innerHTML = "<b>Type 2 diabetes · full history</b> &nbsp; " + num(c.dietitian) + " of " + num(c.diagnosed)
+    + " patients with a recorded diagnosis saw a dietitian for diabetes."
+    + (c.hidden == null ? "" : " The simulation also identified " + num(c.hidden) + " undiagnosed cases.");
+  const t=c.targets, r=c.roster, e=c.engine;
+  const done=total(c.orders,o=>o.visits.length), missed=total(c.orders,o=>o.missed.length);
+  const compare = [
+    ["Outpatient visits per person", c.n ? c.opd/c.n : null, t.visits, "From " + c.start + " · wellness, ambulatory and outpatient visits"],
+    ["Attendance (%)", done+missed ? 100*done/(done+missed) : null, t.attendance, "Full history · completed ÷ completed and missed attempts"],
+    ["Nurses per doctor", r.gp+r.specialists ? r.nurses/(r.gp+r.specialists) : null, t.nurses_per_doctor, "Network roster · all nursing roles"],
+    ["GPs per specialist", r.specialists ? r.gp/r.specialists : null, t.gp_per_specialist, "Network roster · specialist count includes consultants"]
+  ];
+  $("#ctRefs").innerHTML = "<table><thead><tr><th>Measure</th><th>Simulation</th><th>Reference</th><th>Difference</th><th>Scope</th></tr></thead><tbody>"
+    + compare.map(([label,x,target,note])=>"<tr><td>"+label+"</td><td><b>"+(x==null?"–":x.toFixed(2))+"</b></td><td>"
+      +target.toFixed(2)+"</td><td>"+(x==null?"–":(x>target?"+":"")+(x-target).toFixed(2))+"</td><td>"+esc(note)+"</td></tr>").join("")+"</tbody></table>";
+  $("#ctStaff").textContent = r.sites ? [num(r.sites)+" facilities",num(r.gp)+" GPs",num(r.specialists)+" specialists",num(r.nurses)+" nursing staff",num(r.dietitians)+" dietitians"].join(" · ") : "Network roster unavailable.";
+  $("#ctEngine").textContent = !e.sha256 ? "Engine information unavailable" :
+    e.matches_reference ? "Engine matches the repository checksum" : "Engine differs from the reference build · show checksums";
+  $("#ctHashes").textContent = e.sha256 ? "Run " + e.sha256 + " · Reference " + e.expected_sha256 + " · Extension " + e.extension_sha256 : "";
+}
+
+
+init(); renderDisease(); renderAge(); renderCare(D.care);
 </script>
 </body>
 </html>
