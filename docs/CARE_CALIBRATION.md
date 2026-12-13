@@ -1,10 +1,10 @@
-# Oman care calibration
+# Historical care calibration for 2024
 
-This historical experiment used nine pathways. See [the current 40-pathway evaluation](OMAN_LOCALIZATION.md) for the expanded generator.
+This nine-pathway experiment used the 2024 workforce and outpatient benchmarks. See [care teams](CARE_TEAMS.md) for the current 40 pathways and 2025 hospital routing.
 
 ## Results
 
-Two independent confirmation seeds generated 2,000 living Omani patients at 31 December 2024. The validation population differs from the smaller dashboard example. These estimates apply to the tested engine build and Oman overlay.
+Two independent confirmation seeds generated 2,000 living Omani patients at 31 December 2024. These estimates apply to the tested engine build and Oman overlay.
 
 | Measure | Simulation | External comparison | Interpretation |
 | --- | ---: | ---: | --- |
@@ -22,7 +22,7 @@ The simulation recorded 34 further undiagnosed type 2 cases. The high dietitian 
 
 ## Sources and parameter mapping
 
-* [Ministry of Health, Annual Health Report 2024](https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf), table 4-6. The ministry reported 4,157 GPs, 2,364 specialists, 704 consultants and 16,837 nurses. Starting with one clinician per configured specialty, the extension scales general practice to the specialist count and nursing to the resulting physician count. It adds GPs at primary sites and allocates nursing positions in proportion to doctors at each site. The 120 participating facilities have 358 GPs, 264 specialists, 1,449 nursing slots and 76 dietitians. Synthea's clinical nurse specialist category represents the nursing pool. The mix describes a shared network, including unused staff. It does not estimate staff density, credentials, service capacity or real facility rosters. One dietitian per participating primary site is an assumption.
+* [Ministry of Health, Annual Health Report 2024](https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf), table 4-6. The ministry reported 4,157 GPs, 2,364 specialists, 704 consultants and 16,837 nurses. Starting with one clinician per configured specialty, the extension scales general practice to the specialist count and nursing to the resulting physician count. It adds GPs at primary sites and allocates nursing positions in proportion to doctors at each site. The 120 participating facilities in that experiment had 358 GPs, 264 specialists, 1,449 nursing slots and 76 dietitians. Synthea's clinical nurse specialist category represents the nursing pool. The mix describes a shared network, including unused staff. It does not estimate staff density, credentials, service capacity or real facility rosters. One dietitian per participating primary site is an assumption.
 * The same report, table 7-8, reports 5.0 annual Ministry outpatient visits per Omani national. We use ambulatory, outpatient and wellness encounters during the calendar year divided by living Omani patients. Each encounter counts once, including any pathway visit. The simulated classes and survivor denominator only approximate the ministry definition. No national target is inferred for expatriates, individual diseases or dietitian visit counts.
 * [Alawadhi et al., BMJ Open 2021, table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC8375741/), 769,118 scheduled Royal Hospital appointments in 2014–18. The default hospital probabilities are the published attendance percentages by elapsed booking time. Oncology uses the reported 14.0% missed rate instead. The pooled 77.7% is a fallback for primary care. The appointment setting and case mix matter. An [extended health centre study](https://pmc.ncbi.nlm.nih.gov/articles/PMC10028408/) covers ophthalmology, ENT and dermatology, so its rates were not transferred to diabetes nursing and nutrition clinics.
 
@@ -46,16 +46,6 @@ The best training candidate, 1.25, fell to 4.50125 on seeds 81 and 82. We reject
 
 Individual visit delays and recurrence intervals, staff deployment by site, referral thresholds, attendance in primary care and clinical effects remain uncertain. No disease incidence factors were refitted. Model costs have no calibrated Omani currency interpretation.
 
-## Reproduce
+## Reproduction limits
 
-Run from the repository root with JDK 17+ and the Python dependencies. The experiment writes CSV outputs and a machine-readable report under `build/care_calibration`. It leaves the default configuration untouched.
-
-```bash
-bash java/build.sh
-python -m omansynth.analysis.calibrate_care
-python -m omansynth run -p 200 -s 42 --reference-date 20241231 --formats csv --output-dir output/care200
-```
-
-The exploration used the local engine SHA-256 `3ddc7251775c97d48d960dfccb0b5103468fe66403059ead3895f1f57b44f5d4`. The reference release SHA-256 is `1f3db1eba5fc4bb0808e1eab7a863801ddf77887ab71705f142ea9092390c15f`. It remains untested here. Set `SYNTHEA_JAR` to the desired local file and `SYNTHEA_STRICT_SHA256=1` to require the reference. Every new download must match the configured digest. Run metadata includes the actual hashes of both JARs.
-
-The extension used for confirmation has SHA-256 `aedb95e73cc075105520ba053d8f6ede72fbbd790992bf2cba3ef8ce4f6d9418`. Initial confirmation runs exposed an upstream procedure and care plan key collision. The extension preserves the procedure on its encounter and claim and keeps the plan in the active index. Both seeds were rerun from scratch. The earlier interval grid used the extension before that fix.
+The historical study used revision `0b3a45c` and a local engine with SHA-256 `3ddc7251775c97d48d960dfccb0b5103468fe66403059ead3895f1f57b44f5d4`. Running `python -m omansynth.analysis.calibrate_care` today uses the current settings. Changing the reference date alone cannot recreate the historical network or referral rules.

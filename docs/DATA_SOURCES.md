@@ -1,9 +1,14 @@
 # Data sources
 
-## Supplied official documents (tier A) - extracted into `data/raw/`
+## Official statistics and reports
 
-| Document | Publisher / date | Used for | File in data/raw |
+The repository includes selected extracts and translations. The original reports are external sources. Paths in the last column are relative to [data/raw](../data/raw/) unless linked elsewhere.
+
+| Document | Publisher / date | Used for | Extract or reference |
 |---|---|---|---|
+| Annual Health Report 2025 | Oman MOH | Workforce ratios, outpatient visit benchmarks and hospital clinic eligibility, tables 4-6, 7-8, 7-17 and 7-18 | [Care model and page references](CARE_TEAMS.md#clinical-responsibility-and-hospital-selection) |
+| Annual Health Report 2024 | Oman MOH | Earlier comparison values for workforce and annual outpatient visits | [Historical care study](CARE_CALIBRATION.md) |
+| Nutrition-related knowledge, attitudes and practices survey 2023 | Oman MOH | Household income and education bands for Omani respondents aged 19–60, table 11 | [Survey and assumptions](OMAN_LOCALIZATION.md#population-care-and-social-conditions) |
 | Oman STEPS 2025 Data Book - Omani (167 p.) | MOH / WHO, survey Apr-Oct 2025, book 18-05-2026 | all cardiometabolic, tobacco, consanguinity targets (age x sex) | `steps2025_omani_indicators.csv` (page numbers per row) |
 | Oman STEPS 2025 Fact Sheets (Omani, non-Omani, total) & Data Books (main, gov., non-Omani) | MOH / WHO 2026 | cross-checks, expatriate parameters | - |
 | National snapshot of NCD survey results (Arabic) | MOH 2026 | national cross-check | translation in docs/translations |
@@ -21,14 +26,11 @@
 | Shifa self-registration consultation (Arabic) | MOH | EHR context | translation |
 | Open-data spreadsheets (births 2024, OT operations 2025, OPD/A&E 2023) | MOH open data | metadata / context | translation |
 
-## Literature (tiers B/C)
-Allele frequencies of HbS, beta-/alpha-thalassaemia and G6PD deficiency,
-MASLD, HBV/HCV, autoimmune, mental-health and paediatric parameters are
-literature estimates for Oman (B) or the GCC/MENA region (C); each YAML entry
-carries its citation label.  These could not be re-verified online while the
-pipeline was built (web search unavailable) and are flagged as such in
-docs/METHODS.md.
+## Literature and assumptions
+
+The [care study](CARE_CALIBRATION.md#sources-and-parameter-mapping) identifies the appointment data used to model attendance. The [epidemiology files](../config/epidemiology/) also use Omani and regional estimates for genetics, liver disease, mental health and other conditions. The citation labels and estimates require independent verification before use in publications.
 
 ## Software
-* Synthea (MITRE), commit 0857400 release jar, Apache-2.0.
-* TIET-AI PySynthea modules (commit 0e8e593), Apache-2.0 - `modules/vendor/tietai/`.
+
+* The [engine configuration](../config/pipeline.yaml) pins the Synthea JAR by SHA-256. The [source catalog](../modules/vendor/gmf/catalog.json) records the exact Synthea and TIET-AI revisions and module blob IDs.
+* The [TIET-AI notice](../modules/vendor/tietai/NOTICE.md) records original attribution for the 15 vendored additions. See [profile selection](OMAN_LOCALIZATION.md#what-the-two-profiles-cover) for how the pipeline resolves shared definitions.

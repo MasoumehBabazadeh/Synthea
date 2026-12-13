@@ -1,4 +1,6 @@
-# Multi-seed validation
+# Historical multi-seed validation
+
+These results were recorded in revision `903a0dc` before the current care module, population sampling and calibration factors. Use the validation output of a new run for the current model. See [methods](METHODS.md#7-calibration-and-validation).
 
 Population 4000 living Omani patients per dataset; seeds [1, 2, 3]; reference date 2025-12-31.  Cells show mean (SD) across datasets vs target.
 
