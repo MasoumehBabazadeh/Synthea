@@ -41,6 +41,24 @@ class RunConfig:
     care_repeat_scale: float | None = None
     factors_file: str | None = None
 
+    def __post_init__(self):
+        if self.csv_files == ["all"]:
+            self.csv_files = "all"
+        if self.csv_files != "all":
+            tables = set(ALL_CSV) | set(care.TABLES) | {
+                "ground_truth_attributes", "ground_truth_conditions", "care_team_encounters", "sdoh"}
+            if not self.csv_files or set(self.csv_files) - tables:
+                raise ValueError(f"Invalid CSV selection {self.csv_files}. Use all or table names without .csv")
+        if not self.formats or set(self.formats) - {"csv", "fhir", "ccda", "text", "json", "all"}:
+            raise ValueError(f"Invalid export formats {self.formats}")
+        if self.population < 1 or self.years_of_history < 0:
+            raise ValueError("Population must be positive and history years cannot be negative")
+        if self.reference_date:
+            from datetime import datetime
+            if len(self.reference_date) != 8:
+                raise ValueError("Expected reference date YYYYMMDD")
+            datetime.strptime(self.reference_date, "%Y%m%d")
+
     @classmethod
     def from_yaml(cls, path: Path | None = None, **overrides) -> "RunConfig":
         cfg = yaml.safe_load(open(path or CONFIG / "pipeline.yaml"))
@@ -111,10 +129,11 @@ def run(cfg: RunConfig) -> dict:
     if not ext_jar().is_file():
         raise RuntimeError("Missing Oman simulation extension. Run java/build.sh.")
     if out.exists() and any(out.iterdir()):
-        # Only ever wipe a folder that is recognisably a previous omansynth output.
-        if not ((out / "run_summary.json").exists() or (out / "synthea_run.log").exists()):
-            raise SystemExit(f"--output-dir {out} is not empty and is not a previous omansynth "
-                             "output; refusing to overwrite it. Choose an empty or new folder.")
+        # Never treat a lone log file or a parent of other runs as disposable.
+        if (not (out / "run_summary.json").is_file() or not (out / "engine.json").is_file()
+                or any((child / name).is_file() for child in out.iterdir() if child.is_dir()
+                       for name in ("run_summary.json", "batches.json"))):
+            raise SystemExit(f"--output-dir {out} contains other files or runs. Choose a new folder.")
         shutil.rmtree(out)
     props = write_properties(workdir / "synthea.properties", output_dir=out.resolve(),
                              formats=cfg.formats, csv_files="all",
@@ -151,7 +170,9 @@ def run(cfg: RunConfig) -> dict:
         if summary["care"].get("patients", 0) != summary["exported_patients"]:
             raise RuntimeError("Missing patient care records. Inspect synthea_run.log.")
     if csv_dir.exists() and (csv_dir / "patients.csv").is_file():
+        from .analysis.quality import screen
         postprocess.finalize_csv(csv_dir, cfg)
+        summary["quality"] = screen(csv_dir)
         if cfg.reference_date:
             from .analysis.localization import summarize
             manifest = json.loads((workdir / "module_manifest.json").read_text())

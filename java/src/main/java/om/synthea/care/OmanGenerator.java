@@ -8,8 +8,10 @@ import java.time.LocalDate;
 import java.time.ZoneOffset;
 import java.time.format.DateTimeFormatter;
 import org.mitre.synthea.engine.Generator;
+import org.mitre.synthea.export.CSVConstants;
 import org.mitre.synthea.helpers.Config;
 import org.mitre.synthea.helpers.RandomNumberGenerator;
+import org.mitre.synthea.helpers.Utilities;
 import java.util.Map;
 import org.mitre.synthea.world.agents.Person;
 import org.mitre.synthea.world.concepts.HealthRecord;
@@ -47,15 +49,81 @@ public final class OmanGenerator extends Generator {
   // the fallback target for unrelated renewals from another disease module.
   static final class CareRecord extends HealthRecord {
     final transient Set<UUID> closedVisits = new HashSet<>();
+    private final transient Person patient;
+    private final transient CareModule.Settings settings;
 
-    CareRecord(Person p) {
+    CareRecord(Person p, CareModule.Settings settings) {
       super(p);
+      patient = p;
+      this.settings = settings;
       HealthRecord base = p.record;
       encounters = base.encounters;
       present = base.present;
       provider = base.provider;
       death = base.death;
       demographicsAtRecordCreation = base.demographicsAtRecordCreation;
+    }
+
+    // At closure the reason and diagnoses are known. Route the actual encounter
+    // before native billing and export, preserving dedicated referral visits.
+    @Override
+    public void encounterEnd(long time, EncounterType type) {
+      if (settings != null && (type == EncounterType.AMBULATORY
+          || type == EncounterType.OUTPATIENT || type == EncounterType.VIRTUAL)) {
+        for (int i = encounters.size() - 1; i >= 0; i--) {
+          Encounter e = encounters.get(i);
+          if (!e.ended && EncounterType.fromString(e.type) == type) {
+            if (!closedVisits.contains(e.uuid)) {
+              assignLead(e, type);
+            }
+            break;
+          }
+        }
+      }
+      super.encounterEnd(time, type);
+    }
+
+    private String specialty(Code code, long time) {
+      return code.system != null && code.system.toUpperCase(java.util.Locale.ROOT).contains("SNOMED")
+          ? settings.lead(code.code, patient, time) : null;
+    }
+
+    private void assignLead(Encounter e, EncounterType type) {
+      // A documented primary reason takes precedence over incidental diagnoses.
+      String lead = e.reason == null ? null : specialty(e.reason, e.start);
+      if (e.reason == null) {
+        for (Entry condition : e.conditions) {
+          if (condition.codes.isEmpty()) {
+            continue;
+          }
+          String candidate = specialty(condition.codes.get(0), e.start);
+          if (candidate != null) {
+            if (lead != null && !lead.equals(candidate)) {
+              return;
+            }
+            lead = candidate;
+          }
+        }
+      }
+      if (lead == null) {
+        return;
+      }
+      var doctor = settings.select(patient, "HOSPITAL", lead);
+      var site = doctor.getOrganization();
+      if (e.clinician != doctor) {
+        doctor.incrementEncounters();
+      }
+      if (e.provider != site) {
+        site.incrementEncounters(type, Utilities.getYear(e.start));
+      }
+      for (Procedure procedure : e.procedures) {
+        if (procedure.clinician == e.clinician && procedure.provider == e.provider) {
+          procedure.clinician = doctor;
+          procedure.provider = site;
+        }
+      }
+      e.provider = site;
+      e.clinician = doctor;
     }
 
     // Some SNOMED codes occur both as a procedure and as a care plan. Synthea
@@ -112,7 +180,7 @@ public final class OmanGenerator extends Generator {
       if (person.hasMultipleRecords || person.lossOfCareEnabled) {
         throw new IllegalStateException("Oman care requires a unified health record");
       }
-      person.record = person.defaultRecord = new CareRecord(person);
+      person.record = person.defaultRecord = new CareRecord(person, settings);
       if (settings != null) {
         person.currentModules.add(new CareModule(settings, stop));
       }
@@ -155,6 +223,20 @@ public final class OmanGenerator extends Generator {
       generator.run();
       if (generator.stats.get("alive").get() != options.population) {
         throw new IllegalStateException("Incomplete population. Inspect the earlier engine errors.");
+      }
+      // The upstream exporter creates a table only on the first event. A small
+      // cohort may have no events of a given kind. Preserve the engine schema
+      // for those tables only. Missing patient, visit or billing files still fail.
+      if (Config.getAsBoolean("exporter.csv.export", false)) {
+        for (String table : Set.of("allergies", "devices", "imaging_studies", "immunizations",
+            "medications", "procedures", "supplies", "careplans", "conditions", "observations")) {
+          Path csv = output.resolve("csv").resolve(table + ".csv");
+          if (Files.notExists(csv)) {
+            String header = CSVConstants.HEADER_LINE_MAP.get(table);
+            Files.writeString(csv, header.stripTrailing() + "\n",
+                java.nio.file.StandardOpenOption.CREATE_NEW);
+          }
+        }
       }
     }
   }

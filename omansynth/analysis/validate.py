@@ -1,6 +1,7 @@
 """Compare simulated prevalence with Omani targets and write a report."""
 from __future__ import annotations
 
+import json
 import math
 from pathlib import Path
 
@@ -71,16 +72,20 @@ def pyramid_comparison(cohort: Cohort) -> pd.DataFrame:
 
 def score(df: pd.DataFrame) -> dict:
     d = df.dropna(subset=["simulated"])
+    if d.empty:
+        return {"n_comparisons": 0, "weighted_mean_abs_error_pp": None, "median_rel_error": None}
     rel = d.dropna(subset=["rel_error"])
     return {"weighted_mean_abs_error_pp": round((d["abs_error_pp"] * d["weight"]).sum()
                                                 / d["weight"].sum(), 3),
-            "median_rel_error": round(float(rel["rel_error"].median()), 3),
+            "median_rel_error": round(float(rel["rel_error"].median()), 3) if not rel.empty else None,
             "n_comparisons": int(len(d))}
 
 
 def write_report(csv_dir: Path, reference_date: str, out_dir: Path, scope: str = "omani") -> dict:
     cohort = Cohort(csv_dir, reference_date)
     out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "validation_summary.json").write_text(json.dumps(
+        {"reference_date": str(reference_date), "scope": scope}))
     # Never score an expatriate cohort against targets for citizens.
     social = Path(csv_dir) / "sdoh.csv"
     if social.exists():
@@ -90,9 +95,11 @@ def write_report(csv_dir: Path, reference_date: str, out_dir: Path, scope: str =
         nationality = cohort.patients["ETHNICITY"]
     if nationality.isin(["omani", "non_omani"]).any():
         cohort.patients = cohort.patients[nationality == "omani"]
-    elif scope != "omani":
+    else:
         cohort.patients = cohort.patients.iloc[0:0]
     if cohort.patients.empty:
+        for name in ("validation_prevalence.csv", "validation_population_pyramid.csv"):
+            (out_dir / name).unlink(missing_ok=True)
         msg = "No identifiable living Omani nationals. Citizen prevalence targets skipped."
         (out_dir / "validation_report.md").write_text(msg + "\n")
         return {"n_comparisons": 0, "reason": msg}
@@ -101,11 +108,15 @@ def write_report(csv_dir: Path, reference_date: str, out_dir: Path, scope: str =
     pyr = pyramid_comparison(cohort) if scope == "omani" else pd.DataFrame()
     if not pyr.empty:
         pyr.to_csv(out_dir / "validation_population_pyramid.csv")
+    else:
+        (out_dir / "validation_population_pyramid.csv").unlink(missing_ok=True)
     s = score(df)
+    relative = s["median_rel_error"]
+    relative_text = f"{relative:.1%}" if relative is not None else "unavailable"
     lines = ["# Validation report", "",
              f"* Living Omani nationals in comparison: {len(cohort.patients)}  (reference date {reference_date})",
              f"* Weighted mean absolute error: **{s['weighted_mean_abs_error_pp']} pp**; "
-             f"median relative error {s['median_rel_error']:.1%} over {s['n_comparisons']} cells",
+             f"median relative error {relative_text} over {s['n_comparisons']} cells",
              "", "## Prevalence (%) - simulated vs target", "",
              "| indicator | sex | age | target | simulated | n | source |",
              "|---|---|---|---:|---:|---:|---|"]

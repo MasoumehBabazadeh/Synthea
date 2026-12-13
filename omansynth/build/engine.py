@@ -112,8 +112,10 @@ def run_synthea(*, overlay: Path, modules_dir: Path, properties: Path, populatio
         cmd = ["java", f"-Xmx{heap}", "-cp", cp, "om.synthea.care.OmanGenerator$Launcher",
                str(properties), str(modules_dir), str(population), str(seed),
                str(clinician_seed), reference_date or "", str(care_pathways) if care_pathways else ""]
+    # Keep the reference day and numeric CSV formatting stable on other hosts.
+    cmd[1:1] = ["-Duser.timezone=UTC", "-Duser.language=en", "-Dfile.encoding=UTF-8"]
     log_file.parent.mkdir(parents=True, exist_ok=True)
-    print("[engine] " + " ".join(cmd[:4]) + " ... " + " ".join(cmd[5:]))
+    print("[engine] " + " ".join(cmd[:6]) + " ... " + " ".join(cmd[7:]))
     with open(log_file, "w") as log:
         proc = subprocess.run(cmd, stdout=log, stderr=subprocess.STDOUT)
     return proc.returncode

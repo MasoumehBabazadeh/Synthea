@@ -74,6 +74,24 @@ def test_validation_scope_and_birthday(tmp_path):
     assert write_report(tmp_path, "20250101", tmp_path / "validation")["n_comparisons"] == 0
 
 
+def test_total_diabetes_counts_either_type_once(tmp_path):
+    from omansynth.analysis.prevalence import Cohort
+    from omansynth.analysis.validate import load_targets
+
+    (tmp_path / "patients.csv").write_text(
+        "Id,BIRTHDATE,DEATHDATE,GENDER,RACE,ETHNICITY\n"
+        + "".join(f"{pid},1990-01-01,,F,arab,omani\n" for pid in "abcd"))
+    truth = tmp_path / "ground_truth_attributes.csv"
+    truth.write_text("PATIENT,DIABETES,OMAN_TYPE1_DIABETES\n"
+                     "a,,true\nb,true,\nc,true,true\nd,false,\n")
+    measure = load_targets()["indicators"]["diabetes_total"]["measure"]
+    assert Cohort(tmp_path, "20251231").prevalence(measure) == (75, 4)
+
+    # A partial export cannot establish the prevalence of both types.
+    truth.write_text("PATIENT,DIABETES\na,\nb,true\nc,true\nd,false\n")
+    assert Cohort(tmp_path, "20251231").prevalence(measure)[1] == 0
+
+
 def test_pool_uses_denominators(tmp_path):
     from omansynth.analysis.validate import pool_reports
     parts = []

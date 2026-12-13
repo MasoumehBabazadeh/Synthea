@@ -24,6 +24,8 @@ public final class CareExporter implements PatientExporter {
       p.record.encounters.forEach(e -> retained.add(e.uuid.toString()));
       List<CareModule.Referral> rows = new ArrayList<>();
       for (var r : care.referrals) {
+        // The referral can be opened before the diagnosing encounter closes.
+        r.referrer = r.source.clinician == null ? "" : r.source.clinician.getResourceID();
         r.encounters.retainAll(retained);
         r.times.keySet().retainAll(retained);
         r.closed = r.diagnosis.stop;

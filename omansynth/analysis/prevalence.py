@@ -1,6 +1,7 @@
 """Compute age/sex-specific prevalence from Synthea CSV output."""
 from __future__ import annotations
 
+import json
 from pathlib import Path
 
 import numpy as np
@@ -12,6 +13,21 @@ BMI_LOINC = "39156-5"
 def to_dt(s: pd.Series) -> pd.Series:
     """Parse Synthea dates / ISO timestamps to tz-naive datetimes."""
     return pd.to_datetime(s, utc=True, errors="coerce", format="mixed").dt.tz_localize(None)
+
+
+def run_metadata(csv_dir: Path) -> dict:
+    summary = Path(csv_dir).parent / "run_summary.json"
+    return json.loads(summary.read_text()) if summary.is_file() else {}
+
+
+def snapshot_matches(csv_dir: Path, reference: pd.Timestamp) -> bool:
+    """Truth flags describe the final simulation day, with no dated history.
+
+    For standalone CSVs without run metadata, assume the supplied date is the
+    snapshot date, as when running validation before the summary is written.
+    """
+    snapshot = run_metadata(csv_dir).get("reference_date")
+    return not snapshot or pd.Timestamp(snapshot).date() == reference.date()
 
 
 def attained_age(birth, ref):
@@ -26,10 +42,12 @@ class Cohort:
 
     def __init__(self, csv_dir: Path, reference_date: str):
         self.dir = Path(csv_dir)
-        self.ref = pd.Timestamp(reference_date)
+        self.ref = pd.Timestamp(reference_date).normalize()
+        # The generator ends at the next UTC midnight, exclusive.
+        self.end = self.ref + pd.Timedelta(days=1)
         p = pd.read_csv(self.dir / "patients.csv", usecols=["Id", "BIRTHDATE", "DEATHDATE",
                                                             "GENDER", "RACE", "ETHNICITY"])
-        p = p[p["DEATHDATE"].isna() | (to_dt(p["DEATHDATE"]) > self.ref)]
+        p = p[p["DEATHDATE"].isna() | (to_dt(p["DEATHDATE"]) >= self.end)]
         bd = to_dt(p["BIRTHDATE"])
         p = p.assign(AGE=attained_age(bd, self.ref))
         p = p[p["AGE"] >= 0]
@@ -46,7 +64,7 @@ class Cohort:
                                                                   "CODE"], dtype={"CODE": str})
             c["START"] = to_dt(c["START"])
             c["STOP"] = to_dt(c["STOP"])
-            self._conditions = c[c["START"] <= self.ref]
+            self._conditions = c[c["START"] < self.end]
         return self._conditions
 
     @property
@@ -54,7 +72,8 @@ class Cohort:
         if self._truth is None:
             path = self.dir / "ground_truth_attributes.csv"
             self._truth = (pd.read_csv(path, dtype=str).set_index("PATIENT")
-                           if path.exists() else pd.DataFrame())
+                           if path.exists() and snapshot_matches(self.dir, self.ref)
+                           else pd.DataFrame())
         return self._truth
 
     @property
@@ -67,7 +86,7 @@ class Cohort:
                 chunks.append(ch[ch["CODE"] == BMI_LOINC])
             o = pd.concat(chunks)
             o["DATE"] = to_dt(o["DATE"])
-            o = o[o["DATE"] <= self.ref].sort_values("DATE")
+            o = o[o["DATE"] < self.end].sort_values("DATE")
             self._bmi = pd.to_numeric(o.groupby("PATIENT")["VALUE"].last(), errors="coerce")
         return self._bmi
 
@@ -79,15 +98,20 @@ class Cohort:
         if kind in ("condition", "active"):
             c = self.conditions[self.conditions["CODE"].isin([str(x) for x in measure["codes"]])]
             if kind == "active":
-                c = c[c["STOP"].isna() | (c["STOP"] > self.ref)]
+                c = c[c["STOP"].isna() | (c["STOP"] >= self.end)]
             return pd.Series(idx.isin(c["PATIENT"].unique()), index=idx)
-        if kind in ("truth", "genotype"):
+        if kind == "truth":
+            attributes = measure.get("attributes") or [measure["attribute"]]
+            columns = [name.upper() for name in attributes]
+            if not set(columns).issubset(self.truth.columns):
+                return pd.Series(np.nan, index=idx)
+            flags = self.truth[columns].apply(lambda v: v.notna() & (v.str.lower() != "false"))
+            return flags.any(axis=1).reindex(idx)
+        if kind == "genotype":
             col = measure["attribute"].upper()
             if self.truth.empty or col not in self.truth.columns:
                 return pd.Series(np.nan, index=idx)
             v = self.truth[col].reindex(idx)
-            if kind == "truth":
-                return v.notna() & (v.str.lower() != "false")
             return v.isin([str(x) for x in measure["values"]])
         if kind == "bmi":
             b = self.bmi.reindex(idx)

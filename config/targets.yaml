@@ -7,7 +7,8 @@
 # measure types
 #   condition : a condition with one of `codes` was ever recorded (START <= ref)
 #   active    : ... and still active at reference date (no STOP or STOP > ref)
-#   truth     : ground-truth attribute is present (true disease incl. undiagnosed)
+#   truth     : attribute is present or any listed attributes are present
+#               (true disease incl. undiagnosed, counted once per patient)
 #   genotype  : ground-truth attribute equals one of `values`
 #   bmi       : latest BMI observation (LOINC 39156-5) compared with `op` `value`
 #
@@ -40,7 +41,7 @@ indicators:
     steps: hypertension_diagnosed
     weight: 3
   diabetes_total:
-    measure: {type: truth, attribute: diabetes}
+    measure: {type: truth, attributes: [diabetes, oman_type1_diabetes]}
     steps: diabetes_total_incl_prev_dx
     calibrate: type2_diabetes
     weight: 3

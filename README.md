@@ -34,11 +34,21 @@ dietitians and specialist physicians during simulation. Start with
 pathways, clinical effects and joins. See [care calibration](docs/CARE_CALIBRATION.md)
 for Omani staffing and attendance data, the interval experiment and its limits.
 
+The [1,000-person Ministry pilot](docs/MINISTRY_PILOT.md) documents how the
+2025 Annual Health Report informs hospital routing. It includes a reproducible
+specialty audit, a scale estimate and limitations for model evaluation.
+Review the HbA1c anomalies and missing out-of-pocket costs before using these
+records for clinical or financial analyses.
+
 All CSV tables are produced, including `allergies`, `careplans`, `devices`,
 `imaging_studies`, `immunizations`, `procedures`, `supplies`, plus
 `ground_truth_attributes.csv` / `ground_truth_conditions.csv`.
 
 ---
+
+## Conference evaluation
+
+Use the [conference runbook](CONFERENCE.md) and `python conference_demo.py` for a small CSV run with a fresh output directory and verified engine. The conference archive includes a precomputed dashboard. A Git clone requires a compatible engine download. The runbook lists the known clinical and financial limitations.
 
 ## Quick start
 
@@ -48,7 +58,9 @@ All CSV tables are produced, including `allergies`, `careplans`, `devices`,
 # macOS:   brew install openjdk@17 python      Ubuntu:  sudo apt install openjdk-17-jre python3-pip
 java -version                                  # must say 17 or higher
 git clone https://github.com/MasoumehBabazadeh/Synthea.git && cd Synthea
-pip install -r requirements.txt                # pyyaml, pandas, numpy
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
 python -m omansynth run --population 30 --seed 42 --formats all
 ```
 
@@ -64,8 +76,8 @@ The first run downloads the latest Synthea release jar (~200 MB) into
 For existing jars, enable strict verification with `SYNTHEA_STRICT_SHA256=1`. To use a jar you already have, set
 `SYNTHEA_JAR=/path/to/synthea-with-dependencies.jar`.
 
-Output goes to `output/` (a previous run there is replaced; a non-empty
-folder that is not an omansynth output is never deleted):
+Output goes to `output/` (a previous completed run there can be replaced.
+Use separate output directories to preserve earlier runs):
 
 ```
 output/
@@ -171,7 +183,7 @@ python -m omansynth build                               # only write overlay + m
 python -m omansynth calibrate -p 4000 --iterations 2    # refit calibration factors
 python -m omansynth prepare-data                        # re-derive the 2025 population pyramid
 python scripts/generate_docs.py                         # regenerate docs/PARAMETERS.md & MODULES.md
-java/build.sh                                           # rebuild the simulation and exporter jar
+bash java/build.sh                                      # rebuild the simulation and exporter jar
 ```
 
 Several datasets for averaging: run with different seeds, e.g.
@@ -190,7 +202,7 @@ against the targets before making prevalence comparisons.
 
 ### Care and population dashboard
 
-Every `run` also writes `output/dashboard/epidemiology_dashboard.html`. It is one
+With CSV and dashboards enabled, each individual run writes `output/dashboard/epidemiology_dashboard.html`. It is one
 self-contained file that works offline. Filter visits by pathway, period, role and patient. The dashboard shows
 referrals, missed attempts, results, costs and type 2 diabetes dietitian reach.
 Clinical measures use the exported records. The benchmark panel also uses the
@@ -200,7 +212,7 @@ It can be run on any Synthea CSV folder:
 
 ```bash
 python -m omansynth dashboard --csv output/seed_3/csv --out reports/seed_3.html \
-       [--reference-date 20251231]   # default: latest encounter date in the data
+       --reference-date 20251231   # defaults to the saved run date, then latest encounter
 ```
 
 It contains:
