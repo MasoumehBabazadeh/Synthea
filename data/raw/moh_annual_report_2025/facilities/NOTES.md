@@ -1,6 +1,6 @@
 # Chapter Three "Distribution of Health Services" - extraction notes
 
-Source: /Users/massi/Synthea/data/raw/Annual_Report.pdf (MOH Annual Health Report 2025), PDF pages 70-120 (pages 121-123 are blank).
+Source: data/raw/Annual_Report.pdf (MOH Annual Health Report 2025), PDF pages 70-120 (pages 121-123 are blank).
 All tables: MOH institutions only (no SQUH, Armed Forces, ROP, Diwan, PDO, private). No nationality dimension (facilities/beds). Reference date 31 December 2025, except Table 3-1 (time series 1970-2025) and Tables 3-18..3-21 ("during 2025").
 Method: digits from the PDF text layer (pdftotext -layout; -bbox word coordinates for Tables 3-15/3-16 column assignment); wilayat grouping, column order and blank cells confirmed on the page images. Nothing estimated; blank cells are empty in the CSVs.
 

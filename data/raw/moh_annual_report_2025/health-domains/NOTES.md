@@ -1,6 +1,6 @@
 # Chapter Eight "Health Domains" - extraction notes
 
-Source: /Users/massi/Synthea/data/raw/Annual_Report.pdf (MOH Oman, Annual Health Report 2025). Chapter 8 = PDF pages 300-422
+Source: data/raw/Annual_Report.pdf (MOH Oman, Annual Health Report 2025). Chapter 8 = PDF pages 300-422
 (report page label 8-N = PDF page N+299). Data year 2025 unless stated; school tables = academic year 2024/2025; cancer = 2021.
 
 ## CSV schema (all files, long format, one fact per row)

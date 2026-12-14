@@ -1,6 +1,6 @@
 # Chapter Seven, Table 7-21 to end of chapter - extraction notes
 
-Source: Oman MOH Annual Health Report 2025, `/Users/massi/Synthea/data/raw/Annual_Report.pdf`, PDF pages 245-295 (report page labels 7-38 to 7-88).
+Source: Oman MOH Annual Health Report 2025, `data/raw/Annual_Report.pdf`, PDF pages 245-295 (report page labels 7-38 to 7-88).
 All tables in this section: **MOH institutions only**, year **2025** unless a year column is given, **all nationalities** (no Omani/non-Omani split except blood donors, Table 7-43).
 Method: values parsed from the pdftotext layout text; column assignment by character position for sparse tables (7-21 partial rows, 7-24, 7-26, 7-27); page images viewed for pp. 252, 256, 260, 261, 281, 290, 291, 293, 294, 295. `extract_script.py` regenerates every CSV; `reconciliation_checks.tsv` holds all 647 arithmetic checks (629 OK, 18 mismatches, all listed below and all present in the printed report, not transcription errors as far as could be verified).
 

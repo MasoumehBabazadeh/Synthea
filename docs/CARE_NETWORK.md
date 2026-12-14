@@ -96,7 +96,8 @@ random stream and cannot change the simulated disease course.
    * Each care pathway names the specialty that heads it (`lead_specialty` in
      `config/care_pathways.json`) and has a scheduled hospital visit with that specialist;
      one pathway moves that assessment to adult services at 18 (`adult_visit`). The lead
-     table and `conditions.csv` name the same clinic for all but eight diagnoses, which
+     table and `conditions.csv` name the same report clinic for all but eight diagnoses (and the
+     same specialty for all but ten), which
      `tests/test_network.py` pins; see [care teams](CARE_TEAMS.md#clinical-responsibility-and-hospital-selection).
    * Clinics for women or for children are never given to other patients: an adult is seen
      by the adult service, and a shared laboratory code never sends a man to antenatal care.

@@ -139,7 +139,9 @@ LEAD_AND_CLINIC_DIFFER = {
 
 
 def test_hospital_clinic_visits_match_the_network(network):
-    """Two transcriptions of Tables 7-17 and 7-18 must agree cell by cell."""
+    """Two transcriptions of Tables 7-17 and 7-18 agree for every hospital the pathway file names.
+
+    The network also holds hospitals the file leaves out (Al Mazyunah, Muscat Taafi Center)."""
     import json
     cells = json.loads((CONFIG / "care_pathways.json").read_text())["clinic_visits_2025"]
     facilities = {f["name"]: f for f in network["facilities"]}
@@ -154,12 +156,22 @@ def test_hospital_clinic_visits_match_the_network(network):
             assert got["basis"] == "visits" and round(got["visits"]) == visits, (clinic, name)
             checked += 1
     assert checked == 134
+    # The other direction: no printed cell of a named hospital is missing from the file.
+    named = {name for hospitals in cells.values() for name in hospitals} - {"As Suwayq Hospital"}
+    for clinic, service in HOSPITAL_CLINICS.items():
+        for name in named:
+            got = facilities[name]["services"].get(service)
+            if got and got["basis"] == "visits":
+                assert name in cells[clinic], (clinic, name)
     # Table 7-18, dental clinics: Al Mazyunah 2,759, Samail 6,120, Sinaw 8,148, Bahla none.
-    assert cells["Dental"]["Samail Hospital"] == 6120 and "Bahla Hospital" not in cells["Dental"]
+    assert cells["Dental"]["Samail Hospital"] == 6120 and cells["Dental"]["Sinaw Hospital"] == 8148
+    assert "Bahla Hospital" not in cells["Dental"]
+    assert round(facilities["Al Mazyunah Hospital"]["services"]["dental"]["visits"]) == 2759
 
 
 def test_lead_specialties_and_routing_agree(network):
-    """The specialty that heads a pathway owns the clinic the network sends its visits to."""
+    """The lead specialty of a diagnosis and the clinic the network routes it to belong to the
+    same row of the report's clinic tables, except for the pinned diagnoses."""
     import json
     scenario = json.loads((CONFIG / "care_pathways.json").read_text())
     row, services = scenario["specialty_clinics"], network["services"]
@@ -167,7 +179,7 @@ def test_lead_specialties_and_routing_agree(network):
     leads.update({code: lead for lead, codes in scenario["encounter_specialties"].items()
                   for code in codes})
     offered = {s["specialty"] for s in services.values()}
-    different = {}
+    different, same_row = {}, {}
     for code, lead in leads.items():
         assert lead in offered and lead in row
         service = network["routing"]["conditions"][code]["service"]
@@ -175,7 +187,12 @@ def test_lead_specialties_and_routing_agree(network):
         # Antenatal, birth spacing and dental care are primary care clinics in the network.
         if clinic["level"] != "phc" and row.get(clinic["specialty"]) != row[lead]:
             different[code] = service
+        elif clinic["level"] != "phc" and clinic["specialty"] != lead:
+            same_row[code] = service
     assert different == LEAD_AND_CLINIC_DIFFER
+    # Same row of the report, another specialty: the report counts chest medicine and haematology
+    # outpatients with general medicine, and the network sends these two there.
+    assert same_row == {"233604007": "general_medicine", "87522002": "general_medicine"}   # pneumonia, iron deficiency
     for path in scenario["pathways"]:
         for visit in path["visits"] + ([path["adult_visit"]] if path.get("adult_visit") else []):
             if visit["site"] == "HOSPITAL" and visit["specialty"] != "CLINICAL NURSE SPECIALIST":

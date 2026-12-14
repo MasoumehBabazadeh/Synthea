@@ -1,6 +1,6 @@
 # Extract: context + other providers (Chapters 1, 2, Table 6-4, Chapter 10, glossary)
 
-Source: `/Users/massi/Synthea/data/raw/Annual_Report.pdf` (MOH Oman, Annual Health Report 2025).
+Source: `data/raw/Annual_Report.pdf` (MOH Oman, Annual Health Report 2025).
 All values are transcribed as printed. Blank = blank/shaded/not available in the report (the `note` or
 `footnote_marker` column says which). Nothing was estimated. The only computed values are in
 `sector_shares_2025.csv`, where every computed row is labelled `DERIVED`.

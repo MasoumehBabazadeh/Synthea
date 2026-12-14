@@ -14,12 +14,13 @@ from __future__ import annotations
 
 import copy
 import datetime as dt
+import shutil
 from pathlib import Path
 
 import pandas as pd
 import yaml
 
-from ..paths import CALIBRATION
+from ..paths import BUILD, CALIBRATION
 from ..build.modules import load_factors
 from .prevalence import Cohort
 from .validate import compare, load_targets
@@ -59,6 +60,7 @@ def calibrate(cfg, iterations: int = 3, seeds=(101,), damping: float = 0.8,
             c.factors_file = str(factors_path)
             c.dashboard = False
             c.output_dir = str(Path("build") / f"calib_{seed}")
+            shutil.rmtree(BUILD / f"calib_{seed}", ignore_errors=True)   # see calibrate_utilisation
             _write(factors_path, factors, note=f"iteration {it} (in progress)")
             summary = run(c)
             frames.append(compare(Cohort(Path(summary["output"]) / "csv", c.reference_date),

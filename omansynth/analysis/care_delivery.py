@@ -156,7 +156,13 @@ def write_report(out: Path, reference_date: str, patients: int) -> dict:
     folder.mkdir(parents=True, exist_ok=True)
     df.to_csv(folder / "care_delivery.csv", index=False, quoting=csv.QUOTE_MINIMAL)
     scored = df[df["comparison"] == "clinic_type"]["simulated_visits"].sum()
-    result = {"reference_year": str(report_year(reference_date)),
+    year = report_year(reference_date)
+    people = out / "csv" / "patients.csv"
+    if people.exists():
+        # People born after the compared year are in the export but had no part in that year.
+        born = pd.read_csv(people, dtype=str, usecols=["BIRTHDATE"])["BIRTHDATE"].str[:4].astype(int)
+        patients = int((born <= year).sum())
+    result = {"reference_year": str(year),
               "share_mismatch_pp": score(df),
               "outpatient_clinic_visits_per_person": round(float(scored) / patients, 2) if patients else None,
               "report_visits_per_omani": _report_visits_per_omani(),

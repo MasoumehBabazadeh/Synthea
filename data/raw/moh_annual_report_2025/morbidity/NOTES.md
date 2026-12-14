@@ -1,6 +1,6 @@
 # Chapter Nine "Morbidity and Mortality" - extraction notes
 
-Source: /Users/massi/Synthea/data/raw/Annual_Report.pdf (Oman MOH Annual Health Report 2025), PDF pages 426-501
+Source: data/raw/Annual_Report.pdf (Oman MOH Annual Health Report 2025), PDF pages 426-501
 (report page labels 9-1 .. 9-76; report page = PDF page - 425). Chapter text: PDF 426-427. Tables 9-1 .. 9-41 all present.
 Figures only (not extracted): PDF 429, 448, 454, 458, 478, 486, 490, 493. PDF 459 and 502-505 are blank.
 

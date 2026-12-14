@@ -123,7 +123,8 @@ def calibrate(cfg, iterations: int = 3, seeds=(401, 402), damping: float = 0.8,
         raise ValueError("The utilisation targets are per Omani resident")
     factors = load_factors(factors_path)
     targets = utilisation.report_targets()
-    year = int(cfg.reference_date[:4])
+    # The report covers a calendar year: fit the last complete one, as the reports do.
+    year = care_delivery.report_year(cfg.reference_date)
     BUILD.mkdir(exist_ok=True)
     working = BUILD / "factors_in_progress.yaml"
     staged = working.with_name("outpatient_existing.csv")     # read by the pipeline during the fit
@@ -141,6 +142,9 @@ def calibrate(cfg, iterations: int = 3, seeds=(401, 402), damping: float = 0.8,
             c.validate, c.dashboard, c.formats, c.csv_files = False, False, ["csv"], TABLES
             c.factors_file = str(working)
             c.output_dir = str(Path("build") / f"calib_use_{seed}")
+            # The fit's own folder: a cohort that crashed leaves it without a run summary,
+            # and the pipeline refuses to write into such a folder.
+            shutil.rmtree(BUILD / f"calib_use_{seed}", ignore_errors=True)
             jobs.append(c)
         if workers <= 1:
             paths = [Path(_cohort(c)) for c in jobs]

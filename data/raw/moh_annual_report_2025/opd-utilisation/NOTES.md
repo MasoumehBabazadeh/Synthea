@@ -1,6 +1,6 @@
 # Chapter 7 (outpatient part), Tables 7-1 to 7-20 - extraction notes
 
-Source: Oman MOH Annual Health Report 2025, /Users/massi/Synthea/data/raw/Annual_Report.pdf, PDF pages 208-244 (report pages 7-1 to 7-37).
+Source: Oman MOH Annual Health Report 2025, data/raw/Annual_Report.pdf, PDF pages 208-244 (report pages 7-1 to 7-37).
 Method: digits taken from the pdftotext layer; column assignment checked against page images for PDF pages 211, 224, 226, 228-233, 237-241, 243, 244 (all tables with blank cells, wrapped labels or side-by-side layout). Tables 7-2..7-7 and 7-13..7-15 were not image-checked; they have no blank cells and pass all sum checks.
 Nothing is estimated. `value_raw` is the printed string; `value` is the same number with separators stripped. Blank / "-" / "n.a" cells have empty `value` and a `note`.
 

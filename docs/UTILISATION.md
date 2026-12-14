@@ -191,6 +191,7 @@ shares.
 
 Validation batch: 10,000 patients in five partitions (`-p 10000 -s 7 --batch-size 2000`), on
 seeds not used for fitting. The factors were fitted on 20 cohorts of 2,000 (seeds 401-420).
+Both the fit and the reports compare the last complete calendar year before the reference date.
 Rates are per person per year unless stated.
 
 Visits and events per person per year:
