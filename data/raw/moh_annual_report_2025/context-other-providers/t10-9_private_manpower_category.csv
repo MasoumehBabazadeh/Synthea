@@ -1,0 +1,161 @@
+table_no,pdf_page,report_page,year,category,measure,value
+10-9,522,10-17,2025,1 Health Administrators,pct_omani,30
+10-9,522,10-17,2025,1 Health Administrators,grand_total,993
+10-9,522,10-17,2025,1 Health Administrators,non_omani_total,700
+10-9,522,10-17,2025,1 Health Administrators,non_omani_female,185
+10-9,522,10-17,2025,1 Health Administrators,non_omani_male,515
+10-9,522,10-17,2025,1 Health Administrators,omani_total,293
+10-9,522,10-17,2025,1 Health Administrators,omani_female,176
+10-9,522,10-17,2025,1 Health Administrators,omani_male,117
+10-9,522,10-17,2025,2 Doctors,pct_omani,9
+10-9,522,10-17,2025,2 Doctors,grand_total,3475
+10-9,522,10-17,2025,2 Doctors,non_omani_total,3172
+10-9,522,10-17,2025,2 Doctors,non_omani_female,1351
+10-9,522,10-17,2025,2 Doctors,non_omani_male,1821
+10-9,522,10-17,2025,2 Doctors,omani_total,303
+10-9,522,10-17,2025,2 Doctors,omani_female,113
+10-9,522,10-17,2025,2 Doctors,omani_male,190
+10-9,522,10-17,2025,2.1 Consultants,pct_omani,49
+10-9,522,10-17,2025,2.1 Consultants,grand_total,380
+10-9,522,10-17,2025,2.1 Consultants,non_omani_total,192
+10-9,522,10-17,2025,2.1 Consultants,non_omani_female,32
+10-9,522,10-17,2025,2.1 Consultants,non_omani_male,160
+10-9,522,10-17,2025,2.1 Consultants,omani_total,188
+10-9,522,10-17,2025,2.1 Consultants,omani_female,69
+10-9,522,10-17,2025,2.1 Consultants,omani_male,119
+10-9,522,10-17,2025,2.2 Specialists,pct_omani,4
+10-9,522,10-17,2025,2.2 Specialists,grand_total,1747
+10-9,522,10-17,2025,2.2 Specialists,non_omani_total,1674
+10-9,522,10-17,2025,2.2 Specialists,non_omani_female,729
+10-9,522,10-17,2025,2.2 Specialists,non_omani_male,945
+10-9,522,10-17,2025,2.2 Specialists,omani_total,73
+10-9,522,10-17,2025,2.2 Specialists,omani_female,29
+10-9,522,10-17,2025,2.2 Specialists,omani_male,44
+10-9,522,10-17,2025,2.3 General Practitioners (GP),pct_omani,3
+10-9,522,10-17,2025,2.3 General Practitioners (GP),grand_total,1348
+10-9,522,10-17,2025,2.3 General Practitioners (GP),non_omani_total,1306
+10-9,522,10-17,2025,2.3 General Practitioners (GP),non_omani_female,590
+10-9,522,10-17,2025,2.3 General Practitioners (GP),non_omani_male,716
+10-9,522,10-17,2025,2.3 General Practitioners (GP),omani_total,42
+10-9,522,10-17,2025,2.3 General Practitioners (GP),omani_female,15
+10-9,522,10-17,2025,2.3 General Practitioners (GP),omani_male,27
+10-9,522,10-17,2025,3 Dentists,pct_omani,23
+10-9,522,10-17,2025,3 Dentists,grand_total,1473
+10-9,522,10-17,2025,3 Dentists,non_omani_total,1134
+10-9,522,10-17,2025,3 Dentists,non_omani_female,595
+10-9,522,10-17,2025,3 Dentists,non_omani_male,539
+10-9,522,10-17,2025,3 Dentists,omani_total,339
+10-9,522,10-17,2025,3 Dentists,omani_female,322
+10-9,522,10-17,2025,3 Dentists,omani_male,17
+10-9,522,10-17,2025,4 Pharmacists,pct_omani,10
+10-9,522,10-17,2025,4 Pharmacists,grand_total,2873
+10-9,522,10-17,2025,4 Pharmacists,non_omani_total,2590
+10-9,522,10-17,2025,4 Pharmacists,non_omani_female,1158
+10-9,522,10-17,2025,4 Pharmacists,non_omani_male,1432
+10-9,522,10-17,2025,4 Pharmacists,omani_total,283
+10-9,522,10-17,2025,4 Pharmacists,omani_female,249
+10-9,522,10-17,2025,4 Pharmacists,omani_male,34
+10-9,522,10-17,2025,5 Nurses,pct_omani,4
+10-9,522,10-17,2025,5 Nurses,grand_total,5014
+10-9,522,10-17,2025,5 Nurses,non_omani_total,4808
+10-9,522,10-17,2025,5 Nurses,non_omani_female,3781
+10-9,522,10-17,2025,5 Nurses,non_omani_male,1027
+10-9,522,10-17,2025,5 Nurses,omani_total,206
+10-9,522,10-17,2025,5 Nurses,omani_female,99
+10-9,522,10-17,2025,5 Nurses,omani_male,107
+10-9,522,10-17,2025,6 Medical / Health Assistants,pct_omani,74
+10-9,522,10-17,2025,6 Medical / Health Assistants,grand_total,353
+10-9,522,10-17,2025,6 Medical / Health Assistants,non_omani_total,91
+10-9,522,10-17,2025,6 Medical / Health Assistants,non_omani_female,57
+10-9,522,10-17,2025,6 Medical / Health Assistants,non_omani_male,34
+10-9,522,10-17,2025,6 Medical / Health Assistants,omani_total,262
+10-9,522,10-17,2025,6 Medical / Health Assistants,omani_female,228
+10-9,522,10-17,2025,6 Medical / Health Assistants,omani_male,34
+10-9,522,10-17,2025,7 Physiotherapists,pct_omani,6
+10-9,522,10-17,2025,7 Physiotherapists,grand_total,457
+10-9,522,10-17,2025,7 Physiotherapists,non_omani_total,429
+10-9,522,10-17,2025,7 Physiotherapists,non_omani_female,255
+10-9,522,10-17,2025,7 Physiotherapists,non_omani_male,174
+10-9,522,10-17,2025,7 Physiotherapists,omani_total,28
+10-9,522,10-17,2025,7 Physiotherapists,omani_female,13
+10-9,522,10-17,2025,7 Physiotherapists,omani_male,15
+10-9,522,10-17,2025,8 Sanitary Inspectors/Supervisors,pct_omani,
+10-9,522,10-17,2025,8 Sanitary Inspectors/Supervisors,grand_total,0
+10-9,522,10-17,2025,8 Sanitary Inspectors/Supervisors,non_omani_total,0
+10-9,522,10-17,2025,8 Sanitary Inspectors/Supervisors,non_omani_female,
+10-9,522,10-17,2025,8 Sanitary Inspectors/Supervisors,non_omani_male,
+10-9,522,10-17,2025,8 Sanitary Inspectors/Supervisors,omani_total,0
+10-9,522,10-17,2025,8 Sanitary Inspectors/Supervisors,omani_female,
+10-9,522,10-17,2025,8 Sanitary Inspectors/Supervisors,omani_male,
+10-9,522,10-17,2025,9 Radiographers,pct_omani,1
+10-9,522,10-17,2025,9 Radiographers,grand_total,401
+10-9,522,10-17,2025,9 Radiographers,non_omani_total,397
+10-9,522,10-17,2025,9 Radiographers,non_omani_female,237
+10-9,522,10-17,2025,9 Radiographers,non_omani_male,160
+10-9,522,10-17,2025,9 Radiographers,omani_total,4
+10-9,522,10-17,2025,9 Radiographers,omani_female,1
+10-9,522,10-17,2025,9 Radiographers,omani_male,3
+10-9,522,10-17,2025,10 Laboratory Technicians,pct_omani,2
+10-9,522,10-17,2025,10 Laboratory Technicians,grand_total,859
+10-9,522,10-17,2025,10 Laboratory Technicians,non_omani_total,842
+10-9,522,10-17,2025,10 Laboratory Technicians,non_omani_female,514
+10-9,522,10-17,2025,10 Laboratory Technicians,non_omani_male,328
+10-9,522,10-17,2025,10 Laboratory Technicians,omani_total,17
+10-9,522,10-17,2025,10 Laboratory Technicians,omani_female,10
+10-9,522,10-17,2025,10 Laboratory Technicians,omani_male,7
+10-9,522,10-17,2025,11 Asst. Pharmacists,pct_omani,27
+10-9,522,10-17,2025,11 Asst. Pharmacists,grand_total,451
+10-9,522,10-17,2025,11 Asst. Pharmacists,non_omani_total,330
+10-9,522,10-17,2025,11 Asst. Pharmacists,non_omani_female,105
+10-9,522,10-17,2025,11 Asst. Pharmacists,non_omani_male,225
+10-9,522,10-17,2025,11 Asst. Pharmacists,omani_total,121
+10-9,522,10-17,2025,11 Asst. Pharmacists,omani_female,105
+10-9,522,10-17,2025,11 Asst. Pharmacists,omani_male,16
+10-9,522,10-17,2025,12 Medical Orderlies,pct_omani,100
+10-9,522,10-17,2025,12 Medical Orderlies,grand_total,476
+10-9,522,10-17,2025,12 Medical Orderlies,non_omani_total,2
+10-9,522,10-17,2025,12 Medical Orderlies,non_omani_female,2
+10-9,522,10-17,2025,12 Medical Orderlies,non_omani_male,0
+10-9,522,10-17,2025,12 Medical Orderlies,omani_total,474
+10-9,522,10-17,2025,12 Medical Orderlies,omani_female,428
+10-9,522,10-17,2025,12 Medical Orderlies,omani_male,46
+10-9,522,10-17,2025,13 Other Para-Medical Staff,pct_omani,14
+10-9,522,10-17,2025,13 Other Para-Medical Staff,grand_total,1715
+10-9,522,10-17,2025,13 Other Para-Medical Staff,non_omani_total,1478
+10-9,522,10-17,2025,13 Other Para-Medical Staff,non_omani_female,885
+10-9,522,10-17,2025,13 Other Para-Medical Staff,non_omani_male,593
+10-9,522,10-17,2025,13 Other Para-Medical Staff,omani_total,237
+10-9,522,10-17,2025,13 Other Para-Medical Staff,omani_female,219
+10-9,522,10-17,2025,13 Other Para-Medical Staff,omani_male,18
+10-9,522,10-17,2025,14 Other Technical Staff,pct_omani,21
+10-9,522,10-17,2025,14 Other Technical Staff,grand_total,873
+10-9,522,10-17,2025,14 Other Technical Staff,non_omani_total,689
+10-9,522,10-17,2025,14 Other Technical Staff,non_omani_female,444
+10-9,522,10-17,2025,14 Other Technical Staff,non_omani_male,245
+10-9,522,10-17,2025,14 Other Technical Staff,omani_total,184
+10-9,522,10-17,2025,14 Other Technical Staff,omani_female,156
+10-9,522,10-17,2025,14 Other Technical Staff,omani_male,28
+10-9,522,10-17,2025,15 Other Support Staff,pct_omani,29
+10-9,522,10-17,2025,15 Other Support Staff,grand_total,9682
+10-9,522,10-17,2025,15 Other Support Staff,non_omani_total,6920
+10-9,522,10-17,2025,15 Other Support Staff,non_omani_female,4465
+10-9,522,10-17,2025,15 Other Support Staff,non_omani_male,2455
+10-9,522,10-17,2025,15 Other Support Staff,omani_total,2762
+10-9,522,10-17,2025,15 Other Support Staff,omani_female,2009
+10-9,522,10-17,2025,15 Other Support Staff,omani_male,753
+10-9,522,10-17,2025,16 Teachers/Tutors,pct_omani,100
+10-9,522,10-17,2025,16 Teachers/Tutors,grand_total,8
+10-9,522,10-17,2025,16 Teachers/Tutors,non_omani_total,0
+10-9,522,10-17,2025,16 Teachers/Tutors,non_omani_female,0
+10-9,522,10-17,2025,16 Teachers/Tutors,non_omani_male,0
+10-9,522,10-17,2025,16 Teachers/Tutors,omani_total,8
+10-9,522,10-17,2025,16 Teachers/Tutors,omani_female,8
+10-9,522,10-17,2025,16 Teachers/Tutors,omani_male,0
+10-9,522,10-17,2025,Grand Total,pct_omani,19
+10-9,522,10-17,2025,Grand Total,grand_total,29103
+10-9,522,10-17,2025,Grand Total,non_omani_total,23582
+10-9,522,10-17,2025,Grand Total,non_omani_female,14034
+10-9,522,10-17,2025,Grand Total,non_omani_male,9548
+10-9,522,10-17,2025,Grand Total,omani_total,5521
+10-9,522,10-17,2025,Grand Total,omani_female,4136
+10-9,522,10-17,2025,Grand Total,omani_male,1385

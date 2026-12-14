@@ -1,0 +1,153 @@
+table_no,pdf_page,report_page,section,category,year,value,note
+10-5,517,10-12,Hospitals,Number of Hospitals,2025,36,
+10-5,517,10-12,Hospitals,Number of Hospitals,2024,34,
+10-5,517,10-12,Hospitals,Number of Hospitals,2023,36,
+10-5,517,10-12,Hospitals,Number of Hospitals,2022,35,
+10-5,517,10-12,Hospitals,Number of Hospitals,2021,31,
+10-5,517,10-12,Hospitals,Number of Hospitals,2020,27,
+10-5,517,10-12,Hospitals,Number of Hospitals,2015,15,
+10-5,517,10-12,Hospitals,Number of Hospitals,2010,7,
+10-5,517,10-12,Hospitals,Number of Hospital beds,2025,1854,
+10-5,517,10-12,Hospitals,Number of Hospital beds,2024,1579,
+10-5,517,10-12,Hospitals,Number of Hospital beds,2023,1658,
+10-5,517,10-12,Hospitals,Number of Hospital beds,2022,1519,
+10-5,517,10-12,Hospitals,Number of Hospital beds,2021,1117,
+10-5,517,10-12,Hospitals,Number of Hospital beds,2020,1054,
+10-5,517,10-12,Hospitals,Number of Hospital beds,2015,582,
+10-5,517,10-12,Hospitals,Number of Hospital beds,2010,279,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Clinics & Diagnostic Clinics (total),2025,2061,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Clinics & Diagnostic Clinics (total),2024,1987,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Clinics & Diagnostic Clinics (total),2023,1879,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Clinics & Diagnostic Clinics (total),2022,1552,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Clinics & Diagnostic Clinics (total),2021,1791,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Clinics & Diagnostic Clinics (total),2020,1513,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Clinics & Diagnostic Clinics (total),2015,1268,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Clinics & Diagnostic Clinics (total),2010,989,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics,2025,158,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics,2024,173,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics,2023,175,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics,2022,214,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics,2021,303,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics,2020,238,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics,2015,302,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics,2010,285,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Companies,2025,261,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Companies,2024,252,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Companies,2023,244,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Companies,2022,244,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Companies,2021,225,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Companies,2020,194,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Companies,2015,146,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Companies,2010,102,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Special Clinics,2025,71,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Special Clinics,2024,55,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Special Clinics,2023,58,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Special Clinics,2022,296,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Special Clinics,2021,178,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Special Clinics,2020,149,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Special Clinics,2015,65,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Special Clinics,2010,54,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics,2025,378,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics,2024,370,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics,2023,346,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics,2022,,reported only as merged Polyclinics + Medical Centers cell
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics,2021,,reported only as merged Polyclinics + Medical Centers cell
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics,2020,,reported only as merged Polyclinics + Medical Centers cell
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics,2015,,reported only as merged Polyclinics + Medical Centers cell
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics,2010,,reported only as merged Polyclinics + Medical Centers cell
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Centers,2025,530,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Centers,2024,393,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Centers,2023,460,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Centers,2022,,reported only as merged Polyclinics + Medical Centers cell
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Centers,2021,,reported only as merged Polyclinics + Medical Centers cell
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Centers,2020,,reported only as merged Polyclinics + Medical Centers cell
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Centers,2015,,reported only as merged Polyclinics + Medical Centers cell
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Centers,2010,,reported only as merged Polyclinics + Medical Centers cell
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics + Medical Centers (single merged cell),2025,,not applicable (split reported separately)
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics + Medical Centers (single merged cell),2024,,not applicable (split reported separately)
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics + Medical Centers (single merged cell),2023,,not applicable (split reported separately)
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics + Medical Centers (single merged cell),2022,327,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics + Medical Centers (single merged cell),2021,320,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics + Medical Centers (single merged cell),2020,283,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics + Medical Centers (single merged cell),2015,223,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Polyclinics + Medical Centers (single merged cell),2010,175,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Chinese & Indian Clinics,2025,78,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Chinese & Indian Clinics,2024,74,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Chinese & Indian Clinics,2023,70,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Chinese & Indian Clinics,2022,69,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Chinese & Indian Clinics,2021,62,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Chinese & Indian Clinics,2020,49,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Chinese & Indian Clinics,2015,49,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Chinese & Indian Clinics,2010,59,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Dental Clinics,2025,242,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Dental Clinics,2024,356,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Dental Clinics,2023,261,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Dental Clinics,2022,381,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Dental Clinics,2021,365,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Dental Clinics,2020,302,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Dental Clinics,2015,233,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Dental Clinics,2010,134,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Laboratory,2025,19,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Laboratory,2024,22,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Laboratory,2023,20,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Laboratory,2022,15,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Laboratory,2021,13,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Laboratory,2020,9,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Laboratory,2015,21,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical Laboratory,2010,3,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Magnetic Resonance Imaging Diagnostic Center,2025,8,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Magnetic Resonance Imaging Diagnostic Center,2024,6,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Magnetic Resonance Imaging Diagnostic Center,2023,6,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Magnetic Resonance Imaging Diagnostic Center,2022,6,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Magnetic Resonance Imaging Diagnostic Center,2021,5,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Magnetic Resonance Imaging Diagnostic Center,2020,6,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Magnetic Resonance Imaging Diagnostic Center,2015,6,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Magnetic Resonance Imaging Diagnostic Center,2010,2,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Educational institutions,2025,59,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Educational institutions,2024,54,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Educational institutions,2023,48,
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Educational institutions,2022,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Educational institutions,2021,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Educational institutions,2020,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Educational institutions,2015,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,General Clinics in Private Educational institutions,2010,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical fitness Centers,2025,191,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical fitness Centers,2024,168,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical fitness Centers,2023,130,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical fitness Centers,2022,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical fitness Centers,2021,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical fitness Centers,2020,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical fitness Centers,2015,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,Medical fitness Centers,2010,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,Others,2025,66,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Others,2024,64,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Others,2023,61,
+10-5,517,10-12,Clinics & Diagnostic Clinics,Others,2022,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,Others,2021,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,Others,2020,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,Others,2015,,cell shaded grey in report
+10-5,517,10-12,Clinics & Diagnostic Clinics,Others,2010,,cell shaded grey in report
+10-5,517,10-12,Total,Total hospitals & clinics,2025,2097,
+10-5,517,10-12,Total,Total hospitals & clinics,2024,2021,
+10-5,517,10-12,Total,Total hospitals & clinics,2023,1915,
+10-5,517,10-12,Total,Total hospitals & clinics,2022,1587,
+10-5,517,10-12,Total,Total hospitals & clinics,2021,1822,
+10-5,517,10-12,Total,Total hospitals & clinics,2020,1540,
+10-5,517,10-12,Total,Total hospitals & clinics,2015,1283,
+10-5,517,10-12,Total,Total hospitals & clinics,2010,996,
+10-5,517,10-12,Other,Optical Shops,2025,452,
+10-5,517,10-12,Other,Optical Shops,2024,425,
+10-5,517,10-12,Other,Optical Shops,2023,398,
+10-5,517,10-12,Other,Optical Shops,2022,,cell shaded grey in report
+10-5,517,10-12,Other,Optical Shops,2021,,cell shaded grey in report
+10-5,517,10-12,Other,Optical Shops,2020,,cell shaded grey in report
+10-5,517,10-12,Other,Optical Shops,2015,,cell shaded grey in report
+10-5,517,10-12,Other,Optical Shops,2010,,cell shaded grey in report
+10-5,517,10-12,Other,Pharmacies,2025,1290,
+10-5,517,10-12,Other,Pharmacies,2024,1177,
+10-5,517,10-12,Other,Pharmacies,2023,1100,
+10-5,517,10-12,Other,Pharmacies,2022,975,
+10-5,517,10-12,Other,Pharmacies,2021,883,
+10-5,517,10-12,Other,Pharmacies,2020,794,
+10-5,517,10-12,Other,Pharmacies,2015,604,
+10-5,517,10-12,Other,Pharmacies,2010,400,

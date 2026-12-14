@@ -1,0 +1,437 @@
+code,display,service,setting,note
+1004045004,Intravitreal injection of anti-vascular endothelial growth factor (procedure),ophthalmology,hospital,
+103697008,Patient referral for dental care (procedure),gp,phc,referral ordered by the GP at the wellness visit (child_health for under-5s); receiving service is dental
+103746007,Heparin therapy (procedure),general_medicine,hospital,COVID inpatient anticoagulation; alt infectious_disease or critical_care
+103750000,Sleep apnea assessment (procedure),pulmonology,either,"first assessment is at a GP symptom visit, later ones at the sleep clinic; alt gp or ent"
+10383002,Counseling for termination of pregnancy (procedure),obgyn,hospital,
+104091002,"Hemogram, automated, with red blood cells, white blood cells, hemoglobin, hematocrit, indices, platelet count, and manual white blood cell differential (procedure)",gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+104173009,Microbial culture of sputum (procedure),gp,either,pneumonia work-up at an ambulatory symptom visit dominates; cystic fibrosis use belongs to pulmonology
+104308009,Serologic test for Toxoplasma gondii (procedure),infectious_disease,hospital,
+104326007,Measurement of Varicella-zoster virus antibody (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+104375008,"Hepatitis C antibody, confirmatory test (procedure)",gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+104435004,Screening for occult blood in feces (procedure),gp,phc,alt gastroenterology
+105376000,Transesophageal echocardiography (procedure),cardiology,hospital,
+10563004,Sleep disorder function test (procedure),pulmonology,hospital,alt ent
+110467000,Pre-surgery testing (procedure),cardiothoracic_surgery,hospital,
+112790001,Nasal sinus endoscopy (procedure),ent,hospital,
+112798008,Insertion of endotracheal tube (procedure),critical_care,hospital,
+113076002,Glucose tolerance test (procedure),pulmonology,hospital,CF-related diabetes screen ordered by the CF team; alt diabetes_endocrine
+113120007,Interstitial brachytherapy (procedure),radiation_oncology,hospital,
+11466000,Cesarean section (procedure),obgyn,hospital,
+1155885007,Repair of aortic valve (procedure),cardiothoracic_surgery,hospital,
+116861002,Transfusion of fresh frozen plasma (procedure),cardiothoracic_surgery,hospital,perioperative transfusion in cardiac surgery; alt critical_care
+116863004,Transfusion of red blood cells (procedure),haematology,hospital,thalassaemia major and sickle cell transfusions dominate; also emitted after valve surgery (cardiothoracic_surgery)
+117010004,Urine culture (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+117015009,Throat culture (procedure),gp,phc,
+118001005,Streptococcus pneumoniae group B antigen assay (procedure),antenatal,either,
+122460008,Reexploration procedure (procedure),cardiothoracic_surgery,hospital,
+122548005,Biopsy of breast (procedure),general_surgery,hospital,alt radiology (image-guided core biopsy)
+122856003,Oral examination (procedure),maxillofacial,hospital,jaw fracture examination; alt dental or emergency
+122869004,Measurement procedure (procedure),orthopaedics,hospital,Cobb angle measurement on the scoliosis X-ray; alt radiology
+1256042007,Restoration of tooth with coverage of all cusps using dental filling material (procedure),dental,phc,
+1259293006,Application of composite dental filling material to dentin of tooth following fracture of tooth (procedure),dental,phc,
+1259900009,Fitting of intraoral appliance (procedure),dental,hospital,appliance for sialorrhoea in cerebral palsy; alt maxillofacial
+1260009003,Removal of supragingival plaque and calculus from all teeth using dental instrument (procedure),dental,phc,
+1260010008,Removal of subgingival plaque and calculus from all teeth using dental instrument (procedure),dental,phc,
+1263416007,Removal of intrauterine contraceptive device (procedure),birth_spacing,phc,
+1269321004,Fitting of denture (procedure),dental,hospital,"prosthodontics, polyclinic or hospital dental department"
+12719002,Platelet transfusion (procedure),cardiothoracic_surgery,hospital,perioperative transfusion in cardiac surgery; alt critical_care
+127783003,Spirometry (procedure),pulmonology,hospital,alt general_medicine (MOH report lists no separate respiratory clinic)
+1287742003,Radiotherapy (procedure),radiation_oncology,hospital,
+1290407002,Plain X-ray of knee region (procedure),radiology,either,
+1290459008,Plain X-ray of ankle region (procedure),radiology,either,
+1290789000,Plain X-ray of mandible (procedure),radiology,either,
+1290953004,Plain X-ray of spine and pelvis (procedure),radiology,hospital,
+133899007,Postoperative care (regime/therapy),general_surgery,hospital,"generic code emitted after BMT, colorectal, thoracic, orthopaedic, sterilisation and obstetric stays; the operating specialty decides"
+133900002,Intraoperative care (regime/therapy),cardiothoracic_surgery,hospital,also emitted during TAVR (cardiology)
+13569004,Transfusion of plasma (procedure),general_medicine,hospital,COVID inpatient; alt infectious_disease or critical_care
+13995008,Amputation of arm through shoulder (procedure),orthopaedics,hospital,alt general_surgery or vascular_surgery
+14152002,Intravenous infusion (procedure),pulmonology,hospital,
+14736009,History and physical examination with evaluation and management of patient (procedure),emergency,hospital,generic code; here it is the A&E bundle of the UTI pathway
+14768001,Peripheral blood smear interpretation (procedure),gp,either,"generic anaemia work-up sub-module called from many modules, the ordering clinician decides; the smear itself is read by the haematology laboratory"
+15081005,Pulmonary rehabilitation (regime/therapy),physiotherapy,hospital,alt pulmonology
+15220000,Laboratory test (procedure),cardiology,hospital,generic code; emitted in the MI emergency work-up (hiv_baseline n=0)
+1571000087109,Ultrasonography of bilateral breasts (procedure),radiology,hospital,
+162676008,Brief general examination (procedure),gp,either,generic code from the anaemia sub-module; context decides
+16335031000119103,High resolution computed tomography of chest without contrast (procedure),radiology,hospital,
+165197003,Diagnostic assessment (procedure),cardiology,hospital,MI work-up performed in A&E (emergency routing is automatic)
+165355002,Patient informed - test result (situation),gp,phc,
+165829005,Gonorrhea infection titer test (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+166001,Behavioral therapy (regime/therapy),physiotherapy,hospital,behavioural therapy for drooling by a speech/occupational therapist; no such service in vocabulary; alt psychiatry
+167226008,Urine dipstick test (procedure),gp,phc,
+167252002,Urine pregnancy test (procedure),infectious_disease,hospital,only emitted in the HIV baseline work-up
+167995008,Sputum microscopy (procedure),pulmonology,hospital,
+16830007,Visual acuity testing (procedure),ophthalmology,either,emitted only inside ophthalmic diabetic-retinopathy visits; the test itself is PHC-capable
+168594001,Plain X-ray of clavicle (procedure),radiology,either,
+169230002,Ultrasound scan for fetal viability (procedure),antenatal,either,alt obgyn or radiology
+169553002,Implantation of subcutaneous contraceptive (procedure),birth_spacing,phc,
+169673001,Antenatal RhD antibody screening (procedure),antenatal,phc,
+16983000,Death in hospital (event),none,hospital,"event, not a service (AML context = haematology)"
+170245002,Child examination: school screening (procedure),gp,phc,school health programme run from PHC; alt child_health
+171121004,Human immunodeficiency virus screening (procedure),gp,phc,alt infectious_disease
+171122006,Hepatitis B screening (procedure),infectious_disease,hospital,
+171126009,Tuberculosis screening (procedure),infectious_disease,hospital,
+171128005,Venereal disease screening (procedure),infectious_disease,hospital,
+171207006,Depression screening (procedure),gp,phc,
+171231001,Asthma screening (procedure),gp,phc,
+173291009,Simple extraction of tooth (procedure),dental,phc,
+173521004,Transposition of submandibular duct (procedure),ent,hospital,alt maxillofacial or paediatric_surgery
+177157003,Spontaneous breech delivery (procedure),obgyn,hospital,
+177765008,Opening of chest (procedure),cardiothoracic_surgery,hospital,
+17881005,Cauterization of choroid plexus (procedure),neurosurgery,hospital,
+179632003,Closed reduction of dislocation of temporomandibular joint (procedure),maxillofacial,hospital,alt emergency
+180030006,Amputation of the foot (procedure),general_surgery,hospital,diabetic foot; alt vascular_surgery or orthopaedics
+180178009,Continuous subcutaneous infusion of insulin (procedure),cardiothoracic_surgery,hospital,perioperative insulin infusion in cardiac theatre; alt critical_care
+180207008,Intravenous blood transfusion of packed cells (procedure),general_medicine,hospital,transfusion in the generic anaemia sub-module; alt haematology
+180256009,Subcutaneous immunotherapy (procedure),general_medicine,hospital,no allergy/immunology service in vocabulary; alt ent (allergic rhinitis) or pulmonology
+180325003,Direct current cardioversion (procedure),cardiology,hospital,
+182777000,Monitoring of patient (regime/therapy),neurology,hospital,cerebral palsy follow-up; paediatric routing is automatic
+182836005,Review of medication (procedure),neurology,hospital,cerebral palsy sialorrhoea medication review
+18286008,Catheter ablation of tissue of heart (procedure),cardiology,hospital,
+183418007,Social case work (regime/therapy),none,either,medical social worker; no matching service in vocabulary
+183444007,Referral for further care (procedure),gp,either,"generic referral; UTI pathways = gp, scoliosis monitoring = orthopaedics"
+183450002,Admission to burn unit (procedure),plastic_surgery,hospital,
+183519002,Referral to cardiology service (procedure),cardiology,hospital,referral step inside the cardiac surgery pathway; the referrer may be the gp
+183830008,Referral for X-ray (procedure),orthopaedics,either,ordered in the scoliosis pathway; alt gp
+183856001,Referral to hypertension clinic (procedure),gp,phc,
+183976008,Operative procedure planned (situation),cardiothoracic_surgery,hospital,situation code used as a pathway step
+185087000,Notifications (procedure),palliative_care,hospital,administrative step of the hospice pathway
+18946005,Epidural anesthesia (procedure),obgyn,hospital,performed by the anaesthetist on the labour ward; no anaesthesia service in vocabulary
+200619008,Comprehensive interview and evaluation (procedure),gp,phc,home health intake; home care is run from PHC community nursing; alt general_medicine
+223470000,Discussion about signs and symptoms (procedure),gp,phc,
+223484005,Discussion about treatment (procedure),gp,phc,
+223487003,Discussion about options (procedure),oncology,hospital,alt general_surgery
+223495004,Preparation of patient for procedure (regime/therapy),cardiothoracic_surgery,hospital,
+225158009,Auscultation of the fetal heart (procedure),antenatal,phc,
+22523008,Vasectomy (procedure),urology,hospital,alt general_surgery
+225297008,Care planning and problem solving actions (procedure),infectious_disease,hospital,
+225338004,Risk assessment (procedure),cardiology,hospital,
+225362009,Dental care (regime/therapy),dental,phc,
+225386006,Pre-discharge assessment (procedure),general_medicine,hospital,skilled nursing facility has no direct MOH equivalent (long-stay / rehabilitation beds)
+225415001,Close observation (regime/therapy),cardiothoracic_surgery,hospital,observation after COPD lung surgery; alt critical_care
+225953001,Evaluating response to treatment (procedure),gp,phc,
+228557008,Cognitive and behavioral therapy (regime/therapy),psychiatry,hospital,ADHD and chronic pain/OUD pathways; delivered by a clinical psychologist
+229064008,Movement therapy (regime/therapy),physiotherapy,either,
+229069003,Posture training (procedure),physiotherapy,either,
+229095001,Exercise class (regime/therapy),physiotherapy,either,childhood weight-management programme; alt dietitian
+23183008,Excision of lingual torus (procedure),dental,hospital,pre-prosthetic oral surgery; alt maxillofacial
+232657004,Single lung transplant (procedure),transplant,hospital,alt cardiothoracic_surgery
+232717009,Coronary artery bypass grafting (procedure),cardiothoracic_surgery,hospital,
+232816009,Aortic valve and adjacent structure operations (procedure),cardiothoracic_surgery,hospital,
+232965003,Implantation of cardiac ventricular assist device (procedure),cardiothoracic_surgery,hospital,
+232967006,Implantation of left cardiac ventricular assist device (procedure),cardiothoracic_surgery,hospital,
+233174007,Cardiac pacemaker procedure (procedure),cardiology,hospital,
+233553003,Vascular cannula removal (procedure),cardiothoracic_surgery,hospital,
+23426006,Measurement of respiratory function (procedure),gp,either,bronchitis GP visit dominates (basic lung function); formal PFTs in CF and cardiac pre-op belong to pulmonology
+234262008,Excision of axillary lymph node (procedure),general_surgery,hospital,
+234336002,Hemopoietic stem cell transplant (procedure),haematology,hospital,alt transplant
+234687006,Grafting of periodontal bone defect (procedure),dental,hospital,specialist periodontics / oral surgery; alt maxillofacial
+234745004,Take oral or dental impression (procedure),dental,hospital,denture pathway (prosthodontics)
+234754001,Take impression for orthodontic appliance (procedure),dental,hospital,
+236931002,Methotrexate injection into tubal pregnancy (procedure),obgyn,hospital,
+236974004,Instrumental delivery (procedure),obgyn,hospital,
+237001001,Augmentation of labor (procedure),obgyn,hospital,
+23745001,Documentation procedure (procedure),cardiothoracic_surgery,hospital,administrative step of the CABG operation
+23933004,Excision of lingual frenum (procedure),dental,hospital,alt maxillofacial
+241046008,Dental plain X-ray bitewing (procedure),dental,phc,
+241055006,Mammogram - symptomatic (procedure),radiology,hospital,
+241149003,Videofluoroscopy swallow (procedure),radiology,hospital,alt ent
+241615005,Magnetic resonance imaging of breast (procedure),radiology,hospital,
+241645008,Magnetic resonance imaging of spine (procedure),radiology,hospital,
+243063003,Postoperative procedure education (procedure),cardiothoracic_surgery,hospital,
+243085009,Oral health education (procedure),dental,phc,
+243092004,Orthodontic appliance care education (procedure),dental,either,
+243150007,Assist control ventilation (regime/therapy),critical_care,hospital,
+243174005,Weaning from mechanically assisted ventilation (regime/therapy),critical_care,hospital,
+24623002,Screening mammography (procedure),radiology,hospital,
+24832002,Closed reduction of mandibular fracture (procedure),maxillofacial,hospital,
+252160004,Standard pregnancy test (procedure),antenatal,phc,pregnancy module dominant (first prenatal visit); in the UTI pathway it is done by gp or emergency
+252480006,Simple walk test (procedure),cardiology,hospital,pre-valve-intervention frailty work-up
+252482003,Stair-climbing test (procedure),physiotherapy,hospital,cardiac rehabilitation after CABG; alt cardiothoracic_surgery
+252832004,Intraocular pressure test (procedure),ophthalmology,hospital,
+252895004,Urodynamic studies (procedure),urology,hospital,
+25656009,"Physical examination, complete (procedure)",oncology,hospital,generic code; here the breast cancer follow-up examination
+261352009,Face mask (physical object),gp,phc,physical object used as a procedure (mask applied at the suspected-COVID test visit); alt none
+261554009,Reoperation (qualifier value),cardiothoracic_surgery,hospital,qualifier value used as a procedure (reoperation after valve surgery)
+26212005,Replacement of aortic valve (procedure),cardiothoracic_surgery,hospital,
+265764009,Renal dialysis (procedure),dialysis,hospital,
+26604007,Complete blood count (procedure),emergency,hospital,generic lab; here ordered in the A&E UTI bundle
+266753000,Referral for laboratory tests (procedure),gp,phc,
+268400002,12 lead electrocardiogram (procedure),cardiology,hospital,
+268533009,Sterilization education (procedure),obgyn,hospital,pre-sterilisation consultation; alt birth_spacing
+268556000,Urine screening for glucose (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+269828009,Syphilis infectious titer test (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+269911007,Sputum examination (procedure),gp,either,
+271280005,Removal of endotracheal tube (procedure),critical_care,hospital,
+271442007,Fetal anatomy study (procedure),obgyn,hospital,anomaly scan; alt radiology or antenatal
+274031008,Rectal polypectomy (procedure),gastroenterology,hospital,endoscopic polypectomy; alt general_surgery
+274474001,Bone immobilization (procedure),orthopaedics,hospital,"fracture immobilisation, first applied in A&E; jaw fractures belong to maxillofacial"
+274788003,Examination of gingivae (procedure),dental,phc,
+274804006,Evaluation of uterine fundal height (procedure),antenatal,phc,
+275833003,Alpha-fetoprotein test - antenatal (procedure),antenatal,either,
+28163009,"Skin test for tuberculosis, Tine test (procedure)",gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+281789004,Antibiotic therapy (procedure),gp,either,
+281790008,Intravenous antibiotic therapy (procedure),pulmonology,hospital,
+284053004,Tooth socket procedure (procedure),dental,phc,
+287664005,Ligation of bilateral fallopian tubes (procedure),obgyn,hospital,
+288086009,Suture open wound (procedure),emergency,either,minor lacerations are also sutured in health centres
+290045001,Kitchen practice (regime/therapy),dietitian,either,
+29240004,Autopsy examination (procedure),none,hospital,"forensic / pathology examination, not a care service"
+29303009,Electrocardiographic procedure (procedure),cardiology,either,generic ECG (also pre-op for gallstones and cardiac surgery); PHC-capable
+30088009,Blood culture (procedure),emergency,hospital,ordered in the A&E UTI bundle
+301807007,Removal of subcutaneous contraceptive (procedure),birth_spacing,phc,
+301882004,Placement of aortic cross clamp (procedure),cardiothoracic_surgery,hospital,
+301884003,Removal of aortic cross clamp (procedure),cardiothoracic_surgery,hospital,
+302351005,Ligation of salivary duct (procedure),ent,hospital,alt maxillofacial
+302497006,Hemodialysis (procedure),dialysis,hospital,acute renal replacement in COVID ICU; alt critical_care or nephrology
+302761001,Walking exercise test (procedure),physiotherapy,hospital,cardiac rehabilitation after CABG; alt cardiothoracic_surgery
+303653007,Computed tomography of head (procedure),radiology,hospital,
+304531008,Treatment side effects education (procedure),haematology,hospital,
+304532001,Treatment failure risk education (procedure),haematology,hospital,
+305340004,Admission to long stay hospital (procedure),plastic_surgery,hospital,severe burn hospitalisation
+305342007,Admission to ward (procedure),cardiology,hospital,ward admission after TAVR
+305351004,Admission to intensive care unit (procedure),critical_care,hospital,
+305425002,Admission to neurosurgical department (procedure),neurosurgery,hospital,
+305428000,Admission to orthopedic department (procedure),orthopaedics,hospital,
+305433001,Admission to trauma surgery department (procedure),general_surgery,hospital,trauma; alt orthopaedics
+306185001,Referral to cardiac surgery service (procedure),cardiology,hospital,referrer is cardiology; receiving service is cardiothoracic_surgery
+306206005,Referral to service (procedure),cardiology,hospital,generic referral inside the CABG referral pathway
+306237005,Referral to palliative care service (procedure),cardiology,hospital,referrer; receiving service is palliative_care
+306316000,Referral to transplant surgeon (procedure),nephrology,hospital,referrer (kidney dominant; haematology for bone marrow); receiving service is transplant
+306706006,Discharge to ward (procedure),cardiothoracic_surgery,hospital,step-down from cardiac ICU; alt critical_care
+308283009,Discharge from hospital (procedure),general_medicine,hospital,"generic; skilled-nursing discharge dominates, also emitted after cardiac surgery"
+308481009,Referral to orthopedic surgeon (procedure),gp,phc,referrer at school screening; receiving service is orthopaedics
+310417005,Certification procedure (procedure),palliative_care,hospital,administrative step of the hospice pathway
+310861008,Chlamydia antigen test (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+311555007,Speech and language therapy regime (regime/therapy),physiotherapy,either,"no speech therapy service in vocabulary, mapped to rehabilitation; alt ent"
+311707005,Oral motor exercises (regime/therapy),physiotherapy,either,speech therapy exercise; no such service in vocabulary
+311834001,Fiberoptic endoscopic evaluation of swallowing (procedure),ent,hospital,
+31208007,Medical induction of labor (procedure),obgyn,hospital,
+312384001,Multidisciplinary assessment (procedure),cardiology,hospital,
+312421008,Radionuclide imaging - action (qualifier value),radiology,hospital,qualifier value used as a procedure (salivagram)
+312681000,Bone density scan (procedure),radiology,hospital,
+312853008,Medical records review (procedure),cardiology,hospital,
+313077009,Human immunodeficiency virus counseling (procedure),gp,phc,alt infectious_disease
+313191000,Injection of epinephrine (procedure),emergency,either,
+313398001,Hepatitis antibody test (procedure),infectious_disease,hospital,
+313660005,Absolute CD4 count procedure (procedure),infectious_disease,hospital,
+314098000,Rubella screening test (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+314971001,Camera fundoscopy (procedure),ophthalmology,either,diabetic retinal screening; fundus cameras also in polyclinics
+315124004,Human immunodeficiency virus viral load (procedure),infectious_disease,hospital,
+315639002,Initial patient assessment (procedure),general_medicine,either,generic intake for home health / hospice / skilled nursing; no direct MOH equivalent
+31676001,Human immunodeficiency virus antigen test (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+32413006,Transplantation of heart (procedure),transplant,hospital,alt cardiothoracic_surgery
+33195004,External beam radiation therapy procedure (procedure),radiation_oncology,hospital,
+33367005,Angiography of coronary artery (procedure),cardiology,hospital,
+33633005,Prescription of drug (procedure),gp,phc,
+34043003,Dental consultation and report (procedure),dental,phc,
+3457005,Patient referral (procedure),gp,either,generic referral (n=0); valve pathway use belongs to cardiology
+34896006,Incision (procedure),cardiothoracic_surgery,hospital,also emitted during TAVR (cardiology)
+35025007,Manual pelvic examination (procedure),obgyn,hospital,
+359672006,Median sternotomy (procedure),cardiothoracic_surgery,hospital,
+363215001,Musculoskeletal system physical examination (procedure),orthopaedics,hospital,spina bifida clinic; alt neurosurgery
+36576007,Infusion (procedure),general_medicine,hospital,COVID inpatient; alt infectious_disease or critical_care
+365853002,Imaging finding (finding),cardiology,hospital,finding used as a procedure (echo result in valve pathway)
+367336001,Chemotherapy (procedure),oncology,hospital,AML chemotherapy belongs to haematology
+367494004,Premature birth of newborn (finding),obgyn,hospital,finding used as a procedure; alt neonatal
+370789001,Development of individualized plan of care (procedure),general_medicine,either,generic care planning for home health / hospice / skilled nursing
+370995009,Health risks education (procedure),gp,phc,
+371361000119107,Comprehensive metabolic panel (procedure),emergency,hospital,ordered in the A&E UTI bundle
+371908008,Oxygen administration by mask (procedure),cardiology,hospital,heart failure module dominates; also ACS arrival and COVID admission (general_medicine or critical_care)
+373786007,Reasons for treatment delay (finding),none,either,"finding, not a service (hiv_care)"
+37542007,"Posttreatment stabilization, orthodontic device (procedure)",maxillofacial,hospital,
+37729005,"Patient transfer, in-hospital (procedure)",cardiothoracic_surgery,hospital,
+3802001,Dental application of desensitizing medicament (procedure),dental,phc,
+38102005,Cholecystectomy (procedure),general_surgery,hospital,
+384682003,Multidisciplinary care conference (procedure),cardiology,hospital,
+384692006,Intracavitary brachytherapy (procedure),radiation_oncology,hospital,
+384700001,Injection of tetanus antitoxin (procedure),emergency,either,
+385488000,Surgical procedure on chest wall (procedure),cardiothoracic_surgery,hospital,
+385763009,Hospice care (regime/therapy),palliative_care,hospital,
+385781007,Home health aide service (regime/therapy),gp,phc,home care is run from PHC community nursing; alt general_medicine
+385798007,Radiation therapy care (regime/therapy),radiation_oncology,hospital,
+386053000,Evaluation procedure (procedure),gp,phc,
+386216000,"Human parturition, function (observable entity)",obgyn,hospital,observable entity used as a procedure (= the delivery)
+386394001,Pregnancy termination care (regime/therapy),obgyn,hospital,
+386478007,Triage: emergency center (procedure),emergency,hospital,
+386510005,Amputation care (regime/therapy),general_surgery,hospital,alt vascular_surgery or orthopaedics
+386516004,Anticipatory guidance (procedure),gp,phc,
+387685009,Surgical manipulation of shoulder joint (procedure),orthopaedics,hospital,
+389153003,Indirect gonioscopy (procedure),ophthalmology,hospital,
+390791001,Referral for echocardiography (procedure),gp,either,referrer; alt cardiology
+392021009,Lumpectomy of breast (procedure),general_surgery,hospital,
+392023007,Excision of lesion of breast (procedure),general_surgery,hospital,
+392091000,Care regimes assessment (procedure),general_medicine,hospital,skilled nursing facility has no direct MOH equivalent
+392247006,Insertion of catheter into artery (procedure),cardiothoracic_surgery,hospital,arterial line placed by the anaesthetist; alt critical_care
+394894008,Pre-operative chemotherapy (procedure),haematology,hospital,conditioning chemotherapy before bone marrow transplant
+395123002,Urine screening test for diabetes (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+395142003,Allergy screening test (procedure),general_medicine,hospital,no allergy/immunology service in vocabulary; alt ent or dermatology
+396487001,Sentinel lymph node biopsy (procedure),general_surgery,hospital,
+397539000,Grid retinal photocoagulation (procedure),ophthalmology,hospital,
+398171003,Hearing examination (procedure),ent,hospital,audiometry around platinum chemotherapy in the lung cancer module
+399014008,Administration of vaccine product containing only Bordetella pertussis and Clostridium tetani and Corynebacterium diphtheriae antigens (procedure),antenatal,phc,
+399208008,Plain X-ray of chest (procedure),radiology,either,
+399217008,Cardioassist by aortic balloon pump (procedure),cardiothoracic_surgery,hospital,alt cardiology or critical_care
+404909007,Injection of botulinum toxin (procedure),neurology,hospital,botulinum toxin to salivary glands for cerebral palsy sialorrhoea; alt ent
+40617009,Artificial ventilation (regime/therapy),critical_care,hospital,
+40701008,Echocardiography (procedure),cardiology,hospital,
+408919008,Psychosocial care (regime/therapy),addiction,hospital,alt psychiatry
+409023009,Professional / ancillary services care (regime/therapy),general_medicine,hospital,skilled nursing facility has no direct MOH equivalent
+410011004,Administration of anesthesia AND/OR sedation (procedure),none,hospital,anaesthesia: never decides the clinic of an operation
+410299006,"Lab findings education, guidance, and counseling (procedure)",gp,phc,
+410314003,"Health promotion education, guidance, and counseling (procedure)",infectious_disease,hospital,
+410401003,Nursing care/supplementary surveillance (regime/therapy),general_medicine,either,skilled nursing dominates; home-health use would be PHC community nursing (gp)
+410538000,Scheduling (procedure),cardiology,hospital,administrative step of the cardiac surgery referral
+410770002,Administration of anesthesia for procedure (procedure),none,hospital,anaesthesia: never decides the clinic of an operation
+412809002,Viral hepatitis screening test (procedure),infectious_disease,hospital,
+413107006,Hepatitis C screening (procedure),infectious_disease,hospital,
+413180006,Pan retinal photocoagulation for diabetes (procedure),ophthalmology,hospital,
+414088005,Emergency coronary artery bypass graft (procedure),cardiothoracic_surgery,hospital,
+415070008,Percutaneous coronary intervention,cardiology,hospital,
+415300000,Review of systems (procedure),gp,either,generic code from the anaemia sub-module; context decides
+417511005,Referral to home health care service (procedure),gp,either,
+417656005,Osteopathic postural examination (procedure),orthopaedics,either,scoliosis postural examination; alt gp
+418023006,Computed tomography of chest  abdomen and pelvis (procedure),radiology,hospital,
+418824004,Off-pump coronary artery bypass (procedure),cardiothoracic_surgery,hospital,
+418891003,Computed tomography of chest and abdomen (procedure),radiology,hospital,
+423475008,Heart failure education (procedure),cardiology,hospital,
+426701000119108,Ultrasonography of abdomen  right upper quadrant and epigastrium (procedure),radiology,hospital,
+428211000124100,Assessment of substance use (procedure),gp,phc,
+42825003,Cannulation (procedure),cardiothoracic_surgery,hospital,
+42839003,Repair of myelomeningocele (procedure),neurosurgery,hospital,alt paediatric_surgery
+428830000,Pretransplant evaluation of kidney recipient (procedure),transplant,hospital,alt nephrology
+429609002,Lung volume reduction surgery (procedure),cardiothoracic_surgery,hospital,
+430193006,Medication reconciliation (procedure),gp,phc,
+43060002,Intravenous injection (procedure),oncology,hospital,
+430701006,Resuscitation using intravenous fluid (procedure),emergency,hospital,sepsis resuscitation in A&E; alt critical_care
+43075005,Partial resection of colon (procedure),general_surgery,hospital,
+431182000,Placing subject in prone position (procedure),cardiology,hospital,heart failure module dominates (clinically odd); in COVID admission it belongs to critical_care
+432231006,Fine needle aspiration biopsy of lung (procedure),pulmonology,hospital,alt radiology (CT-guided)
+433112001,Percutaneous mechanical thrombectomy of portal vein using fluoroscopic guidance with contrast (procedure),neurology,hospital,"display says portal vein but the stroke module uses it for stroke thrombectomy; performed by interventional neuroradiology, alt radiology or neurosurgery"
+433114000,Human epidermal growth factor receptor 2 gene detection by immunohistochemistry (procedure),oncology,hospital,pathology test ordered by oncology
+433236007,Transthoracic echocardiography (procedure),cardiology,hospital,
+434363004,Human epidermal growth factor receptor 2 gene detection by fluorescence in situ hybridization (procedure),oncology,hospital,pathology test ordered by oncology
+440546007,Discussion about pregnancy (procedure),gp,phc,
+441550005,Urinalysis with reflex to microscopy and culture (procedure),gp,either,
+441763001,Endoscopic exteriorization of third ventricle (procedure),neurosurgery,hospital,
+443497002,Excision of sentinel lymph node (procedure),general_surgery,hospital,
+443529005,Detection of chromosomal aneuploidy in prenatal amniotic fluid specimen using fluorescence in situ hybridization screening technique (procedure),obgyn,hospital,amniocentesis-based test; alt genetics
+444260001,Screen for 20 common genetic mutations of cystic fibrosis using amplification refractory mutation system polymerase chain reaction assay technique (procedure),genetics,hospital,
+445528004,Treatment changed (situation),gp,phc,
+445912000,Excision of fallopian tube and surgical removal of ectopic pregnancy (procedure),obgyn,hospital,
+445988008,Assessment using health assessment questionnaire (procedure),cardiology,hospital,
+44608003,Blood group typing (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+446573003,Continuous positive airway pressure titration (procedure),pulmonology,hospital,alt ent
+446987006,Determination of susceptibility of Human immunodeficiency virus 1 to panel of antiretroviral drugs using genotypic technique (procedure),infectious_disease,hospital,
+447759004,Brachytherapy of breast (procedure),radiation_oncology,hospital,
+448337001,Telemedicine consultation with patient (procedure),gp,phc,
+449214001,Transfer to stepdown unit (procedure),general_medicine,hospital,inpatient step after sepsis A&E; AML use belongs to haematology; alt critical_care
+45595009,Laparoscopic cholecystectomy (procedure),general_surgery,hospital,
+456191000124101,Postoperative care for dental procedure (regime/therapy),dental,phc,
+46028000,Amputation of hand (procedure),orthopaedics,hospital,alt hand_surgery or general_surgery
+46706006,Replacement of contraceptive intrauterine device (procedure),birth_spacing,phc,
+47020004,Ventriculoperitoneal shunt (procedure),neurosurgery,hospital,
+47227006,Excision of submandibular gland (procedure),ent,hospital,alt maxillofacial or general_surgery
+473220001,Hematologic disorder medication review (procedure),haematology,hospital,
+473231009,Renal disorder medication review (procedure),nephrology,hospital,post-transplant medication review; alt transplant
+47758006,Hepatitis B surface antigen measurement (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+48387007,Incision of trachea (procedure),ent,hospital,tracheostomy; alt critical_care or cardiothoracic_surgery
+51116004,Passive immunization (procedure),antenatal,either,anti-D; post-delivery and post-miscarriage doses are given by obgyn in hospital
+52052004,Rehabilitation therapy (regime/therapy),addiction,hospital,
+52734007,Total replacement of hip (procedure),orthopaedics,hospital,
+52765003,Intubation (procedure),none,hospital,anaesthesia: never decides the clinic of an operation
+54550000,Electroencephalogram (procedure),neurology,hospital,
+55468007,Ocular slit lamp examination (procedure),ophthalmology,hospital,
+57617002,Urine specimen collection (procedure),gp,phc,
+58000006,Patient discharge (procedure),emergency,hospital,"generic; A&E discharge in the UTI pathway dominates, also home health and hospice (palliative_care)"
+58390007,Allogeneic bone marrow transplantation (procedure),haematology,hospital,alt transplant
+58776007,Autologous bone marrow transplant (procedure),haematology,hospital,alt transplant
+5880005,Physical examination procedure (procedure),gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+58828004,"Application of dressing, sterile (procedure)",cardiothoracic_surgery,hospital,theatre dressing after valve surgery or TAVR; a generic simple dressing would be gp/phc
+60151004,Neonatal screening (procedure),neonatal,hospital,alt child_health
+60218003,"Urinalysis, protein, qualitative (procedure)",gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+60554003,Polysomnography (procedure),pulmonology,hospital,alt ent
+609588000,Prosthetic total arthroplasty of knee joint (procedure),orthopaedics,hospital,
+61594008,Microbial culture (procedure),general_medicine,hospital,COVID inpatient; alt infectious_disease
+61746007,Taking patient vital signs (procedure),emergency,hospital,generic nursing act; here the A&E UTI bundle
+61919008,Giving patient an enema (procedure),pulmonology,hospital,cystic fibrosis bowel obstruction; alt gastroenterology
+63332003,History AND physical examination (procedure),general_medicine,hospital,"generic; skilled-nursing admission dominates, also valve disease (cardiology) and HIV"
+63697000,Cardiopulmonary bypass operation (procedure),cardiothoracic_surgery,hospital,
+64544008,"Gingivectomy or gingivoplasty, per tooth (procedure)",dental,either,
+65200003,Insertion of intrauterine contraceptive device (procedure),birth_spacing,phc,
+65546002,Extraction of wisdom tooth (procedure),dental,either,alt maxillofacial (impacted teeth)
+65575008,Biopsy of prostate (procedure),urology,hospital,
+65677008,Pulmonary catheterization with Swan-Ganz catheter (procedure),cardiothoracic_surgery,hospital,placed by the anaesthetist; alt critical_care
+65710008,Acute respiratory failure (disorder),pulmonology,hospital,disorder used as a procedure (cystic fibrosis); alt critical_care
+67879005,"History and physical examination, limited (procedure)",gp,phc,UTI pathway dominates; hiv_care use belongs to infectious_disease
+68071007,Dental fluoride treatment (procedure),dental,phc,
+69212005,Range of motion testing (procedure),maxillofacial,hospital,jaw range of motion after fracture
+698314001,Consultation for treatment (procedure),cardiology,hospital,
+698354004,Magnetic resonance imaging for measurement of brain volume (procedure),radiology,hospital,
+698560000,Referral to sleep apnea clinic (procedure),gp,phc,referrer; receiving service is the sleep clinic (pulmonology)
+699253003,Surgical manipulation of joint of knee (procedure),orthopaedics,hospital,
+700070005,Optical coherence tomography of retina (procedure),ophthalmology,hospital,
+703423002,Combined chemotherapy and radiation therapy (procedure),oncology,hospital,alt radiation_oncology
+70536003,Transplant of kidney (procedure),transplant,hospital,
+709010006,Liaising with referral source (procedure),cardiology,hospital,
+709138001,Notification of treatment plan (procedure),cardiology,hospital,
+709506004,Assessment of readiness for disclosure of health status (procedure),infectious_disease,hospital,
+709640007,Doppler ultrasonography of renal vein (procedure),radiology,hospital,
+709979004,Doppler ultrasonography of artery (procedure),radiology,hospital,alt vascular_surgery
+710839006,Assessment of cardiac status using monitoring device (procedure),cardiology,hospital,
+710841007,Assessment of anxiety (procedure),gp,phc,
+711018006,Assessment of social support (procedure),infectious_disease,hospital,
+711069006,Coordination of care plan (procedure),gp,either,"generic; home health dominates, valve referral use belongs to cardiology"
+711446003,Transplantation of kidney regime (regime/therapy),transplant,hospital,post-transplant follow-up; alt nephrology
+713021002,Plain X-ray of pelvis (procedure),radiology,either,
+713024005,Plain X-ray of wrist region (procedure),radiology,either,
+713026007,Plain X-ray of humerus (procedure),radiology,either,
+713106006,Screening for drug abuse (procedure),gp,phc,
+714812005,Induced termination of pregnancy (procedure),obgyn,hospital,
+71493000,Transfusion of packed red blood cells (procedure),cardiothoracic_surgery,hospital,perioperative transfusion in cardiac surgery; alt critical_care
+715252007,Depression screening using Patient Health Questionnaire Nine Item score (procedure),gp,phc,
+71651007,Mammography (procedure),radiology,hospital,
+717778001,Mouth care (regime/therapy),dental,either,oral hygiene care in cerebral palsy; largely a nursing act
+722161008,Diabetic retinal eye exam (procedure),ophthalmology,hospital,
+733863009,Assessment of readiness for self-management (procedure),infectious_disease,hospital,
+736169004,Post anesthesia care management (procedure),none,hospital,anaesthesia: never decides the clinic of an operation
+73761001,Colonoscopy (procedure),gastroenterology,hospital,
+737617004,Referral to prosthetic service (procedure) ,orthopaedics,hospital,scoliosis bracing referral (referrer)
+74857009,"Hospital admission, short-term, 24 hours (procedure)",emergency,hospital,24 h observation after suicide attempt; alt psychiatry
+76009000,Esophagogastroduodenoscopy (procedure),gastroenterology,hospital,
+76164006,Biopsy of colon (procedure),gastroenterology,hospital,
+762993000,Assessment using Morse Fall Scale (procedure),gp,phc,
+762998009,Assessment using New York Heart Association Classification (procedure),cardiology,hospital,
+763228001,Assessment using Canadian Study of Health and Aging Clinical Frailty Scale (procedure),cardiology,hospital,
+763302001,Assessment using Alcohol Use Disorders Identification Test - Consumption (procedure),gp,phc,
+76601001,Intramuscular injection (procedure),birth_spacing,phc,only emitted for the injectable contraceptive; a generic IM injection would be gp
+76746007,Cardiovascular stress testing (procedure),cardiology,hospital,
+770695002,Referral to spinal surgery service (procedure),orthopaedics,hospital,referrer; spinal surgery is orthopaedics (alt neurosurgery)
+772071006,Referral to dentist (procedure),cardiology,hospital,referrer in valve pre-op work-up; receiving service is dental
+773996000,Transcatheter aortic valve implantation (procedure),cardiology,hospital,alt cardiothoracic_surgery
+78429003,Referral to physical rehabilitation service (procedure),orthopaedics,hospital,referrer; receiving service is physiotherapy
+79345008,Excision of maxillary torus palatinus (procedure),dental,hospital,pre-prosthetic oral surgery; alt maxillofacial
+79733001,Amputation above-knee (procedure),general_surgery,hospital,diabetic limb; alt vascular_surgery or orthopaedics
+80146002,Excision of appendix (procedure),general_surgery,hospital,
+81733005,Dental surgical procedure (procedure),dental,either,
+82078001,Collection of blood specimen for laboratory (procedure),pulmonology,hospital,generic phlebotomy; here cystic fibrosis only
+82808001,Sleep apnea monitoring with alarm (regime/therapy),pulmonology,hospital,alt ent
+8290005,Induced cardioplegia (procedure),cardiothoracic_surgery,hospital,
+84100007,History taking (procedure),gp,either,"generic; UTI history taking dominates, also ophthalmology and scoliosis visits"
+84478008,Occupational therapy (regime/therapy),physiotherapy,either,"no occupational therapy service in vocabulary, mapped to rehabilitation"
+84728005,Neurological examination (procedure),neurosurgery,hospital,spina bifida follow-up; alt neurology
+85548006,Episiotomy (procedure),obgyn,hospital,
+85765000,Fiberoptic bronchoscopy (procedure),pulmonology,hospital,
+86273004,Biopsy (procedure),oncology,hospital,"generic diagnostic biopsy across the Oman cancer modules; performing specialty varies by site (general_surgery, urology, obgyn, neurosurgery, haematology, radiology)"
+866146005,Serum metabolic panel (procedure),emergency,hospital,ordered in the A&E UTI bundle
+868187001,"Assessment using Car, Relax, Alone, Forget, Friends, Trouble Screening Test (procedure)",gp,phc,
+86964003,Cystic fibrosis sweat test (procedure),pulmonology,hospital,alt paediatrics
+88039007,Transplant of lung (procedure),transplant,hospital,alt cardiothoracic_surgery
+88848003,Psychiatric follow-up (procedure),psychiatry,hospital,
+9002005,Manual testing of muscle function (procedure),physiotherapy,hospital,spina bifida clinic; alt orthopaedics or neurosurgery
+90226004,"Cytopathology procedure, preparation of smear, genital source (procedure)",gp,phc,reviewed: a test or examination ordered in many clinics; decides the clinic only when nothing else does
+90407005,Evaluation of psychiatric state of patient (procedure),psychiatry,hospital,
+91251008,Physical therapy procedure (regime/therapy),physiotherapy,either,
+91602002,Thoracentesis (procedure),pulmonology,hospital,
+9564003,"Complete blood count with white cell differential, automated (procedure)",infectious_disease,hospital,
+9905009,Loop colostomy (procedure),general_surgery,hospital,

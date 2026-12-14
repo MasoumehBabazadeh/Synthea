@@ -1,0 +1,1009 @@
+table_no,pdf_page,report_page,year,sex,icd10_chapter,condition,row_type,parent_group,governorate_or_hospital,measure,value,value_as_printed
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,National Total,discharges_count,7386,7386
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Al Wusta,discharges_count,405,405
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Adh Dhahirah,discharges_count,495,495
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Ash Sharqiyah North,discharges_count,529,529
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Ash Sharqiyah South,discharges_count,520,520
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Al Batinah South,discharges_count,446,446
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Al Batinah North,discharges_count,934,934
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Ad Dakhliyah,discharges_count,890,890
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Al Buraymi,discharges_count,305,305
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Musandam,discharges_count,135,135
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Dhofar,discharges_count,1199,1199
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,626,626
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Khoula Hospital,discharges_count,38,38
+9-14,451,9-26,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Royal Hospital,discharges_count,864,864
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,National Total,discharges_count,3690,3690
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Wusta,discharges_count,316,316
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Adh Dhahirah,discharges_count,212,212
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah North,discharges_count,287,287
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah South,discharges_count,280,280
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah South,discharges_count,139,139
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah North,discharges_count,344,344
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ad Dakhliyah,discharges_count,503,503
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Buraymi,discharges_count,233,233
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Musandam,discharges_count,87,87
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Dhofar,discharges_count,689,689
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Muscat (excl. Royal & Khoula hospitals),discharges_count,207,207
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Khoula Hospital,discharges_count,0,0
+9-14,451,9-26,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Royal Hospital,discharges_count,393,393
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,National Total,discharges_count,2166,2166
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Wusta,discharges_count,15,15
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Adh Dhahirah,discharges_count,235,235
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah North,discharges_count,107,107
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah South,discharges_count,172,172
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah South,discharges_count,168,168
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah North,discharges_count,414,414
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ad Dakhliyah,discharges_count,285,285
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Buraymi,discharges_count,37,37
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Musandam,discharges_count,22,22
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Dhofar,discharges_count,208,208
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Muscat (excl. Royal & Khoula hospitals),discharges_count,217,217
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Khoula Hospital,discharges_count,19,19
+9-14,451,9-26,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Royal Hospital,discharges_count,267,267
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,National Total,discharges_count,1218,1218
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Al Wusta,discharges_count,62,62
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Adh Dhahirah,discharges_count,29,29
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah North,discharges_count,113,113
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah South,discharges_count,40,40
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Al Batinah South,discharges_count,116,116
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Al Batinah North,discharges_count,154,154
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Ad Dakhliyah,discharges_count,86,86
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Al Buraymi,discharges_count,19,19
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Musandam,discharges_count,23,23
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Dhofar,discharges_count,272,272
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Muscat (excl. Royal & Khoula hospitals),discharges_count,180,180
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Khoula Hospital,discharges_count,14,14
+9-14,451,9-26,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Royal Hospital,discharges_count,110,110
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,National Total,discharges_count,312,312
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Al Wusta,discharges_count,12,12
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Adh Dhahirah,discharges_count,19,19
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah North,discharges_count,22,22
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah South,discharges_count,28,28
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah South,discharges_count,23,23
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah North,discharges_count,22,22
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Ad Dakhliyah,discharges_count,16,16
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Al Buraymi,discharges_count,16,16
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Musandam,discharges_count,3,3
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Dhofar,discharges_count,30,30
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Muscat (excl. Royal & Khoula hospitals),discharges_count,22,22
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Khoula Hospital,discharges_count,5,5
+9-14,451,9-26,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Royal Hospital,discharges_count,94,94
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,National Total,discharges_count,5752,5752
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Al Wusta,discharges_count,2,2
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Adh Dhahirah,discharges_count,124,124
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Ash Sharqiyah North,discharges_count,78,78
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Ash Sharqiyah South,discharges_count,127,127
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Al Batinah South,discharges_count,128,128
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Al Batinah North,discharges_count,421,421
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Ad Dakhliyah,discharges_count,196,196
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Al Buraymi,discharges_count,43,43
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Musandam,discharges_count,35,35
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Dhofar,discharges_count,466,466
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,175,175
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Khoula Hospital,discharges_count,500,500
+9-14,451,9-26,2025,Both,II,Neoplasms,group,,Royal Hospital,discharges_count,3457,3457
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,National Total,discharges_count,4098,4098
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Al Wusta,discharges_count,2,2
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Adh Dhahirah,discharges_count,53,53
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Ash Sharqiyah North,discharges_count,46,46
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Ash Sharqiyah South,discharges_count,79,79
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Al Batinah South,discharges_count,34,34
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Al Batinah North,discharges_count,170,170
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Ad Dakhliyah,discharges_count,99,99
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Al Buraymi,discharges_count,21,21
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Musandam,discharges_count,12,12
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Dhofar,discharges_count,277,277
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Muscat (excl. Royal & Khoula hospitals),discharges_count,110,110
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Khoula Hospital,discharges_count,156,156
+9-14,451,9-26,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Royal Hospital,discharges_count,3039,3039
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,National Total,discharges_count,1654,1654
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Al Wusta,discharges_count,0,0
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Adh Dhahirah,discharges_count,71,71
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Ash Sharqiyah North,discharges_count,32,32
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Ash Sharqiyah South,discharges_count,48,48
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Al Batinah South,discharges_count,94,94
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Al Batinah North,discharges_count,251,251
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Ad Dakhliyah,discharges_count,97,97
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Al Buraymi,discharges_count,22,22
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Musandam,discharges_count,23,23
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Dhofar,discharges_count,189,189
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Muscat (excl. Royal & Khoula hospitals),discharges_count,65,65
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Khoula Hospital,discharges_count,344,344
+9-14,451,9-26,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Royal Hospital,discharges_count,418,418
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,National Total,discharges_count,21193,21193
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Al Wusta,discharges_count,11,11
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Adh Dhahirah,discharges_count,1225,1225
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Ash Sharqiyah North,discharges_count,9800,9800
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Ash Sharqiyah South,discharges_count,1139,1139
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Al Batinah South,discharges_count,1348,1348
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Al Batinah North,discharges_count,1283,1283
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Ad Dakhliyah,discharges_count,2376,2376
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Al Buraymi,discharges_count,381,381
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Musandam,discharges_count,148,148
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Dhofar,discharges_count,345,345
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,917,917
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Khoula Hospital,discharges_count,27,27
+9-14,451,9-26,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Royal Hospital,discharges_count,2193,2193
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,National Total,discharges_count,2677,2677
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Wusta,discharges_count,4,4
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Adh Dhahirah,discharges_count,202,202
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah North,discharges_count,342,342
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah South,discharges_count,275,275
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah South,discharges_count,343,343
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah North,discharges_count,287,287
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ad Dakhliyah,discharges_count,283,283
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Buraymi,discharges_count,42,42
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Musandam,discharges_count,35,35
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Dhofar,discharges_count,98,98
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Muscat (excl. Royal & Khoula hospitals),discharges_count,421,421
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Khoula Hospital,discharges_count,13,13
+9-14,451,9-26,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Royal Hospital,discharges_count,332,332
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,National Total,discharges_count,17307,17307
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Wusta,discharges_count,7,7
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Adh Dhahirah,discharges_count,752,752
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah North,discharges_count,9384,9384
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah South,discharges_count,767,767
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah South,discharges_count,935,935
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah North,discharges_count,893,893
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ad Dakhliyah,discharges_count,2020,2020
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Buraymi,discharges_count,278,278
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Musandam,discharges_count,105,105
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Dhofar,discharges_count,167,167
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Muscat (excl. Royal & Khoula hospitals),discharges_count,451,451
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Khoula Hospital,discharges_count,12,12
+9-14,451,9-26,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Royal Hospital,discharges_count,1536,1536
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,National Total,discharges_count,1209,1209
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Al Wusta,discharges_count,0,0
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Adh Dhahirah,discharges_count,271,271
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah North,discharges_count,74,74
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah South,discharges_count,97,97
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah South,discharges_count,70,70
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah North,discharges_count,103,103
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Ad Dakhliyah,discharges_count,73,73
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Al Buraymi,discharges_count,61,61
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Musandam,discharges_count,8,8
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Dhofar,discharges_count,80,80
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Muscat (excl. Royal & Khoula hospitals),discharges_count,45,45
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Khoula Hospital,discharges_count,2,2
+9-14,451,9-26,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Royal Hospital,discharges_count,325,325
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,National Total,discharges_count,7265,7265
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Al Wusta,discharges_count,62,62
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Adh Dhahirah,discharges_count,403,403
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Ash Sharqiyah North,discharges_count,561,561
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Ash Sharqiyah South,discharges_count,545,545
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Al Batinah South,discharges_count,533,533
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Al Batinah North,discharges_count,874,874
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Ad Dakhliyah,discharges_count,766,766
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Al Buraymi,discharges_count,213,213
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Musandam,discharges_count,71,71
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Dhofar,discharges_count,604,604
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,363,363
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Khoula Hospital,discharges_count,536,536
+9-14,451,9-26,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Royal Hospital,discharges_count,1734,1734
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",National Total,discharges_count,556,556
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Wusta,discharges_count,0,0
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Adh Dhahirah,discharges_count,24,24
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah North,discharges_count,15,15
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah South,discharges_count,28,28
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah South,discharges_count,27,27
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah North,discharges_count,53,53
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ad Dakhliyah,discharges_count,40,40
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Buraymi,discharges_count,10,10
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Musandam,discharges_count,1,1
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Dhofar,discharges_count,60,60
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Muscat (excl. Royal & Khoula hospitals),discharges_count,56,56
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Khoula Hospital,discharges_count,49,49
+9-14,451,9-26,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Royal Hospital,discharges_count,193,193
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",National Total,discharges_count,3167,3167
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Wusta,discharges_count,50,50
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Adh Dhahirah,discharges_count,248,248
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah North,discharges_count,295,295
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah South,discharges_count,260,260
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah South,discharges_count,341,341
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah North,discharges_count,472,472
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ad Dakhliyah,discharges_count,349,349
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Buraymi,discharges_count,95,95
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Musandam,discharges_count,36,36
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Dhofar,discharges_count,305,305
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Muscat (excl. Royal & Khoula hospitals),discharges_count,154,154
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Khoula Hospital,discharges_count,92,92
+9-14,451,9-26,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Royal Hospital,discharges_count,470,470
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",National Total,discharges_count,2952,2952
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Wusta,discharges_count,12,12
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Adh Dhahirah,discharges_count,111,111
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah North,discharges_count,236,236
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah South,discharges_count,241,241
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah South,discharges_count,89,89
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah North,discharges_count,317,317
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Ad Dakhliyah,discharges_count,323,323
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Buraymi,discharges_count,43,43
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Musandam,discharges_count,30,30
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Dhofar,discharges_count,216,216
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Muscat (excl. Royal & Khoula hospitals),discharges_count,126,126
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Khoula Hospital,discharges_count,375,375
+9-14,451,9-26,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Royal Hospital,discharges_count,833,833
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",National Total,discharges_count,590,590
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Wusta,discharges_count,0,0
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Adh Dhahirah,discharges_count,20,20
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah North,discharges_count,15,15
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah South,discharges_count,16,16
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah South,discharges_count,76,76
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah North,discharges_count,32,32
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ad Dakhliyah,discharges_count,54,54
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Buraymi,discharges_count,65,65
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Musandam,discharges_count,4,4
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Dhofar,discharges_count,23,23
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Muscat (excl. Royal & Khoula hospitals),discharges_count,27,27
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Khoula Hospital,discharges_count,20,20
+9-14,451,9-26,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Royal Hospital,discharges_count,238,238
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,National Total,discharges_count,1987,1987
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Al Wusta,discharges_count,6,6
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Adh Dhahirah,discharges_count,161,161
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Ash Sharqiyah North,discharges_count,29,29
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Ash Sharqiyah South,discharges_count,35,35
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Al Batinah South,discharges_count,27,27
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Al Batinah North,discharges_count,100,100
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Ad Dakhliyah,discharges_count,19,19
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Al Buraymi,discharges_count,16,16
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Musandam,discharges_count,10,10
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Dhofar,discharges_count,163,163
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,1288,1288
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Khoula Hospital,discharges_count,74,74
+9-14,451,9-26,2025,Both,V,Mental & Behavioural Disorders,group,,Royal Hospital,discharges_count,59,59
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,National Total,discharges_count,10839,10839
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Al Wusta,discharges_count,119,119
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Adh Dhahirah,discharges_count,626,626
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Ash Sharqiyah North,discharges_count,957,957
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Ash Sharqiyah South,discharges_count,577,577
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Al Batinah South,discharges_count,833,833
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Al Batinah North,discharges_count,1181,1181
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Ad Dakhliyah,discharges_count,1024,1024
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Al Buraymi,discharges_count,257,257
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Musandam,discharges_count,127,127
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Dhofar,discharges_count,839,839
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,2261,2261
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Khoula Hospital,discharges_count,1125,1125
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Royal Hospital,discharges_count,913,913
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,National Total,discharges_count,5155,5155
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Al Wusta,discharges_count,24,24
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Adh Dhahirah,discharges_count,259,259
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah North,discharges_count,342,342
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah South,discharges_count,395,395
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Al Batinah South,discharges_count,276,276
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Al Batinah North,discharges_count,699,699
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Ad Dakhliyah,discharges_count,417,417
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Al Buraymi,discharges_count,93,93
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Musandam,discharges_count,24,24
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Dhofar,discharges_count,514,514
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Muscat (excl. Royal & Khoula hospitals),discharges_count,213,213
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Khoula Hospital,discharges_count,1021,1021
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Royal Hospital,discharges_count,878,878
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,National Total,discharges_count,1569,1569
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Al Wusta,discharges_count,0,0
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Adh Dhahirah,discharges_count,152,152
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah North,discharges_count,286,286
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah South,discharges_count,3,3
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Al Batinah South,discharges_count,282,282
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Al Batinah North,discharges_count,11,11
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Ad Dakhliyah,discharges_count,185,185
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Al Buraymi,discharges_count,59,59
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Musandam,discharges_count,70,70
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Dhofar,discharges_count,44,44
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Muscat (excl. Royal & Khoula hospitals),discharges_count,477,477
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Khoula Hospital,discharges_count,0,0
+9-14,451,9-26,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Royal Hospital,discharges_count,0,0
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,National Total,discharges_count,286,286
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Al Wusta,discharges_count,0,0
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Adh Dhahirah,discharges_count,5,5
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah North,discharges_count,27,27
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah South,discharges_count,0,0
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Al Batinah South,discharges_count,1,1
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Al Batinah North,discharges_count,23,23
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Ad Dakhliyah,discharges_count,14,14
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Al Buraymi,discharges_count,3,3
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Musandam,discharges_count,0,0
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Dhofar,discharges_count,5,5
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Muscat (excl. Royal & Khoula hospitals),discharges_count,208,208
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Khoula Hospital,discharges_count,0,0
+9-14,451,9-26,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Royal Hospital,discharges_count,0,0
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,National Total,discharges_count,2074,2074
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Al Wusta,discharges_count,6,6
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Adh Dhahirah,discharges_count,80,80
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah North,discharges_count,187,187
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah South,discharges_count,71,71
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Al Batinah South,discharges_count,142,142
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Al Batinah North,discharges_count,183,183
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Ad Dakhliyah,discharges_count,113,113
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Al Buraymi,discharges_count,22,22
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Musandam,discharges_count,14,14
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Dhofar,discharges_count,130,130
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Muscat (excl. Royal & Khoula hospitals),discharges_count,1031,1031
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Khoula Hospital,discharges_count,82,82
+9-14,451,9-26,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Royal Hospital,discharges_count,13,13
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,National Total,discharges_count,1755,1755
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Al Wusta,discharges_count,89,89
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Adh Dhahirah,discharges_count,130,130
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah North,discharges_count,115,115
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah South,discharges_count,108,108
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Al Batinah South,discharges_count,132,132
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Al Batinah North,discharges_count,265,265
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Ad Dakhliyah,discharges_count,295,295
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Al Buraymi,discharges_count,80,80
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Musandam,discharges_count,19,19
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Dhofar,discharges_count,146,146
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Muscat (excl. Royal & Khoula hospitals),discharges_count,332,332
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Khoula Hospital,discharges_count,22,22
+9-14,451,9-26,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Royal Hospital,discharges_count,22,22
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,National Total,discharges_count,18523,18523
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Al Wusta,discharges_count,63,63
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Adh Dhahirah,discharges_count,1069,1069
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Ash Sharqiyah North,discharges_count,1005,1005
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Ash Sharqiyah South,discharges_count,1128,1128
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Al Batinah South,discharges_count,1202,1202
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Al Batinah North,discharges_count,2885,2885
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Ad Dakhliyah,discharges_count,1608,1608
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Al Buraymi,discharges_count,297,297
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Musandam,discharges_count,165,165
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Dhofar,discharges_count,1491,1491
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,390,390
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Khoula Hospital,discharges_count,1383,1383
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Royal Hospital,discharges_count,5837,5837
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,National Total,discharges_count,1499,1499
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Al Wusta,discharges_count,18,18
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Adh Dhahirah,discharges_count,98,98
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah North,discharges_count,115,115
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah South,discharges_count,135,135
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Al Batinah South,discharges_count,79,79
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Al Batinah North,discharges_count,512,512
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Ad Dakhliyah,discharges_count,238,238
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Al Buraymi,discharges_count,36,36
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Musandam,discharges_count,42,42
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Dhofar,discharges_count,56,56
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Muscat (excl. Royal & Khoula hospitals),discharges_count,56,56
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Khoula Hospital,discharges_count,6,6
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Royal Hospital,discharges_count,108,108
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,National Total,discharges_count,5961,5961
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Al Wusta,discharges_count,7,7
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Adh Dhahirah,discharges_count,330,330
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah North,discharges_count,215,215
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah South,discharges_count,390,390
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Al Batinah South,discharges_count,270,270
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Al Batinah North,discharges_count,976,976
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Ad Dakhliyah,discharges_count,520,520
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Al Buraymi,discharges_count,59,59
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Musandam,discharges_count,34,34
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Dhofar,discharges_count,534,534
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Muscat (excl. Royal & Khoula hospitals),discharges_count,50,50
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Khoula Hospital,discharges_count,1,1
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Royal Hospital,discharges_count,2575,2575
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,National Total,discharges_count,3213,3213
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Al Wusta,discharges_count,9,9
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Adh Dhahirah,discharges_count,207,207
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah North,discharges_count,176,176
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah South,discharges_count,180,180
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Al Batinah South,discharges_count,252,252
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Al Batinah North,discharges_count,430,430
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Ad Dakhliyah,discharges_count,153,153
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Al Buraymi,discharges_count,66,66
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Musandam,discharges_count,31,31
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Dhofar,discharges_count,332,332
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Muscat (excl. Royal & Khoula hospitals),discharges_count,8,8
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Khoula Hospital,discharges_count,1178,1178
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Royal Hospital,discharges_count,191,191
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,National Total,discharges_count,7850,7850
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Al Wusta,discharges_count,29,29
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Adh Dhahirah,discharges_count,434,434
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Ash Sharqiyah North,discharges_count,499,499
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Ash Sharqiyah South,discharges_count,423,423
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Al Batinah South,discharges_count,601,601
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Al Batinah North,discharges_count,967,967
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Ad Dakhliyah,discharges_count,697,697
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Al Buraymi,discharges_count,136,136
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Musandam,discharges_count,58,58
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Dhofar,discharges_count,569,569
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Muscat (excl. Royal & Khoula hospitals),discharges_count,276,276
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Khoula Hospital,discharges_count,198,198
+9-14,451,9-26,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Royal Hospital,discharges_count,2963,2963
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,National Total,discharges_count,37585,37585
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Al Wusta,discharges_count,2879,2879
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Adh Dhahirah,discharges_count,2226,2226
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Ash Sharqiyah North,discharges_count,5029,5029
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Ash Sharqiyah South,discharges_count,4630,4630
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Al Batinah South,discharges_count,2087,2087
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Al Batinah North,discharges_count,4687,4687
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Ad Dakhliyah,discharges_count,5115,5115
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Al Buraymi,discharges_count,958,958
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Musandam,discharges_count,534,534
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Dhofar,discharges_count,4774,4774
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,2038,2038
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Khoula Hospital,discharges_count,92,92
+9-14,452,9-27,2025,Both,X,Diseases of Respiratory System,group,,Royal Hospital,discharges_count,2536,2536
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,National Total,discharges_count,10331,10331
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Al Wusta,discharges_count,2063,2063
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Adh Dhahirah,discharges_count,395,395
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Ash Sharqiyah North,discharges_count,2247,2247
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Ash Sharqiyah South,discharges_count,1157,1157
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Al Batinah South,discharges_count,135,135
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Al Batinah North,discharges_count,427,427
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Ad Dakhliyah,discharges_count,1750,1750
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Al Buraymi,discharges_count,228,228
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Musandam,discharges_count,126,126
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Dhofar,discharges_count,1360,1360
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Muscat (excl. Royal & Khoula hospitals),discharges_count,247,247
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Khoula Hospital,discharges_count,1,1
+9-14,452,9-27,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Royal Hospital,discharges_count,195,195
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,National Total,discharges_count,14702,14702
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Al Wusta,discharges_count,541,541
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Adh Dhahirah,discharges_count,680,680
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Ash Sharqiyah North,discharges_count,1577,1577
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Ash Sharqiyah South,discharges_count,2511,2511
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Al Batinah South,discharges_count,1115,1115
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Al Batinah North,discharges_count,1847,1847
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Ad Dakhliyah,discharges_count,1617,1617
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Al Buraymi,discharges_count,424,424
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Musandam,discharges_count,225,225
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Dhofar,discharges_count,2195,2195
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Muscat (excl. Royal & Khoula hospitals),discharges_count,663,663
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Khoula Hospital,discharges_count,2,2
+9-14,452,9-27,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Royal Hospital,discharges_count,1305,1305
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,National Total,discharges_count,3754,3754
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Al Wusta,discharges_count,251,251
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Adh Dhahirah,discharges_count,220,220
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Ash Sharqiyah North,discharges_count,424,424
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Ash Sharqiyah South,discharges_count,384,384
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Al Batinah South,discharges_count,256,256
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Al Batinah North,discharges_count,505,505
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Ad Dakhliyah,discharges_count,507,507
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Al Buraymi,discharges_count,82,82
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Musandam,discharges_count,29,29
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Dhofar,discharges_count,475,475
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Muscat (excl. Royal & Khoula hospitals),discharges_count,223,223
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Khoula Hospital,discharges_count,0,0
+9-14,452,9-27,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Royal Hospital,discharges_count,398,398
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,National Total,discharges_count,8798,8798
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Al Wusta,discharges_count,24,24
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Adh Dhahirah,discharges_count,931,931
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Ash Sharqiyah North,discharges_count,781,781
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Ash Sharqiyah South,discharges_count,578,578
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Al Batinah South,discharges_count,581,581
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Al Batinah North,discharges_count,1908,1908
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Ad Dakhliyah,discharges_count,1241,1241
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Al Buraymi,discharges_count,224,224
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Musandam,discharges_count,154,154
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Dhofar,discharges_count,744,744
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Muscat (excl. Royal & Khoula hospitals),discharges_count,905,905
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Khoula Hospital,discharges_count,89,89
+9-14,452,9-27,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Royal Hospital,discharges_count,638,638
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,National Total,discharges_count,17490,17490
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Al Wusta,discharges_count,149,149
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Adh Dhahirah,discharges_count,1053,1053
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Ash Sharqiyah North,discharges_count,1786,1786
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Ash Sharqiyah South,discharges_count,1495,1495
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Al Batinah South,discharges_count,1445,1445
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Al Batinah North,discharges_count,2574,2574
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Ad Dakhliyah,discharges_count,1306,1306
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Al Buraymi,discharges_count,636,636
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Musandam,discharges_count,185,185
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Dhofar,discharges_count,2228,2228
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,1020,1020
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Khoula Hospital,discharges_count,732,732
+9-14,452,9-27,2025,Both,XI,Diseases of the Digestive System,group,,Royal Hospital,discharges_count,2881,2881
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,National Total,discharges_count,482,482
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Al Wusta,discharges_count,36,36
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Adh Dhahirah,discharges_count,20,20
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Ash Sharqiyah North,discharges_count,24,24
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Ash Sharqiyah South,discharges_count,63,63
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Al Batinah South,discharges_count,10,10
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Al Batinah North,discharges_count,57,57
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Ad Dakhliyah,discharges_count,58,58
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Al Buraymi,discharges_count,8,8
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Musandam,discharges_count,2,2
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Dhofar,discharges_count,79,79
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Muscat (excl. Royal & Khoula hospitals),discharges_count,118,118
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Khoula Hospital,discharges_count,3,3
+9-14,452,9-27,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Royal Hospital,discharges_count,4,4
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,National Total,discharges_count,4800,4800
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Al Wusta,discharges_count,43,43
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Adh Dhahirah,discharges_count,278,278
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Ash Sharqiyah North,discharges_count,550,550
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Ash Sharqiyah South,discharges_count,432,432
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Al Batinah South,discharges_count,557,557
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Al Batinah North,discharges_count,862,862
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Ad Dakhliyah,discharges_count,507,507
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Al Buraymi,discharges_count,104,104
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Musandam,discharges_count,78,78
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Dhofar,discharges_count,483,483
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Muscat (excl. Royal & Khoula hospitals),discharges_count,70,70
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Khoula Hospital,discharges_count,167,167
+9-14,452,9-27,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Royal Hospital,discharges_count,669,669
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,National Total,discharges_count,2163,2163
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Al Wusta,discharges_count,0,0
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Adh Dhahirah,discharges_count,188,188
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Ash Sharqiyah North,discharges_count,231,231
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Ash Sharqiyah South,discharges_count,152,152
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Al Batinah South,discharges_count,301,301
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Al Batinah North,discharges_count,351,351
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Ad Dakhliyah,discharges_count,153,153
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Al Buraymi,discharges_count,70,70
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Musandam,discharges_count,24,24
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Dhofar,discharges_count,233,233
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Muscat (excl. Royal & Khoula hospitals),discharges_count,0,0
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Khoula Hospital,discharges_count,195,195
+9-14,452,9-27,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Royal Hospital,discharges_count,265,265
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,National Total,discharges_count,652,652
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Al Wusta,discharges_count,4,4
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Adh Dhahirah,discharges_count,71,71
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Ash Sharqiyah North,discharges_count,48,48
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Ash Sharqiyah South,discharges_count,26,26
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Al Batinah South,discharges_count,57,57
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Al Batinah North,discharges_count,75,75
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Ad Dakhliyah,discharges_count,66,66
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Al Buraymi,discharges_count,20,20
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Musandam,discharges_count,6,6
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Dhofar,discharges_count,89,89
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Muscat (excl. Royal & Khoula hospitals),discharges_count,38,38
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Khoula Hospital,discharges_count,8,8
+9-14,452,9-27,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Royal Hospital,discharges_count,144,144
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,National Total,discharges_count,9393,9393
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Al Wusta,discharges_count,66,66
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Adh Dhahirah,discharges_count,496,496
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Ash Sharqiyah North,discharges_count,933,933
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Ash Sharqiyah South,discharges_count,822,822
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Al Batinah South,discharges_count,520,520
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Al Batinah North,discharges_count,1229,1229
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Ad Dakhliyah,discharges_count,522,522
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Al Buraymi,discharges_count,434,434
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Musandam,discharges_count,75,75
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Dhofar,discharges_count,1344,1344
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Muscat (excl. Royal & Khoula hospitals),discharges_count,794,794
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Khoula Hospital,discharges_count,359,359
+9-14,452,9-27,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Royal Hospital,discharges_count,1799,1799
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,National Total,discharges_count,3769,3769
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Al Wusta,discharges_count,81,81
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Adh Dhahirah,discharges_count,297,297
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Ash Sharqiyah North,discharges_count,218,218
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Ash Sharqiyah South,discharges_count,184,184
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Al Batinah South,discharges_count,605,605
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Al Batinah North,discharges_count,514,514
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Ad Dakhliyah,discharges_count,349,349
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Al Buraymi,discharges_count,113,113
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Musandam,discharges_count,101,101
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Dhofar,discharges_count,498,498
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,129,129
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Khoula Hospital,discharges_count,317,317
+9-14,452,9-27,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Royal Hospital,discharges_count,363,363
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,National Total,discharges_count,9135,9135
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Al Wusta,discharges_count,90,90
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Adh Dhahirah,discharges_count,617,617
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Ash Sharqiyah North,discharges_count,763,763
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Ash Sharqiyah South,discharges_count,248,248
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Al Batinah South,discharges_count,633,633
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Al Batinah North,discharges_count,1117,1117
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Ad Dakhliyah,discharges_count,701,701
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Al Buraymi,discharges_count,332,332
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Musandam,discharges_count,43,43
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Dhofar,discharges_count,721,721
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,185,185
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Khoula Hospital,discharges_count,3263,3263
+9-14,452,9-27,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Royal Hospital,discharges_count,422,422
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,National Total,discharges_count,15549,15549
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Al Wusta,discharges_count,176,176
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Adh Dhahirah,discharges_count,894,894
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Ash Sharqiyah North,discharges_count,1015,1015
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Ash Sharqiyah South,discharges_count,1001,1001
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Al Batinah South,discharges_count,1173,1173
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Al Batinah North,discharges_count,2356,2356
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Ad Dakhliyah,discharges_count,1439,1439
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Al Buraymi,discharges_count,322,322
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Musandam,discharges_count,162,162
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Dhofar,discharges_count,1865,1865
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,340,340
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Khoula Hospital,discharges_count,675,675
+9-14,452,9-27,2025,Both,XIV,Diseases of the Genitourinary System,group,,Royal Hospital,discharges_count,4131,4131
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,National Total,discharges_count,3184,3184
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Al Wusta,discharges_count,7,7
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Adh Dhahirah,discharges_count,143,143
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Ash Sharqiyah North,discharges_count,118,118
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Ash Sharqiyah South,discharges_count,181,181
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Al Batinah South,discharges_count,258,258
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Al Batinah North,discharges_count,529,529
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Ad Dakhliyah,discharges_count,315,315
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Al Buraymi,discharges_count,35,35
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Musandam,discharges_count,14,14
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Dhofar,discharges_count,441,441
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),discharges_count,27,27
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Khoula Hospital,discharges_count,33,33
+9-14,452,9-27,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Royal Hospital,discharges_count,1083,1083
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,National Total,discharges_count,195,195
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Al Wusta,discharges_count,7,7
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Adh Dhahirah,discharges_count,5,5
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Ash Sharqiyah North,discharges_count,4,4
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Ash Sharqiyah South,discharges_count,10,10
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Al Batinah South,discharges_count,10,10
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Al Batinah North,discharges_count,27,27
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Ad Dakhliyah,discharges_count,7,7
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Al Buraymi,discharges_count,0,0
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Musandam,discharges_count,2,2
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Dhofar,discharges_count,26,26
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),discharges_count,2,2
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Khoula Hospital,discharges_count,2,2
+9-14,452,9-27,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Royal Hospital,discharges_count,93,93
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,National Total,discharges_count,2392,2392
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Al Wusta,discharges_count,17,17
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Adh Dhahirah,discharges_count,143,143
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Ash Sharqiyah North,discharges_count,82,82
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Ash Sharqiyah South,discharges_count,101,101
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Al Batinah South,discharges_count,193,193
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Al Batinah North,discharges_count,373,373
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Ad Dakhliyah,discharges_count,191,191
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Al Buraymi,discharges_count,39,39
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Musandam,discharges_count,26,26
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Dhofar,discharges_count,417,417
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),discharges_count,2,2
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Khoula Hospital,discharges_count,1,1
+9-14,452,9-27,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Royal Hospital,discharges_count,807,807
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,National Total,discharges_count,4694,4694
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Al Wusta,discharges_count,130,130
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Adh Dhahirah,discharges_count,181,181
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Ash Sharqiyah North,discharges_count,531,531
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Ash Sharqiyah South,discharges_count,444,444
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Al Batinah South,discharges_count,270,270
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Al Batinah North,discharges_count,573,573
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Ad Dakhliyah,discharges_count,540,540
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Al Buraymi,discharges_count,114,114
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Musandam,discharges_count,80,80
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Dhofar,discharges_count,488,488
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),discharges_count,307,307
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Khoula Hospital,discharges_count,24,24
+9-14,452,9-27,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Royal Hospital,discharges_count,1012,1012
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,National Total,discharges_count,923,923
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Al Wusta,discharges_count,6,6
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Adh Dhahirah,discharges_count,55,55
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Ash Sharqiyah North,discharges_count,76,76
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Ash Sharqiyah South,discharges_count,58,58
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Al Batinah South,discharges_count,102,102
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Al Batinah North,discharges_count,150,150
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Ad Dakhliyah,discharges_count,60,60
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Al Buraymi,discharges_count,25,25
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Musandam,discharges_count,6,6
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Dhofar,discharges_count,137,137
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),discharges_count,0,0
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Khoula Hospital,discharges_count,14,14
+9-14,452,9-27,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Royal Hospital,discharges_count,234,234
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,National Total,discharges_count,353,353
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Al Wusta,discharges_count,1,1
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Adh Dhahirah,discharges_count,32,32
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Ash Sharqiyah North,discharges_count,28,28
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Ash Sharqiyah South,discharges_count,17,17
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Al Batinah South,discharges_count,31,31
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Al Batinah North,discharges_count,43,43
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Ad Dakhliyah,discharges_count,11,11
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Al Buraymi,discharges_count,12,12
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Musandam,discharges_count,7,7
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Dhofar,discharges_count,28,28
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),discharges_count,0,0
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Khoula Hospital,discharges_count,98,98
+9-14,452,9-27,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Royal Hospital,discharges_count,45,45
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,National Total,discharges_count,3810,3810
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Al Wusta,discharges_count,8,8
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Adh Dhahirah,discharges_count,335,335
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Ash Sharqiyah North,discharges_count,176,176
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Ash Sharqiyah South,discharges_count,190,190
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Al Batinah South,discharges_count,310,310
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Al Batinah North,discharges_count,661,661
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Ad Dakhliyah,discharges_count,315,315
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Al Buraymi,discharges_count,97,97
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Musandam,discharges_count,27,27
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Dhofar,discharges_count,328,328
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),discharges_count,2,2
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Khoula Hospital,discharges_count,503,503
+9-14,452,9-27,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Royal Hospital,discharges_count,858,858
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,National Total,discharges_count,28105,28105
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Al Wusta,discharges_count,56,56
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Adh Dhahirah,discharges_count,1832,1832
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Ash Sharqiyah North,discharges_count,1448,1448
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Ash Sharqiyah South,discharges_count,3775,3775
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Al Batinah South,discharges_count,2361,2361
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Al Batinah North,discharges_count,7159,7159
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Ad Dakhliyah,discharges_count,2727,2727
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Al Buraymi,discharges_count,683,683
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Musandam,discharges_count,165,165
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Dhofar,discharges_count,1762,1762
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,27,27
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Khoula Hospital,discharges_count,940,940
+9-14,453,9-28,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Royal Hospital,discharges_count,5170,5170
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",National Total,discharges_count,7804,7804
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Al Wusta,discharges_count,7,7
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Adh Dhahirah,discharges_count,592,592
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah North,discharges_count,587,587
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah South,discharges_count,587,587
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah South,discharges_count,983,983
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah North,discharges_count,1520,1520
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Ad Dakhliyah,discharges_count,966,966
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Al Buraymi,discharges_count,234,234
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Musandam,discharges_count,76,76
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Dhofar,discharges_count,710,710
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Muscat (excl. Royal & Khoula hospitals),discharges_count,3,3
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Khoula Hospital,discharges_count,530,530
+9-14,453,9-28,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Royal Hospital,discharges_count,1009,1009
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",National Total,discharges_count,6090,6090
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Al Wusta,discharges_count,47,47
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Adh Dhahirah,discharges_count,337,337
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah North,discharges_count,465,465
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah South,discharges_count,986,986
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah South,discharges_count,493,493
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah North,discharges_count,1548,1548
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Ad Dakhliyah,discharges_count,1013,1013
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Al Buraymi,discharges_count,176,176
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Musandam,discharges_count,45,45
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Dhofar,discharges_count,369,369
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Muscat (excl. Royal & Khoula hospitals),discharges_count,20,20
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Khoula Hospital,discharges_count,175,175
+9-14,453,9-28,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Royal Hospital,discharges_count,416,416
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",National Total,discharges_count,6286,6286
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Al Wusta,discharges_count,0,0
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Adh Dhahirah,discharges_count,336,336
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah North,discharges_count,227,227
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah South,discharges_count,825,825
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah South,discharges_count,388,388
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah North,discharges_count,2375,2375
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Ad Dakhliyah,discharges_count,234,234
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Al Buraymi,discharges_count,120,120
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Musandam,discharges_count,18,18
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Dhofar,discharges_count,282,282
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Muscat (excl. Royal & Khoula hospitals),discharges_count,0,0
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Khoula Hospital,discharges_count,122,122
+9-14,453,9-28,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Royal Hospital,discharges_count,1359,1359
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",National Total,discharges_count,7928,7928
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Al Wusta,discharges_count,2,2
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Adh Dhahirah,discharges_count,567,567
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah North,discharges_count,169,169
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah South,discharges_count,1378,1378
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah South,discharges_count,498,498
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah North,discharges_count,1717,1717
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Ad Dakhliyah,discharges_count,514,514
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Al Buraymi,discharges_count,153,153
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Musandam,discharges_count,26,26
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Dhofar,discharges_count,401,401
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Muscat (excl. Royal & Khoula hospitals),discharges_count,4,4
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Khoula Hospital,discharges_count,113,113
+9-14,453,9-28,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Royal Hospital,discharges_count,2386,2386
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,National Total,discharges_count,9886,9886
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Al Wusta,discharges_count,2,2
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Adh Dhahirah,discharges_count,1201,1201
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Ash Sharqiyah North,discharges_count,950,950
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Ash Sharqiyah South,discharges_count,752,752
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Al Batinah South,discharges_count,599,599
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Al Batinah North,discharges_count,1025,1025
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Ad Dakhliyah,discharges_count,2283,2283
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Al Buraymi,discharges_count,181,181
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Musandam,discharges_count,51,51
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Dhofar,discharges_count,667,667
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,392,392
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Khoula Hospital,discharges_count,664,664
+9-14,453,9-28,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Royal Hospital,discharges_count,1119,1119
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,National Total,discharges_count,2072,2072
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Al Wusta,discharges_count,0,0
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Adh Dhahirah,discharges_count,179,179
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah North,discharges_count,143,143
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah South,discharges_count,164,164
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah South,discharges_count,141,141
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah North,discharges_count,316,316
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Ad Dakhliyah,discharges_count,427,427
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Al Buraymi,discharges_count,25,25
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Musandam,discharges_count,7,7
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Dhofar,discharges_count,167,167
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Muscat (excl. Royal & Khoula hospitals),discharges_count,0,0
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Khoula Hospital,discharges_count,272,272
+9-14,453,9-28,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Royal Hospital,discharges_count,231,231
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,National Total,discharges_count,3308,3308
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Al Wusta,discharges_count,1,1
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Adh Dhahirah,discharges_count,327,327
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah North,discharges_count,467,467
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah South,discharges_count,237,237
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah South,discharges_count,215,215
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah North,discharges_count,354,354
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Ad Dakhliyah,discharges_count,579,579
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Al Buraymi,discharges_count,76,76
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Musandam,discharges_count,26,26
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Dhofar,discharges_count,164,164
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Muscat (excl. Royal & Khoula hospitals),discharges_count,351,351
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Khoula Hospital,discharges_count,123,123
+9-14,453,9-28,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Royal Hospital,discharges_count,388,388
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,National Total,discharges_count,4506,4506
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Al Wusta,discharges_count,1,1
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Adh Dhahirah,discharges_count,695,695
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah North,discharges_count,340,340
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah South,discharges_count,351,351
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah South,discharges_count,243,243
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah North,discharges_count,355,355
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Ad Dakhliyah,discharges_count,1277,1277
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Al Buraymi,discharges_count,80,80
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Musandam,discharges_count,18,18
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Dhofar,discharges_count,336,336
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Muscat (excl. Royal & Khoula hospitals),discharges_count,41,41
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Khoula Hospital,discharges_count,269,269
+9-14,453,9-28,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Royal Hospital,discharges_count,500,500
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,National Total,discharges_count,4813,4813
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Al Wusta,discharges_count,1,1
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Adh Dhahirah,discharges_count,111,111
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Ash Sharqiyah North,discharges_count,280,280
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Ash Sharqiyah South,discharges_count,103,103
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Al Batinah South,discharges_count,327,327
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Al Batinah North,discharges_count,359,359
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Ad Dakhliyah,discharges_count,233,233
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Al Buraymi,discharges_count,16,16
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Musandam,discharges_count,9,9
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Dhofar,discharges_count,286,286
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,232,232
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Khoula Hospital,discharges_count,1003,1003
+9-14,453,9-28,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Royal Hospital,discharges_count,1853,1853
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",National Total,discharges_count,1345,1345
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Wusta,discharges_count,0,0
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Adh Dhahirah,discharges_count,5,5
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah North,discharges_count,14,14
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah South,discharges_count,19,19
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah South,discharges_count,12,12
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah North,discharges_count,30,30
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ad Dakhliyah,discharges_count,42,42
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Buraymi,discharges_count,2,2
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Musandam,discharges_count,2,2
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Dhofar,discharges_count,66,66
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Muscat (excl. Royal & Khoula hospitals),discharges_count,2,2
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Khoula Hospital,discharges_count,61,61
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Royal Hospital,discharges_count,1090,1090
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",National Total,discharges_count,317,317
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Wusta,discharges_count,0,0
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Adh Dhahirah,discharges_count,19,19
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah North,discharges_count,26,26
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah South,discharges_count,20,20
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah South,discharges_count,36,36
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah North,discharges_count,11,11
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ad Dakhliyah,discharges_count,15,15
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Buraymi,discharges_count,5,5
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Musandam,discharges_count,2,2
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Dhofar,discharges_count,21,21
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Muscat (excl. Royal & Khoula hospitals),discharges_count,9,9
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Khoula Hospital,discharges_count,12,12
+9-14,453,9-28,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Royal Hospital,discharges_count,141,141
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",National Total,discharges_count,1296,1296
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Wusta,discharges_count,0,0
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Adh Dhahirah,discharges_count,52,52
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah North,discharges_count,180,180
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah South,discharges_count,15,15
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah South,discharges_count,196,196
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah North,discharges_count,160,160
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ad Dakhliyah,discharges_count,54,54
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Buraymi,discharges_count,5,5
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Musandam,discharges_count,4,4
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Dhofar,discharges_count,68,68
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Muscat (excl. Royal & Khoula hospitals),discharges_count,1,1
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Khoula Hospital,discharges_count,108,108
+9-14,453,9-28,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Royal Hospital,discharges_count,453,453
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",National Total,discharges_count,1855,1855
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Wusta,discharges_count,1,1
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Adh Dhahirah,discharges_count,35,35
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah North,discharges_count,60,60
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah South,discharges_count,49,49
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah South,discharges_count,83,83
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah North,discharges_count,158,158
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ad Dakhliyah,discharges_count,122,122
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Buraymi,discharges_count,4,4
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Musandam,discharges_count,1,1
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Dhofar,discharges_count,131,131
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Muscat (excl. Royal & Khoula hospitals),discharges_count,220,220
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Khoula Hospital,discharges_count,822,822
+9-14,453,9-28,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Royal Hospital,discharges_count,169,169
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,National Total,discharges_count,23341,23341
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Al Wusta,discharges_count,1212,1212
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Adh Dhahirah,discharges_count,2026,2026
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Ash Sharqiyah North,discharges_count,3585,3585
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Ash Sharqiyah South,discharges_count,2133,2133
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Al Batinah South,discharges_count,1941,1941
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Al Batinah North,discharges_count,2037,2037
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Ad Dakhliyah,discharges_count,2286,2286
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Al Buraymi,discharges_count,1224,1224
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Musandam,discharges_count,404,404
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Dhofar,discharges_count,3211,3211
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,784,784
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Khoula Hospital,discharges_count,565,565
+9-14,453,9-28,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Royal Hospital,discharges_count,1933,1933
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,National Total,discharges_count,13142,13142
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Al Wusta,discharges_count,73,73
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Adh Dhahirah,discharges_count,714,714
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Ash Sharqiyah North,discharges_count,1083,1083
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Ash Sharqiyah South,discharges_count,919,919
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Al Batinah South,discharges_count,1494,1494
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Al Batinah North,discharges_count,2059,2059
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Ad Dakhliyah,discharges_count,1022,1022
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Al Buraymi,discharges_count,207,207
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Musandam,discharges_count,97,97
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Dhofar,discharges_count,1076,1076
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,374,374
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Khoula Hospital,discharges_count,3107,3107
+9-14,453,9-28,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Royal Hospital,discharges_count,917,917
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",National Total,discharges_count,5801,5801
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Wusta,discharges_count,11,11
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Adh Dhahirah,discharges_count,295,295
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah North,discharges_count,515,515
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah South,discharges_count,448,448
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah South,discharges_count,767,767
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah North,discharges_count,1020,1020
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ad Dakhliyah,discharges_count,404,404
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Buraymi,discharges_count,52,52
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Musandam,discharges_count,47,47
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Dhofar,discharges_count,535,535
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Muscat (excl. Royal & Khoula hospitals),discharges_count,90,90
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Khoula Hospital,discharges_count,1614,1614
+9-14,453,9-28,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Royal Hospital,discharges_count,3,3
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",National Total,discharges_count,5049,5049
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Wusta,discharges_count,36,36
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Adh Dhahirah,discharges_count,288,288
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah North,discharges_count,328,328
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah South,discharges_count,263,263
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah South,discharges_count,561,561
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah North,discharges_count,639,639
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ad Dakhliyah,discharges_count,378,378
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Buraymi,discharges_count,98,98
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Musandam,discharges_count,29,29
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Dhofar,discharges_count,379,379
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Muscat (excl. Royal & Khoula hospitals),discharges_count,159,159
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Khoula Hospital,discharges_count,1167,1167
+9-14,453,9-28,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Royal Hospital,discharges_count,724,724
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",National Total,discharges_count,636,636
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Wusta,discharges_count,9,9
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Adh Dhahirah,discharges_count,29,29
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah North,discharges_count,26,26
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah South,discharges_count,32,32
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah South,discharges_count,64,64
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah North,discharges_count,79,79
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ad Dakhliyah,discharges_count,42,42
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Buraymi,discharges_count,14,14
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Musandam,discharges_count,2,2
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Dhofar,discharges_count,53,53
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Muscat (excl. Royal & Khoula hospitals),discharges_count,0,0
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Khoula Hospital,discharges_count,286,286
+9-14,453,9-28,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Royal Hospital,discharges_count,0,0
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",National Total,discharges_count,1656,1656
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Wusta,discharges_count,17,17
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Adh Dhahirah,discharges_count,102,102
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah North,discharges_count,214,214
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah South,discharges_count,176,176
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah South,discharges_count,102,102
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah North,discharges_count,321,321
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ad Dakhliyah,discharges_count,198,198
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Buraymi,discharges_count,43,43
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Musandam,discharges_count,19,19
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Dhofar,discharges_count,109,109
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Muscat (excl. Royal & Khoula hospitals),discharges_count,125,125
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Khoula Hospital,discharges_count,40,40
+9-14,453,9-28,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Royal Hospital,discharges_count,190,190
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,National Total,discharges_count,37144,37144
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Al Wusta,discharges_count,89,89
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Adh Dhahirah,discharges_count,1976,1976
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Ash Sharqiyah North,discharges_count,2896,2896
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Ash Sharqiyah South,discharges_count,2392,2392
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Al Batinah South,discharges_count,1370,1370
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Al Batinah North,discharges_count,3986,3986
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Ad Dakhliyah,discharges_count,10588,10588
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Al Buraymi,discharges_count,879,879
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Musandam,discharges_count,610,610
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Dhofar,discharges_count,3119,3119
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Muscat (excl. Royal & Khoula hospitals),discharges_count,1149,1149
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Khoula Hospital,discharges_count,2812,2812
+9-14,453,9-28,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Royal Hospital,discharges_count,5278,5278
+9-14,453,9-28,2025,Both,,TOTAL,total,,National Total,discharges_count,312554,312554
+9-14,453,9-28,2025,Both,,TOTAL,total,,Al Wusta,discharges_count,5476,5476
+9-14,453,9-28,2025,Both,,TOTAL,total,,Adh Dhahirah,discharges_count,19431,19431
+9-14,453,9-28,2025,Both,,TOTAL,total,,Ash Sharqiyah North,discharges_count,36284,36284
+9-14,453,9-28,2025,Both,,TOTAL,total,,Ash Sharqiyah South,discharges_count,25084,25084
+9-14,453,9-28,2025,Both,,TOTAL,total,,Al Batinah South,discharges_count,23121,23121
+9-14,453,9-28,2025,Both,,TOTAL,total,,Al Batinah North,discharges_count,39420,39420
+9-14,453,9-28,2025,Both,,TOTAL,total,,Ad Dakhliyah,discharges_count,41327,41327
+9-14,453,9-28,2025,Both,,TOTAL,total,,Al Buraymi,discharges_count,8034,8034
+9-14,453,9-28,2025,Both,,TOTAL,total,,Musandam,discharges_count,3295,3295
+9-14,453,9-28,2025,Both,,TOTAL,total,,Dhofar,discharges_count,29747,29747
+9-14,453,9-28,2025,Both,,TOTAL,total,,Muscat (excl. Royal & Khoula hospitals),discharges_count,12737,12737
+9-14,453,9-28,2025,Both,,TOTAL,total,,Khoula Hospital,discharges_count,21924,"21,924"
+9-14,453,9-28,2025,Both,,TOTAL,total,,Royal Hospital,discharges_count,46674,"46,674"

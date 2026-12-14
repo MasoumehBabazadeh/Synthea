@@ -1,0 +1,667 @@
+table_no,pdf_page,report_page,coverage,year,governorate,wilayat,row_type,cadre,number,per_10000_population
+4-14,152,4-29,MOH only,2025,Muscat,Muscat,wilayat,Other Para-Medical Staff,21,4.6
+4-14,152,4-29,MOH only,2025,Muscat,Muscat,wilayat,Asst. Pharmacists,7,1.5
+4-14,152,4-29,MOH only,2025,Muscat,Muscat,wilayat,Laboratory Technicians,5,1.1
+4-14,152,4-29,MOH only,2025,Muscat,Muscat,wilayat,Radiographers,2,0.4
+4-14,152,4-29,MOH only,2025,Muscat,Muscat,wilayat,Physiotherapists,1,0.2
+4-14,152,4-29,MOH only,2025,Muscat,Muscat,wilayat,Pharmacists,2,0.4
+4-14,152,4-29,MOH only,2025,Muscat,Muscat,wilayat,Dentists,3,0.7
+4-14,152,4-29,MOH only,2025,Muscat,Muscat,wilayat,Nurses,38,8.4
+4-14,152,4-29,MOH only,2025,Muscat,Muscat,wilayat,Doctors,19,4.2
+4-14,152,4-29,MOH only,2025,Muscat,Mutrah,wilayat,Other Para-Medical Staff,31,1.4
+4-14,152,4-29,MOH only,2025,Muscat,Mutrah,wilayat,Asst. Pharmacists,9,0.4
+4-14,152,4-29,MOH only,2025,Muscat,Mutrah,wilayat,Laboratory Technicians,12,0.5
+4-14,152,4-29,MOH only,2025,Muscat,Mutrah,wilayat,Radiographers,5,0.2
+4-14,152,4-29,MOH only,2025,Muscat,Mutrah,wilayat,Physiotherapists,1,0.0
+4-14,152,4-29,MOH only,2025,Muscat,Mutrah,wilayat,Pharmacists,8,0.4
+4-14,152,4-29,MOH only,2025,Muscat,Mutrah,wilayat,Dentists,17,0.8
+4-14,152,4-29,MOH only,2025,Muscat,Mutrah,wilayat,Nurses,74,3.3
+4-14,152,4-29,MOH only,2025,Muscat,Mutrah,wilayat,Doctors,50,2.2
+4-14,152,4-29,MOH only,2025,Muscat,Al Amrat,wilayat,Other Para-Medical Staff,34,2.2
+4-14,152,4-29,MOH only,2025,Muscat,Al Amrat,wilayat,Asst. Pharmacists,10,0.6
+4-14,152,4-29,MOH only,2025,Muscat,Al Amrat,wilayat,Laboratory Technicians,13,0.8
+4-14,152,4-29,MOH only,2025,Muscat,Al Amrat,wilayat,Radiographers,4,0.3
+4-14,152,4-29,MOH only,2025,Muscat,Al Amrat,wilayat,Physiotherapists,1,0.1
+4-14,152,4-29,MOH only,2025,Muscat,Al Amrat,wilayat,Pharmacists,12,0.8
+4-14,152,4-29,MOH only,2025,Muscat,Al Amrat,wilayat,Dentists,6,0.4
+4-14,152,4-29,MOH only,2025,Muscat,Al Amrat,wilayat,Nurses,82,5.2
+4-14,152,4-29,MOH only,2025,Muscat,Al Amrat,wilayat,Doctors,61,3.9
+4-14,152,4-29,MOH only,2025,Muscat,Bawshar,wilayat,Other Para-Medical Staff,30,0.7
+4-14,152,4-29,MOH only,2025,Muscat,Bawshar,wilayat,Asst. Pharmacists,14,0.3
+4-14,152,4-29,MOH only,2025,Muscat,Bawshar,wilayat,Laboratory Technicians,14,0.3
+4-14,152,4-29,MOH only,2025,Muscat,Bawshar,wilayat,Radiographers,7,0.2
+4-14,152,4-29,MOH only,2025,Muscat,Bawshar,wilayat,Physiotherapists,1,0.0
+4-14,152,4-29,MOH only,2025,Muscat,Bawshar,wilayat,Pharmacists,11,0.2
+4-14,152,4-29,MOH only,2025,Muscat,Bawshar,wilayat,Dentists,12,0.3
+4-14,152,4-29,MOH only,2025,Muscat,Bawshar,wilayat,Nurses,98,2.2
+4-14,152,4-29,MOH only,2025,Muscat,Bawshar,wilayat,Doctors,79,1.8
+4-14,152,4-29,MOH only,2025,Muscat,As Seeb,wilayat,Other Para-Medical Staff,82,1.4
+4-14,152,4-29,MOH only,2025,Muscat,As Seeb,wilayat,Asst. Pharmacists,29,0.5
+4-14,152,4-29,MOH only,2025,Muscat,As Seeb,wilayat,Laboratory Technicians,28,0.5
+4-14,152,4-29,MOH only,2025,Muscat,As Seeb,wilayat,Radiographers,13,0.2
+4-14,152,4-29,MOH only,2025,Muscat,As Seeb,wilayat,Physiotherapists,2,0.0
+4-14,152,4-29,MOH only,2025,Muscat,As Seeb,wilayat,Pharmacists,20,0.3
+4-14,152,4-29,MOH only,2025,Muscat,As Seeb,wilayat,Dentists,31,0.5
+4-14,152,4-29,MOH only,2025,Muscat,As Seeb,wilayat,Nurses,220,3.7
+4-14,152,4-29,MOH only,2025,Muscat,As Seeb,wilayat,Doctors,172,2.9
+4-14,152,4-29,MOH only,2025,Muscat,Qurayyat,wilayat,Other Para-Medical Staff,29,4.4
+4-14,152,4-29,MOH only,2025,Muscat,Qurayyat,wilayat,Asst. Pharmacists,12,1.8
+4-14,152,4-29,MOH only,2025,Muscat,Qurayyat,wilayat,Laboratory Technicians,7,1.1
+4-14,152,4-29,MOH only,2025,Muscat,Qurayyat,wilayat,Radiographers,4,0.6
+4-14,152,4-29,MOH only,2025,Muscat,Qurayyat,wilayat,Physiotherapists,0,0.0
+4-14,152,4-29,MOH only,2025,Muscat,Qurayyat,wilayat,Pharmacists,1,0.2
+4-14,152,4-29,MOH only,2025,Muscat,Qurayyat,wilayat,Dentists,2,0.3
+4-14,152,4-29,MOH only,2025,Muscat,Qurayyat,wilayat,Nurses,44,6.7
+4-14,152,4-29,MOH only,2025,Muscat,Qurayyat,wilayat,Doctors,24,3.7
+4-14,152,4-29,MOH only,2025,Muscat,Governorate Total,governorate total,Other Para-Medical Staff,227,1.5
+4-14,152,4-29,MOH only,2025,Muscat,Governorate Total,governorate total,Asst. Pharmacists,81,0.5
+4-14,152,4-29,MOH only,2025,Muscat,Governorate Total,governorate total,Laboratory Technicians,79,0.5
+4-14,152,4-29,MOH only,2025,Muscat,Governorate Total,governorate total,Radiographers,35,0.2
+4-14,152,4-29,MOH only,2025,Muscat,Governorate Total,governorate total,Physiotherapists,6,0.0
+4-14,152,4-29,MOH only,2025,Muscat,Governorate Total,governorate total,Pharmacists,54,0.4
+4-14,152,4-29,MOH only,2025,Muscat,Governorate Total,governorate total,Dentists,71,0.5
+4-14,152,4-29,MOH only,2025,Muscat,Governorate Total,governorate total,Nurses,556,3.6
+4-14,152,4-29,MOH only,2025,Muscat,Governorate Total,governorate total,Doctors,405,2.6
+4-14,152,4-29,MOH only,2025,Dhofar,Salalah,wilayat,Other Para-Medical Staff,78,1.8
+4-14,152,4-29,MOH only,2025,Dhofar,Salalah,wilayat,Asst. Pharmacists,30,0.7
+4-14,152,4-29,MOH only,2025,Dhofar,Salalah,wilayat,Laboratory Technicians,16,0.4
+4-14,152,4-29,MOH only,2025,Dhofar,Salalah,wilayat,Radiographers,6,0.1
+4-14,152,4-29,MOH only,2025,Dhofar,Salalah,wilayat,Physiotherapists,4,0.1
+4-14,152,4-29,MOH only,2025,Dhofar,Salalah,wilayat,Pharmacists,15,0.3
+4-14,152,4-29,MOH only,2025,Dhofar,Salalah,wilayat,Dentists,12,0.3
+4-14,152,4-29,MOH only,2025,Dhofar,Salalah,wilayat,Nurses,168,3.9
+4-14,152,4-29,MOH only,2025,Dhofar,Salalah,wilayat,Doctors,102,2.4
+4-14,152,4-29,MOH only,2025,Dhofar,Taqah,wilayat,Other Para-Medical Staff,33,13.1
+4-14,152,4-29,MOH only,2025,Dhofar,Taqah,wilayat,Asst. Pharmacists,12,4.8
+4-14,152,4-29,MOH only,2025,Dhofar,Taqah,wilayat,Laboratory Technicians,6,2.4
+4-14,152,4-29,MOH only,2025,Dhofar,Taqah,wilayat,Radiographers,5,2.0
+4-14,152,4-29,MOH only,2025,Dhofar,Taqah,wilayat,Physiotherapists,1,0.4
+4-14,152,4-29,MOH only,2025,Dhofar,Taqah,wilayat,Pharmacists,1,0.4
+4-14,152,4-29,MOH only,2025,Dhofar,Taqah,wilayat,Dentists,2,0.8
+4-14,152,4-29,MOH only,2025,Dhofar,Taqah,wilayat,Nurses,68,27.0
+4-14,152,4-29,MOH only,2025,Dhofar,Taqah,wilayat,Doctors,27,10.7
+4-14,152,4-29,MOH only,2025,Dhofar,Mirbat,wilayat,Other Para-Medical Staff,27,14.2
+4-14,152,4-29,MOH only,2025,Dhofar,Mirbat,wilayat,Asst. Pharmacists,6,3.2
+4-14,152,4-29,MOH only,2025,Dhofar,Mirbat,wilayat,Laboratory Technicians,7,3.7
+4-14,152,4-29,MOH only,2025,Dhofar,Mirbat,wilayat,Radiographers,5,2.6
+4-14,152,4-29,MOH only,2025,Dhofar,Mirbat,wilayat,Physiotherapists,1,0.5
+4-14,152,4-29,MOH only,2025,Dhofar,Mirbat,wilayat,Pharmacists,4,2.1
+4-14,152,4-29,MOH only,2025,Dhofar,Mirbat,wilayat,Dentists,2,1.1
+4-14,152,4-29,MOH only,2025,Dhofar,Mirbat,wilayat,Nurses,55,29.0
+4-14,152,4-29,MOH only,2025,Dhofar,Mirbat,wilayat,Doctors,22,11.6
+4-14,152,4-29,MOH only,2025,Dhofar,Rakhyut,wilayat,Other Para-Medical Staff,16,30.5
+4-14,152,4-29,MOH only,2025,Dhofar,Rakhyut,wilayat,Asst. Pharmacists,3,5.7
+4-14,152,4-29,MOH only,2025,Dhofar,Rakhyut,wilayat,Laboratory Technicians,4,7.6
+4-14,152,4-29,MOH only,2025,Dhofar,Rakhyut,wilayat,Radiographers,4,7.6
+4-14,152,4-29,MOH only,2025,Dhofar,Rakhyut,wilayat,Physiotherapists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Rakhyut,wilayat,Pharmacists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Rakhyut,wilayat,Dentists,1,1.9
+4-14,152,4-29,MOH only,2025,Dhofar,Rakhyut,wilayat,Nurses,24,45.8
+4-14,152,4-29,MOH only,2025,Dhofar,Rakhyut,wilayat,Doctors,9,17.2
+4-14,152,4-29,MOH only,2025,Dhofar,Thumrayt,wilayat,Other Para-Medical Staff,28,14.5
+4-14,152,4-29,MOH only,2025,Dhofar,Thumrayt,wilayat,Asst. Pharmacists,3,1.6
+4-14,152,4-29,MOH only,2025,Dhofar,Thumrayt,wilayat,Laboratory Technicians,4,2.1
+4-14,152,4-29,MOH only,2025,Dhofar,Thumrayt,wilayat,Radiographers,3,1.6
+4-14,152,4-29,MOH only,2025,Dhofar,Thumrayt,wilayat,Physiotherapists,2,1.0
+4-14,152,4-29,MOH only,2025,Dhofar,Thumrayt,wilayat,Pharmacists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Thumrayt,wilayat,Dentists,1,0.5
+4-14,152,4-29,MOH only,2025,Dhofar,Thumrayt,wilayat,Nurses,46,23.8
+4-14,152,4-29,MOH only,2025,Dhofar,Thumrayt,wilayat,Doctors,19,9.8
+4-14,152,4-29,MOH only,2025,Dhofar,Dalkut,wilayat,Other Para-Medical Staff,9,26.0
+4-14,152,4-29,MOH only,2025,Dhofar,Dalkut,wilayat,Asst. Pharmacists,2,5.8
+4-14,152,4-29,MOH only,2025,Dhofar,Dalkut,wilayat,Laboratory Technicians,2,5.8
+4-14,152,4-29,MOH only,2025,Dhofar,Dalkut,wilayat,Radiographers,1,2.9
+4-14,152,4-29,MOH only,2025,Dhofar,Dalkut,wilayat,Physiotherapists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Dalkut,wilayat,Pharmacists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Dalkut,wilayat,Dentists,1,2.9
+4-14,152,4-29,MOH only,2025,Dhofar,Dalkut,wilayat,Nurses,19,55.0
+4-14,152,4-29,MOH only,2025,Dhofar,Dalkut,wilayat,Doctors,6,17.4
+4-14,152,4-29,MOH only,2025,Dhofar,Al-Mazyoonh,wilayat,Other Para-Medical Staff,45,40.5
+4-14,152,4-29,MOH only,2025,Dhofar,Al-Mazyoonh,wilayat,Asst. Pharmacists,4,3.6
+4-14,152,4-29,MOH only,2025,Dhofar,Al-Mazyoonh,wilayat,Laboratory Technicians,10,9.0
+4-14,152,4-29,MOH only,2025,Dhofar,Al-Mazyoonh,wilayat,Radiographers,6,5.4
+4-14,152,4-29,MOH only,2025,Dhofar,Al-Mazyoonh,wilayat,Physiotherapists,1,0.9
+4-14,152,4-29,MOH only,2025,Dhofar,Al-Mazyoonh,wilayat,Pharmacists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Al-Mazyoonh,wilayat,Dentists,3,2.7
+4-14,152,4-29,MOH only,2025,Dhofar,Al-Mazyoonh,wilayat,Nurses,84,75.6
+4-14,152,4-29,MOH only,2025,Dhofar,Al-Mazyoonh,wilayat,Doctors,32,28.8
+4-14,152,4-29,MOH only,2025,Dhofar,Muqshin,wilayat,Other Para-Medical Staff,4,45.7
+4-14,152,4-29,MOH only,2025,Dhofar,Muqshin,wilayat,Asst. Pharmacists,1,11.4
+4-14,152,4-29,MOH only,2025,Dhofar,Muqshin,wilayat,Laboratory Technicians,2,22.8
+4-14,152,4-29,MOH only,2025,Dhofar,Muqshin,wilayat,Radiographers,1,11.4
+4-14,152,4-29,MOH only,2025,Dhofar,Muqshin,wilayat,Physiotherapists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Muqshin,wilayat,Pharmacists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Muqshin,wilayat,Dentists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Muqshin,wilayat,Nurses,10,114.2
+4-14,152,4-29,MOH only,2025,Dhofar,Muqshin,wilayat,Doctors,1,11.4
+4-14,152,4-29,MOH only,2025,Dhofar,Shalim Wa Juzur Al Hallaniyat,wilayat,Other Para-Medical Staff,35,40.0
+4-14,152,4-29,MOH only,2025,Dhofar,Shalim Wa Juzur Al Hallaniyat,wilayat,Asst. Pharmacists,2,2.3
+4-14,152,4-29,MOH only,2025,Dhofar,Shalim Wa Juzur Al Hallaniyat,wilayat,Laboratory Technicians,8,9.2
+4-14,152,4-29,MOH only,2025,Dhofar,Shalim Wa Juzur Al Hallaniyat,wilayat,Radiographers,3,3.4
+4-14,152,4-29,MOH only,2025,Dhofar,Shalim Wa Juzur Al Hallaniyat,wilayat,Physiotherapists,1,1.1
+4-14,152,4-29,MOH only,2025,Dhofar,Shalim Wa Juzur Al Hallaniyat,wilayat,Pharmacists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Shalim Wa Juzur Al Hallaniyat,wilayat,Dentists,3,3.4
+4-14,152,4-29,MOH only,2025,Dhofar,Shalim Wa Juzur Al Hallaniyat,wilayat,Nurses,39,44.6
+4-14,152,4-29,MOH only,2025,Dhofar,Shalim Wa Juzur Al Hallaniyat,wilayat,Doctors,13,14.9
+4-14,152,4-29,MOH only,2025,Dhofar,Sadh,wilayat,Other Para-Medical Staff,25,39.8
+4-14,152,4-29,MOH only,2025,Dhofar,Sadh,wilayat,Asst. Pharmacists,4,6.4
+4-14,152,4-29,MOH only,2025,Dhofar,Sadh,wilayat,Laboratory Technicians,5,8.0
+4-14,152,4-29,MOH only,2025,Dhofar,Sadh,wilayat,Radiographers,2,3.2
+4-14,152,4-29,MOH only,2025,Dhofar,Sadh,wilayat,Physiotherapists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Sadh,wilayat,Pharmacists,0,0.0
+4-14,152,4-29,MOH only,2025,Dhofar,Sadh,wilayat,Dentists,1,1.6
+4-14,152,4-29,MOH only,2025,Dhofar,Sadh,wilayat,Nurses,36,57.3
+4-14,152,4-29,MOH only,2025,Dhofar,Sadh,wilayat,Doctors,9,14.3
+4-14,152,4-29,MOH only,2025,Dhofar,Governorate Total,governorate total,Other Para-Medical Staff,300,5.7
+4-14,152,4-29,MOH only,2025,Dhofar,Governorate Total,governorate total,Asst. Pharmacists,67,1.3
+4-14,152,4-29,MOH only,2025,Dhofar,Governorate Total,governorate total,Laboratory Technicians,64,1.2
+4-14,152,4-29,MOH only,2025,Dhofar,Governorate Total,governorate total,Radiographers,36,0.7
+4-14,152,4-29,MOH only,2025,Dhofar,Governorate Total,governorate total,Physiotherapists,10,0.2
+4-14,152,4-29,MOH only,2025,Dhofar,Governorate Total,governorate total,Pharmacists,20,0.4
+4-14,152,4-29,MOH only,2025,Dhofar,Governorate Total,governorate total,Dentists,26,0.5
+4-14,152,4-29,MOH only,2025,Dhofar,Governorate Total,governorate total,Nurses,549,10.4
+4-14,152,4-29,MOH only,2025,Dhofar,Governorate Total,governorate total,Doctors,240,4.5
+4-14,153,4-30,MOH only,2025,Musandam,Khasab,wilayat,Other Para-Medical Staff,79,21.8
+4-14,153,4-30,MOH only,2025,Musandam,Khasab,wilayat,Asst. Pharmacists,20,5.5
+4-14,153,4-30,MOH only,2025,Musandam,Khasab,wilayat,Laboratory Technicians,31,8.6
+4-14,153,4-30,MOH only,2025,Musandam,Khasab,wilayat,Radiographers,15,4.1
+4-14,153,4-30,MOH only,2025,Musandam,Khasab,wilayat,Physiotherapists,10,2.8
+4-14,153,4-30,MOH only,2025,Musandam,Khasab,wilayat,Pharmacists,26,7.2
+4-14,153,4-30,MOH only,2025,Musandam,Khasab,wilayat,Dentists,4,1.1
+4-14,153,4-30,MOH only,2025,Musandam,Khasab,wilayat,Nurses,174,48.0
+4-14,153,4-30,MOH only,2025,Musandam,Khasab,wilayat,Doctors,119,32.8
+4-14,153,4-30,MOH only,2025,Musandam,Daba Al Bayah,wilayat,Other Para-Medical Staff,21,18.5
+4-14,153,4-30,MOH only,2025,Musandam,Daba Al Bayah,wilayat,Asst. Pharmacists,4,3.5
+4-14,153,4-30,MOH only,2025,Musandam,Daba Al Bayah,wilayat,Laboratory Technicians,10,8.8
+4-14,153,4-30,MOH only,2025,Musandam,Daba Al Bayah,wilayat,Radiographers,7,6.2
+4-14,153,4-30,MOH only,2025,Musandam,Daba Al Bayah,wilayat,Physiotherapists,2,1.8
+4-14,153,4-30,MOH only,2025,Musandam,Daba Al Bayah,wilayat,Pharmacists,6,5.3
+4-14,153,4-30,MOH only,2025,Musandam,Daba Al Bayah,wilayat,Dentists,1,0.9
+4-14,153,4-30,MOH only,2025,Musandam,Daba Al Bayah,wilayat,Nurses,41,36.1
+4-14,153,4-30,MOH only,2025,Musandam,Daba Al Bayah,wilayat,Doctors,30,26.4
+4-14,153,4-30,MOH only,2025,Musandam,Bukha,wilayat,Other Para-Medical Staff,8,19.2
+4-14,153,4-30,MOH only,2025,Musandam,Bukha,wilayat,Asst. Pharmacists,2,4.8
+4-14,153,4-30,MOH only,2025,Musandam,Bukha,wilayat,Laboratory Technicians,5,12.0
+4-14,153,4-30,MOH only,2025,Musandam,Bukha,wilayat,Radiographers,2,4.8
+4-14,153,4-30,MOH only,2025,Musandam,Bukha,wilayat,Physiotherapists,,0.0
+4-14,153,4-30,MOH only,2025,Musandam,Bukha,wilayat,Pharmacists,2,4.8
+4-14,153,4-30,MOH only,2025,Musandam,Bukha,wilayat,Dentists,1,2.4
+4-14,153,4-30,MOH only,2025,Musandam,Bukha,wilayat,Nurses,16,38.5
+4-14,153,4-30,MOH only,2025,Musandam,Bukha,wilayat,Doctors,9,21.6
+4-14,153,4-30,MOH only,2025,Musandam,Madha,wilayat,Other Para-Medical Staff,16,37.8
+4-14,153,4-30,MOH only,2025,Musandam,Madha,wilayat,Asst. Pharmacists,1,2.4
+4-14,153,4-30,MOH only,2025,Musandam,Madha,wilayat,Laboratory Technicians,4,9.4
+4-14,153,4-30,MOH only,2025,Musandam,Madha,wilayat,Radiographers,2,4.7
+4-14,153,4-30,MOH only,2025,Musandam,Madha,wilayat,Physiotherapists,1,2.4
+4-14,153,4-30,MOH only,2025,Musandam,Madha,wilayat,Pharmacists,5,11.8
+4-14,153,4-30,MOH only,2025,Musandam,Madha,wilayat,Dentists,1,2.4
+4-14,153,4-30,MOH only,2025,Musandam,Madha,wilayat,Nurses,19,44.8
+4-14,153,4-30,MOH only,2025,Musandam,Madha,wilayat,Doctors,14,33.0
+4-14,153,4-30,MOH only,2025,Musandam,Governorate Total,governorate total,Other Para-Medical Staff,124,22.1
+4-14,153,4-30,MOH only,2025,Musandam,Governorate Total,governorate total,Asst. Pharmacists,27,4.8
+4-14,153,4-30,MOH only,2025,Musandam,Governorate Total,governorate total,Laboratory Technicians,50,8.9
+4-14,153,4-30,MOH only,2025,Musandam,Governorate Total,governorate total,Radiographers,26,4.6
+4-14,153,4-30,MOH only,2025,Musandam,Governorate Total,governorate total,Physiotherapists,13,2.3
+4-14,153,4-30,MOH only,2025,Musandam,Governorate Total,governorate total,Pharmacists,39,7.0
+4-14,153,4-30,MOH only,2025,Musandam,Governorate Total,governorate total,Dentists,7,1.2
+4-14,153,4-30,MOH only,2025,Musandam,Governorate Total,governorate total,Nurses,250,44.6
+4-14,153,4-30,MOH only,2025,Musandam,Governorate Total,governorate total,Doctors,172,30.7
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al Buraymi,wilayat,Other Para-Medical Staff,84,6.8
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al Buraymi,wilayat,Asst. Pharmacists,14,1.1
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al Buraymi,wilayat,Laboratory Technicians,34,2.8
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al Buraymi,wilayat,Radiographers,4,0.3
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al Buraymi,wilayat,Physiotherapists,5,0.4
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al Buraymi,wilayat,Pharmacists,14,1.1
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al Buraymi,wilayat,Dentists,7,0.6
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al Buraymi,wilayat,Nurses,122,9.9
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al Buraymi,wilayat,Doctors,70,5.7
+4-14,153,4-30,MOH only,2025,Al Buraymi,Mahdah,wilayat,Other Para-Medical Staff,22,20.4
+4-14,153,4-30,MOH only,2025,Al Buraymi,Mahdah,wilayat,Asst. Pharmacists,4,3.7
+4-14,153,4-30,MOH only,2025,Al Buraymi,Mahdah,wilayat,Laboratory Technicians,4,3.7
+4-14,153,4-30,MOH only,2025,Al Buraymi,Mahdah,wilayat,Radiographers,1,0.9
+4-14,153,4-30,MOH only,2025,Al Buraymi,Mahdah,wilayat,Physiotherapists,0,0.0
+4-14,153,4-30,MOH only,2025,Al Buraymi,Mahdah,wilayat,Pharmacists,2,1.9
+4-14,153,4-30,MOH only,2025,Al Buraymi,Mahdah,wilayat,Dentists,1,0.9
+4-14,153,4-30,MOH only,2025,Al Buraymi,Mahdah,wilayat,Nurses,29,26.9
+4-14,153,4-30,MOH only,2025,Al Buraymi,Mahdah,wilayat,Doctors,10,9.3
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al-Sunaynah,wilayat,Other Para-Medical Staff,6,47.5
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al-Sunaynah,wilayat,Asst. Pharmacists,0,0.0
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al-Sunaynah,wilayat,Laboratory Technicians,1,7.9
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al-Sunaynah,wilayat,Radiographers,0,0.0
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al-Sunaynah,wilayat,Physiotherapists,0,0.0
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al-Sunaynah,wilayat,Pharmacists,1,7.9
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al-Sunaynah,wilayat,Dentists,0,0.0
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al-Sunaynah,wilayat,Nurses,7,55.4
+4-14,153,4-30,MOH only,2025,Al Buraymi,Al-Sunaynah,wilayat,Doctors,2,15.8
+4-14,153,4-30,MOH only,2025,Al Buraymi,Governorate Total,governorate total,Other Para-Medical Staff,113,8.3
+4-14,153,4-30,MOH only,2025,Al Buraymi,Governorate Total,governorate total,Asst. Pharmacists,20,1.5
+4-14,153,4-30,MOH only,2025,Al Buraymi,Governorate Total,governorate total,Laboratory Technicians,37,2.7
+4-14,153,4-30,MOH only,2025,Al Buraymi,Governorate Total,governorate total,Radiographers,3,0.2
+4-14,153,4-30,MOH only,2025,Al Buraymi,Governorate Total,governorate total,Physiotherapists,5,0.4
+4-14,153,4-30,MOH only,2025,Al Buraymi,Governorate Total,governorate total,Pharmacists,15,1.1
+4-14,153,4-30,MOH only,2025,Al Buraymi,Governorate Total,governorate total,Dentists,7,0.5
+4-14,153,4-30,MOH only,2025,Al Buraymi,Governorate Total,governorate total,Nurses,158,11.7
+4-14,153,4-30,MOH only,2025,Al Buraymi,Governorate Total,governorate total,Doctors,82,6.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Nizwa,wilayat,Other Para-Medical Staff,36,2.4
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Nizwa,wilayat,Asst. Pharmacists,22,1.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Nizwa,wilayat,Laboratory Technicians,31,2.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Nizwa,wilayat,Radiographers,8,0.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Nizwa,wilayat,Physiotherapists,4,0.3
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Nizwa,wilayat,Pharmacists,11,0.7
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Nizwa,wilayat,Dentists,6,0.4
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Nizwa,wilayat,Nurses,129,8.7
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Nizwa,wilayat,Doctors,72,4.8
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bahla,wilayat,Other Para-Medical Staff,15,1.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bahla,wilayat,Asst. Pharmacists,18,1.7
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bahla,wilayat,Laboratory Technicians,21,2.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bahla,wilayat,Radiographers,6,0.6
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bahla,wilayat,Physiotherapists,0,0.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bahla,wilayat,Pharmacists,11,1.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bahla,wilayat,Dentists,6,0.6
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bahla,wilayat,Nurses,97,9.4
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bahla,wilayat,Doctors,67,6.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Adam,wilayat,Other Para-Medical Staff,12,4.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Adam,wilayat,Asst. Pharmacists,6,2.2
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Adam,wilayat,Laboratory Technicians,12,4.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Adam,wilayat,Radiographers,8,3.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Adam,wilayat,Physiotherapists,1,0.4
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Adam,wilayat,Pharmacists,8,3.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Adam,wilayat,Dentists,2,0.7
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Adam,wilayat,Nurses,95,35.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Adam,wilayat,Doctors,33,12.3
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Hamra,wilayat,Other Para-Medical Staff,4,1.2
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Hamra,wilayat,Asst. Pharmacists,6,1.8
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Hamra,wilayat,Laboratory Technicians,3,0.9
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Hamra,wilayat,Radiographers,1,0.3
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Hamra,wilayat,Physiotherapists,0,0.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Hamra,wilayat,Pharmacists,1,0.3
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Hamra,wilayat,Dentists,1,0.3
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Hamra,wilayat,Nurses,29,8.8
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Hamra,wilayat,Doctors,14,4.3
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Manah,wilayat,Other Para-Medical Staff,6,1.8
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Manah,wilayat,Asst. Pharmacists,5,1.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Manah,wilayat,Laboratory Technicians,3,0.9
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Manah,wilayat,Radiographers,1,0.3
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Manah,wilayat,Physiotherapists,0,0.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Manah,wilayat,Pharmacists,2,0.6
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Manah,wilayat,Dentists,1,0.3
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Manah,wilayat,Nurses,23,6.9
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Manah,wilayat,Doctors,11,3.3
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Samail,wilayat,Other Para-Medical Staff,21,2.9
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Samail,wilayat,Asst. Pharmacists,23,3.2
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Samail,wilayat,Laboratory Technicians,26,3.6
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Samail,wilayat,Radiographers,11,1.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Samail,wilayat,Physiotherapists,0,0.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Samail,wilayat,Pharmacists,14,1.9
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Samail,wilayat,Dentists,7,1.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Samail,wilayat,Nurses,75,10.4
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Samail,wilayat,Doctors,73,10.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Izki,wilayat,Other Para-Medical Staff,17,1.8
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Izki,wilayat,Asst. Pharmacists,21,2.2
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Izki,wilayat,Laboratory Technicians,20,2.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Izki,wilayat,Radiographers,8,0.8
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Izki,wilayat,Physiotherapists,1,0.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Izki,wilayat,Pharmacists,10,1.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Izki,wilayat,Dentists,5,0.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Izki,wilayat,Nurses,116,12.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Izki,wilayat,Doctors,52,5.4
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bid bid,wilayat,Other Para-Medical Staff,10,2.2
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bid bid,wilayat,Asst. Pharmacists,9,2.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bid bid,wilayat,Laboratory Technicians,5,1.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bid bid,wilayat,Radiographers,2,0.4
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bid bid,wilayat,Physiotherapists,0,0.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bid bid,wilayat,Pharmacists,2,0.4
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bid bid,wilayat,Dentists,2,0.4
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bid bid,wilayat,Nurses,34,7.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Bid bid,wilayat,Doctors,22,4.9
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Jabal Al Akhder,wilayat,Other Para-Medical Staff,4,3.2
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Jabal Al Akhder,wilayat,Asst. Pharmacists,3,2.4
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Jabal Al Akhder,wilayat,Laboratory Technicians,5,4.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Jabal Al Akhder,wilayat,Radiographers,2,1.6
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Jabal Al Akhder,wilayat,Physiotherapists,0,0.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Jabal Al Akhder,wilayat,Pharmacists,2,1.6
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Jabal Al Akhder,wilayat,Dentists,1,0.8
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Jabal Al Akhder,wilayat,Nurses,33,26.2
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Al Jabal Al Akhder,wilayat,Doctors,10,7.9
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Governorate Total,governorate total,Other Para-Medical Staff,125,2.2
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Governorate Total,governorate total,Asst. Pharmacists,113,2.0
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Governorate Total,governorate total,Laboratory Technicians,126,2.2
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Governorate Total,governorate total,Radiographers,47,0.8
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Governorate Total,governorate total,Physiotherapists,6,0.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Governorate Total,governorate total,Pharmacists,61,1.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Governorate Total,governorate total,Dentists,31,0.5
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Governorate Total,governorate total,Nurses,631,11.1
+4-14,153,4-30,MOH only,2025,Ad Dakhliyah,Governorate Total,governorate total,Doctors,354,6.2
+4-14,154,4-31,MOH only,2025,North Al Batinah,Sohar,wilayat,Other Para-Medical Staff,37,1.3
+4-14,154,4-31,MOH only,2025,North Al Batinah,Sohar,wilayat,Asst. Pharmacists,26,0.9
+4-14,154,4-31,MOH only,2025,North Al Batinah,Sohar,wilayat,Laboratory Technicians,37,1.3
+4-14,154,4-31,MOH only,2025,North Al Batinah,Sohar,wilayat,Radiographers,16,0.5
+4-14,154,4-31,MOH only,2025,North Al Batinah,Sohar,wilayat,Physiotherapists,3,0.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Sohar,wilayat,Pharmacists,18,0.6
+4-14,154,4-31,MOH only,2025,North Al Batinah,Sohar,wilayat,Dentists,10,0.3
+4-14,154,4-31,MOH only,2025,North Al Batinah,Sohar,wilayat,Nurses,238,8.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Sohar,wilayat,Doctors,120,4.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Shinas,wilayat,Other Para-Medical Staff,12,1.3
+4-14,154,4-31,MOH only,2025,North Al Batinah,Shinas,wilayat,Asst. Pharmacists,9,1.0
+4-14,154,4-31,MOH only,2025,North Al Batinah,Shinas,wilayat,Laboratory Technicians,19,2.0
+4-14,154,4-31,MOH only,2025,North Al Batinah,Shinas,wilayat,Radiographers,12,1.3
+4-14,154,4-31,MOH only,2025,North Al Batinah,Shinas,wilayat,Physiotherapists,2,0.2
+4-14,154,4-31,MOH only,2025,North Al Batinah,Shinas,wilayat,Pharmacists,13,1.4
+4-14,154,4-31,MOH only,2025,North Al Batinah,Shinas,wilayat,Dentists,5,0.5
+4-14,154,4-31,MOH only,2025,North Al Batinah,Shinas,wilayat,Nurses,133,14.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Shinas,wilayat,Doctors,60,6.4
+4-14,154,4-31,MOH only,2025,North Al Batinah,Liwa,wilayat,Other Para-Medical Staff,14,2.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Liwa,wilayat,Asst. Pharmacists,9,1.4
+4-14,154,4-31,MOH only,2025,North Al Batinah,Liwa,wilayat,Laboratory Technicians,11,1.7
+4-14,154,4-31,MOH only,2025,North Al Batinah,Liwa,wilayat,Radiographers,6,0.9
+4-14,154,4-31,MOH only,2025,North Al Batinah,Liwa,wilayat,Physiotherapists,2,0.3
+4-14,154,4-31,MOH only,2025,North Al Batinah,Liwa,wilayat,Pharmacists,12,1.8
+4-14,154,4-31,MOH only,2025,North Al Batinah,Liwa,wilayat,Dentists,5,0.8
+4-14,154,4-31,MOH only,2025,North Al Batinah,Liwa,wilayat,Nurses,81,12.4
+4-14,154,4-31,MOH only,2025,North Al Batinah,Liwa,wilayat,Doctors,45,6.9
+4-14,154,4-31,MOH only,2025,North Al Batinah,Saham,wilayat,Other Para-Medical Staff,25,1.4
+4-14,154,4-31,MOH only,2025,North Al Batinah,Saham,wilayat,Asst. Pharmacists,13,0.7
+4-14,154,4-31,MOH only,2025,North Al Batinah,Saham,wilayat,Laboratory Technicians,27,1.5
+4-14,154,4-31,MOH only,2025,North Al Batinah,Saham,wilayat,Radiographers,11,0.6
+4-14,154,4-31,MOH only,2025,North Al Batinah,Saham,wilayat,Physiotherapists,2,0.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Saham,wilayat,Pharmacists,19,1.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Saham,wilayat,Dentists,6,0.3
+4-14,154,4-31,MOH only,2025,North Al Batinah,Saham,wilayat,Nurses,227,12.8
+4-14,154,4-31,MOH only,2025,North Al Batinah,Saham,wilayat,Doctors,97,5.5
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Khaburah,wilayat,Other Para-Medical Staff,24,2.5
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Khaburah,wilayat,Asst. Pharmacists,14,1.5
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Khaburah,wilayat,Laboratory Technicians,18,1.9
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Khaburah,wilayat,Radiographers,12,1.3
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Khaburah,wilayat,Physiotherapists,2,0.2
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Khaburah,wilayat,Pharmacists,11,1.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Khaburah,wilayat,Dentists,5,0.5
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Khaburah,wilayat,Nurses,114,11.9
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Khaburah,wilayat,Doctors,68,7.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Suwayq,wilayat,Other Para-Medical Staff,24,1.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Suwayq,wilayat,Asst. Pharmacists,32,1.5
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Suwayq,wilayat,Laboratory Technicians,26,1.2
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Suwayq,wilayat,Radiographers,14,0.7
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Suwayq,wilayat,Physiotherapists,1,0.0
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Suwayq,wilayat,Pharmacists,15,0.7
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Suwayq,wilayat,Dentists,9,0.4
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Suwayq,wilayat,Nurses,226,10.6
+4-14,154,4-31,MOH only,2025,North Al Batinah,Al Suwayq,wilayat,Doctors,114,5.3
+4-14,154,4-31,MOH only,2025,North Al Batinah,Governorate Total,governorate total,Other Para-Medical Staff,136,1.4
+4-14,154,4-31,MOH only,2025,North Al Batinah,Governorate Total,governorate total,Asst. Pharmacists,103,1.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Governorate Total,governorate total,Laboratory Technicians,138,1.5
+4-14,154,4-31,MOH only,2025,North Al Batinah,Governorate Total,governorate total,Radiographers,71,0.8
+4-14,154,4-31,MOH only,2025,North Al Batinah,Governorate Total,governorate total,Physiotherapists,12,0.1
+4-14,154,4-31,MOH only,2025,North Al Batinah,Governorate Total,governorate total,Pharmacists,88,0.9
+4-14,154,4-31,MOH only,2025,North Al Batinah,Governorate Total,governorate total,Dentists,40,0.4
+4-14,154,4-31,MOH only,2025,North Al Batinah,Governorate Total,governorate total,Nurses,1019,10.8
+4-14,154,4-31,MOH only,2025,North Al Batinah,Governorate Total,governorate total,Doctors,474,5.0
+4-14,154,4-31,MOH only,2025,South Al Batinah,Ar Rustaq,wilayat,Other Para-Medical Staff,78,5.5
+4-14,154,4-31,MOH only,2025,South Al Batinah,Ar Rustaq,wilayat,Asst. Pharmacists,17,1.2
+4-14,154,4-31,MOH only,2025,South Al Batinah,Ar Rustaq,wilayat,Laboratory Technicians,27,1.9
+4-14,154,4-31,MOH only,2025,South Al Batinah,Ar Rustaq,wilayat,Radiographers,10,0.7
+4-14,154,4-31,MOH only,2025,South Al Batinah,Ar Rustaq,wilayat,Physiotherapists,1,0.1
+4-14,154,4-31,MOH only,2025,South Al Batinah,Ar Rustaq,wilayat,Pharmacists,21,1.5
+4-14,154,4-31,MOH only,2025,South Al Batinah,Ar Rustaq,wilayat,Dentists,12,0.8
+4-14,154,4-31,MOH only,2025,South Al Batinah,Ar Rustaq,wilayat,Nurses,195,13.8
+4-14,154,4-31,MOH only,2025,South Al Batinah,Ar Rustaq,wilayat,Doctors,95,6.7
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Awabi,wilayat,Other Para-Medical Staff,9,4.2
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Awabi,wilayat,Asst. Pharmacists,4,1.9
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Awabi,wilayat,Laboratory Technicians,4,1.9
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Awabi,wilayat,Radiographers,1,0.5
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Awabi,wilayat,Physiotherapists,0,0.0
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Awabi,wilayat,Pharmacists,5,2.3
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Awabi,wilayat,Dentists,2,0.9
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Awabi,wilayat,Nurses,42,19.7
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Awabi,wilayat,Doctors,18,8.4
+4-14,154,4-31,MOH only,2025,South Al Batinah,Nakhal,wilayat,Other Para-Medical Staff,20,6.0
+4-14,154,4-31,MOH only,2025,South Al Batinah,Nakhal,wilayat,Asst. Pharmacists,7,2.1
+4-14,154,4-31,MOH only,2025,South Al Batinah,Nakhal,wilayat,Laboratory Technicians,7,2.1
+4-14,154,4-31,MOH only,2025,South Al Batinah,Nakhal,wilayat,Radiographers,1,0.3
+4-14,154,4-31,MOH only,2025,South Al Batinah,Nakhal,wilayat,Physiotherapists,0,0.0
+4-14,154,4-31,MOH only,2025,South Al Batinah,Nakhal,wilayat,Pharmacists,7,2.1
+4-14,154,4-31,MOH only,2025,South Al Batinah,Nakhal,wilayat,Dentists,2,0.6
+4-14,154,4-31,MOH only,2025,South Al Batinah,Nakhal,wilayat,Nurses,62,18.5
+4-14,154,4-31,MOH only,2025,South Al Batinah,Nakhal,wilayat,Doctors,21,6.3
+4-14,154,4-31,MOH only,2025,South Al Batinah,Wadi Al Maawil,wilayat,Other Para-Medical Staff,13,5.7
+4-14,154,4-31,MOH only,2025,South Al Batinah,Wadi Al Maawil,wilayat,Asst. Pharmacists,6,2.6
+4-14,154,4-31,MOH only,2025,South Al Batinah,Wadi Al Maawil,wilayat,Laboratory Technicians,4,1.8
+4-14,154,4-31,MOH only,2025,South Al Batinah,Wadi Al Maawil,wilayat,Radiographers,1,0.4
+4-14,154,4-31,MOH only,2025,South Al Batinah,Wadi Al Maawil,wilayat,Physiotherapists,0,0.0
+4-14,154,4-31,MOH only,2025,South Al Batinah,Wadi Al Maawil,wilayat,Pharmacists,2,0.9
+4-14,154,4-31,MOH only,2025,South Al Batinah,Wadi Al Maawil,wilayat,Dentists,1,0.4
+4-14,154,4-31,MOH only,2025,South Al Batinah,Wadi Al Maawil,wilayat,Nurses,30,13.1
+4-14,154,4-31,MOH only,2025,South Al Batinah,Wadi Al Maawil,wilayat,Doctors,13,5.7
+4-14,154,4-31,MOH only,2025,South Al Batinah,Barka,wilayat,Other Para-Medical Staff,68,2.7
+4-14,154,4-31,MOH only,2025,South Al Batinah,Barka,wilayat,Asst. Pharmacists,24,1.0
+4-14,154,4-31,MOH only,2025,South Al Batinah,Barka,wilayat,Laboratory Technicians,29,1.2
+4-14,154,4-31,MOH only,2025,South Al Batinah,Barka,wilayat,Radiographers,11,0.4
+4-14,154,4-31,MOH only,2025,South Al Batinah,Barka,wilayat,Physiotherapists,1,0.0
+4-14,154,4-31,MOH only,2025,South Al Batinah,Barka,wilayat,Pharmacists,14,0.6
+4-14,154,4-31,MOH only,2025,South Al Batinah,Barka,wilayat,Dentists,9,0.4
+4-14,154,4-31,MOH only,2025,South Al Batinah,Barka,wilayat,Nurses,147,5.9
+4-14,154,4-31,MOH only,2025,South Al Batinah,Barka,wilayat,Doctors,83,3.3
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Musanaah,wilayat,Other Para-Medical Staff,56,4.8
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Musanaah,wilayat,Asst. Pharmacists,17,1.4
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Musanaah,wilayat,Laboratory Technicians,20,1.7
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Musanaah,wilayat,Radiographers,11,0.9
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Musanaah,wilayat,Physiotherapists,1,0.1
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Musanaah,wilayat,Pharmacists,29,2.5
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Musanaah,wilayat,Dentists,7,0.6
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Musanaah,wilayat,Nurses,119,10.1
+4-14,154,4-31,MOH only,2025,South Al Batinah,Al Musanaah,wilayat,Doctors,88,7.5
+4-14,154,4-31,MOH only,2025,South Al Batinah,Governorate Total,governorate total,Other Para-Medical Staff,244,4.2
+4-14,154,4-31,MOH only,2025,South Al Batinah,Governorate Total,governorate total,Asst. Pharmacists,75,1.3
+4-14,154,4-31,MOH only,2025,South Al Batinah,Governorate Total,governorate total,Laboratory Technicians,91,1.6
+4-14,154,4-31,MOH only,2025,South Al Batinah,Governorate Total,governorate total,Radiographers,35,0.6
+4-14,154,4-31,MOH only,2025,South Al Batinah,Governorate Total,governorate total,Physiotherapists,3,0.1
+4-14,154,4-31,MOH only,2025,South Al Batinah,Governorate Total,governorate total,Pharmacists,78,1.3
+4-14,154,4-31,MOH only,2025,South Al Batinah,Governorate Total,governorate total,Dentists,33,0.6
+4-14,154,4-31,MOH only,2025,South Al Batinah,Governorate Total,governorate total,Nurses,595,10.2
+4-14,154,4-31,MOH only,2025,South Al Batinah,Governorate Total,governorate total,Doctors,318,5.4
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Sur,wilayat,Other Para-Medical Staff,65,5.0
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Sur,wilayat,Asst. Pharmacists,13,1.0
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Sur,wilayat,Laboratory Technicians,22,1.7
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Sur,wilayat,Radiographers,11,0.8
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Sur,wilayat,Physiotherapists,2,0.2
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Sur,wilayat,Pharmacists,24,1.9
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Sur,wilayat,Dentists,9,0.7
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Sur,wilayat,Nurses,135,10.4
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Sur,wilayat,Doctors,81,6.3
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Al Kamil Wa Al Wafi,wilayat,Other Para-Medical Staff,39,8.4
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Al Kamil Wa Al Wafi,wilayat,Asst. Pharmacists,10,2.2
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Al Kamil Wa Al Wafi,wilayat,Laboratory Technicians,10,2.2
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Al Kamil Wa Al Wafi,wilayat,Radiographers,3,0.6
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Al Kamil Wa Al Wafi,wilayat,Physiotherapists,2,0.4
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Al Kamil Wa Al Wafi,wilayat,Pharmacists,7,1.5
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Al Kamil Wa Al Wafi,wilayat,Dentists,4,0.9
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Al Kamil Wa Al Wafi,wilayat,Nurses,66,14.3
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Al Kamil Wa Al Wafi,wilayat,Doctors,26,5.6
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Hasan,wilayat,Other Para-Medical Staff,43,7.7
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Hasan,wilayat,Asst. Pharmacists,10,1.8
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Hasan,wilayat,Laboratory Technicians,23,4.1
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Hasan,wilayat,Radiographers,13,2.3
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Hasan,wilayat,Physiotherapists,6,1.1
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Hasan,wilayat,Pharmacists,16,2.8
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Hasan,wilayat,Dentists,4,0.7
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Hasan,wilayat,Nurses,149,26.5
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Hasan,wilayat,Doctors,56,10.0
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Ali,wilayat,Other Para-Medical Staff,67,5.3
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Ali,wilayat,Asst. Pharmacists,20,1.6
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Ali,wilayat,Laboratory Technicians,23,1.8
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Ali,wilayat,Radiographers,10,0.8
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Ali,wilayat,Physiotherapists,2,0.2
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Ali,wilayat,Pharmacists,19,1.5
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Ali,wilayat,Dentists,9,0.7
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Ali,wilayat,Nurses,157,12.5
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Jaalan Bani Bu Ali,wilayat,Doctors,85,6.8
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Masirah,wilayat,Other Para-Medical Staff,29,16.8
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Masirah,wilayat,Asst. Pharmacists,7,4.1
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Masirah,wilayat,Laboratory Technicians,13,7.6
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Masirah,wilayat,Radiographers,11,6.4
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Masirah,wilayat,Physiotherapists,5,2.9
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Masirah,wilayat,Pharmacists,3,1.7
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Masirah,wilayat,Dentists,2,1.2
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Masirah,wilayat,Nurses,85,49.4
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Masirah,wilayat,Doctors,36,20.9
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Governorate Total,governorate total,Other Para-Medical Staff,243,6.5
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Governorate Total,governorate total,Asst. Pharmacists,60,1.6
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Governorate Total,governorate total,Laboratory Technicians,91,2.4
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Governorate Total,governorate total,Radiographers,48,1.3
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Governorate Total,governorate total,Physiotherapists,17,0.5
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Governorate Total,governorate total,Pharmacists,69,1.8
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Governorate Total,governorate total,Dentists,28,0.7
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Governorate Total,governorate total,Nurses,592,15.8
+4-14,155,4-32,MOH only,2025,South Ash Sharqiyah,Governorate Total,governorate total,Doctors,284,7.6
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Ibra,wilayat,Other Para-Medical Staff,23,4.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Ibra,wilayat,Asst. Pharmacists,3,0.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Ibra,wilayat,Laboratory Technicians,8,1.4
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Ibra,wilayat,Radiographers,2,0.3
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Ibra,wilayat,Physiotherapists,3,0.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Ibra,wilayat,Pharmacists,6,1.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Ibra,wilayat,Dentists,4,0.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Ibra,wilayat,Nurses,23,4.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Ibra,wilayat,Doctors,16,2.8
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Mudaybi,wilayat,Other Para-Medical Staff,49,5.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Mudaybi,wilayat,Asst. Pharmacists,17,1.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Mudaybi,wilayat,Laboratory Technicians,17,1.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Mudaybi,wilayat,Radiographers,5,0.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Mudaybi,wilayat,Physiotherapists,0,0.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Mudaybi,wilayat,Pharmacists,8,0.8
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Mudaybi,wilayat,Dentists,4,0.4
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Mudaybi,wilayat,Nurses,88,8.9
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Mudaybi,wilayat,Doctors,40,4.1
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Bidiyah,wilayat,Other Para-Medical Staff,23,4.4
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Bidiyah,wilayat,Asst. Pharmacists,10,1.9
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Bidiyah,wilayat,Laboratory Technicians,10,1.9
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Bidiyah,wilayat,Radiographers,4,0.8
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Bidiyah,wilayat,Physiotherapists,0,0.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Bidiyah,wilayat,Pharmacists,5,1.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Bidiyah,wilayat,Dentists,2,0.4
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Bidiyah,wilayat,Nurses,49,9.3
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Bidiyah,wilayat,Doctors,20,3.8
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Qabil,wilayat,Other Para-Medical Staff,15,5.1
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Qabil,wilayat,Asst. Pharmacists,7,2.4
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Qabil,wilayat,Laboratory Technicians,6,2.1
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Qabil,wilayat,Radiographers,0,0.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Qabil,wilayat,Physiotherapists,0,0.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Qabil,wilayat,Pharmacists,2,0.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Qabil,wilayat,Dentists,1,0.3
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Qabil,wilayat,Nurses,22,7.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Al Qabil,wilayat,Doctors,10,3.4
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Wadi Bani Khalid,wilayat,Other Para-Medical Staff,11,7.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Wadi Bani Khalid,wilayat,Asst. Pharmacists,4,2.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Wadi Bani Khalid,wilayat,Laboratory Technicians,4,2.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Wadi Bani Khalid,wilayat,Radiographers,4,2.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Wadi Bani Khalid,wilayat,Physiotherapists,0,0.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Wadi Bani Khalid,wilayat,Pharmacists,1,0.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Wadi Bani Khalid,wilayat,Dentists,1,0.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Wadi Bani Khalid,wilayat,Nurses,27,18.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Wadi Bani Khalid,wilayat,Doctors,8,5.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Dima Wa At Taiyyin,wilayat,Other Para-Medical Staff,30,9.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Dima Wa At Taiyyin,wilayat,Asst. Pharmacists,13,4.1
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Dima Wa At Taiyyin,wilayat,Laboratory Technicians,11,3.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Dima Wa At Taiyyin,wilayat,Radiographers,4,1.3
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Dima Wa At Taiyyin,wilayat,Physiotherapists,0,0.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Dima Wa At Taiyyin,wilayat,Pharmacists,5,1.6
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Dima Wa At Taiyyin,wilayat,Dentists,2,0.6
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Dima Wa At Taiyyin,wilayat,Nurses,62,19.6
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Dima Wa At Taiyyin,wilayat,Doctors,28,8.8
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Sinaw,wilayat,Other Para-Medical Staff,10,2.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Sinaw,wilayat,Asst. Pharmacists,2,0.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Sinaw,wilayat,Laboratory Technicians,4,1.1
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Sinaw,wilayat,Radiographers,0,0.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Sinaw,wilayat,Physiotherapists,0,0.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Sinaw,wilayat,Pharmacists,1,0.3
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Sinaw,wilayat,Dentists,1,0.3
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Sinaw,wilayat,Nurses,14,3.8
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Sinaw,wilayat,Doctors,5,1.3
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Governorate Total,governorate total,Other Para-Medical Staff,161,5.0
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Governorate Total,governorate total,Asst. Pharmacists,56,1.7
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Governorate Total,governorate total,Laboratory Technicians,60,1.9
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Governorate Total,governorate total,Radiographers,19,0.6
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Governorate Total,governorate total,Physiotherapists,3,0.1
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Governorate Total,governorate total,Pharmacists,28,0.9
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Governorate Total,governorate total,Dentists,15,0.5
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Governorate Total,governorate total,Nurses,285,8.9
+4-14,155,4-32,MOH only,2025,North Ash Sharqiyah,Governorate Total,governorate total,Doctors,127,4.0
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Ibri,wilayat,Other Para-Medical Staff,51,2.7
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Ibri,wilayat,Asst. Pharmacists,41,2.2
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Ibri,wilayat,Laboratory Technicians,38,2.0
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Ibri,wilayat,Radiographers,10,0.5
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Ibri,wilayat,Physiotherapists,4,0.2
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Ibri,wilayat,Pharmacists,25,1.3
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Ibri,wilayat,Dentists,14,0.7
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Ibri,wilayat,Nurses,358,19.0
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Ibri,wilayat,Doctors,110,5.8
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Yanqul,wilayat,Other Para-Medical Staff,13,4.2
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Yanqul,wilayat,Asst. Pharmacists,13,4.2
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Yanqul,wilayat,Laboratory Technicians,15,4.9
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Yanqul,wilayat,Radiographers,8,2.6
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Yanqul,wilayat,Physiotherapists,0,0.0
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Yanqul,wilayat,Pharmacists,6,2.0
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Yanqul,wilayat,Dentists,4,1.3
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Yanqul,wilayat,Nurses,108,35.3
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Yanqul,wilayat,Doctors,41,13.4
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Dank,wilayat,Other Para-Medical Staff,5,1.8
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Dank,wilayat,Asst. Pharmacists,11,4.0
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Dank,wilayat,Laboratory Technicians,10,3.7
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Dank,wilayat,Radiographers,4,1.5
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Dank,wilayat,Physiotherapists,0,0.0
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Dank,wilayat,Pharmacists,0,0.0
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Dank,wilayat,Dentists,1,0.4
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Dank,wilayat,Nurses,64,23.4
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Dank,wilayat,Doctors,22,8.0
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Governorate Total,governorate total,Other Para-Medical Staff,69,2.8
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Governorate Total,governorate total,Asst. Pharmacists,65,2.6
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Governorate Total,governorate total,Laboratory Technicians,63,2.6
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Governorate Total,governorate total,Radiographers,22,0.9
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Governorate Total,governorate total,Physiotherapists,4,0.2
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Governorate Total,governorate total,Pharmacists,31,1.3
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Governorate Total,governorate total,Dentists,19,0.8
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Governorate Total,governorate total,Nurses,530,21.5
+4-14,156,4-33,MOH only,2025,Adh Dhahirah,Governorate Total,governorate total,Doctors,173,7.0
+4-14,156,4-33,MOH only,2025,Al Wusta,Hayma,wilayat,Other Para-Medical Staff,16,11.1
+4-14,156,4-33,MOH only,2025,Al Wusta,Hayma,wilayat,Asst. Pharmacists,9,6.2
+4-14,156,4-33,MOH only,2025,Al Wusta,Hayma,wilayat,Laboratory Technicians,11,7.6
+4-14,156,4-33,MOH only,2025,Al Wusta,Hayma,wilayat,Radiographers,6,4.2
+4-14,156,4-33,MOH only,2025,Al Wusta,Hayma,wilayat,Physiotherapists,1,0.7
+4-14,156,4-33,MOH only,2025,Al Wusta,Hayma,wilayat,Pharmacists,5,3.5
+4-14,156,4-33,MOH only,2025,Al Wusta,Hayma,wilayat,Dentists,2,1.4
+4-14,156,4-33,MOH only,2025,Al Wusta,Hayma,wilayat,Nurses,52,36.1
+4-14,156,4-33,MOH only,2025,Al Wusta,Hayma,wilayat,Doctors,26,18.0
+4-14,156,4-33,MOH only,2025,Al Wusta,Muhut,wilayat,Other Para-Medical Staff,23,11.4
+4-14,156,4-33,MOH only,2025,Al Wusta,Muhut,wilayat,Asst. Pharmacists,9,4.5
+4-14,156,4-33,MOH only,2025,Al Wusta,Muhut,wilayat,Laboratory Technicians,8,4.0
+4-14,156,4-33,MOH only,2025,Al Wusta,Muhut,wilayat,Radiographers,4,2.0
+4-14,156,4-33,MOH only,2025,Al Wusta,Muhut,wilayat,Physiotherapists,1,0.5
+4-14,156,4-33,MOH only,2025,Al Wusta,Muhut,wilayat,Pharmacists,6,3.0
+4-14,156,4-33,MOH only,2025,Al Wusta,Muhut,wilayat,Dentists,2,1.0
+4-14,156,4-33,MOH only,2025,Al Wusta,Muhut,wilayat,Nurses,51,25.4
+4-14,156,4-33,MOH only,2025,Al Wusta,Muhut,wilayat,Doctors,21,10.4
+4-14,156,4-33,MOH only,2025,Al Wusta,Ad Duqm,wilayat,Other Para-Medical Staff,27,11.5
+4-14,156,4-33,MOH only,2025,Al Wusta,Ad Duqm,wilayat,Asst. Pharmacists,8,3.4
+4-14,156,4-33,MOH only,2025,Al Wusta,Ad Duqm,wilayat,Laboratory Technicians,9,3.8
+4-14,156,4-33,MOH only,2025,Al Wusta,Ad Duqm,wilayat,Radiographers,4,1.7
+4-14,156,4-33,MOH only,2025,Al Wusta,Ad Duqm,wilayat,Physiotherapists,1,0.4
+4-14,156,4-33,MOH only,2025,Al Wusta,Ad Duqm,wilayat,Pharmacists,5,2.1
+4-14,156,4-33,MOH only,2025,Al Wusta,Ad Duqm,wilayat,Dentists,2,0.8
+4-14,156,4-33,MOH only,2025,Al Wusta,Ad Duqm,wilayat,Nurses,41,17.4
+4-14,156,4-33,MOH only,2025,Al Wusta,Ad Duqm,wilayat,Doctors,18,7.6
+4-14,156,4-33,MOH only,2025,Al Wusta,Al Jazer,wilayat,Other Para-Medical Staff,28,47.1
+4-14,156,4-33,MOH only,2025,Al Wusta,Al Jazer,wilayat,Asst. Pharmacists,10,16.8
+4-14,156,4-33,MOH only,2025,Al Wusta,Al Jazer,wilayat,Laboratory Technicians,6,10.1
+4-14,156,4-33,MOH only,2025,Al Wusta,Al Jazer,wilayat,Radiographers,2,3.4
+4-14,156,4-33,MOH only,2025,Al Wusta,Al Jazer,wilayat,Physiotherapists,0,0.0
+4-14,156,4-33,MOH only,2025,Al Wusta,Al Jazer,wilayat,Pharmacists,2,3.4
+4-14,156,4-33,MOH only,2025,Al Wusta,Al Jazer,wilayat,Dentists,1,1.7
+4-14,156,4-33,MOH only,2025,Al Wusta,Al Jazer,wilayat,Nurses,37,62.2
+4-14,156,4-33,MOH only,2025,Al Wusta,Al Jazer,wilayat,Doctors,16,26.9
+4-14,156,4-33,MOH only,2025,Al Wusta,Governorate Total,governorate total,Other Para-Medical Staff,94,14.7
+4-14,156,4-33,MOH only,2025,Al Wusta,Governorate Total,governorate total,Asst. Pharmacists,36,5.6
+4-14,156,4-33,MOH only,2025,Al Wusta,Governorate Total,governorate total,Laboratory Technicians,34,5.3
+4-14,156,4-33,MOH only,2025,Al Wusta,Governorate Total,governorate total,Radiographers,16,2.5
+4-14,156,4-33,MOH only,2025,Al Wusta,Governorate Total,governorate total,Physiotherapists,3,0.5
+4-14,156,4-33,MOH only,2025,Al Wusta,Governorate Total,governorate total,Pharmacists,18,2.8
+4-14,156,4-33,MOH only,2025,Al Wusta,Governorate Total,governorate total,Dentists,7,1.1
+4-14,156,4-33,MOH only,2025,Al Wusta,Governorate Total,governorate total,Nurses,181,28.3
+4-14,156,4-33,MOH only,2025,Al Wusta,Governorate Total,governorate total,Doctors,81,12.7

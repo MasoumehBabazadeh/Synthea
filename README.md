@@ -28,7 +28,11 @@ using Oman-specific surveys, population data and explicit simulation assumptions
   veterans, homelessness, US social-needs questionnaires...) or replaced -
   see [docs/MODULES.md](docs/MODULES.md).
 
-**Care teams are enabled by default.** Diagnosed patients can see named nurses,
+**Care teams are enabled by default.** Every encounter is attributed to an MOH
+institution, clinic and clinician of the owning specialty, using the 273 institutions,
+clinic visits, beds and workforce of the **MOH Annual Health Report 2025**: see
+[the care network](docs/CARE_NETWORK.md) for the rules, the assumptions and the
+comparison with the report. Diagnosed patients can see named nurses,
 dietitians and specialist physicians during simulation. Start with
 [care teams and referral settings](docs/CARE_TEAMS.md) for the 40 configured
 pathways, clinical effects and joins. See [care calibration](docs/CARE_CALIBRATION.md)
@@ -72,12 +76,15 @@ output/
   csv/                       native tables, care teams, referrals and ground truth
   engine.json                actual and expected SHA-256 and extension hash
   care_roster.json           network staffing totals including unused sites
-  care_events.ndjson         patient-level referral and encounter IDs
+  care_network.json          MOH institutions, clinics, posts and routing tables used
+  care_events.ndjson         patient-level clinic, care team and referral records
   care_pathways.json         care scenario used for this run
   fhir/  json/  ccda/        R4 bundles, module histories and clinical documents
   notes/  symptoms/  text/  text_encounters/
   validation/                validation_report.md, validation_prevalence.csv,
-                             validation_population_pyramid.csv
+                             validation_population_pyramid.csv,
+                             care_delivery.csv (clinic use vs the MOH report),
+                             utilisation.csv (visits, births, episodes per person vs the report)
   dashboard/                 epidemiology_dashboard.html (+ .json, disease_prevalence_adults.csv)
   module_manifest.json       what was done to every module
   run_summary.json
@@ -169,6 +176,7 @@ python -m omansynth validate  --csv output/csv          # re-run validation on a
 python -m omansynth dashboard --csv output/csv          # epidemiological check dashboard (HTML)
 python -m omansynth build                               # only write overlay + modules to build/manual/ (inspection)
 python -m omansynth calibrate -p 4000 --iterations 2    # refit calibration factors
+python -m omansynth calibrate-utilisation -p 2000 --seeds $(seq 401 420) --workers 6   # refit births, visits, referrals, outpatient episodes (docs/UTILISATION.md)
 python -m omansynth prepare-data                        # re-derive the 2025 population pyramid
 python scripts/generate_docs.py                         # regenerate docs/PARAMETERS.md & MODULES.md
 java/build.sh                                           # rebuild the simulation and exporter jar

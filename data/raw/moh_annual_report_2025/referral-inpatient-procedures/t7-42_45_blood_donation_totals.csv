@@ -1,0 +1,88 @@
+table_no,pdf_page,report_page,year,coverage,unit,measure,value
+7-42,285,7-78,2025,MOH,national,total_donation_cases,84805
+7-42,285,7-78,2025,MOH,national,pct_omani_donation_cases,82.6
+7-42,285,7-78,2025,MOH,national,deferred_units_pre_donation,18414
+7-42,285,7-78,2024,MOH,national,total_donation_cases,83609
+7-42,285,7-78,2024,MOH,national,pct_omani_donation_cases,82.7
+7-42,285,7-78,2024,MOH,national,deferred_units_pre_donation,17892
+7-42,285,7-78,2023,MOH,national,total_donation_cases,81182
+7-42,285,7-78,2023,MOH,national,pct_omani_donation_cases,81.8
+7-42,285,7-78,2023,MOH,national,deferred_units_pre_donation,16591
+7-42,285,7-78,2022,MOH,national,total_donation_cases,79721
+7-42,285,7-78,2022,MOH,national,pct_omani_donation_cases,83
+7-42,285,7-78,2022,MOH,national,deferred_units_pre_donation,16521
+7-42,285,7-78,2021,MOH,national,total_donation_cases,67884
+7-42,285,7-78,2021,MOH,national,pct_omani_donation_cases,81.6
+7-42,285,7-78,2021,MOH,national,deferred_units_pre_donation,14053
+7-42,285,7-78,2020,MOH,national,total_donation_cases,61679
+7-42,285,7-78,2020,MOH,national,pct_omani_donation_cases,81.3
+7-42,285,7-78,2020,MOH,national,deferred_units_pre_donation,15283
+7-42,285,7-78,2019,MOH,national,total_donation_cases,59048
+7-42,285,7-78,2019,MOH,national,pct_omani_donation_cases,83.2
+7-42,285,7-78,2019,MOH,national,deferred_units_pre_donation,17580
+7-42,285,7-78,2018,MOH,national,total_donation_cases,63044
+7-42,285,7-78,2018,MOH,national,pct_omani_donation_cases,81.8
+7-42,285,7-78,2018,MOH,national,deferred_units_pre_donation,19607
+7-42,285,7-78,2017,MOH,national,total_donation_cases,55533
+7-42,285,7-78,2017,MOH,national,pct_omani_donation_cases,81.6
+7-42,285,7-78,2017,MOH,national,deferred_units_pre_donation,19046
+7-42,285,7-78,2016,MOH,national,total_donation_cases,57787
+7-42,285,7-78,2016,MOH,national,pct_omani_donation_cases,80.0
+7-42,285,7-78,2016,MOH,national,deferred_units_pre_donation,14071
+7-42,285,7-78,2015,MOH,national,total_donation_cases,55702
+7-42,285,7-78,2015,MOH,national,pct_omani_donation_cases,80.4
+7-42,285,7-78,2015,MOH,national,deferred_units_pre_donation,14475
+7-42,285,7-78,2010,MOH,national,total_donation_cases,46704
+7-42,285,7-78,2010,MOH,national,pct_omani_donation_cases,76.7
+7-42,285,7-78,2010,MOH,national,deferred_units_pre_donation,7068
+7-42,285,7-78,2005,MOH,national,total_donation_cases,34289
+7-42,285,7-78,2005,MOH,national,pct_omani_donation_cases,80.2
+7-42,285,7-78,2005,MOH,national,deferred_units_pre_donation,3852
+7-43,286,7-79,2025,MOH,Adh Dhahirah,donation_cases_omani,2827
+7-43,287,7-80,2025,MOH,Adh Dhahirah,donation_cases_non_omani,92
+7-43,287,7-80,2025,MOH,Adh Dhahirah,donation_cases_total,2919
+7-43,286,7-79,2025,MOH,Ash Sharqiyah North,donation_cases_omani,3101
+7-43,287,7-80,2025,MOH,Ash Sharqiyah North,donation_cases_non_omani,128
+7-43,287,7-80,2025,MOH,Ash Sharqiyah North,donation_cases_total,3229
+7-43,286,7-79,2025,MOH,Ash Sharqiyah South,donation_cases_omani,3451
+7-43,287,7-80,2025,MOH,Ash Sharqiyah South,donation_cases_non_omani,342
+7-43,287,7-80,2025,MOH,Ash Sharqiyah South,donation_cases_total,3793
+7-43,286,7-79,2025,MOH,Al Batinah South,donation_cases_omani,4108
+7-43,287,7-80,2025,MOH,Al Batinah South,donation_cases_non_omani,327
+7-43,287,7-80,2025,MOH,Al Batinah South,donation_cases_total,4435
+7-43,286,7-79,2025,MOH,Al Batinah North,donation_cases_omani,12485
+7-43,287,7-80,2025,MOH,Al Batinah North,donation_cases_non_omani,1579
+7-43,287,7-80,2025,MOH,Al Batinah North,donation_cases_total,14064
+7-43,286,7-79,2025,MOH,Ad Dakhliyah,donation_cases_omani,5575
+7-43,287,7-80,2025,MOH,Ad Dakhliyah,donation_cases_non_omani,373
+7-43,287,7-80,2025,MOH,Ad Dakhliyah,donation_cases_total,5948
+7-43,286,7-79,2025,MOH,Al Buraymi,donation_cases_omani,1182
+7-43,287,7-80,2025,MOH,Al Buraymi,donation_cases_non_omani,220
+7-43,287,7-80,2025,MOH,Al Buraymi,donation_cases_total,1402
+7-43,286,7-79,2025,MOH,Musandam,donation_cases_omani,728
+7-43,287,7-80,2025,MOH,Musandam,donation_cases_non_omani,178
+7-43,287,7-80,2025,MOH,Musandam,donation_cases_total,906
+7-43,286,7-79,2025,MOH,Dhofar,donation_cases_omani,3948
+7-43,287,7-80,2025,MOH,Dhofar,donation_cases_non_omani,1892
+7-43,287,7-80,2025,MOH,Dhofar,donation_cases_total,5840
+7-43,286,7-79,2025,MOH,Muscat,donation_cases_omani,32556
+7-43,287,7-80,2025,MOH,Muscat,donation_cases_non_omani,9544
+7-43,287,7-80,2025,MOH,Muscat,donation_cases_total,42100
+7-43,286,7-79,2025,MOH,Total,donation_cases_omani,70064
+7-43,287,7-80,2025,MOH,Total,donation_cases_non_omani,14741
+7-43,287,7-80,2025,MOH,Total,donation_cases_total,84805
+7-44,288,7-81,2025,MOH,Total,attendance_for_blood_donation,103219
+7-44,288,7-81,2025,MOH,Total,deferred_pre_donation_total,18414
+7-44,288,7-81,2025,MOH,Total,deferred_low_hemoglobin,4036
+7-44,288,7-81,2025,MOH,Total,deferred_travel_from_high_risk_region,1380
+7-44,288,7-81,2025,MOH,Total,deferred_medical_condition,4760
+7-44,288,7-81,2025,MOH,Total,deferred_high_risk_behavior,199
+7-44,288,7-81,2025,MOH,Total,deferred_others,8039
+7-45,289,7-82,2025,MOH,Total,donation_cases,84805
+7-45,289,7-82,2025,MOH,Total,deferred_post_donation_total,2378
+7-45,289,7-82,2025,MOH,Total,deferred_post_HBsAg,106
+7-45,289,7-82,2025,MOH,Total,deferred_post_AntiHBc,2198
+7-45,289,7-82,2025,MOH,Total,deferred_post_HCV,1
+7-45,289,7-82,2025,MOH,Total,deferred_post_Syphilis_TP,87
+7-45,289,7-82,2025,MOH,Total,deferred_post_HIV,23
+7-45,289,7-82,2025,MOH,Total,deferred_post_others,2

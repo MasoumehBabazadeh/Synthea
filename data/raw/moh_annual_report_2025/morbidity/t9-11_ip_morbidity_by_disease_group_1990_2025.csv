@@ -1,0 +1,361 @@
+table_no,pdf_page,report_page,year,disease_group,row_type,parent_group,measure,value,value_as_printed
+9-11,447,9-22,2025,Communicable Diseases,group,,rate_per_10000_population,63,63
+9-11,447,9-22,2025,Communicable Diseases,group,,pct_of_total_discharges,12.2,12.2%
+9-11,447,9-22,2024,Communicable Diseases,group,,rate_per_10000_population,68,68
+9-11,447,9-22,2024,Communicable Diseases,group,,pct_of_total_discharges,12.6,12.6%
+9-11,447,9-22,2020,Communicable Diseases,group,,rate_per_10000_population,58,58
+9-11,447,9-22,2020,Communicable Diseases,group,,pct_of_total_discharges,11.8,11.8%
+9-11,447,9-22,2015,Communicable Diseases,group,,rate_per_10000_population,130,130
+9-11,447,9-22,2015,Communicable Diseases,group,,pct_of_total_discharges,16.6,16.6%
+9-11,447,9-22,2010,Communicable Diseases,group,,rate_per_10000_population,149,149
+9-11,447,9-22,2010,Communicable Diseases,group,,pct_of_total_discharges,18.0,18.0%
+9-11,447,9-22,2005,Communicable Diseases,group,,rate_per_10000_population,152,152
+9-11,447,9-22,2005,Communicable Diseases,group,,pct_of_total_discharges,17.3,17.3%
+9-11,447,9-22,2000,Communicable Diseases,group,,rate_per_10000_population,196,196
+9-11,447,9-22,2000,Communicable Diseases,group,,pct_of_total_discharges,20.9,20.9%
+9-11,447,9-22,1995,Communicable Diseases,group,,rate_per_10000_population,239,239
+9-11,447,9-22,1995,Communicable Diseases,group,,pct_of_total_discharges,22.6,22.6%
+9-11,447,9-22,1990,Communicable Diseases,group,,rate_per_10000_population,250,250
+9-11,447,9-22,1990,Communicable Diseases,group,,pct_of_total_discharges,21.4,21.4%
+9-11,447,9-22,2025,Airborne infection,sub,Communicable Diseases,rate_per_10000_population,53,53
+9-11,447,9-22,2025,Airborne infection,sub,Communicable Diseases,pct_of_total_discharges,11.5,11.5%
+9-11,447,9-22,2024,Airborne infection,sub,Communicable Diseases,rate_per_10000_population,55,55
+9-11,447,9-22,2024,Airborne infection,sub,Communicable Diseases,pct_of_total_discharges,11.4,11.4%
+9-11,447,9-22,2020,Airborne infection,sub,Communicable Diseases,rate_per_10000_population,45,45
+9-11,447,9-22,2020,Airborne infection,sub,Communicable Diseases,pct_of_total_discharges,9.3,9.3%
+9-11,447,9-22,2015,Airborne infection,sub,Communicable Diseases,rate_per_10000_population,95,95
+9-11,447,9-22,2015,Airborne infection,sub,Communicable Diseases,pct_of_total_discharges,12.1,12.1%
+9-11,447,9-22,2010,Airborne infection,sub,Communicable Diseases,rate_per_10000_population,95,95
+9-11,447,9-22,2010,Airborne infection,sub,Communicable Diseases,pct_of_total_discharges,11.5,11.5%
+9-11,447,9-22,2005,Airborne infection,sub,Communicable Diseases,rate_per_10000_population,99,99
+9-11,447,9-22,2005,Airborne infection,sub,Communicable Diseases,pct_of_total_discharges,11.3,11.3%
+9-11,447,9-22,2000,Airborne infection,sub,Communicable Diseases,rate_per_10000_population,125,125
+9-11,447,9-22,2000,Airborne infection,sub,Communicable Diseases,pct_of_total_discharges,13.3,13.3%
+9-11,447,9-22,1995,Airborne infection,sub,Communicable Diseases,rate_per_10000_population,171,171
+9-11,447,9-22,1995,Airborne infection,sub,Communicable Diseases,pct_of_total_discharges,16.2,16.2%
+9-11,447,9-22,1990,Airborne infection,sub,Communicable Diseases,rate_per_10000_population,137,137
+9-11,447,9-22,1990,Airborne infection,sub,Communicable Diseases,pct_of_total_discharges,11.9,11.9%
+9-11,447,9-22,2025,"From contaminated hands, food, water, ...",sub,Communicable Diseases,rate_per_10000_population,7,7
+9-11,447,9-22,2025,"From contaminated hands, food, water, ...",sub,Communicable Diseases,pct_of_total_discharges,1.4,1.4%
+9-11,447,9-22,2024,"From contaminated hands, food, water, ...",sub,Communicable Diseases,rate_per_10000_population,10,10
+9-11,447,9-22,2024,"From contaminated hands, food, water, ...",sub,Communicable Diseases,pct_of_total_discharges,1.9,1.9%
+9-11,447,9-22,2020,"From contaminated hands, food, water, ...",sub,Communicable Diseases,rate_per_10000_population,6,6
+9-11,447,9-22,2020,"From contaminated hands, food, water, ...",sub,Communicable Diseases,pct_of_total_discharges,1.2,1.2%
+9-11,447,9-22,2015,"From contaminated hands, food, water, ...",sub,Communicable Diseases,rate_per_10000_population,25,25
+9-11,447,9-22,2015,"From contaminated hands, food, water, ...",sub,Communicable Diseases,pct_of_total_discharges,3.2,3.2%
+9-11,447,9-22,2010,"From contaminated hands, food, water, ...",sub,Communicable Diseases,rate_per_10000_population,43,43
+9-11,447,9-22,2010,"From contaminated hands, food, water, ...",sub,Communicable Diseases,pct_of_total_discharges,5.1,5.1%
+9-11,447,9-22,2005,"From contaminated hands, food, water, ...",sub,Communicable Diseases,rate_per_10000_population,40,40
+9-11,447,9-22,2005,"From contaminated hands, food, water, ...",sub,Communicable Diseases,pct_of_total_discharges,4.6,4.6%
+9-11,447,9-22,2000,"From contaminated hands, food, water, ...",sub,Communicable Diseases,rate_per_10000_population,59,59
+9-11,447,9-22,2000,"From contaminated hands, food, water, ...",sub,Communicable Diseases,pct_of_total_discharges,6.3,6.3%
+9-11,447,9-22,1995,"From contaminated hands, food, water, ...",sub,Communicable Diseases,rate_per_10000_population,57,57
+9-11,447,9-22,1995,"From contaminated hands, food, water, ...",sub,Communicable Diseases,pct_of_total_discharges,5.4,5.4%
+9-11,447,9-22,1990,"From contaminated hands, food, water, ...",sub,Communicable Diseases,rate_per_10000_population,58,58
+9-11,447,9-22,1990,"From contaminated hands, food, water, ...",sub,Communicable Diseases,pct_of_total_discharges,5.1,5.1%
+9-11,447,9-22,2025,Others,sub,Communicable Diseases,rate_per_10000_population,3,3
+9-11,447,9-22,2025,Others,sub,Communicable Diseases,pct_of_total_discharges,0.6,0.6%
+9-11,447,9-22,2024,Others,sub,Communicable Diseases,rate_per_10000_population,3,3
+9-11,447,9-22,2024,Others,sub,Communicable Diseases,pct_of_total_discharges,0.5,0.5%
+9-11,447,9-22,2020,Others,sub,Communicable Diseases,rate_per_10000_population,7,7
+9-11,447,9-22,2020,Others,sub,Communicable Diseases,pct_of_total_discharges,1.3,1.3%
+9-11,447,9-22,2015,Others,sub,Communicable Diseases,rate_per_10000_population,11,11
+9-11,447,9-22,2015,Others,sub,Communicable Diseases,pct_of_total_discharges,1.3,1.3%
+9-11,447,9-22,2010,Others,sub,Communicable Diseases,rate_per_10000_population,11,11
+9-11,447,9-22,2010,Others,sub,Communicable Diseases,pct_of_total_discharges,1.9,1.9%
+9-11,447,9-22,2005,Others,sub,Communicable Diseases,rate_per_10000_population,12,12
+9-11,447,9-22,2005,Others,sub,Communicable Diseases,pct_of_total_discharges,1.4,1.4%
+9-11,447,9-22,2000,Others,sub,Communicable Diseases,rate_per_10000_population,13,13
+9-11,447,9-22,2000,Others,sub,Communicable Diseases,pct_of_total_discharges,1.4,1.4%
+9-11,447,9-22,1995,Others,sub,Communicable Diseases,rate_per_10000_population,11,11
+9-11,447,9-22,1995,Others,sub,Communicable Diseases,pct_of_total_discharges,1.0,1.0%
+9-11,447,9-22,1990,Others,sub,Communicable Diseases,rate_per_10000_population,50,50
+9-11,447,9-22,1990,Others,sub,Communicable Diseases,pct_of_total_discharges,4.3,4.3%
+9-11,447,9-22,2025,Non Communicable,group,,rate_per_10000_population,264,264
+9-11,447,9-22,2025,Non Communicable,group,,pct_of_total_discharges,51.3,51.3%
+9-11,447,9-22,2024,Non Communicable,group,,rate_per_10000_population,283,283
+9-11,447,9-22,2024,Non Communicable,group,,pct_of_total_discharges,51.9,51.9%
+9-11,447,9-22,2020,Non Communicable,group,,rate_per_10000_population,185,185
+9-11,447,9-22,2020,Non Communicable,group,,pct_of_total_discharges,37.8,37.8%
+9-11,447,9-22,2015,Non Communicable,group,,rate_per_10000_population,315,315
+9-11,447,9-22,2015,Non Communicable,group,,pct_of_total_discharges,40.1,40.1%
+9-11,447,9-22,2010,Non Communicable,group,,rate_per_10000_population,305,305
+9-11,447,9-22,2010,Non Communicable,group,,pct_of_total_discharges,36.8,36.8%
+9-11,447,9-22,2005,Non Communicable,group,,rate_per_10000_population,349,349
+9-11,447,9-22,2005,Non Communicable,group,,pct_of_total_discharges,39.8,39.8%
+9-11,447,9-22,2000,Non Communicable,group,,rate_per_10000_population,381,381
+9-11,447,9-22,2000,Non Communicable,group,,pct_of_total_discharges,40.5,40.5%
+9-11,447,9-22,1995,Non Communicable,group,,rate_per_10000_population,395,395
+9-11,447,9-22,1995,Non Communicable,group,,pct_of_total_discharges,37.4,37.4%
+9-11,447,9-22,1990,Non Communicable,group,,rate_per_10000_population,415,415
+9-11,447,9-22,1990,Non Communicable,group,,pct_of_total_discharges,36.1,36.1%
+9-11,447,9-22,2025,Neoplasm,sub,Non Communicable,rate_per_10000_population,11,11
+9-11,447,9-22,2025,Neoplasm,sub,Non Communicable,pct_of_total_discharges,2.1,2.1%
+9-11,447,9-22,2024,Neoplasm,sub,Non Communicable,rate_per_10000_population,14,14
+9-11,447,9-22,2024,Neoplasm,sub,Non Communicable,pct_of_total_discharges,2.6,2.6%
+9-11,447,9-22,2020,Neoplasm,sub,Non Communicable,rate_per_10000_population,9,9
+9-11,447,9-22,2020,Neoplasm,sub,Non Communicable,pct_of_total_discharges,1.9,1.9%
+9-11,447,9-22,2015,Neoplasm,sub,Non Communicable,rate_per_10000_population,12,12
+9-11,447,9-22,2015,Neoplasm,sub,Non Communicable,pct_of_total_discharges,1.5,1.5%
+9-11,447,9-22,2010,Neoplasm,sub,Non Communicable,rate_per_10000_population,10,10
+9-11,447,9-22,2010,Neoplasm,sub,Non Communicable,pct_of_total_discharges,1.3,1.3%
+9-11,447,9-22,2005,Neoplasm,sub,Non Communicable,rate_per_10000_population,13,13
+9-11,447,9-22,2005,Neoplasm,sub,Non Communicable,pct_of_total_discharges,1.5,1.5%
+9-11,447,9-22,2000,Neoplasm,sub,Non Communicable,rate_per_10000_population,14,14
+9-11,447,9-22,2000,Neoplasm,sub,Non Communicable,pct_of_total_discharges,1.5,1.5%
+9-11,447,9-22,1995,Neoplasm,sub,Non Communicable,rate_per_10000_population,11,11
+9-11,447,9-22,1995,Neoplasm,sub,Non Communicable,pct_of_total_discharges,1.0,1.0%
+9-11,447,9-22,1990,Neoplasm,sub,Non Communicable,rate_per_10000_population,13,13
+9-11,447,9-22,1990,Neoplasm,sub,Non Communicable,pct_of_total_discharges,1.2,1.2%
+9-11,447,9-22,2025,Disease of Blood & Blood Forming Organs,sub,Non Communicable,rate_per_10000_population,40,40
+9-11,447,9-22,2025,Disease of Blood & Blood Forming Organs,sub,Non Communicable,pct_of_total_discharges,7.7,7.7%
+9-11,447,9-22,2024,Disease of Blood & Blood Forming Organs,sub,Non Communicable,rate_per_10000_population,41,41
+9-11,447,9-22,2024,Disease of Blood & Blood Forming Organs,sub,Non Communicable,pct_of_total_discharges,7.5,7.5%
+9-11,447,9-22,2020,Disease of Blood & Blood Forming Organs,sub,Non Communicable,rate_per_10000_population,29,29
+9-11,447,9-22,2020,Disease of Blood & Blood Forming Organs,sub,Non Communicable,pct_of_total_discharges,5.9,5.9%
+9-11,447,9-22,2015,Disease of Blood & Blood Forming Organs,sub,Non Communicable,rate_per_10000_population,25,25
+9-11,447,9-22,2015,Disease of Blood & Blood Forming Organs,sub,Non Communicable,pct_of_total_discharges,3.2,3.2%
+9-11,447,9-22,2010,Disease of Blood & Blood Forming Organs,sub,Non Communicable,rate_per_10000_population,22,22
+9-11,447,9-22,2010,Disease of Blood & Blood Forming Organs,sub,Non Communicable,pct_of_total_discharges,2.7,2.7%
+9-11,447,9-22,2005,Disease of Blood & Blood Forming Organs,sub,Non Communicable,rate_per_10000_population,22,22
+9-11,447,9-22,2005,Disease of Blood & Blood Forming Organs,sub,Non Communicable,pct_of_total_discharges,2.5,2.5%
+9-11,447,9-22,2000,Disease of Blood & Blood Forming Organs,sub,Non Communicable,rate_per_10000_population,21,21
+9-11,447,9-22,2000,Disease of Blood & Blood Forming Organs,sub,Non Communicable,pct_of_total_discharges,2.2,2.2%
+9-11,447,9-22,1995,Disease of Blood & Blood Forming Organs,sub,Non Communicable,rate_per_10000_population,23,23
+9-11,447,9-22,1995,Disease of Blood & Blood Forming Organs,sub,Non Communicable,pct_of_total_discharges,2.2,2.2%
+9-11,447,9-22,1990,Disease of Blood & Blood Forming Organs,sub,Non Communicable,rate_per_10000_population,19,19
+9-11,447,9-22,1990,Disease of Blood & Blood Forming Organs,sub,Non Communicable,pct_of_total_discharges,1.7,1.7%
+9-11,447,9-22,2025,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,rate_per_10000_population,14,14
+9-11,447,9-22,2025,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,pct_of_total_discharges,2.6,2.6%
+9-11,447,9-22,2024,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,rate_per_10000_population,13,13
+9-11,447,9-22,2024,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,pct_of_total_discharges,2.5,2.5%
+9-11,447,9-22,2020,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,rate_per_10000_population,9,9
+9-11,447,9-22,2020,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,pct_of_total_discharges,1.8,1.8%
+9-11,447,9-22,2015,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,rate_per_10000_population,15,15
+9-11,447,9-22,2015,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,pct_of_total_discharges,1.9,1.9%
+9-11,447,9-22,2010,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,rate_per_10000_population,19,19
+9-11,447,9-22,2010,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,pct_of_total_discharges,2.3,2.3%
+9-11,447,9-22,2005,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,rate_per_10000_population,21,21
+9-11,447,9-22,2005,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,pct_of_total_discharges,2.4,2.4%
+9-11,447,9-22,2000,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,rate_per_10000_population,25,25
+9-11,447,9-22,2000,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,pct_of_total_discharges,2.6,2.6%
+9-11,447,9-22,1995,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,rate_per_10000_population,19,19
+9-11,447,9-22,1995,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,pct_of_total_discharges,1.8,1.8%
+9-11,447,9-22,1990,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,rate_per_10000_population,24,24
+9-11,447,9-22,1990,"Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable,pct_of_total_discharges,2.1,2.1%
+9-11,447,9-22,2025,Diseases of the Nervous System & Mental,sub,Non Communicable,rate_per_10000_population,18,18
+9-11,447,9-22,2025,Diseases of the Nervous System & Mental,sub,Non Communicable,pct_of_total_discharges,3.5,3.5%
+9-11,447,9-22,2024,Diseases of the Nervous System & Mental,sub,Non Communicable,rate_per_10000_population,19,19
+9-11,447,9-22,2024,Diseases of the Nervous System & Mental,sub,Non Communicable,pct_of_total_discharges,3.5,3.5%
+9-11,447,9-22,2020,Diseases of the Nervous System & Mental,sub,Non Communicable,rate_per_10000_population,15,15
+9-11,447,9-22,2020,Diseases of the Nervous System & Mental,sub,Non Communicable,pct_of_total_discharges,3.1,3.1%
+9-11,447,9-22,2015,Diseases of the Nervous System & Mental,sub,Non Communicable,rate_per_10000_population,28,28
+9-11,447,9-22,2015,Diseases of the Nervous System & Mental,sub,Non Communicable,pct_of_total_discharges,3.5,3.5%
+9-11,447,9-22,2010,Diseases of the Nervous System & Mental,sub,Non Communicable,rate_per_10000_population,29,29
+9-11,447,9-22,2010,Diseases of the Nervous System & Mental,sub,Non Communicable,pct_of_total_discharges,3.5,3.5%
+9-11,447,9-22,2005,Diseases of the Nervous System & Mental,sub,Non Communicable,rate_per_10000_population,34,34
+9-11,447,9-22,2005,Diseases of the Nervous System & Mental,sub,Non Communicable,pct_of_total_discharges,3.9,3.9%
+9-11,447,9-22,2000,Diseases of the Nervous System & Mental,sub,Non Communicable,rate_per_10000_population,40,40
+9-11,447,9-22,2000,Diseases of the Nervous System & Mental,sub,Non Communicable,pct_of_total_discharges,4.3,4.3%
+9-11,447,9-22,1995,Diseases of the Nervous System & Mental,sub,Non Communicable,rate_per_10000_population,38,38
+9-11,447,9-22,1995,Diseases of the Nervous System & Mental,sub,Non Communicable,pct_of_total_discharges,3.6,3.6%
+9-11,447,9-22,1990,Diseases of the Nervous System & Mental,sub,Non Communicable,rate_per_10000_population,39,39
+9-11,447,9-22,1990,Diseases of the Nervous System & Mental,sub,Non Communicable,pct_of_total_discharges,3.4,3.4%
+9-11,447,9-22,2025,Diseases of the Circulatory System,sub,Non Communicable,rate_per_10000_population,36,36
+9-11,447,9-22,2025,Diseases of the Circulatory System,sub,Non Communicable,pct_of_total_discharges,7.0,7.0%
+9-11,447,9-22,2024,Diseases of the Circulatory System,sub,Non Communicable,rate_per_10000_population,38,38
+9-11,447,9-22,2024,Diseases of the Circulatory System,sub,Non Communicable,pct_of_total_discharges,6.9,6.9%
+9-11,447,9-22,2020,Diseases of the Circulatory System,sub,Non Communicable,rate_per_10000_population,28,28
+9-11,447,9-22,2020,Diseases of the Circulatory System,sub,Non Communicable,pct_of_total_discharges,5.6,5.6%
+9-11,447,9-22,2015,Diseases of the Circulatory System,sub,Non Communicable,rate_per_10000_population,43,43
+9-11,447,9-22,2015,Diseases of the Circulatory System,sub,Non Communicable,pct_of_total_discharges,5.5,5.5%
+9-11,447,9-22,2010,Diseases of the Circulatory System,sub,Non Communicable,rate_per_10000_population,48,48
+9-11,447,9-22,2010,Diseases of the Circulatory System,sub,Non Communicable,pct_of_total_discharges,5.8,5.8%
+9-11,447,9-22,2005,Diseases of the Circulatory System,sub,Non Communicable,rate_per_10000_population,60,60
+9-11,447,9-22,2005,Diseases of the Circulatory System,sub,Non Communicable,pct_of_total_discharges,6.8,6.8%
+9-11,447,9-22,2000,Diseases of the Circulatory System,sub,Non Communicable,rate_per_10000_population,62,62
+9-11,447,9-22,2000,Diseases of the Circulatory System,sub,Non Communicable,pct_of_total_discharges,6.6,6.6%
+9-11,447,9-22,1995,Diseases of the Circulatory System,sub,Non Communicable,rate_per_10000_population,66,66
+9-11,447,9-22,1995,Diseases of the Circulatory System,sub,Non Communicable,pct_of_total_discharges,6.2,6.2%
+9-11,447,9-22,1990,Diseases of the Circulatory System,sub,Non Communicable,rate_per_10000_population,59,59
+9-11,447,9-22,1990,Diseases of the Circulatory System,sub,Non Communicable,pct_of_total_discharges,5.1,5.1%
+9-11,447,9-22,2025,Diseases of the Respiratory System,sub,Non Communicable,rate_per_10000_population,24,24
+9-11,447,9-22,2025,Diseases of the Respiratory System,sub,Non Communicable,pct_of_total_discharges,4.6,4.6%
+9-11,447,9-22,2024,Diseases of the Respiratory System,sub,Non Communicable,rate_per_10000_population,25,25
+9-11,447,9-22,2024,Diseases of the Respiratory System,sub,Non Communicable,pct_of_total_discharges,4.6,4.6%
+9-11,447,9-22,2020,Diseases of the Respiratory System,sub,Non Communicable,rate_per_10000_population,9,9
+9-11,447,9-22,2020,Diseases of the Respiratory System,sub,Non Communicable,pct_of_total_discharges,1.9,1.9%
+9-11,447,9-22,2015,Diseases of the Respiratory System,sub,Non Communicable,rate_per_10000_population,20,20
+9-11,447,9-22,2015,Diseases of the Respiratory System,sub,Non Communicable,pct_of_total_discharges,2.5,2.5%
+9-11,447,9-22,2010,Diseases of the Respiratory System,sub,Non Communicable,rate_per_10000_population,25,25
+9-11,447,9-22,2010,Diseases of the Respiratory System,sub,Non Communicable,pct_of_total_discharges,3.0,3.0%
+9-11,447,9-22,2005,Diseases of the Respiratory System,sub,Non Communicable,rate_per_10000_population,30,30
+9-11,447,9-22,2005,Diseases of the Respiratory System,sub,Non Communicable,pct_of_total_discharges,3.5,3.5%
+9-11,447,9-22,2000,Diseases of the Respiratory System,sub,Non Communicable,rate_per_10000_population,37,37
+9-11,447,9-22,2000,Diseases of the Respiratory System,sub,Non Communicable,pct_of_total_discharges,3.9,3.9%
+9-11,447,9-22,1995,Diseases of the Respiratory System,sub,Non Communicable,rate_per_10000_population,12,12
+9-11,447,9-22,1995,Diseases of the Respiratory System,sub,Non Communicable,pct_of_total_discharges,1.1,1.1%
+9-11,447,9-22,1990,Diseases of the Respiratory System,sub,Non Communicable,rate_per_10000_population,36,36
+9-11,447,9-22,1990,Diseases of the Respiratory System,sub,Non Communicable,pct_of_total_discharges,3.1,3.1%
+9-11,447,9-22,2025,Diseases of the Digestive System,sub,Non Communicable,rate_per_10000_population,45,45
+9-11,447,9-22,2025,Diseases of the Digestive System,sub,Non Communicable,pct_of_total_discharges,8.8,8.8%
+9-11,447,9-22,2024,Diseases of the Digestive System,sub,Non Communicable,rate_per_10000_population,50,50
+9-11,447,9-22,2024,Diseases of the Digestive System,sub,Non Communicable,pct_of_total_discharges,9.1,9.1%
+9-11,447,9-22,2020,Diseases of the Digestive System,sub,Non Communicable,rate_per_10000_population,23,23
+9-11,447,9-22,2020,Diseases of the Digestive System,sub,Non Communicable,pct_of_total_discharges,4.8,4.8%
+9-11,447,9-22,2015,Diseases of the Digestive System,sub,Non Communicable,rate_per_10000_population,44,44
+9-11,447,9-22,2015,Diseases of the Digestive System,sub,Non Communicable,pct_of_total_discharges,5.6,5.6%
+9-11,447,9-22,2010,Diseases of the Digestive System,sub,Non Communicable,rate_per_10000_population,42,42
+9-11,447,9-22,2010,Diseases of the Digestive System,sub,Non Communicable,pct_of_total_discharges,5.1,5.1%
+9-11,447,9-22,2005,Diseases of the Digestive System,sub,Non Communicable,rate_per_10000_population,53,53
+9-11,447,9-22,2005,Diseases of the Digestive System,sub,Non Communicable,pct_of_total_discharges,6.0,6.0%
+9-11,447,9-22,2000,Diseases of the Digestive System,sub,Non Communicable,rate_per_10000_population,60,60
+9-11,447,9-22,2000,Diseases of the Digestive System,sub,Non Communicable,pct_of_total_discharges,6.4,6.4%
+9-11,447,9-22,1995,Diseases of the Digestive System,sub,Non Communicable,rate_per_10000_population,66,66
+9-11,447,9-22,1995,Diseases of the Digestive System,sub,Non Communicable,pct_of_total_discharges,6.2,6.2%
+9-11,447,9-22,1990,Diseases of the Digestive System,sub,Non Communicable,rate_per_10000_population,61,61
+9-11,447,9-22,1990,Diseases of the Digestive System,sub,Non Communicable,pct_of_total_discharges,5.3,5.3%
+9-11,447,9-22,2025,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,rate_per_10000_population,7,7
+9-11,447,9-22,2025,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,pct_of_total_discharges,1.4,1.4%
+9-11,447,9-22,2024,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,rate_per_10000_population,8,8
+9-11,447,9-22,2024,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,pct_of_total_discharges,1.5,1.5%
+9-11,447,9-22,2020,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,rate_per_10000_population,2,2
+9-11,447,9-22,2020,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,pct_of_total_discharges,0.3,0.3%
+9-11,447,9-22,2015,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,rate_per_10000_population,4,4
+9-11,447,9-22,2015,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,pct_of_total_discharges,0.5,0.5%
+9-11,447,9-22,2010,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,rate_per_10000_population,5,5
+9-11,447,9-22,2010,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,pct_of_total_discharges,0.6,0.6%
+9-11,447,9-22,2005,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,rate_per_10000_population,6,6
+9-11,447,9-22,2005,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,pct_of_total_discharges,0.7,0.7%
+9-11,447,9-22,2000,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,rate_per_10000_population,5,5
+9-11,447,9-22,2000,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,pct_of_total_discharges,0.6,0.6%
+9-11,447,9-22,1995,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,rate_per_10000_population,22,22
+9-11,447,9-22,1995,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,pct_of_total_discharges,2.0,2.0%
+9-11,447,9-22,1990,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,rate_per_10000_population,29,29
+9-11,447,9-22,1990,Diseases of Skin & Subcutaneous tissue,sub,Non Communicable,pct_of_total_discharges,2.5,2.5%
+9-11,447,9-22,2025,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,rate_per_10000_population,19,19
+9-11,447,9-22,2025,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,pct_of_total_discharges,3.6,3.6%
+9-11,447,9-22,2024,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,rate_per_10000_population,19,19
+9-11,447,9-22,2024,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,pct_of_total_discharges,3.5,3.5%
+9-11,447,9-22,2020,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,rate_per_10000_population,6,6
+9-11,447,9-22,2020,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,pct_of_total_discharges,1.2,1.2%
+9-11,447,9-22,2015,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,rate_per_10000_population,16,16
+9-11,447,9-22,2015,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,pct_of_total_discharges,2.0,2.0%
+9-11,447,9-22,2010,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,rate_per_10000_population,14,14
+9-11,447,9-22,2010,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,pct_of_total_discharges,1.7,1.7%
+9-11,447,9-22,2005,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,rate_per_10000_population,16,16
+9-11,447,9-22,2005,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,pct_of_total_discharges,1.8,1.8%
+9-11,447,9-22,2000,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,rate_per_10000_population,16,16
+9-11,447,9-22,2000,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,pct_of_total_discharges,1.7,1.7%
+9-11,447,9-22,1995,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,rate_per_10000_population,17,17
+9-11,447,9-22,1995,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,pct_of_total_discharges,1.6,1.6%
+9-11,447,9-22,1990,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,rate_per_10000_population,19,19
+9-11,447,9-22,1990,Diseases of Musculoskeletal System & Connective Tissue,sub,Non Communicable,pct_of_total_discharges,1.6,1.6%
+9-11,447,9-22,2025,Diseases of the Genitourinary System,sub,Non Communicable,rate_per_10000_population,30,30
+9-11,447,9-22,2025,Diseases of the Genitourinary System,sub,Non Communicable,pct_of_total_discharges,5.8,5.8%
+9-11,447,9-22,2024,Diseases of the Genitourinary System,sub,Non Communicable,rate_per_10000_population,31,31
+9-11,447,9-22,2024,Diseases of the Genitourinary System,sub,Non Communicable,pct_of_total_discharges,5.7,5.7%
+9-11,447,9-22,2020,Diseases of the Genitourinary System,sub,Non Communicable,rate_per_10000_population,19,19
+9-11,447,9-22,2020,Diseases of the Genitourinary System,sub,Non Communicable,pct_of_total_discharges,3.8,3.8%
+9-11,447,9-22,2015,Diseases of the Genitourinary System,sub,Non Communicable,rate_per_10000_population,29,29
+9-11,447,9-22,2015,Diseases of the Genitourinary System,sub,Non Communicable,pct_of_total_discharges,3.6,3.6%
+9-11,447,9-22,2010,Diseases of the Genitourinary System,sub,Non Communicable,rate_per_10000_population,28,28
+9-11,447,9-22,2010,Diseases of the Genitourinary System,sub,Non Communicable,pct_of_total_discharges,3.4,3.4%
+9-11,447,9-22,2005,Diseases of the Genitourinary System,sub,Non Communicable,rate_per_10000_population,36,36
+9-11,447,9-22,2005,Diseases of the Genitourinary System,sub,Non Communicable,pct_of_total_discharges,4.1,4.1%
+9-11,447,9-22,2000,Diseases of the Genitourinary System,sub,Non Communicable,rate_per_10000_population,47,47
+9-11,447,9-22,2000,Diseases of the Genitourinary System,sub,Non Communicable,pct_of_total_discharges,5.0,5.0%
+9-11,447,9-22,1995,Diseases of the Genitourinary System,sub,Non Communicable,rate_per_10000_population,51,51
+9-11,447,9-22,1995,Diseases of the Genitourinary System,sub,Non Communicable,pct_of_total_discharges,4.8,4.8%
+9-11,447,9-22,1990,Diseases of the Genitourinary System,sub,Non Communicable,rate_per_10000_population,54,54
+9-11,447,9-22,1990,Diseases of the Genitourinary System,sub,Non Communicable,pct_of_total_discharges,4.7,4.7%
+9-11,447,9-22,2025,Congenital Anomalies,sub,Non Communicable,rate_per_10000_population,9,9
+9-11,447,9-22,2025,Congenital Anomalies,sub,Non Communicable,pct_of_total_discharges,1.7,1.7%
+9-11,447,9-22,2024,Congenital Anomalies,sub,Non Communicable,rate_per_10000_population,10,10
+9-11,447,9-22,2024,Congenital Anomalies,sub,Non Communicable,pct_of_total_discharges,1.9,1.9%
+9-11,447,9-22,2020,Congenital Anomalies,sub,Non Communicable,rate_per_10000_population,6,6
+9-11,447,9-22,2020,Congenital Anomalies,sub,Non Communicable,pct_of_total_discharges,1.2,1.2%
+9-11,447,9-22,2015,Congenital Anomalies,sub,Non Communicable,rate_per_10000_population,12,12
+9-11,447,9-22,2015,Congenital Anomalies,sub,Non Communicable,pct_of_total_discharges,1.5,1.5%
+9-11,447,9-22,2010,Congenital Anomalies,sub,Non Communicable,rate_per_10000_population,11,11
+9-11,447,9-22,2010,Congenital Anomalies,sub,Non Communicable,pct_of_total_discharges,1.3,1.3%
+9-11,447,9-22,2005,Congenital Anomalies,sub,Non Communicable,rate_per_10000_population,11,11
+9-11,447,9-22,2005,Congenital Anomalies,sub,Non Communicable,pct_of_total_discharges,1.2,1.2%
+9-11,447,9-22,2000,Congenital Anomalies,sub,Non Communicable,rate_per_10000_population,12,12
+9-11,447,9-22,2000,Congenital Anomalies,sub,Non Communicable,pct_of_total_discharges,1.2,1.2%
+9-11,447,9-22,1995,Congenital Anomalies,sub,Non Communicable,rate_per_10000_population,9,9
+9-11,447,9-22,1995,Congenital Anomalies,sub,Non Communicable,pct_of_total_discharges,0.9,0.9%
+9-11,447,9-22,1990,Congenital Anomalies,sub,Non Communicable,rate_per_10000_population,10,10
+9-11,447,9-22,1990,Congenital Anomalies,sub,Non Communicable,pct_of_total_discharges,0.9,0.9%
+9-11,447,9-22,2025,Injuries and Poisoning,group,,rate_per_10000_population,25,25
+9-11,447,9-22,2025,Injuries and Poisoning,group,,pct_of_total_discharges,24.5,24.5%
+9-11,447,9-22,2024,Injuries and Poisoning,group,,rate_per_10000_population,27,27
+9-11,447,9-22,2024,Injuries and Poisoning,group,,pct_of_total_discharges,24.5,24.5%
+9-11,447,9-22,2020,Injuries and Poisoning,group,,rate_per_10000_population,20,20
+9-11,447,9-22,2020,Injuries and Poisoning,group,,pct_of_total_discharges,4.1,4.1%
+9-11,447,9-22,2015,Injuries and Poisoning,group,,rate_per_10000_population,35,35
+9-11,447,9-22,2015,Injuries and Poisoning,group,,pct_of_total_discharges,4.5,4.5%
+9-11,447,9-22,2010,Injuries and Poisoning,group,,rate_per_10000_population,62,62
+9-11,447,9-22,2010,Injuries and Poisoning,group,,pct_of_total_discharges,7.4,7.4%
+9-11,447,9-22,2005,Injuries and Poisoning,group,,rate_per_10000_population,71,71
+9-11,447,9-22,2005,Injuries and Poisoning,group,,pct_of_total_discharges,8.1,8.1%
+9-11,447,9-22,2000,Injuries and Poisoning,group,,rate_per_10000_population,80,80
+9-11,447,9-22,2000,Injuries and Poisoning,group,,pct_of_total_discharges,8.5,8.5%
+9-11,447,9-22,1995,Injuries and Poisoning,group,,rate_per_10000_population,95,95
+9-11,447,9-22,1995,Injuries and Poisoning,group,,pct_of_total_discharges,9.0,9.0%
+9-11,447,9-22,1990,Injuries and Poisoning,group,,rate_per_10000_population,89,89
+9-11,447,9-22,1990,Injuries and Poisoning,group,,pct_of_total_discharges,7.7,7.7%
+9-11,447,9-22,2025,Maternal Causes*,group,,rate_per_10000_population,310,310
+9-11,447,9-22,2025,Maternal Causes*,group,,pct_of_total_discharges,13.6,13.6%
+9-11,447,9-22,2024,Maternal Causes*,group,,rate_per_10000_population,337,337
+9-11,447,9-22,2024,Maternal Causes*,group,,pct_of_total_discharges,13.6,13.6%
+9-11,447,9-22,2020,Maternal Causes*,group,,rate_per_10000_population,361,361
+9-11,447,9-22,2020,Maternal Causes*,group,,pct_of_total_discharges,15.7,15.7%
+9-11,447,9-22,2015,Maternal Causes*,group,,rate_per_10000_population,477,477
+9-11,447,9-22,2015,Maternal Causes*,group,,pct_of_total_discharges,12.6,12.6%
+9-11,447,9-22,2010,Maternal Causes*,group,,rate_per_10000_population,448,448
+9-11,447,9-22,2010,Maternal Causes*,group,,pct_of_total_discharges,12.6,12.6%
+9-11,447,9-22,2005,Maternal Causes*,group,,rate_per_10000_population,409,409
+9-11,447,9-22,2005,Maternal Causes*,group,,pct_of_total_discharges,11.1,11.1%
+9-11,447,9-22,2000,Maternal Causes*,group,,rate_per_10000_population,478,478
+9-11,447,9-22,2000,Maternal Causes*,group,,pct_of_total_discharges,10.7,10.7%
+9-11,447,9-22,1995,Maternal Causes*,group,,rate_per_10000_population,507,507
+9-11,447,9-22,1995,Maternal Causes*,group,,pct_of_total_discharges,9.3,9.3%
+9-11,447,9-22,1990,Maternal Causes*,group,,rate_per_10000_population,557,557
+9-11,447,9-22,1990,Maternal Causes*,group,,pct_of_total_discharges,9.4,9.4%
+9-11,447,9-22,2025,Perinatal Causes**,group,,rate_per_10000_population,1857,1857
+9-11,447,9-22,2025,Perinatal Causes**,group,,pct_of_total_discharges,3.7,3.7%
+9-11,447,9-22,2024,Perinatal Causes**,group,,rate_per_10000_population,1615,1615
+9-11,447,9-22,2024,Perinatal Causes**,group,,pct_of_total_discharges,3.2,3.2%
+9-11,447,9-22,2020,Perinatal Causes**,group,,rate_per_10000_population,1193,1193
+9-11,447,9-22,2020,Perinatal Causes**,group,,pct_of_total_discharges,3.5,3.5%
+9-11,447,9-22,2015,Perinatal Causes**,group,,rate_per_10000_population,1494,1494
+9-11,447,9-22,2015,Perinatal Causes**,group,,pct_of_total_discharges,3.2,3.2%
+9-11,447,9-22,2010,Perinatal Causes**,group,,rate_per_10000_population,1177,1177
+9-11,447,9-22,2010,Perinatal Causes**,group,,pct_of_total_discharges,1.9,1.9%
+9-11,447,9-22,2005,Perinatal Causes**,group,,rate_per_10000_population,1139,1139
+9-11,447,9-22,2005,Perinatal Causes**,group,,pct_of_total_discharges,2.2,2.2%
+9-11,447,9-22,2000,Perinatal Causes**,group,,rate_per_10000_population,1290,1290
+9-11,447,9-22,2000,Perinatal Causes**,group,,pct_of_total_discharges,2.3,2.3%
+9-11,447,9-22,1995,Perinatal Causes**,group,,rate_per_10000_population,1209,1209
+9-11,447,9-22,1995,Perinatal Causes**,group,,pct_of_total_discharges,2.4,2.4%
+9-11,447,9-22,1990,Perinatal Causes**,group,,rate_per_10000_population,769,769
+9-11,447,9-22,1990,Perinatal Causes**,group,,pct_of_total_discharges,2.1,2.1%
+9-11,447,9-22,2025,Total@,total,,rate_per_10000_population,583,583
+9-11,447,9-22,2025,Total@,total,,total_discharges_count,312555,312555
+9-11,447,9-22,2024,Total@,total,,rate_per_10000_population,581,581
+9-11,447,9-22,2024,Total@,total,,total_discharges_count,306320,306320
+9-11,447,9-22,2020,Total@,total,,rate_per_10000_population,558,558
+9-11,447,9-22,2020,Total@,total,,total_discharges_count,256635,256635
+9-11,447,9-22,2015,Total@,total,,rate_per_10000_population,785,785
+9-11,447,9-22,2015,Total@,total,,total_discharges_count,326467,326467
+9-11,447,9-22,2010,Total@,total,,rate_per_10000_population,708,708
+9-11,447,9-22,2010,Total@,total,,total_discharges_count,267996,267996
+9-11,447,9-22,2005,Total@,total,,rate_per_10000_population,738,738
+9-11,447,9-22,2005,Total@,total,,total_discharges_count,219849,219849
+9-11,447,9-22,2000,Total@,total,,rate_per_10000_population,750,750
+9-11,447,9-22,2000,Total@,total,,total_discharges_count,225868,225868
+9-11,447,9-22,1995,Total@,total,,rate_per_10000_population,870,870
+9-11,447,9-22,1995,Total@,total,,total_discharges_count,220846,220846
+9-11,447,9-22,1990,Total@,total,,rate_per_10000_population,894,894
+9-11,447,9-22,1990,Total@,total,,total_discharges_count,183201,183201

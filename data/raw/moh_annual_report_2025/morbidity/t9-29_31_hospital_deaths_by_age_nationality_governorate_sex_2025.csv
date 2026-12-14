@@ -1,0 +1,1513 @@
+table_no,pdf_page,report_page,year,sex,age_group,nationality,governorate_or_hospital,measure,value
+9-29,479,9-54,2025,Male,Under 7 days,All,National Total,deaths_count,149
+9-29,479,9-54,2025,Male,Under 7 days,All,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,All,Adh Dhahirah,deaths_count,10
+9-29,479,9-54,2025,Male,Under 7 days,All,Ash Sharqiyah North,deaths_count,18
+9-29,479,9-54,2025,Male,Under 7 days,All,Ash Sharqiyah South,deaths_count,8
+9-29,479,9-54,2025,Male,Under 7 days,All,Al Batinah South,deaths_count,11
+9-29,479,9-54,2025,Male,Under 7 days,All,Al Batinah North,deaths_count,34
+9-29,479,9-54,2025,Male,Under 7 days,All,Ad Dakhliyah,deaths_count,14
+9-29,479,9-54,2025,Male,Under 7 days,All,Al Buraymi,deaths_count,4
+9-29,479,9-54,2025,Male,Under 7 days,All,Musandam,deaths_count,1
+9-29,479,9-54,2025,Male,Under 7 days,All,Dhofar,deaths_count,15
+9-29,479,9-54,2025,Male,Under 7 days,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,All,Khoula Hospital,deaths_count,14
+9-29,479,9-54,2025,Male,Under 7 days,All,Royal Hospital,deaths_count,20
+9-29,479,9-54,2025,Male,Under 7 days,Omani,National Total,deaths_count,136
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Adh Dhahirah,deaths_count,9
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Ash Sharqiyah North,deaths_count,18
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Ash Sharqiyah South,deaths_count,8
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Al Batinah South,deaths_count,10
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Al Batinah North,deaths_count,30
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Ad Dakhliyah,deaths_count,14
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Al Buraymi,deaths_count,4
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Musandam,deaths_count,1
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Dhofar,deaths_count,14
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Khoula Hospital,deaths_count,10
+9-29,479,9-54,2025,Male,Under 7 days,Omani,Royal Hospital,deaths_count,18
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,National Total,deaths_count,13
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Adh Dhahirah,deaths_count,1
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Al Batinah South,deaths_count,1
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Al Batinah North,deaths_count,4
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Dhofar,deaths_count,1
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Khoula Hospital,deaths_count,4
+9-29,479,9-54,2025,Male,Under 7 days,Non-Omani,Royal Hospital,deaths_count,2
+9-29,479,9-54,2025,Male,7-28 days,All,National Total,deaths_count,39
+9-29,479,9-54,2025,Male,7-28 days,All,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,All,Adh Dhahirah,deaths_count,2
+9-29,479,9-54,2025,Male,7-28 days,All,Ash Sharqiyah North,deaths_count,6
+9-29,479,9-54,2025,Male,7-28 days,All,Ash Sharqiyah South,deaths_count,2
+9-29,479,9-54,2025,Male,7-28 days,All,Al Batinah South,deaths_count,1
+9-29,479,9-54,2025,Male,7-28 days,All,Al Batinah North,deaths_count,5
+9-29,479,9-54,2025,Male,7-28 days,All,Ad Dakhliyah,deaths_count,5
+9-29,479,9-54,2025,Male,7-28 days,All,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,All,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,All,Dhofar,deaths_count,7
+9-29,479,9-54,2025,Male,7-28 days,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,All,Khoula Hospital,deaths_count,3
+9-29,479,9-54,2025,Male,7-28 days,All,Royal Hospital,deaths_count,8
+9-29,479,9-54,2025,Male,7-28 days,Omani,National Total,deaths_count,38
+9-29,479,9-54,2025,Male,7-28 days,Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Omani,Adh Dhahirah,deaths_count,2
+9-29,479,9-54,2025,Male,7-28 days,Omani,Ash Sharqiyah North,deaths_count,6
+9-29,479,9-54,2025,Male,7-28 days,Omani,Ash Sharqiyah South,deaths_count,2
+9-29,479,9-54,2025,Male,7-28 days,Omani,Al Batinah South,deaths_count,1
+9-29,479,9-54,2025,Male,7-28 days,Omani,Al Batinah North,deaths_count,5
+9-29,479,9-54,2025,Male,7-28 days,Omani,Ad Dakhliyah,deaths_count,5
+9-29,479,9-54,2025,Male,7-28 days,Omani,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Omani,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Omani,Dhofar,deaths_count,7
+9-29,479,9-54,2025,Male,7-28 days,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Omani,Khoula Hospital,deaths_count,3
+9-29,479,9-54,2025,Male,7-28 days,Omani,Royal Hospital,deaths_count,7
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,National Total,deaths_count,1
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Adh Dhahirah,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Al Batinah South,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Al Batinah North,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Dhofar,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Khoula Hospital,deaths_count,0
+9-29,479,9-54,2025,Male,7-28 days,Non-Omani,Royal Hospital,deaths_count,1
+9-29,479,9-54,2025,Male,29 days-<1 year,All,National Total,deaths_count,58
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Adh Dhahirah,deaths_count,1
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Ash Sharqiyah North,deaths_count,2
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Ash Sharqiyah South,deaths_count,4
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Al Batinah South,deaths_count,4
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Al Batinah North,deaths_count,8
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Ad Dakhliyah,deaths_count,4
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Al Buraymi,deaths_count,2
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Dhofar,deaths_count,7
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Khoula Hospital,deaths_count,5
+9-29,479,9-54,2025,Male,29 days-<1 year,All,Royal Hospital,deaths_count,21
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,National Total,deaths_count,53
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Adh Dhahirah,deaths_count,1
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Ash Sharqiyah North,deaths_count,2
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Ash Sharqiyah South,deaths_count,4
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Al Batinah South,deaths_count,3
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Al Batinah North,deaths_count,8
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Ad Dakhliyah,deaths_count,4
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Al Buraymi,deaths_count,1
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Dhofar,deaths_count,6
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Khoula Hospital,deaths_count,4
+9-29,479,9-54,2025,Male,29 days-<1 year,Omani,Royal Hospital,deaths_count,20
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,National Total,deaths_count,5
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Adh Dhahirah,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Al Batinah South,deaths_count,1
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Al Batinah North,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Al Buraymi,deaths_count,1
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Dhofar,deaths_count,1
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Khoula Hospital,deaths_count,1
+9-29,479,9-54,2025,Male,29 days-<1 year,Non-Omani,Royal Hospital,deaths_count,1
+9-29,479,9-54,2025,Male,1-4,All,National Total,deaths_count,24
+9-29,479,9-54,2025,Male,1-4,All,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,All,Adh Dhahirah,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,All,Ash Sharqiyah North,deaths_count,2
+9-29,479,9-54,2025,Male,1-4,All,Ash Sharqiyah South,deaths_count,1
+9-29,479,9-54,2025,Male,1-4,All,Al Batinah South,deaths_count,1
+9-29,479,9-54,2025,Male,1-4,All,Al Batinah North,deaths_count,3
+9-29,479,9-54,2025,Male,1-4,All,Ad Dakhliyah,deaths_count,5
+9-29,479,9-54,2025,Male,1-4,All,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,All,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,All,Dhofar,deaths_count,5
+9-29,479,9-54,2025,Male,1-4,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,1-4,All,Khoula Hospital,deaths_count,2
+9-29,479,9-54,2025,Male,1-4,All,Royal Hospital,deaths_count,5
+9-29,479,9-54,2025,Male,1-4,Omani,National Total,deaths_count,20
+9-29,479,9-54,2025,Male,1-4,Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Omani,Adh Dhahirah,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Omani,Ash Sharqiyah North,deaths_count,1
+9-29,479,9-54,2025,Male,1-4,Omani,Ash Sharqiyah South,deaths_count,1
+9-29,479,9-54,2025,Male,1-4,Omani,Al Batinah South,deaths_count,1
+9-29,479,9-54,2025,Male,1-4,Omani,Al Batinah North,deaths_count,3
+9-29,479,9-54,2025,Male,1-4,Omani,Ad Dakhliyah,deaths_count,4
+9-29,479,9-54,2025,Male,1-4,Omani,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Omani,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Omani,Dhofar,deaths_count,4
+9-29,479,9-54,2025,Male,1-4,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Omani,Khoula Hospital,deaths_count,2
+9-29,479,9-54,2025,Male,1-4,Omani,Royal Hospital,deaths_count,4
+9-29,479,9-54,2025,Male,1-4,Non-Omani,National Total,deaths_count,4
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Adh Dhahirah,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Ash Sharqiyah North,deaths_count,1
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Al Batinah South,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Al Batinah North,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Ad Dakhliyah,deaths_count,1
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Dhofar,deaths_count,1
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Khoula Hospital,deaths_count,0
+9-29,479,9-54,2025,Male,1-4,Non-Omani,Royal Hospital,deaths_count,1
+9-29,479,9-54,2025,Male,5-9,All,National Total,deaths_count,20
+9-29,479,9-54,2025,Male,5-9,All,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,All,Adh Dhahirah,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,All,Ash Sharqiyah North,deaths_count,1
+9-29,479,9-54,2025,Male,5-9,All,Ash Sharqiyah South,deaths_count,2
+9-29,479,9-54,2025,Male,5-9,All,Al Batinah South,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,All,Al Batinah North,deaths_count,3
+9-29,479,9-54,2025,Male,5-9,All,Ad Dakhliyah,deaths_count,1
+9-29,479,9-54,2025,Male,5-9,All,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,All,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,All,Dhofar,deaths_count,4
+9-29,479,9-54,2025,Male,5-9,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,5-9,All,Khoula Hospital,deaths_count,1
+9-29,479,9-54,2025,Male,5-9,All,Royal Hospital,deaths_count,8
+9-29,479,9-54,2025,Male,5-9,Omani,National Total,deaths_count,19
+9-29,479,9-54,2025,Male,5-9,Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Omani,Adh Dhahirah,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Omani,Ash Sharqiyah North,deaths_count,1
+9-29,479,9-54,2025,Male,5-9,Omani,Ash Sharqiyah South,deaths_count,2
+9-29,479,9-54,2025,Male,5-9,Omani,Al Batinah South,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Omani,Al Batinah North,deaths_count,3
+9-29,479,9-54,2025,Male,5-9,Omani,Ad Dakhliyah,deaths_count,1
+9-29,479,9-54,2025,Male,5-9,Omani,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Omani,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Omani,Dhofar,deaths_count,4
+9-29,479,9-54,2025,Male,5-9,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Omani,Khoula Hospital,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Omani,Royal Hospital,deaths_count,8
+9-29,479,9-54,2025,Male,5-9,Non-Omani,National Total,deaths_count,1
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Adh Dhahirah,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Al Batinah South,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Al Batinah North,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Dhofar,deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Khoula Hospital,deaths_count,1
+9-29,479,9-54,2025,Male,5-9,Non-Omani,Royal Hospital,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,All,National Total,deaths_count,41
+9-29,479,9-54,2025,Male,10-19,All,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,All,Adh Dhahirah,deaths_count,2
+9-29,479,9-54,2025,Male,10-19,All,Ash Sharqiyah North,deaths_count,2
+9-29,479,9-54,2025,Male,10-19,All,Ash Sharqiyah South,deaths_count,2
+9-29,479,9-54,2025,Male,10-19,All,Al Batinah South,deaths_count,2
+9-29,479,9-54,2025,Male,10-19,All,Al Batinah North,deaths_count,7
+9-29,479,9-54,2025,Male,10-19,All,Ad Dakhliyah,deaths_count,6
+9-29,479,9-54,2025,Male,10-19,All,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,All,Musandam,deaths_count,1
+9-29,479,9-54,2025,Male,10-19,All,Dhofar,deaths_count,3
+9-29,479,9-54,2025,Male,10-19,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,10-19,All,Khoula Hospital,deaths_count,6
+9-29,479,9-54,2025,Male,10-19,All,Royal Hospital,deaths_count,10
+9-29,479,9-54,2025,Male,10-19,Omani,National Total,deaths_count,38
+9-29,479,9-54,2025,Male,10-19,Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Omani,Adh Dhahirah,deaths_count,2
+9-29,479,9-54,2025,Male,10-19,Omani,Ash Sharqiyah North,deaths_count,2
+9-29,479,9-54,2025,Male,10-19,Omani,Ash Sharqiyah South,deaths_count,2
+9-29,479,9-54,2025,Male,10-19,Omani,Al Batinah South,deaths_count,2
+9-29,479,9-54,2025,Male,10-19,Omani,Al Batinah North,deaths_count,6
+9-29,479,9-54,2025,Male,10-19,Omani,Ad Dakhliyah,deaths_count,5
+9-29,479,9-54,2025,Male,10-19,Omani,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Omani,Musandam,deaths_count,1
+9-29,479,9-54,2025,Male,10-19,Omani,Dhofar,deaths_count,3
+9-29,479,9-54,2025,Male,10-19,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Omani,Khoula Hospital,deaths_count,5
+9-29,479,9-54,2025,Male,10-19,Omani,Royal Hospital,deaths_count,10
+9-29,479,9-54,2025,Male,10-19,Non-Omani,National Total,deaths_count,3
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Al Wusta,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Adh Dhahirah,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Al Batinah South,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Al Batinah North,deaths_count,1
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Ad Dakhliyah,deaths_count,1
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Al Buraymi,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Musandam,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Dhofar,deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Khoula Hospital,deaths_count,1
+9-29,479,9-54,2025,Male,10-19,Non-Omani,Royal Hospital,deaths_count,0
+9-29,480,9-55,2025,Male,20-29,All,National Total,deaths_count,49
+9-29,480,9-55,2025,Male,20-29,All,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,20-29,All,Adh Dhahirah,deaths_count,1
+9-29,480,9-55,2025,Male,20-29,All,Ash Sharqiyah North,deaths_count,5
+9-29,480,9-55,2025,Male,20-29,All,Ash Sharqiyah South,deaths_count,2
+9-29,480,9-55,2025,Male,20-29,All,Al Batinah South,deaths_count,3
+9-29,480,9-55,2025,Male,20-29,All,Al Batinah North,deaths_count,5
+9-29,480,9-55,2025,Male,20-29,All,Ad Dakhliyah,deaths_count,6
+9-29,480,9-55,2025,Male,20-29,All,Al Buraymi,deaths_count,1
+9-29,480,9-55,2025,Male,20-29,All,Musandam,deaths_count,0
+9-29,480,9-55,2025,Male,20-29,All,Dhofar,deaths_count,6
+9-29,480,9-55,2025,Male,20-29,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,480,9-55,2025,Male,20-29,All,Khoula Hospital,deaths_count,5
+9-29,480,9-55,2025,Male,20-29,All,Royal Hospital,deaths_count,15
+9-29,480,9-55,2025,Male,20-29,Omani,National Total,deaths_count,32
+9-29,480,9-55,2025,Male,20-29,Omani,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,20-29,Omani,Adh Dhahirah,deaths_count,1
+9-29,480,9-55,2025,Male,20-29,Omani,Ash Sharqiyah North,deaths_count,1
+9-29,480,9-55,2025,Male,20-29,Omani,Ash Sharqiyah South,deaths_count,1
+9-29,480,9-55,2025,Male,20-29,Omani,Al Batinah South,deaths_count,3
+9-29,480,9-55,2025,Male,20-29,Omani,Al Batinah North,deaths_count,4
+9-29,480,9-55,2025,Male,20-29,Omani,Ad Dakhliyah,deaths_count,5
+9-29,480,9-55,2025,Male,20-29,Omani,Al Buraymi,deaths_count,1
+9-29,480,9-55,2025,Male,20-29,Omani,Musandam,deaths_count,0
+9-29,480,9-55,2025,Male,20-29,Omani,Dhofar,deaths_count,3
+9-29,480,9-55,2025,Male,20-29,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,480,9-55,2025,Male,20-29,Omani,Khoula Hospital,deaths_count,1
+9-29,480,9-55,2025,Male,20-29,Omani,Royal Hospital,deaths_count,12
+9-29,480,9-55,2025,Male,20-29,Non-Omani,National Total,deaths_count,17
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Adh Dhahirah,deaths_count,0
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Ash Sharqiyah North,deaths_count,4
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Ash Sharqiyah South,deaths_count,1
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Al Batinah South,deaths_count,0
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Al Batinah North,deaths_count,1
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Ad Dakhliyah,deaths_count,1
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Al Buraymi,deaths_count,0
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Musandam,deaths_count,0
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Dhofar,deaths_count,3
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Khoula Hospital,deaths_count,4
+9-29,480,9-55,2025,Male,20-29,Non-Omani,Royal Hospital,deaths_count,3
+9-29,480,9-55,2025,Male,30-39,All,National Total,deaths_count,85
+9-29,480,9-55,2025,Male,30-39,All,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,30-39,All,Adh Dhahirah,deaths_count,4
+9-29,480,9-55,2025,Male,30-39,All,Ash Sharqiyah North,deaths_count,3
+9-29,480,9-55,2025,Male,30-39,All,Ash Sharqiyah South,deaths_count,5
+9-29,480,9-55,2025,Male,30-39,All,Al Batinah South,deaths_count,7
+9-29,480,9-55,2025,Male,30-39,All,Al Batinah North,deaths_count,17
+9-29,480,9-55,2025,Male,30-39,All,Ad Dakhliyah,deaths_count,9
+9-29,480,9-55,2025,Male,30-39,All,Al Buraymi,deaths_count,0
+9-29,480,9-55,2025,Male,30-39,All,Musandam,deaths_count,0
+9-29,480,9-55,2025,Male,30-39,All,Dhofar,deaths_count,14
+9-29,480,9-55,2025,Male,30-39,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,3
+9-29,480,9-55,2025,Male,30-39,All,Khoula Hospital,deaths_count,10
+9-29,480,9-55,2025,Male,30-39,All,Royal Hospital,deaths_count,13
+9-29,480,9-55,2025,Male,30-39,Omani,National Total,deaths_count,48
+9-29,480,9-55,2025,Male,30-39,Omani,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,30-39,Omani,Adh Dhahirah,deaths_count,4
+9-29,480,9-55,2025,Male,30-39,Omani,Ash Sharqiyah North,deaths_count,2
+9-29,480,9-55,2025,Male,30-39,Omani,Ash Sharqiyah South,deaths_count,4
+9-29,480,9-55,2025,Male,30-39,Omani,Al Batinah South,deaths_count,6
+9-29,480,9-55,2025,Male,30-39,Omani,Al Batinah North,deaths_count,6
+9-29,480,9-55,2025,Male,30-39,Omani,Ad Dakhliyah,deaths_count,5
+9-29,480,9-55,2025,Male,30-39,Omani,Al Buraymi,deaths_count,0
+9-29,480,9-55,2025,Male,30-39,Omani,Musandam,deaths_count,0
+9-29,480,9-55,2025,Male,30-39,Omani,Dhofar,deaths_count,5
+9-29,480,9-55,2025,Male,30-39,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-29,480,9-55,2025,Male,30-39,Omani,Khoula Hospital,deaths_count,4
+9-29,480,9-55,2025,Male,30-39,Omani,Royal Hospital,deaths_count,10
+9-29,480,9-55,2025,Male,30-39,Non-Omani,National Total,deaths_count,37
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Adh Dhahirah,deaths_count,0
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Ash Sharqiyah North,deaths_count,1
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Ash Sharqiyah South,deaths_count,1
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Al Batinah South,deaths_count,1
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Al Batinah North,deaths_count,11
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Ad Dakhliyah,deaths_count,4
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Al Buraymi,deaths_count,0
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Musandam,deaths_count,0
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Dhofar,deaths_count,9
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Khoula Hospital,deaths_count,6
+9-29,480,9-55,2025,Male,30-39,Non-Omani,Royal Hospital,deaths_count,3
+9-29,480,9-55,2025,Male,40-49,All,National Total,deaths_count,175
+9-29,480,9-55,2025,Male,40-49,All,Al Wusta,deaths_count,1
+9-29,480,9-55,2025,Male,40-49,All,Adh Dhahirah,deaths_count,9
+9-29,480,9-55,2025,Male,40-49,All,Ash Sharqiyah North,deaths_count,5
+9-29,480,9-55,2025,Male,40-49,All,Ash Sharqiyah South,deaths_count,8
+9-29,480,9-55,2025,Male,40-49,All,Al Batinah South,deaths_count,8
+9-29,480,9-55,2025,Male,40-49,All,Al Batinah North,deaths_count,37
+9-29,480,9-55,2025,Male,40-49,All,Ad Dakhliyah,deaths_count,12
+9-29,480,9-55,2025,Male,40-49,All,Al Buraymi,deaths_count,3
+9-29,480,9-55,2025,Male,40-49,All,Musandam,deaths_count,3
+9-29,480,9-55,2025,Male,40-49,All,Dhofar,deaths_count,25
+9-29,480,9-55,2025,Male,40-49,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-29,480,9-55,2025,Male,40-49,All,Khoula Hospital,deaths_count,20
+9-29,480,9-55,2025,Male,40-49,All,Royal Hospital,deaths_count,43
+9-29,480,9-55,2025,Male,40-49,Omani,National Total,deaths_count,112
+9-29,480,9-55,2025,Male,40-49,Omani,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,40-49,Omani,Adh Dhahirah,deaths_count,8
+9-29,480,9-55,2025,Male,40-49,Omani,Ash Sharqiyah North,deaths_count,4
+9-29,480,9-55,2025,Male,40-49,Omani,Ash Sharqiyah South,deaths_count,4
+9-29,480,9-55,2025,Male,40-49,Omani,Al Batinah South,deaths_count,5
+9-29,480,9-55,2025,Male,40-49,Omani,Al Batinah North,deaths_count,25
+9-29,480,9-55,2025,Male,40-49,Omani,Ad Dakhliyah,deaths_count,7
+9-29,480,9-55,2025,Male,40-49,Omani,Al Buraymi,deaths_count,1
+9-29,480,9-55,2025,Male,40-49,Omani,Musandam,deaths_count,0
+9-29,480,9-55,2025,Male,40-49,Omani,Dhofar,deaths_count,13
+9-29,480,9-55,2025,Male,40-49,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-29,480,9-55,2025,Male,40-49,Omani,Khoula Hospital,deaths_count,10
+9-29,480,9-55,2025,Male,40-49,Omani,Royal Hospital,deaths_count,34
+9-29,480,9-55,2025,Male,40-49,Non-Omani,National Total,deaths_count,63
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Al Wusta,deaths_count,1
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Adh Dhahirah,deaths_count,1
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Ash Sharqiyah North,deaths_count,1
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Ash Sharqiyah South,deaths_count,4
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Al Batinah South,deaths_count,3
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Al Batinah North,deaths_count,12
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Ad Dakhliyah,deaths_count,5
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Al Buraymi,deaths_count,2
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Musandam,deaths_count,3
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Dhofar,deaths_count,12
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Khoula Hospital,deaths_count,10
+9-29,480,9-55,2025,Male,40-49,Non-Omani,Royal Hospital,deaths_count,9
+9-29,480,9-55,2025,Male,50-59,All,National Total,deaths_count,206
+9-29,480,9-55,2025,Male,50-59,All,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,50-59,All,Adh Dhahirah,deaths_count,5
+9-29,480,9-55,2025,Male,50-59,All,Ash Sharqiyah North,deaths_count,4
+9-29,480,9-55,2025,Male,50-59,All,Ash Sharqiyah South,deaths_count,13
+9-29,480,9-55,2025,Male,50-59,All,Al Batinah South,deaths_count,14
+9-29,480,9-55,2025,Male,50-59,All,Al Batinah North,deaths_count,43
+9-29,480,9-55,2025,Male,50-59,All,Ad Dakhliyah,deaths_count,17
+9-29,480,9-55,2025,Male,50-59,All,Al Buraymi,deaths_count,4
+9-29,480,9-55,2025,Male,50-59,All,Musandam,deaths_count,2
+9-29,480,9-55,2025,Male,50-59,All,Dhofar,deaths_count,33
+9-29,480,9-55,2025,Male,50-59,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,8
+9-29,480,9-55,2025,Male,50-59,All,Khoula Hospital,deaths_count,12
+9-29,480,9-55,2025,Male,50-59,All,Royal Hospital,deaths_count,51
+9-29,480,9-55,2025,Male,50-59,Omani,National Total,deaths_count,161
+9-29,480,9-55,2025,Male,50-59,Omani,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,50-59,Omani,Adh Dhahirah,deaths_count,3
+9-29,480,9-55,2025,Male,50-59,Omani,Ash Sharqiyah North,deaths_count,4
+9-29,480,9-55,2025,Male,50-59,Omani,Ash Sharqiyah South,deaths_count,11
+9-29,480,9-55,2025,Male,50-59,Omani,Al Batinah South,deaths_count,11
+9-29,480,9-55,2025,Male,50-59,Omani,Al Batinah North,deaths_count,33
+9-29,480,9-55,2025,Male,50-59,Omani,Ad Dakhliyah,deaths_count,14
+9-29,480,9-55,2025,Male,50-59,Omani,Al Buraymi,deaths_count,3
+9-29,480,9-55,2025,Male,50-59,Omani,Musandam,deaths_count,0
+9-29,480,9-55,2025,Male,50-59,Omani,Dhofar,deaths_count,20
+9-29,480,9-55,2025,Male,50-59,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,8
+9-29,480,9-55,2025,Male,50-59,Omani,Khoula Hospital,deaths_count,7
+9-29,480,9-55,2025,Male,50-59,Omani,Royal Hospital,deaths_count,47
+9-29,480,9-55,2025,Male,50-59,Non-Omani,National Total,deaths_count,45
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Adh Dhahirah,deaths_count,2
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Ash Sharqiyah South,deaths_count,2
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Al Batinah South,deaths_count,3
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Al Batinah North,deaths_count,10
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Ad Dakhliyah,deaths_count,3
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Al Buraymi,deaths_count,1
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Musandam,deaths_count,2
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Dhofar,deaths_count,13
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Khoula Hospital,deaths_count,5
+9-29,480,9-55,2025,Male,50-59,Non-Omani,Royal Hospital,deaths_count,4
+9-29,480,9-55,2025,Male,60+,All,National Total,deaths_count,1361
+9-29,480,9-55,2025,Male,60+,All,Al Wusta,deaths_count,1
+9-29,480,9-55,2025,Male,60+,All,Adh Dhahirah,deaths_count,72
+9-29,480,9-55,2025,Male,60+,All,Ash Sharqiyah North,deaths_count,112
+9-29,480,9-55,2025,Male,60+,All,Ash Sharqiyah South,deaths_count,99
+9-29,480,9-55,2025,Male,60+,All,Al Batinah South,deaths_count,129
+9-29,480,9-55,2025,Male,60+,All,Al Batinah North,deaths_count,214
+9-29,480,9-55,2025,Male,60+,All,Ad Dakhliyah,deaths_count,174
+9-29,480,9-55,2025,Male,60+,All,Al Buraymi,deaths_count,23
+9-29,480,9-55,2025,Male,60+,All,Musandam,deaths_count,22
+9-29,480,9-55,2025,Male,60+,All,Dhofar,deaths_count,168
+9-29,480,9-55,2025,Male,60+,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,47
+9-29,480,9-55,2025,Male,60+,All,Khoula Hospital,deaths_count,59
+9-29,480,9-55,2025,Male,60+,All,Royal Hospital,deaths_count,241
+9-29,480,9-55,2025,Male,60+,Omani,National Total,deaths_count,1306
+9-29,480,9-55,2025,Male,60+,Omani,Al Wusta,deaths_count,1
+9-29,480,9-55,2025,Male,60+,Omani,Adh Dhahirah,deaths_count,69
+9-29,480,9-55,2025,Male,60+,Omani,Ash Sharqiyah North,deaths_count,110
+9-29,480,9-55,2025,Male,60+,Omani,Ash Sharqiyah South,deaths_count,97
+9-29,480,9-55,2025,Male,60+,Omani,Al Batinah South,deaths_count,126
+9-29,480,9-55,2025,Male,60+,Omani,Al Batinah North,deaths_count,214
+9-29,480,9-55,2025,Male,60+,Omani,Ad Dakhliyah,deaths_count,167
+9-29,480,9-55,2025,Male,60+,Omani,Al Buraymi,deaths_count,21
+9-29,480,9-55,2025,Male,60+,Omani,Musandam,deaths_count,20
+9-29,480,9-55,2025,Male,60+,Omani,Dhofar,deaths_count,150
+9-29,480,9-55,2025,Male,60+,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,47
+9-29,480,9-55,2025,Male,60+,Omani,Khoula Hospital,deaths_count,53
+9-29,480,9-55,2025,Male,60+,Omani,Royal Hospital,deaths_count,231
+9-29,480,9-55,2025,Male,60+,Non-Omani,National Total,deaths_count,55
+9-29,480,9-55,2025,Male,60+,Non-Omani,Al Wusta,deaths_count,0
+9-29,480,9-55,2025,Male,60+,Non-Omani,Adh Dhahirah,deaths_count,3
+9-29,480,9-55,2025,Male,60+,Non-Omani,Ash Sharqiyah North,deaths_count,2
+9-29,480,9-55,2025,Male,60+,Non-Omani,Ash Sharqiyah South,deaths_count,2
+9-29,480,9-55,2025,Male,60+,Non-Omani,Al Batinah South,deaths_count,3
+9-29,480,9-55,2025,Male,60+,Non-Omani,Al Batinah North,deaths_count,0
+9-29,480,9-55,2025,Male,60+,Non-Omani,Ad Dakhliyah,deaths_count,7
+9-29,480,9-55,2025,Male,60+,Non-Omani,Al Buraymi,deaths_count,2
+9-29,480,9-55,2025,Male,60+,Non-Omani,Musandam,deaths_count,2
+9-29,480,9-55,2025,Male,60+,Non-Omani,Dhofar,deaths_count,18
+9-29,480,9-55,2025,Male,60+,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-29,480,9-55,2025,Male,60+,Non-Omani,Khoula Hospital,deaths_count,6
+9-29,480,9-55,2025,Male,60+,Non-Omani,Royal Hospital,deaths_count,10
+9-29,480,9-55,2025,Male,Total,All,National Total,deaths_count,2207
+9-29,480,9-55,2025,Male,Total,All,Al Wusta,deaths_count,2
+9-29,480,9-55,2025,Male,Total,All,Adh Dhahirah,deaths_count,106
+9-29,480,9-55,2025,Male,Total,All,Ash Sharqiyah North,deaths_count,160
+9-29,480,9-55,2025,Male,Total,All,Ash Sharqiyah South,deaths_count,146
+9-29,480,9-55,2025,Male,Total,All,Al Batinah South,deaths_count,180
+9-29,480,9-55,2025,Male,Total,All,Al Batinah North,deaths_count,376
+9-29,480,9-55,2025,Male,Total,All,Ad Dakhliyah,deaths_count,253
+9-29,480,9-55,2025,Male,Total,All,Al Buraymi,deaths_count,37
+9-29,480,9-55,2025,Male,Total,All,Musandam,deaths_count,29
+9-29,480,9-55,2025,Male,Total,All,Dhofar,deaths_count,287
+9-29,480,9-55,2025,Male,Total,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,59
+9-29,480,9-55,2025,Male,Total,All,Khoula Hospital,deaths_count,137
+9-29,480,9-55,2025,Male,Total,All,Royal Hospital,deaths_count,435
+9-29,480,9-55,2025,Male,Total,Omani,National Total,deaths_count,1963
+9-29,480,9-55,2025,Male,Total,Omani,Al Wusta,deaths_count,1
+9-29,480,9-55,2025,Male,Total,Omani,Adh Dhahirah,deaths_count,99
+9-29,480,9-55,2025,Male,Total,Omani,Ash Sharqiyah North,deaths_count,151
+9-29,480,9-55,2025,Male,Total,Omani,Ash Sharqiyah South,deaths_count,136
+9-29,480,9-55,2025,Male,Total,Omani,Al Batinah South,deaths_count,168
+9-29,480,9-55,2025,Male,Total,Omani,Al Batinah North,deaths_count,337
+9-29,480,9-55,2025,Male,Total,Omani,Ad Dakhliyah,deaths_count,231
+9-29,480,9-55,2025,Male,Total,Omani,Al Buraymi,deaths_count,31
+9-29,480,9-55,2025,Male,Total,Omani,Musandam,deaths_count,22
+9-29,480,9-55,2025,Male,Total,Omani,Dhofar,deaths_count,229
+9-29,480,9-55,2025,Male,Total,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,58
+9-29,480,9-55,2025,Male,Total,Omani,Khoula Hospital,deaths_count,99
+9-29,480,9-55,2025,Male,Total,Omani,Royal Hospital,deaths_count,401
+9-29,480,9-55,2025,Male,Total,Non-Omani,National Total,deaths_count,244
+9-29,480,9-55,2025,Male,Total,Non-Omani,Al Wusta,deaths_count,1
+9-29,480,9-55,2025,Male,Total,Non-Omani,Adh Dhahirah,deaths_count,7
+9-29,480,9-55,2025,Male,Total,Non-Omani,Ash Sharqiyah North,deaths_count,9
+9-29,480,9-55,2025,Male,Total,Non-Omani,Ash Sharqiyah South,deaths_count,10
+9-29,480,9-55,2025,Male,Total,Non-Omani,Al Batinah South,deaths_count,12
+9-29,480,9-55,2025,Male,Total,Non-Omani,Al Batinah North,deaths_count,39
+9-29,480,9-55,2025,Male,Total,Non-Omani,Ad Dakhliyah,deaths_count,22
+9-29,480,9-55,2025,Male,Total,Non-Omani,Al Buraymi,deaths_count,6
+9-29,480,9-55,2025,Male,Total,Non-Omani,Musandam,deaths_count,7
+9-29,480,9-55,2025,Male,Total,Non-Omani,Dhofar,deaths_count,58
+9-29,480,9-55,2025,Male,Total,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-29,480,9-55,2025,Male,Total,Non-Omani,Khoula Hospital,deaths_count,38
+9-29,480,9-55,2025,Male,Total,Non-Omani,Royal Hospital,deaths_count,34
+9-30,481,9-56,2025,Female,Under 7 days,All,National Total,deaths_count,107
+9-30,481,9-56,2025,Female,Under 7 days,All,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,All,Adh Dhahirah,deaths_count,7
+9-30,481,9-56,2025,Female,Under 7 days,All,Ash Sharqiyah North,deaths_count,9
+9-30,481,9-56,2025,Female,Under 7 days,All,Ash Sharqiyah South,deaths_count,14
+9-30,481,9-56,2025,Female,Under 7 days,All,Al Batinah South,deaths_count,7
+9-30,481,9-56,2025,Female,Under 7 days,All,Al Batinah North,deaths_count,15
+9-30,481,9-56,2025,Female,Under 7 days,All,Ad Dakhliyah,deaths_count,11
+9-30,481,9-56,2025,Female,Under 7 days,All,Al Buraymi,deaths_count,2
+9-30,481,9-56,2025,Female,Under 7 days,All,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,All,Dhofar,deaths_count,18
+9-30,481,9-56,2025,Female,Under 7 days,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,All,Khoula Hospital,deaths_count,11
+9-30,481,9-56,2025,Female,Under 7 days,All,Royal Hospital,deaths_count,13
+9-30,481,9-56,2025,Female,Under 7 days,Omani,National Total,deaths_count,99
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Adh Dhahirah,deaths_count,7
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Ash Sharqiyah North,deaths_count,9
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Ash Sharqiyah South,deaths_count,14
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Al Batinah South,deaths_count,6
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Al Batinah North,deaths_count,14
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Ad Dakhliyah,deaths_count,11
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Al Buraymi,deaths_count,2
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Dhofar,deaths_count,14
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Khoula Hospital,deaths_count,10
+9-30,481,9-56,2025,Female,Under 7 days,Omani,Royal Hospital,deaths_count,12
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,National Total,deaths_count,8
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Adh Dhahirah,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Al Batinah South,deaths_count,1
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Al Batinah North,deaths_count,1
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Dhofar,deaths_count,4
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Khoula Hospital,deaths_count,1
+9-30,481,9-56,2025,Female,Under 7 days,Non-Omani,Royal Hospital,deaths_count,1
+9-30,481,9-56,2025,Female,7-28 days,All,National Total,deaths_count,39
+9-30,481,9-56,2025,Female,7-28 days,All,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,All,Adh Dhahirah,deaths_count,2
+9-30,481,9-56,2025,Female,7-28 days,All,Ash Sharqiyah North,deaths_count,5
+9-30,481,9-56,2025,Female,7-28 days,All,Ash Sharqiyah South,deaths_count,1
+9-30,481,9-56,2025,Female,7-28 days,All,Al Batinah South,deaths_count,2
+9-30,481,9-56,2025,Female,7-28 days,All,Al Batinah North,deaths_count,6
+9-30,481,9-56,2025,Female,7-28 days,All,Ad Dakhliyah,deaths_count,1
+9-30,481,9-56,2025,Female,7-28 days,All,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,All,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,All,Dhofar,deaths_count,9
+9-30,481,9-56,2025,Female,7-28 days,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,All,Khoula Hospital,deaths_count,5
+9-30,481,9-56,2025,Female,7-28 days,All,Royal Hospital,deaths_count,8
+9-30,481,9-56,2025,Female,7-28 days,Omani,National Total,deaths_count,34
+9-30,481,9-56,2025,Female,7-28 days,Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Omani,Adh Dhahirah,deaths_count,2
+9-30,481,9-56,2025,Female,7-28 days,Omani,Ash Sharqiyah North,deaths_count,5
+9-30,481,9-56,2025,Female,7-28 days,Omani,Ash Sharqiyah South,deaths_count,1
+9-30,481,9-56,2025,Female,7-28 days,Omani,Al Batinah South,deaths_count,2
+9-30,481,9-56,2025,Female,7-28 days,Omani,Al Batinah North,deaths_count,6
+9-30,481,9-56,2025,Female,7-28 days,Omani,Ad Dakhliyah,deaths_count,1
+9-30,481,9-56,2025,Female,7-28 days,Omani,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Omani,Dhofar,deaths_count,5
+9-30,481,9-56,2025,Female,7-28 days,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Omani,Khoula Hospital,deaths_count,4
+9-30,481,9-56,2025,Female,7-28 days,Omani,Royal Hospital,deaths_count,8
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,National Total,deaths_count,5
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Adh Dhahirah,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Al Batinah South,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Al Batinah North,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Dhofar,deaths_count,4
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Khoula Hospital,deaths_count,1
+9-30,481,9-56,2025,Female,7-28 days,Non-Omani,Royal Hospital,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,All,National Total,deaths_count,51
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Adh Dhahirah,deaths_count,2
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Ash Sharqiyah North,deaths_count,3
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Ash Sharqiyah South,deaths_count,4
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Al Batinah South,deaths_count,4
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Al Batinah North,deaths_count,3
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Ad Dakhliyah,deaths_count,3
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Al Buraymi,deaths_count,1
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Dhofar,deaths_count,6
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Khoula Hospital,deaths_count,2
+9-30,481,9-56,2025,Female,29 days-<1 year,All,Royal Hospital,deaths_count,21
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,National Total,deaths_count,46
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Adh Dhahirah,deaths_count,2
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Ash Sharqiyah North,deaths_count,3
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Ash Sharqiyah South,deaths_count,4
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Al Batinah South,deaths_count,3
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Al Batinah North,deaths_count,3
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Ad Dakhliyah,deaths_count,3
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Al Buraymi,deaths_count,1
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Dhofar,deaths_count,4
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Khoula Hospital,deaths_count,2
+9-30,481,9-56,2025,Female,29 days-<1 year,Omani,Royal Hospital,deaths_count,19
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,National Total,deaths_count,5
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Adh Dhahirah,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Al Batinah South,deaths_count,1
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Al Batinah North,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Dhofar,deaths_count,2
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Khoula Hospital,deaths_count,0
+9-30,481,9-56,2025,Female,29 days-<1 year,Non-Omani,Royal Hospital,deaths_count,2
+9-30,481,9-56,2025,Female,1-4,All,National Total,deaths_count,27
+9-30,481,9-56,2025,Female,1-4,All,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,All,Adh Dhahirah,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,All,Ash Sharqiyah North,deaths_count,2
+9-30,481,9-56,2025,Female,1-4,All,Ash Sharqiyah South,deaths_count,4
+9-30,481,9-56,2025,Female,1-4,All,Al Batinah South,deaths_count,2
+9-30,481,9-56,2025,Female,1-4,All,Al Batinah North,deaths_count,1
+9-30,481,9-56,2025,Female,1-4,All,Ad Dakhliyah,deaths_count,3
+9-30,481,9-56,2025,Female,1-4,All,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,All,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,All,Dhofar,deaths_count,3
+9-30,481,9-56,2025,Female,1-4,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,1-4,All,Khoula Hospital,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,All,Royal Hospital,deaths_count,12
+9-30,481,9-56,2025,Female,1-4,Omani,National Total,deaths_count,25
+9-30,481,9-56,2025,Female,1-4,Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Omani,Adh Dhahirah,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Omani,Ash Sharqiyah North,deaths_count,2
+9-30,481,9-56,2025,Female,1-4,Omani,Ash Sharqiyah South,deaths_count,4
+9-30,481,9-56,2025,Female,1-4,Omani,Al Batinah South,deaths_count,2
+9-30,481,9-56,2025,Female,1-4,Omani,Al Batinah North,deaths_count,1
+9-30,481,9-56,2025,Female,1-4,Omani,Ad Dakhliyah,deaths_count,3
+9-30,481,9-56,2025,Female,1-4,Omani,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Omani,Dhofar,deaths_count,2
+9-30,481,9-56,2025,Female,1-4,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Omani,Khoula Hospital,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Omani,Royal Hospital,deaths_count,11
+9-30,481,9-56,2025,Female,1-4,Non-Omani,National Total,deaths_count,2
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Adh Dhahirah,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Al Batinah South,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Al Batinah North,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Dhofar,deaths_count,1
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Khoula Hospital,deaths_count,0
+9-30,481,9-56,2025,Female,1-4,Non-Omani,Royal Hospital,deaths_count,1
+9-30,481,9-56,2025,Female,5-9,All,National Total,deaths_count,23
+9-30,481,9-56,2025,Female,5-9,All,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,All,Adh Dhahirah,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,All,Ash Sharqiyah North,deaths_count,1
+9-30,481,9-56,2025,Female,5-9,All,Ash Sharqiyah South,deaths_count,3
+9-30,481,9-56,2025,Female,5-9,All,Al Batinah South,deaths_count,2
+9-30,481,9-56,2025,Female,5-9,All,Al Batinah North,deaths_count,6
+9-30,481,9-56,2025,Female,5-9,All,Ad Dakhliyah,deaths_count,1
+9-30,481,9-56,2025,Female,5-9,All,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,All,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,All,Dhofar,deaths_count,3
+9-30,481,9-56,2025,Female,5-9,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,5-9,All,Khoula Hospital,deaths_count,2
+9-30,481,9-56,2025,Female,5-9,All,Royal Hospital,deaths_count,5
+9-30,481,9-56,2025,Female,5-9,Omani,National Total,deaths_count,20
+9-30,481,9-56,2025,Female,5-9,Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Omani,Adh Dhahirah,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Omani,Ash Sharqiyah North,deaths_count,1
+9-30,481,9-56,2025,Female,5-9,Omani,Ash Sharqiyah South,deaths_count,3
+9-30,481,9-56,2025,Female,5-9,Omani,Al Batinah South,deaths_count,2
+9-30,481,9-56,2025,Female,5-9,Omani,Al Batinah North,deaths_count,6
+9-30,481,9-56,2025,Female,5-9,Omani,Ad Dakhliyah,deaths_count,1
+9-30,481,9-56,2025,Female,5-9,Omani,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Omani,Dhofar,deaths_count,1
+9-30,481,9-56,2025,Female,5-9,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Omani,Khoula Hospital,deaths_count,1
+9-30,481,9-56,2025,Female,5-9,Omani,Royal Hospital,deaths_count,5
+9-30,481,9-56,2025,Female,5-9,Non-Omani,National Total,deaths_count,3
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Adh Dhahirah,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Al Batinah South,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Al Batinah North,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Dhofar,deaths_count,2
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Khoula Hospital,deaths_count,1
+9-30,481,9-56,2025,Female,5-9,Non-Omani,Royal Hospital,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,All,National Total,deaths_count,28
+9-30,481,9-56,2025,Female,10-19,All,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,All,Adh Dhahirah,deaths_count,1
+9-30,481,9-56,2025,Female,10-19,All,Ash Sharqiyah North,deaths_count,4
+9-30,481,9-56,2025,Female,10-19,All,Ash Sharqiyah South,deaths_count,1
+9-30,481,9-56,2025,Female,10-19,All,Al Batinah South,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,All,Al Batinah North,deaths_count,5
+9-30,481,9-56,2025,Female,10-19,All,Ad Dakhliyah,deaths_count,5
+9-30,481,9-56,2025,Female,10-19,All,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,All,Musandam,deaths_count,1
+9-30,481,9-56,2025,Female,10-19,All,Dhofar,deaths_count,3
+9-30,481,9-56,2025,Female,10-19,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,10-19,All,Khoula Hospital,deaths_count,3
+9-30,481,9-56,2025,Female,10-19,All,Royal Hospital,deaths_count,5
+9-30,481,9-56,2025,Female,10-19,Omani,National Total,deaths_count,23
+9-30,481,9-56,2025,Female,10-19,Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Omani,Adh Dhahirah,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Omani,Ash Sharqiyah North,deaths_count,4
+9-30,481,9-56,2025,Female,10-19,Omani,Ash Sharqiyah South,deaths_count,1
+9-30,481,9-56,2025,Female,10-19,Omani,Al Batinah South,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Omani,Al Batinah North,deaths_count,5
+9-30,481,9-56,2025,Female,10-19,Omani,Ad Dakhliyah,deaths_count,4
+9-30,481,9-56,2025,Female,10-19,Omani,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Omani,Musandam,deaths_count,1
+9-30,481,9-56,2025,Female,10-19,Omani,Dhofar,deaths_count,1
+9-30,481,9-56,2025,Female,10-19,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Omani,Khoula Hospital,deaths_count,2
+9-30,481,9-56,2025,Female,10-19,Omani,Royal Hospital,deaths_count,5
+9-30,481,9-56,2025,Female,10-19,Non-Omani,National Total,deaths_count,5
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Al Wusta,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Adh Dhahirah,deaths_count,1
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Al Batinah South,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Al Batinah North,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Ad Dakhliyah,deaths_count,1
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Al Buraymi,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Musandam,deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Dhofar,deaths_count,2
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Khoula Hospital,deaths_count,1
+9-30,481,9-56,2025,Female,10-19,Non-Omani,Royal Hospital,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,All,National Total,deaths_count,18
+9-30,482,9-57,2025,Female,20-29,All,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,All,Adh Dhahirah,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,All,Ash Sharqiyah North,deaths_count,1
+9-30,482,9-57,2025,Female,20-29,All,Ash Sharqiyah South,deaths_count,1
+9-30,482,9-57,2025,Female,20-29,All,Al Batinah South,deaths_count,1
+9-30,482,9-57,2025,Female,20-29,All,Al Batinah North,deaths_count,3
+9-30,482,9-57,2025,Female,20-29,All,Ad Dakhliyah,deaths_count,4
+9-30,482,9-57,2025,Female,20-29,All,Al Buraymi,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,All,Musandam,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,All,Dhofar,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,482,9-57,2025,Female,20-29,All,Khoula Hospital,deaths_count,2
+9-30,482,9-57,2025,Female,20-29,All,Royal Hospital,deaths_count,6
+9-30,482,9-57,2025,Female,20-29,Omani,National Total,deaths_count,15
+9-30,482,9-57,2025,Female,20-29,Omani,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Omani,Adh Dhahirah,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Omani,Ash Sharqiyah North,deaths_count,1
+9-30,482,9-57,2025,Female,20-29,Omani,Ash Sharqiyah South,deaths_count,1
+9-30,482,9-57,2025,Female,20-29,Omani,Al Batinah South,deaths_count,1
+9-30,482,9-57,2025,Female,20-29,Omani,Al Batinah North,deaths_count,2
+9-30,482,9-57,2025,Female,20-29,Omani,Ad Dakhliyah,deaths_count,4
+9-30,482,9-57,2025,Female,20-29,Omani,Al Buraymi,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Omani,Musandam,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Omani,Dhofar,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Omani,Khoula Hospital,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Omani,Royal Hospital,deaths_count,6
+9-30,482,9-57,2025,Female,20-29,Non-Omani,National Total,deaths_count,3
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Adh Dhahirah,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Al Batinah South,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Al Batinah North,deaths_count,1
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Al Buraymi,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Musandam,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Dhofar,deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Khoula Hospital,deaths_count,2
+9-30,482,9-57,2025,Female,20-29,Non-Omani,Royal Hospital,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,All,National Total,deaths_count,56
+9-30,482,9-57,2025,Female,30-39,All,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,All,Adh Dhahirah,deaths_count,1
+9-30,482,9-57,2025,Female,30-39,All,Ash Sharqiyah North,deaths_count,1
+9-30,482,9-57,2025,Female,30-39,All,Ash Sharqiyah South,deaths_count,3
+9-30,482,9-57,2025,Female,30-39,All,Al Batinah South,deaths_count,5
+9-30,482,9-57,2025,Female,30-39,All,Al Batinah North,deaths_count,9
+9-30,482,9-57,2025,Female,30-39,All,Ad Dakhliyah,deaths_count,4
+9-30,482,9-57,2025,Female,30-39,All,Al Buraymi,deaths_count,2
+9-30,482,9-57,2025,Female,30-39,All,Musandam,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,All,Dhofar,deaths_count,8
+9-30,482,9-57,2025,Female,30-39,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,482,9-57,2025,Female,30-39,All,Khoula Hospital,deaths_count,2
+9-30,482,9-57,2025,Female,30-39,All,Royal Hospital,deaths_count,21
+9-30,482,9-57,2025,Female,30-39,Omani,National Total,deaths_count,45
+9-30,482,9-57,2025,Female,30-39,Omani,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Omani,Adh Dhahirah,deaths_count,1
+9-30,482,9-57,2025,Female,30-39,Omani,Ash Sharqiyah North,deaths_count,1
+9-30,482,9-57,2025,Female,30-39,Omani,Ash Sharqiyah South,deaths_count,3
+9-30,482,9-57,2025,Female,30-39,Omani,Al Batinah South,deaths_count,3
+9-30,482,9-57,2025,Female,30-39,Omani,Al Batinah North,deaths_count,9
+9-30,482,9-57,2025,Female,30-39,Omani,Ad Dakhliyah,deaths_count,3
+9-30,482,9-57,2025,Female,30-39,Omani,Al Buraymi,deaths_count,2
+9-30,482,9-57,2025,Female,30-39,Omani,Musandam,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Omani,Dhofar,deaths_count,5
+9-30,482,9-57,2025,Female,30-39,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Omani,Khoula Hospital,deaths_count,2
+9-30,482,9-57,2025,Female,30-39,Omani,Royal Hospital,deaths_count,16
+9-30,482,9-57,2025,Female,30-39,Non-Omani,National Total,deaths_count,11
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Adh Dhahirah,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Al Batinah South,deaths_count,2
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Al Batinah North,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Ad Dakhliyah,deaths_count,1
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Al Buraymi,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Musandam,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Dhofar,deaths_count,3
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Khoula Hospital,deaths_count,0
+9-30,482,9-57,2025,Female,30-39,Non-Omani,Royal Hospital,deaths_count,5
+9-30,482,9-57,2025,Female,40-49,All,National Total,deaths_count,103
+9-30,482,9-57,2025,Female,40-49,All,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,40-49,All,Adh Dhahirah,deaths_count,7
+9-30,482,9-57,2025,Female,40-49,All,Ash Sharqiyah North,deaths_count,3
+9-30,482,9-57,2025,Female,40-49,All,Ash Sharqiyah South,deaths_count,4
+9-30,482,9-57,2025,Female,40-49,All,Al Batinah South,deaths_count,3
+9-30,482,9-57,2025,Female,40-49,All,Al Batinah North,deaths_count,14
+9-30,482,9-57,2025,Female,40-49,All,Ad Dakhliyah,deaths_count,10
+9-30,482,9-57,2025,Female,40-49,All,Al Buraymi,deaths_count,2
+9-30,482,9-57,2025,Female,40-49,All,Musandam,deaths_count,1
+9-30,482,9-57,2025,Female,40-49,All,Dhofar,deaths_count,16
+9-30,482,9-57,2025,Female,40-49,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-30,482,9-57,2025,Female,40-49,All,Khoula Hospital,deaths_count,5
+9-30,482,9-57,2025,Female,40-49,All,Royal Hospital,deaths_count,37
+9-30,482,9-57,2025,Female,40-49,Omani,National Total,deaths_count,94
+9-30,482,9-57,2025,Female,40-49,Omani,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,40-49,Omani,Adh Dhahirah,deaths_count,7
+9-30,482,9-57,2025,Female,40-49,Omani,Ash Sharqiyah North,deaths_count,2
+9-30,482,9-57,2025,Female,40-49,Omani,Ash Sharqiyah South,deaths_count,4
+9-30,482,9-57,2025,Female,40-49,Omani,Al Batinah South,deaths_count,3
+9-30,482,9-57,2025,Female,40-49,Omani,Al Batinah North,deaths_count,14
+9-30,482,9-57,2025,Female,40-49,Omani,Ad Dakhliyah,deaths_count,10
+9-30,482,9-57,2025,Female,40-49,Omani,Al Buraymi,deaths_count,1
+9-30,482,9-57,2025,Female,40-49,Omani,Musandam,deaths_count,1
+9-30,482,9-57,2025,Female,40-49,Omani,Dhofar,deaths_count,13
+9-30,482,9-57,2025,Female,40-49,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-30,482,9-57,2025,Female,40-49,Omani,Khoula Hospital,deaths_count,5
+9-30,482,9-57,2025,Female,40-49,Omani,Royal Hospital,deaths_count,33
+9-30,482,9-57,2025,Female,40-49,Non-Omani,National Total,deaths_count,9
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Adh Dhahirah,deaths_count,0
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Ash Sharqiyah North,deaths_count,1
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Al Batinah South,deaths_count,0
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Al Batinah North,deaths_count,0
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Al Buraymi,deaths_count,1
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Musandam,deaths_count,0
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Dhofar,deaths_count,3
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Khoula Hospital,deaths_count,0
+9-30,482,9-57,2025,Female,40-49,Non-Omani,Royal Hospital,deaths_count,4
+9-30,482,9-57,2025,Female,50-59,All,National Total,deaths_count,99
+9-30,482,9-57,2025,Female,50-59,All,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,50-59,All,Adh Dhahirah,deaths_count,3
+9-30,482,9-57,2025,Female,50-59,All,Ash Sharqiyah North,deaths_count,4
+9-30,482,9-57,2025,Female,50-59,All,Ash Sharqiyah South,deaths_count,4
+9-30,482,9-57,2025,Female,50-59,All,Al Batinah South,deaths_count,4
+9-30,482,9-57,2025,Female,50-59,All,Al Batinah North,deaths_count,10
+9-30,482,9-57,2025,Female,50-59,All,Ad Dakhliyah,deaths_count,8
+9-30,482,9-57,2025,Female,50-59,All,Al Buraymi,deaths_count,3
+9-30,482,9-57,2025,Female,50-59,All,Musandam,deaths_count,2
+9-30,482,9-57,2025,Female,50-59,All,Dhofar,deaths_count,11
+9-30,482,9-57,2025,Female,50-59,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,4
+9-30,482,9-57,2025,Female,50-59,All,Khoula Hospital,deaths_count,5
+9-30,482,9-57,2025,Female,50-59,All,Royal Hospital,deaths_count,41
+9-30,482,9-57,2025,Female,50-59,Omani,National Total,deaths_count,89
+9-30,482,9-57,2025,Female,50-59,Omani,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,50-59,Omani,Adh Dhahirah,deaths_count,3
+9-30,482,9-57,2025,Female,50-59,Omani,Ash Sharqiyah North,deaths_count,4
+9-30,482,9-57,2025,Female,50-59,Omani,Ash Sharqiyah South,deaths_count,4
+9-30,482,9-57,2025,Female,50-59,Omani,Al Batinah South,deaths_count,4
+9-30,482,9-57,2025,Female,50-59,Omani,Al Batinah North,deaths_count,7
+9-30,482,9-57,2025,Female,50-59,Omani,Ad Dakhliyah,deaths_count,8
+9-30,482,9-57,2025,Female,50-59,Omani,Al Buraymi,deaths_count,2
+9-30,482,9-57,2025,Female,50-59,Omani,Musandam,deaths_count,2
+9-30,482,9-57,2025,Female,50-59,Omani,Dhofar,deaths_count,10
+9-30,482,9-57,2025,Female,50-59,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,4
+9-30,482,9-57,2025,Female,50-59,Omani,Khoula Hospital,deaths_count,3
+9-30,482,9-57,2025,Female,50-59,Omani,Royal Hospital,deaths_count,38
+9-30,482,9-57,2025,Female,50-59,Non-Omani,National Total,deaths_count,10
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Adh Dhahirah,deaths_count,0
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Al Batinah South,deaths_count,0
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Al Batinah North,deaths_count,3
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Al Buraymi,deaths_count,1
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Musandam,deaths_count,0
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Dhofar,deaths_count,1
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Khoula Hospital,deaths_count,2
+9-30,482,9-57,2025,Female,50-59,Non-Omani,Royal Hospital,deaths_count,3
+9-30,482,9-57,2025,Female,60+,All,National Total,deaths_count,1234
+9-30,482,9-57,2025,Female,60+,All,Al Wusta,deaths_count,2
+9-30,482,9-57,2025,Female,60+,All,Adh Dhahirah,deaths_count,72
+9-30,482,9-57,2025,Female,60+,All,Ash Sharqiyah North,deaths_count,81
+9-30,482,9-57,2025,Female,60+,All,Ash Sharqiyah South,deaths_count,94
+9-30,482,9-57,2025,Female,60+,All,Al Batinah South,deaths_count,106
+9-30,482,9-57,2025,Female,60+,All,Al Batinah North,deaths_count,225
+9-30,482,9-57,2025,Female,60+,All,Ad Dakhliyah,deaths_count,163
+9-30,482,9-57,2025,Female,60+,All,Al Buraymi,deaths_count,9
+9-30,482,9-57,2025,Female,60+,All,Musandam,deaths_count,11
+9-30,482,9-57,2025,Female,60+,All,Dhofar,deaths_count,132
+9-30,482,9-57,2025,Female,60+,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,61
+9-30,482,9-57,2025,Female,60+,All,Khoula Hospital,deaths_count,41
+9-30,482,9-57,2025,Female,60+,All,Royal Hospital,deaths_count,237
+9-30,482,9-57,2025,Female,60+,Omani,National Total,deaths_count,1186
+9-30,482,9-57,2025,Female,60+,Omani,Al Wusta,deaths_count,2
+9-30,482,9-57,2025,Female,60+,Omani,Adh Dhahirah,deaths_count,72
+9-30,482,9-57,2025,Female,60+,Omani,Ash Sharqiyah North,deaths_count,79
+9-30,482,9-57,2025,Female,60+,Omani,Ash Sharqiyah South,deaths_count,92
+9-30,482,9-57,2025,Female,60+,Omani,Al Batinah South,deaths_count,106
+9-30,482,9-57,2025,Female,60+,Omani,Al Batinah North,deaths_count,221
+9-30,482,9-57,2025,Female,60+,Omani,Ad Dakhliyah,deaths_count,161
+9-30,482,9-57,2025,Female,60+,Omani,Al Buraymi,deaths_count,8
+9-30,482,9-57,2025,Female,60+,Omani,Musandam,deaths_count,10
+9-30,482,9-57,2025,Female,60+,Omani,Dhofar,deaths_count,115
+9-30,482,9-57,2025,Female,60+,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,59
+9-30,482,9-57,2025,Female,60+,Omani,Khoula Hospital,deaths_count,39
+9-30,482,9-57,2025,Female,60+,Omani,Royal Hospital,deaths_count,222
+9-30,482,9-57,2025,Female,60+,Non-Omani,National Total,deaths_count,48
+9-30,482,9-57,2025,Female,60+,Non-Omani,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,60+,Non-Omani,Adh Dhahirah,deaths_count,0
+9-30,482,9-57,2025,Female,60+,Non-Omani,Ash Sharqiyah North,deaths_count,2
+9-30,482,9-57,2025,Female,60+,Non-Omani,Ash Sharqiyah South,deaths_count,2
+9-30,482,9-57,2025,Female,60+,Non-Omani,Al Batinah South,deaths_count,0
+9-30,482,9-57,2025,Female,60+,Non-Omani,Al Batinah North,deaths_count,4
+9-30,482,9-57,2025,Female,60+,Non-Omani,Ad Dakhliyah,deaths_count,2
+9-30,482,9-57,2025,Female,60+,Non-Omani,Al Buraymi,deaths_count,1
+9-30,482,9-57,2025,Female,60+,Non-Omani,Musandam,deaths_count,1
+9-30,482,9-57,2025,Female,60+,Non-Omani,Dhofar,deaths_count,17
+9-30,482,9-57,2025,Female,60+,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-30,482,9-57,2025,Female,60+,Non-Omani,Khoula Hospital,deaths_count,2
+9-30,482,9-57,2025,Female,60+,Non-Omani,Royal Hospital,deaths_count,15
+9-30,482,9-57,2025,Female,Total,All,National Total,deaths_count,1785
+9-30,482,9-57,2025,Female,Total,All,Al Wusta,deaths_count,2
+9-30,482,9-57,2025,Female,Total,All,Adh Dhahirah,deaths_count,95
+9-30,482,9-57,2025,Female,Total,All,Ash Sharqiyah North,deaths_count,114
+9-30,482,9-57,2025,Female,Total,All,Ash Sharqiyah South,deaths_count,133
+9-30,482,9-57,2025,Female,Total,All,Al Batinah South,deaths_count,136
+9-30,482,9-57,2025,Female,Total,All,Al Batinah North,deaths_count,297
+9-30,482,9-57,2025,Female,Total,All,Ad Dakhliyah,deaths_count,213
+9-30,482,9-57,2025,Female,Total,All,Al Buraymi,deaths_count,19
+9-30,482,9-57,2025,Female,Total,All,Musandam,deaths_count,15
+9-30,482,9-57,2025,Female,Total,All,Dhofar,deaths_count,209
+9-30,482,9-57,2025,Female,Total,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,68
+9-30,482,9-57,2025,Female,Total,All,Khoula Hospital,deaths_count,78
+9-30,482,9-57,2025,Female,Total,All,Royal Hospital,deaths_count,406
+9-30,482,9-57,2025,Female,Total,Omani,National Total,deaths_count,1676
+9-30,482,9-57,2025,Female,Total,Omani,Al Wusta,deaths_count,2
+9-30,482,9-57,2025,Female,Total,Omani,Adh Dhahirah,deaths_count,94
+9-30,482,9-57,2025,Female,Total,Omani,Ash Sharqiyah North,deaths_count,111
+9-30,482,9-57,2025,Female,Total,Omani,Ash Sharqiyah South,deaths_count,131
+9-30,482,9-57,2025,Female,Total,Omani,Al Batinah South,deaths_count,132
+9-30,482,9-57,2025,Female,Total,Omani,Al Batinah North,deaths_count,288
+9-30,482,9-57,2025,Female,Total,Omani,Ad Dakhliyah,deaths_count,209
+9-30,482,9-57,2025,Female,Total,Omani,Al Buraymi,deaths_count,16
+9-30,482,9-57,2025,Female,Total,Omani,Musandam,deaths_count,14
+9-30,482,9-57,2025,Female,Total,Omani,Dhofar,deaths_count,170
+9-30,482,9-57,2025,Female,Total,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,66
+9-30,482,9-57,2025,Female,Total,Omani,Khoula Hospital,deaths_count,68
+9-30,482,9-57,2025,Female,Total,Omani,Royal Hospital,deaths_count,375
+9-30,482,9-57,2025,Female,Total,Non-Omani,National Total,deaths_count,109
+9-30,482,9-57,2025,Female,Total,Non-Omani,Al Wusta,deaths_count,0
+9-30,482,9-57,2025,Female,Total,Non-Omani,Adh Dhahirah,deaths_count,1
+9-30,482,9-57,2025,Female,Total,Non-Omani,Ash Sharqiyah North,deaths_count,3
+9-30,482,9-57,2025,Female,Total,Non-Omani,Ash Sharqiyah South,deaths_count,2
+9-30,482,9-57,2025,Female,Total,Non-Omani,Al Batinah South,deaths_count,4
+9-30,482,9-57,2025,Female,Total,Non-Omani,Al Batinah North,deaths_count,9
+9-30,482,9-57,2025,Female,Total,Non-Omani,Ad Dakhliyah,deaths_count,4
+9-30,482,9-57,2025,Female,Total,Non-Omani,Al Buraymi,deaths_count,3
+9-30,482,9-57,2025,Female,Total,Non-Omani,Musandam,deaths_count,1
+9-30,482,9-57,2025,Female,Total,Non-Omani,Dhofar,deaths_count,39
+9-30,482,9-57,2025,Female,Total,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-30,482,9-57,2025,Female,Total,Non-Omani,Khoula Hospital,deaths_count,10
+9-30,482,9-57,2025,Female,Total,Non-Omani,Royal Hospital,deaths_count,31
+9-31,483,9-58,2025,Both,Under 7 days,All,National Total,deaths_count,256
+9-31,483,9-58,2025,Both,Under 7 days,All,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,All,Adh Dhahirah,deaths_count,17
+9-31,483,9-58,2025,Both,Under 7 days,All,Ash Sharqiyah North,deaths_count,27
+9-31,483,9-58,2025,Both,Under 7 days,All,Ash Sharqiyah South,deaths_count,22
+9-31,483,9-58,2025,Both,Under 7 days,All,Al Batinah South,deaths_count,18
+9-31,483,9-58,2025,Both,Under 7 days,All,Al Batinah North,deaths_count,49
+9-31,483,9-58,2025,Both,Under 7 days,All,Ad Dakhliyah,deaths_count,25
+9-31,483,9-58,2025,Both,Under 7 days,All,Al Buraymi,deaths_count,6
+9-31,483,9-58,2025,Both,Under 7 days,All,Musandam,deaths_count,1
+9-31,483,9-58,2025,Both,Under 7 days,All,Dhofar,deaths_count,33
+9-31,483,9-58,2025,Both,Under 7 days,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,All,Khoula Hospital,deaths_count,25
+9-31,483,9-58,2025,Both,Under 7 days,All,Royal Hospital,deaths_count,33
+9-31,483,9-58,2025,Both,Under 7 days,Omani,National Total,deaths_count,235
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Adh Dhahirah,deaths_count,16
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Ash Sharqiyah North,deaths_count,27
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Ash Sharqiyah South,deaths_count,22
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Al Batinah South,deaths_count,16
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Al Batinah North,deaths_count,44
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Ad Dakhliyah,deaths_count,25
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Al Buraymi,deaths_count,6
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Musandam,deaths_count,1
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Dhofar,deaths_count,28
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Khoula Hospital,deaths_count,20
+9-31,483,9-58,2025,Both,Under 7 days,Omani,Royal Hospital,deaths_count,30
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,National Total,deaths_count,21
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Adh Dhahirah,deaths_count,1
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Al Batinah South,deaths_count,2
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Al Batinah North,deaths_count,5
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Dhofar,deaths_count,5
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Khoula Hospital,deaths_count,5
+9-31,483,9-58,2025,Both,Under 7 days,Non-Omani,Royal Hospital,deaths_count,3
+9-31,483,9-58,2025,Both,7-28 days,All,National Total,deaths_count,78
+9-31,483,9-58,2025,Both,7-28 days,All,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,All,Adh Dhahirah,deaths_count,4
+9-31,483,9-58,2025,Both,7-28 days,All,Ash Sharqiyah North,deaths_count,11
+9-31,483,9-58,2025,Both,7-28 days,All,Ash Sharqiyah South,deaths_count,3
+9-31,483,9-58,2025,Both,7-28 days,All,Al Batinah South,deaths_count,3
+9-31,483,9-58,2025,Both,7-28 days,All,Al Batinah North,deaths_count,11
+9-31,483,9-58,2025,Both,7-28 days,All,Ad Dakhliyah,deaths_count,6
+9-31,483,9-58,2025,Both,7-28 days,All,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,All,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,All,Dhofar,deaths_count,16
+9-31,483,9-58,2025,Both,7-28 days,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,All,Khoula Hospital,deaths_count,8
+9-31,483,9-58,2025,Both,7-28 days,All,Royal Hospital,deaths_count,16
+9-31,483,9-58,2025,Both,7-28 days,Omani,National Total,deaths_count,72
+9-31,483,9-58,2025,Both,7-28 days,Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Omani,Adh Dhahirah,deaths_count,4
+9-31,483,9-58,2025,Both,7-28 days,Omani,Ash Sharqiyah North,deaths_count,11
+9-31,483,9-58,2025,Both,7-28 days,Omani,Ash Sharqiyah South,deaths_count,3
+9-31,483,9-58,2025,Both,7-28 days,Omani,Al Batinah South,deaths_count,3
+9-31,483,9-58,2025,Both,7-28 days,Omani,Al Batinah North,deaths_count,11
+9-31,483,9-58,2025,Both,7-28 days,Omani,Ad Dakhliyah,deaths_count,6
+9-31,483,9-58,2025,Both,7-28 days,Omani,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Omani,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Omani,Dhofar,deaths_count,12
+9-31,483,9-58,2025,Both,7-28 days,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Omani,Khoula Hospital,deaths_count,7
+9-31,483,9-58,2025,Both,7-28 days,Omani,Royal Hospital,deaths_count,15
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,National Total,deaths_count,6
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Adh Dhahirah,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Al Batinah South,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Al Batinah North,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Dhofar,deaths_count,4
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Khoula Hospital,deaths_count,1
+9-31,483,9-58,2025,Both,7-28 days,Non-Omani,Royal Hospital,deaths_count,1
+9-31,483,9-58,2025,Both,29 days-<1 year,All,National Total,deaths_count,109
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Adh Dhahirah,deaths_count,3
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Ash Sharqiyah North,deaths_count,5
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Ash Sharqiyah South,deaths_count,8
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Al Batinah South,deaths_count,8
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Al Batinah North,deaths_count,11
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Ad Dakhliyah,deaths_count,7
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Al Buraymi,deaths_count,3
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Dhofar,deaths_count,13
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Khoula Hospital,deaths_count,7
+9-31,483,9-58,2025,Both,29 days-<1 year,All,Royal Hospital,deaths_count,42
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,National Total,deaths_count,99
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Adh Dhahirah,deaths_count,3
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Ash Sharqiyah North,deaths_count,5
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Ash Sharqiyah South,deaths_count,8
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Al Batinah South,deaths_count,6
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Al Batinah North,deaths_count,11
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Ad Dakhliyah,deaths_count,7
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Al Buraymi,deaths_count,2
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Dhofar,deaths_count,10
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Khoula Hospital,deaths_count,6
+9-31,483,9-58,2025,Both,29 days-<1 year,Omani,Royal Hospital,deaths_count,39
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,National Total,deaths_count,10
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Adh Dhahirah,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Al Batinah South,deaths_count,2
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Al Batinah North,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Al Buraymi,deaths_count,1
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Dhofar,deaths_count,3
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Khoula Hospital,deaths_count,1
+9-31,483,9-58,2025,Both,29 days-<1 year,Non-Omani,Royal Hospital,deaths_count,3
+9-31,483,9-58,2025,Both,1-4,All,National Total,deaths_count,51
+9-31,483,9-58,2025,Both,1-4,All,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,All,Adh Dhahirah,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,All,Ash Sharqiyah North,deaths_count,4
+9-31,483,9-58,2025,Both,1-4,All,Ash Sharqiyah South,deaths_count,5
+9-31,483,9-58,2025,Both,1-4,All,Al Batinah South,deaths_count,3
+9-31,483,9-58,2025,Both,1-4,All,Al Batinah North,deaths_count,4
+9-31,483,9-58,2025,Both,1-4,All,Ad Dakhliyah,deaths_count,8
+9-31,483,9-58,2025,Both,1-4,All,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,All,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,All,Dhofar,deaths_count,8
+9-31,483,9-58,2025,Both,1-4,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,1-4,All,Khoula Hospital,deaths_count,2
+9-31,483,9-58,2025,Both,1-4,All,Royal Hospital,deaths_count,17
+9-31,483,9-58,2025,Both,1-4,Omani,National Total,deaths_count,45
+9-31,483,9-58,2025,Both,1-4,Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Omani,Adh Dhahirah,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Omani,Ash Sharqiyah North,deaths_count,3
+9-31,483,9-58,2025,Both,1-4,Omani,Ash Sharqiyah South,deaths_count,5
+9-31,483,9-58,2025,Both,1-4,Omani,Al Batinah South,deaths_count,3
+9-31,483,9-58,2025,Both,1-4,Omani,Al Batinah North,deaths_count,4
+9-31,483,9-58,2025,Both,1-4,Omani,Ad Dakhliyah,deaths_count,7
+9-31,483,9-58,2025,Both,1-4,Omani,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Omani,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Omani,Dhofar,deaths_count,6
+9-31,483,9-58,2025,Both,1-4,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Omani,Khoula Hospital,deaths_count,2
+9-31,483,9-58,2025,Both,1-4,Omani,Royal Hospital,deaths_count,15
+9-31,483,9-58,2025,Both,1-4,Non-Omani,National Total,deaths_count,6
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Adh Dhahirah,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Ash Sharqiyah North,deaths_count,1
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Al Batinah South,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Al Batinah North,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Ad Dakhliyah,deaths_count,1
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Dhofar,deaths_count,2
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Khoula Hospital,deaths_count,0
+9-31,483,9-58,2025,Both,1-4,Non-Omani,Royal Hospital,deaths_count,2
+9-31,483,9-58,2025,Both,5-9,All,National Total,deaths_count,43
+9-31,483,9-58,2025,Both,5-9,All,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,All,Adh Dhahirah,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,All,Ash Sharqiyah North,deaths_count,2
+9-31,483,9-58,2025,Both,5-9,All,Ash Sharqiyah South,deaths_count,5
+9-31,483,9-58,2025,Both,5-9,All,Al Batinah South,deaths_count,2
+9-31,483,9-58,2025,Both,5-9,All,Al Batinah North,deaths_count,9
+9-31,483,9-58,2025,Both,5-9,All,Ad Dakhliyah,deaths_count,2
+9-31,483,9-58,2025,Both,5-9,All,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,All,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,All,Dhofar,deaths_count,7
+9-31,483,9-58,2025,Both,5-9,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,5-9,All,Khoula Hospital,deaths_count,3
+9-31,483,9-58,2025,Both,5-9,All,Royal Hospital,deaths_count,13
+9-31,483,9-58,2025,Both,5-9,Omani,National Total,deaths_count,39
+9-31,483,9-58,2025,Both,5-9,Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Omani,Adh Dhahirah,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Omani,Ash Sharqiyah North,deaths_count,2
+9-31,483,9-58,2025,Both,5-9,Omani,Ash Sharqiyah South,deaths_count,5
+9-31,483,9-58,2025,Both,5-9,Omani,Al Batinah South,deaths_count,2
+9-31,483,9-58,2025,Both,5-9,Omani,Al Batinah North,deaths_count,9
+9-31,483,9-58,2025,Both,5-9,Omani,Ad Dakhliyah,deaths_count,2
+9-31,483,9-58,2025,Both,5-9,Omani,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Omani,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Omani,Dhofar,deaths_count,5
+9-31,483,9-58,2025,Both,5-9,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Omani,Khoula Hospital,deaths_count,1
+9-31,483,9-58,2025,Both,5-9,Omani,Royal Hospital,deaths_count,13
+9-31,483,9-58,2025,Both,5-9,Non-Omani,National Total,deaths_count,4
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Adh Dhahirah,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Al Batinah South,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Al Batinah North,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Ad Dakhliyah,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Dhofar,deaths_count,2
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Khoula Hospital,deaths_count,2
+9-31,483,9-58,2025,Both,5-9,Non-Omani,Royal Hospital,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,All,National Total,deaths_count,69
+9-31,483,9-58,2025,Both,10-19,All,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,All,Adh Dhahirah,deaths_count,3
+9-31,483,9-58,2025,Both,10-19,All,Ash Sharqiyah North,deaths_count,6
+9-31,483,9-58,2025,Both,10-19,All,Ash Sharqiyah South,deaths_count,3
+9-31,483,9-58,2025,Both,10-19,All,Al Batinah South,deaths_count,2
+9-31,483,9-58,2025,Both,10-19,All,Al Batinah North,deaths_count,12
+9-31,483,9-58,2025,Both,10-19,All,Ad Dakhliyah,deaths_count,11
+9-31,483,9-58,2025,Both,10-19,All,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,All,Musandam,deaths_count,2
+9-31,483,9-58,2025,Both,10-19,All,Dhofar,deaths_count,6
+9-31,483,9-58,2025,Both,10-19,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,10-19,All,Khoula Hospital,deaths_count,9
+9-31,483,9-58,2025,Both,10-19,All,Royal Hospital,deaths_count,15
+9-31,483,9-58,2025,Both,10-19,Omani,National Total,deaths_count,61
+9-31,483,9-58,2025,Both,10-19,Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,Omani,Adh Dhahirah,deaths_count,2
+9-31,483,9-58,2025,Both,10-19,Omani,Ash Sharqiyah North,deaths_count,6
+9-31,483,9-58,2025,Both,10-19,Omani,Ash Sharqiyah South,deaths_count,3
+9-31,483,9-58,2025,Both,10-19,Omani,Al Batinah South,deaths_count,2
+9-31,483,9-58,2025,Both,10-19,Omani,Al Batinah North,deaths_count,11
+9-31,483,9-58,2025,Both,10-19,Omani,Ad Dakhliyah,deaths_count,9
+9-31,483,9-58,2025,Both,10-19,Omani,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,Omani,Musandam,deaths_count,2
+9-31,483,9-58,2025,Both,10-19,Omani,Dhofar,deaths_count,4
+9-31,483,9-58,2025,Both,10-19,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,10-19,Omani,Khoula Hospital,deaths_count,7
+9-31,483,9-58,2025,Both,10-19,Omani,Royal Hospital,deaths_count,15
+9-31,483,9-58,2025,Both,10-19,Non-Omani,National Total,deaths_count,8
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Al Wusta,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Adh Dhahirah,deaths_count,1
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Ash Sharqiyah South,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Al Batinah South,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Al Batinah North,deaths_count,1
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Ad Dakhliyah,deaths_count,2
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Al Buraymi,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Musandam,deaths_count,0
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Dhofar,deaths_count,2
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Khoula Hospital,deaths_count,2
+9-31,483,9-58,2025,Both,10-19,Non-Omani,Royal Hospital,deaths_count,0
+9-31,484,9-59,2025,Both,20-29,All,National Total,deaths_count,67
+9-31,484,9-59,2025,Both,20-29,All,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,20-29,All,Adh Dhahirah,deaths_count,1
+9-31,484,9-59,2025,Both,20-29,All,Ash Sharqiyah North,deaths_count,6
+9-31,484,9-59,2025,Both,20-29,All,Ash Sharqiyah South,deaths_count,3
+9-31,484,9-59,2025,Both,20-29,All,Al Batinah South,deaths_count,4
+9-31,484,9-59,2025,Both,20-29,All,Al Batinah North,deaths_count,8
+9-31,484,9-59,2025,Both,20-29,All,Ad Dakhliyah,deaths_count,10
+9-31,484,9-59,2025,Both,20-29,All,Al Buraymi,deaths_count,1
+9-31,484,9-59,2025,Both,20-29,All,Musandam,deaths_count,0
+9-31,484,9-59,2025,Both,20-29,All,Dhofar,deaths_count,6
+9-31,484,9-59,2025,Both,20-29,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,484,9-59,2025,Both,20-29,All,Khoula Hospital,deaths_count,7
+9-31,484,9-59,2025,Both,20-29,All,Royal Hospital,deaths_count,21
+9-31,484,9-59,2025,Both,20-29,Omani,National Total,deaths_count,47
+9-31,484,9-59,2025,Both,20-29,Omani,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,20-29,Omani,Adh Dhahirah,deaths_count,1
+9-31,484,9-59,2025,Both,20-29,Omani,Ash Sharqiyah North,deaths_count,2
+9-31,484,9-59,2025,Both,20-29,Omani,Ash Sharqiyah South,deaths_count,2
+9-31,484,9-59,2025,Both,20-29,Omani,Al Batinah South,deaths_count,4
+9-31,484,9-59,2025,Both,20-29,Omani,Al Batinah North,deaths_count,6
+9-31,484,9-59,2025,Both,20-29,Omani,Ad Dakhliyah,deaths_count,9
+9-31,484,9-59,2025,Both,20-29,Omani,Al Buraymi,deaths_count,1
+9-31,484,9-59,2025,Both,20-29,Omani,Musandam,deaths_count,0
+9-31,484,9-59,2025,Both,20-29,Omani,Dhofar,deaths_count,3
+9-31,484,9-59,2025,Both,20-29,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,484,9-59,2025,Both,20-29,Omani,Khoula Hospital,deaths_count,1
+9-31,484,9-59,2025,Both,20-29,Omani,Royal Hospital,deaths_count,18
+9-31,484,9-59,2025,Both,20-29,Non-Omani,National Total,deaths_count,20
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Adh Dhahirah,deaths_count,0
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Ash Sharqiyah North,deaths_count,4
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Ash Sharqiyah South,deaths_count,1
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Al Batinah South,deaths_count,0
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Al Batinah North,deaths_count,2
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Ad Dakhliyah,deaths_count,1
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Al Buraymi,deaths_count,0
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Musandam,deaths_count,0
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Dhofar,deaths_count,3
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Khoula Hospital,deaths_count,6
+9-31,484,9-59,2025,Both,20-29,Non-Omani,Royal Hospital,deaths_count,3
+9-31,484,9-59,2025,Both,30-39,All,National Total,deaths_count,141
+9-31,484,9-59,2025,Both,30-39,All,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,30-39,All,Adh Dhahirah,deaths_count,5
+9-31,484,9-59,2025,Both,30-39,All,Ash Sharqiyah North,deaths_count,4
+9-31,484,9-59,2025,Both,30-39,All,Ash Sharqiyah South,deaths_count,8
+9-31,484,9-59,2025,Both,30-39,All,Al Batinah South,deaths_count,12
+9-31,484,9-59,2025,Both,30-39,All,Al Batinah North,deaths_count,26
+9-31,484,9-59,2025,Both,30-39,All,Ad Dakhliyah,deaths_count,13
+9-31,484,9-59,2025,Both,30-39,All,Al Buraymi,deaths_count,2
+9-31,484,9-59,2025,Both,30-39,All,Musandam,deaths_count,0
+9-31,484,9-59,2025,Both,30-39,All,Dhofar,deaths_count,22
+9-31,484,9-59,2025,Both,30-39,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,3
+9-31,484,9-59,2025,Both,30-39,All,Khoula Hospital,deaths_count,12
+9-31,484,9-59,2025,Both,30-39,All,Royal Hospital,deaths_count,34
+9-31,484,9-59,2025,Both,30-39,Omani,National Total,deaths_count,93
+9-31,484,9-59,2025,Both,30-39,Omani,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,30-39,Omani,Adh Dhahirah,deaths_count,5
+9-31,484,9-59,2025,Both,30-39,Omani,Ash Sharqiyah North,deaths_count,3
+9-31,484,9-59,2025,Both,30-39,Omani,Ash Sharqiyah South,deaths_count,7
+9-31,484,9-59,2025,Both,30-39,Omani,Al Batinah South,deaths_count,9
+9-31,484,9-59,2025,Both,30-39,Omani,Al Batinah North,deaths_count,15
+9-31,484,9-59,2025,Both,30-39,Omani,Ad Dakhliyah,deaths_count,8
+9-31,484,9-59,2025,Both,30-39,Omani,Al Buraymi,deaths_count,2
+9-31,484,9-59,2025,Both,30-39,Omani,Musandam,deaths_count,0
+9-31,484,9-59,2025,Both,30-39,Omani,Dhofar,deaths_count,10
+9-31,484,9-59,2025,Both,30-39,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-31,484,9-59,2025,Both,30-39,Omani,Khoula Hospital,deaths_count,6
+9-31,484,9-59,2025,Both,30-39,Omani,Royal Hospital,deaths_count,26
+9-31,484,9-59,2025,Both,30-39,Non-Omani,National Total,deaths_count,48
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Adh Dhahirah,deaths_count,0
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Ash Sharqiyah North,deaths_count,1
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Ash Sharqiyah South,deaths_count,1
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Al Batinah South,deaths_count,3
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Al Batinah North,deaths_count,11
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Ad Dakhliyah,deaths_count,5
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Al Buraymi,deaths_count,0
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Musandam,deaths_count,0
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Dhofar,deaths_count,12
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Khoula Hospital,deaths_count,6
+9-31,484,9-59,2025,Both,30-39,Non-Omani,Royal Hospital,deaths_count,8
+9-31,484,9-59,2025,Both,40-49,All,National Total,deaths_count,278
+9-31,484,9-59,2025,Both,40-49,All,Al Wusta,deaths_count,1
+9-31,484,9-59,2025,Both,40-49,All,Adh Dhahirah,deaths_count,16
+9-31,484,9-59,2025,Both,40-49,All,Ash Sharqiyah North,deaths_count,8
+9-31,484,9-59,2025,Both,40-49,All,Ash Sharqiyah South,deaths_count,12
+9-31,484,9-59,2025,Both,40-49,All,Al Batinah South,deaths_count,11
+9-31,484,9-59,2025,Both,40-49,All,Al Batinah North,deaths_count,51
+9-31,484,9-59,2025,Both,40-49,All,Ad Dakhliyah,deaths_count,22
+9-31,484,9-59,2025,Both,40-49,All,Al Buraymi,deaths_count,5
+9-31,484,9-59,2025,Both,40-49,All,Musandam,deaths_count,4
+9-31,484,9-59,2025,Both,40-49,All,Dhofar,deaths_count,41
+9-31,484,9-59,2025,Both,40-49,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-31,484,9-59,2025,Both,40-49,All,Khoula Hospital,deaths_count,25
+9-31,484,9-59,2025,Both,40-49,All,Royal Hospital,deaths_count,80
+9-31,484,9-59,2025,Both,40-49,Omani,National Total,deaths_count,206
+9-31,484,9-59,2025,Both,40-49,Omani,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,40-49,Omani,Adh Dhahirah,deaths_count,15
+9-31,484,9-59,2025,Both,40-49,Omani,Ash Sharqiyah North,deaths_count,6
+9-31,484,9-59,2025,Both,40-49,Omani,Ash Sharqiyah South,deaths_count,8
+9-31,484,9-59,2025,Both,40-49,Omani,Al Batinah South,deaths_count,8
+9-31,484,9-59,2025,Both,40-49,Omani,Al Batinah North,deaths_count,39
+9-31,484,9-59,2025,Both,40-49,Omani,Ad Dakhliyah,deaths_count,17
+9-31,484,9-59,2025,Both,40-49,Omani,Al Buraymi,deaths_count,2
+9-31,484,9-59,2025,Both,40-49,Omani,Musandam,deaths_count,1
+9-31,484,9-59,2025,Both,40-49,Omani,Dhofar,deaths_count,26
+9-31,484,9-59,2025,Both,40-49,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-31,484,9-59,2025,Both,40-49,Omani,Khoula Hospital,deaths_count,15
+9-31,484,9-59,2025,Both,40-49,Omani,Royal Hospital,deaths_count,67
+9-31,484,9-59,2025,Both,40-49,Non-Omani,National Total,deaths_count,72
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Al Wusta,deaths_count,1
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Adh Dhahirah,deaths_count,1
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Ash Sharqiyah North,deaths_count,2
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Ash Sharqiyah South,deaths_count,4
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Al Batinah South,deaths_count,3
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Al Batinah North,deaths_count,12
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Ad Dakhliyah,deaths_count,5
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Al Buraymi,deaths_count,3
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Musandam,deaths_count,3
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Dhofar,deaths_count,15
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Khoula Hospital,deaths_count,10
+9-31,484,9-59,2025,Both,40-49,Non-Omani,Royal Hospital,deaths_count,13
+9-31,484,9-59,2025,Both,50-59,All,National Total,deaths_count,305
+9-31,484,9-59,2025,Both,50-59,All,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,50-59,All,Adh Dhahirah,deaths_count,8
+9-31,484,9-59,2025,Both,50-59,All,Ash Sharqiyah North,deaths_count,8
+9-31,484,9-59,2025,Both,50-59,All,Ash Sharqiyah South,deaths_count,17
+9-31,484,9-59,2025,Both,50-59,All,Al Batinah South,deaths_count,18
+9-31,484,9-59,2025,Both,50-59,All,Al Batinah North,deaths_count,53
+9-31,484,9-59,2025,Both,50-59,All,Ad Dakhliyah,deaths_count,25
+9-31,484,9-59,2025,Both,50-59,All,Al Buraymi,deaths_count,7
+9-31,484,9-59,2025,Both,50-59,All,Musandam,deaths_count,4
+9-31,484,9-59,2025,Both,50-59,All,Dhofar,deaths_count,44
+9-31,484,9-59,2025,Both,50-59,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,12
+9-31,484,9-59,2025,Both,50-59,All,Khoula Hospital,deaths_count,17
+9-31,484,9-59,2025,Both,50-59,All,Royal Hospital,deaths_count,92
+9-31,484,9-59,2025,Both,50-59,Omani,National Total,deaths_count,250
+9-31,484,9-59,2025,Both,50-59,Omani,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,50-59,Omani,Adh Dhahirah,deaths_count,6
+9-31,484,9-59,2025,Both,50-59,Omani,Ash Sharqiyah North,deaths_count,8
+9-31,484,9-59,2025,Both,50-59,Omani,Ash Sharqiyah South,deaths_count,15
+9-31,484,9-59,2025,Both,50-59,Omani,Al Batinah South,deaths_count,15
+9-31,484,9-59,2025,Both,50-59,Omani,Al Batinah North,deaths_count,40
+9-31,484,9-59,2025,Both,50-59,Omani,Ad Dakhliyah,deaths_count,22
+9-31,484,9-59,2025,Both,50-59,Omani,Al Buraymi,deaths_count,5
+9-31,484,9-59,2025,Both,50-59,Omani,Musandam,deaths_count,2
+9-31,484,9-59,2025,Both,50-59,Omani,Dhofar,deaths_count,30
+9-31,484,9-59,2025,Both,50-59,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,12
+9-31,484,9-59,2025,Both,50-59,Omani,Khoula Hospital,deaths_count,10
+9-31,484,9-59,2025,Both,50-59,Omani,Royal Hospital,deaths_count,85
+9-31,484,9-59,2025,Both,50-59,Non-Omani,National Total,deaths_count,55
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Adh Dhahirah,deaths_count,2
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Ash Sharqiyah North,deaths_count,0
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Ash Sharqiyah South,deaths_count,2
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Al Batinah South,deaths_count,3
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Al Batinah North,deaths_count,13
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Ad Dakhliyah,deaths_count,3
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Al Buraymi,deaths_count,2
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Musandam,deaths_count,2
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Dhofar,deaths_count,14
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Khoula Hospital,deaths_count,7
+9-31,484,9-59,2025,Both,50-59,Non-Omani,Royal Hospital,deaths_count,7
+9-31,484,9-59,2025,Both,60+,All,National Total,deaths_count,2595
+9-31,484,9-59,2025,Both,60+,All,Al Wusta,deaths_count,3
+9-31,484,9-59,2025,Both,60+,All,Adh Dhahirah,deaths_count,144
+9-31,484,9-59,2025,Both,60+,All,Ash Sharqiyah North,deaths_count,193
+9-31,484,9-59,2025,Both,60+,All,Ash Sharqiyah South,deaths_count,193
+9-31,484,9-59,2025,Both,60+,All,Al Batinah South,deaths_count,235
+9-31,484,9-59,2025,Both,60+,All,Al Batinah North,deaths_count,439
+9-31,484,9-59,2025,Both,60+,All,Ad Dakhliyah,deaths_count,337
+9-31,484,9-59,2025,Both,60+,All,Al Buraymi,deaths_count,32
+9-31,484,9-59,2025,Both,60+,All,Musandam,deaths_count,33
+9-31,484,9-59,2025,Both,60+,All,Dhofar,deaths_count,300
+9-31,484,9-59,2025,Both,60+,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,108
+9-31,484,9-59,2025,Both,60+,All,Khoula Hospital,deaths_count,100
+9-31,484,9-59,2025,Both,60+,All,Royal Hospital,deaths_count,478
+9-31,484,9-59,2025,Both,60+,Omani,National Total,deaths_count,2492
+9-31,484,9-59,2025,Both,60+,Omani,Al Wusta,deaths_count,3
+9-31,484,9-59,2025,Both,60+,Omani,Adh Dhahirah,deaths_count,141
+9-31,484,9-59,2025,Both,60+,Omani,Ash Sharqiyah North,deaths_count,189
+9-31,484,9-59,2025,Both,60+,Omani,Ash Sharqiyah South,deaths_count,189
+9-31,484,9-59,2025,Both,60+,Omani,Al Batinah South,deaths_count,232
+9-31,484,9-59,2025,Both,60+,Omani,Al Batinah North,deaths_count,435
+9-31,484,9-59,2025,Both,60+,Omani,Ad Dakhliyah,deaths_count,328
+9-31,484,9-59,2025,Both,60+,Omani,Al Buraymi,deaths_count,29
+9-31,484,9-59,2025,Both,60+,Omani,Musandam,deaths_count,30
+9-31,484,9-59,2025,Both,60+,Omani,Dhofar,deaths_count,265
+9-31,484,9-59,2025,Both,60+,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,106
+9-31,484,9-59,2025,Both,60+,Omani,Khoula Hospital,deaths_count,92
+9-31,484,9-59,2025,Both,60+,Omani,Royal Hospital,deaths_count,453
+9-31,484,9-59,2025,Both,60+,Non-Omani,National Total,deaths_count,103
+9-31,484,9-59,2025,Both,60+,Non-Omani,Al Wusta,deaths_count,0
+9-31,484,9-59,2025,Both,60+,Non-Omani,Adh Dhahirah,deaths_count,3
+9-31,484,9-59,2025,Both,60+,Non-Omani,Ash Sharqiyah North,deaths_count,4
+9-31,484,9-59,2025,Both,60+,Non-Omani,Ash Sharqiyah South,deaths_count,4
+9-31,484,9-59,2025,Both,60+,Non-Omani,Al Batinah South,deaths_count,3
+9-31,484,9-59,2025,Both,60+,Non-Omani,Al Batinah North,deaths_count,4
+9-31,484,9-59,2025,Both,60+,Non-Omani,Ad Dakhliyah,deaths_count,9
+9-31,484,9-59,2025,Both,60+,Non-Omani,Al Buraymi,deaths_count,3
+9-31,484,9-59,2025,Both,60+,Non-Omani,Musandam,deaths_count,3
+9-31,484,9-59,2025,Both,60+,Non-Omani,Dhofar,deaths_count,35
+9-31,484,9-59,2025,Both,60+,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-31,484,9-59,2025,Both,60+,Non-Omani,Khoula Hospital,deaths_count,8
+9-31,484,9-59,2025,Both,60+,Non-Omani,Royal Hospital,deaths_count,25
+9-31,484,9-59,2025,Both,Total,All,National Total,deaths_count,3992
+9-31,484,9-59,2025,Both,Total,All,Al Wusta,deaths_count,4
+9-31,484,9-59,2025,Both,Total,All,Adh Dhahirah,deaths_count,201
+9-31,484,9-59,2025,Both,Total,All,Ash Sharqiyah North,deaths_count,274
+9-31,484,9-59,2025,Both,Total,All,Ash Sharqiyah South,deaths_count,279
+9-31,484,9-59,2025,Both,Total,All,Al Batinah South,deaths_count,316
+9-31,484,9-59,2025,Both,Total,All,Al Batinah North,deaths_count,673
+9-31,484,9-59,2025,Both,Total,All,Ad Dakhliyah,deaths_count,466
+9-31,484,9-59,2025,Both,Total,All,Al Buraymi,deaths_count,56
+9-31,484,9-59,2025,Both,Total,All,Musandam,deaths_count,44
+9-31,484,9-59,2025,Both,Total,All,Dhofar,deaths_count,496
+9-31,484,9-59,2025,Both,Total,All,Muscat (excl. Royal & Khoula hospitals),deaths_count,127
+9-31,484,9-59,2025,Both,Total,All,Khoula Hospital,deaths_count,215
+9-31,484,9-59,2025,Both,Total,All,Royal Hospital,deaths_count,841
+9-31,484,9-59,2025,Both,Total,Omani,National Total,deaths_count,3639
+9-31,484,9-59,2025,Both,Total,Omani,Al Wusta,deaths_count,3
+9-31,484,9-59,2025,Both,Total,Omani,Adh Dhahirah,deaths_count,193
+9-31,484,9-59,2025,Both,Total,Omani,Ash Sharqiyah North,deaths_count,262
+9-31,484,9-59,2025,Both,Total,Omani,Ash Sharqiyah South,deaths_count,267
+9-31,484,9-59,2025,Both,Total,Omani,Al Batinah South,deaths_count,300
+9-31,484,9-59,2025,Both,Total,Omani,Al Batinah North,deaths_count,625
+9-31,484,9-59,2025,Both,Total,Omani,Ad Dakhliyah,deaths_count,440
+9-31,484,9-59,2025,Both,Total,Omani,Al Buraymi,deaths_count,47
+9-31,484,9-59,2025,Both,Total,Omani,Musandam,deaths_count,36
+9-31,484,9-59,2025,Both,Total,Omani,Dhofar,deaths_count,399
+9-31,484,9-59,2025,Both,Total,Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,124
+9-31,484,9-59,2025,Both,Total,Omani,Khoula Hospital,deaths_count,167
+9-31,484,9-59,2025,Both,Total,Omani,Royal Hospital,deaths_count,776
+9-31,484,9-59,2025,Both,Total,Non-Omani,National Total,deaths_count,353
+9-31,484,9-59,2025,Both,Total,Non-Omani,Al Wusta,deaths_count,1
+9-31,484,9-59,2025,Both,Total,Non-Omani,Adh Dhahirah,deaths_count,8
+9-31,484,9-59,2025,Both,Total,Non-Omani,Ash Sharqiyah North,deaths_count,12
+9-31,484,9-59,2025,Both,Total,Non-Omani,Ash Sharqiyah South,deaths_count,12
+9-31,484,9-59,2025,Both,Total,Non-Omani,Al Batinah South,deaths_count,16
+9-31,484,9-59,2025,Both,Total,Non-Omani,Al Batinah North,deaths_count,48
+9-31,484,9-59,2025,Both,Total,Non-Omani,Ad Dakhliyah,deaths_count,26
+9-31,484,9-59,2025,Both,Total,Non-Omani,Al Buraymi,deaths_count,9
+9-31,484,9-59,2025,Both,Total,Non-Omani,Musandam,deaths_count,8
+9-31,484,9-59,2025,Both,Total,Non-Omani,Dhofar,deaths_count,97
+9-31,484,9-59,2025,Both,Total,Non-Omani,Muscat (excl. Royal & Khoula hospitals),deaths_count,3
+9-31,484,9-59,2025,Both,Total,Non-Omani,Khoula Hospital,deaths_count,48
+9-31,484,9-59,2025,Both,Total,Non-Omani,Royal Hospital,deaths_count,65

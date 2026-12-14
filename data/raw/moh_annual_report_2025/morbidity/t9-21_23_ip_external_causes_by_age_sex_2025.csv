@@ -1,0 +1,811 @@
+table_no,pdf_page,report_page,year,setting,sex,external_cause,row_type,age_group,measure,value
+9-21,470,9-45,2025,inpatient,Male,Road traffic accidents,cause,Total,count,2797
+9-21,470,9-45,2025,inpatient,Male,Road traffic accidents,cause,0-4,count,109
+9-21,470,9-45,2025,inpatient,Male,Road traffic accidents,cause,5-9,count,151
+9-21,470,9-45,2025,inpatient,Male,Road traffic accidents,cause,10-19,count,567
+9-21,470,9-45,2025,inpatient,Male,Road traffic accidents,cause,20-29,count,740
+9-21,470,9-45,2025,inpatient,Male,Road traffic accidents,cause,30-39,count,554
+9-21,470,9-45,2025,inpatient,Male,Road traffic accidents,cause,40-49,count,386
+9-21,470,9-45,2025,inpatient,Male,Road traffic accidents,cause,50-59,count,150
+9-21,470,9-45,2025,inpatient,Male,Road traffic accidents,cause,60+,count,140
+9-21,470,9-45,2025,inpatient,Male,Water transport accidents,cause,Total,count,14
+9-21,470,9-45,2025,inpatient,Male,Water transport accidents,cause,0-4,count,0
+9-21,470,9-45,2025,inpatient,Male,Water transport accidents,cause,5-9,count,0
+9-21,470,9-45,2025,inpatient,Male,Water transport accidents,cause,10-19,count,1
+9-21,470,9-45,2025,inpatient,Male,Water transport accidents,cause,20-29,count,5
+9-21,470,9-45,2025,inpatient,Male,Water transport accidents,cause,30-39,count,4
+9-21,470,9-45,2025,inpatient,Male,Water transport accidents,cause,40-49,count,0
+9-21,470,9-45,2025,inpatient,Male,Water transport accidents,cause,50-59,count,2
+9-21,470,9-45,2025,inpatient,Male,Water transport accidents,cause,60+,count,2
+9-21,470,9-45,2025,inpatient,Male,Other transport accidents,cause,Total,count,6
+9-21,470,9-45,2025,inpatient,Male,Other transport accidents,cause,0-4,count,1
+9-21,470,9-45,2025,inpatient,Male,Other transport accidents,cause,5-9,count,0
+9-21,470,9-45,2025,inpatient,Male,Other transport accidents,cause,10-19,count,0
+9-21,470,9-45,2025,inpatient,Male,Other transport accidents,cause,20-29,count,0
+9-21,470,9-45,2025,inpatient,Male,Other transport accidents,cause,30-39,count,4
+9-21,470,9-45,2025,inpatient,Male,Other transport accidents,cause,40-49,count,1
+9-21,470,9-45,2025,inpatient,Male,Other transport accidents,cause,50-59,count,0
+9-21,470,9-45,2025,inpatient,Male,Other transport accidents,cause,60+,count,0
+9-21,470,9-45,2025,inpatient,Male,Falls from same level surface,cause,Total,count,1529
+9-21,470,9-45,2025,inpatient,Male,Falls from same level surface,cause,0-4,count,227
+9-21,470,9-45,2025,inpatient,Male,Falls from same level surface,cause,5-9,count,239
+9-21,470,9-45,2025,inpatient,Male,Falls from same level surface,cause,10-19,count,317
+9-21,470,9-45,2025,inpatient,Male,Falls from same level surface,cause,20-29,count,144
+9-21,470,9-45,2025,inpatient,Male,Falls from same level surface,cause,30-39,count,140
+9-21,470,9-45,2025,inpatient,Male,Falls from same level surface,cause,40-49,count,108
+9-21,470,9-45,2025,inpatient,Male,Falls from same level surface,cause,50-59,count,69
+9-21,470,9-45,2025,inpatient,Male,Falls from same level surface,cause,60+,count,285
+9-21,470,9-45,2025,inpatient,Male,Falls from ladder & scaffolding,cause,Total,count,23
+9-21,470,9-45,2025,inpatient,Male,Falls from ladder & scaffolding,cause,0-4,count,2
+9-21,470,9-45,2025,inpatient,Male,Falls from ladder & scaffolding,cause,5-9,count,1
+9-21,470,9-45,2025,inpatient,Male,Falls from ladder & scaffolding,cause,10-19,count,3
+9-21,470,9-45,2025,inpatient,Male,Falls from ladder & scaffolding,cause,20-29,count,1
+9-21,470,9-45,2025,inpatient,Male,Falls from ladder & scaffolding,cause,30-39,count,4
+9-21,470,9-45,2025,inpatient,Male,Falls from ladder & scaffolding,cause,40-49,count,6
+9-21,470,9-45,2025,inpatient,Male,Falls from ladder & scaffolding,cause,50-59,count,2
+9-21,470,9-45,2025,inpatient,Male,Falls from ladder & scaffolding,cause,60+,count,4
+9-21,470,9-45,2025,inpatient,Male,Falls from tree & cliff,cause,Total,count,60
+9-21,470,9-45,2025,inpatient,Male,Falls from tree & cliff,cause,0-4,count,0
+9-21,470,9-45,2025,inpatient,Male,Falls from tree & cliff,cause,5-9,count,0
+9-21,470,9-45,2025,inpatient,Male,Falls from tree & cliff,cause,10-19,count,8
+9-21,470,9-45,2025,inpatient,Male,Falls from tree & cliff,cause,20-29,count,7
+9-21,470,9-45,2025,inpatient,Male,Falls from tree & cliff,cause,30-39,count,16
+9-21,470,9-45,2025,inpatient,Male,Falls from tree & cliff,cause,40-49,count,18
+9-21,470,9-45,2025,inpatient,Male,Falls from tree & cliff,cause,50-59,count,2
+9-21,470,9-45,2025,inpatient,Male,Falls from tree & cliff,cause,60+,count,9
+9-21,470,9-45,2025,inpatient,Male,Falls from different level - Others,cause,Total,count,805
+9-21,470,9-45,2025,inpatient,Male,Falls from different level - Others,cause,0-4,count,125
+9-21,470,9-45,2025,inpatient,Male,Falls from different level - Others,cause,5-9,count,143
+9-21,470,9-45,2025,inpatient,Male,Falls from different level - Others,cause,10-19,count,121
+9-21,470,9-45,2025,inpatient,Male,Falls from different level - Others,cause,20-29,count,87
+9-21,470,9-45,2025,inpatient,Male,Falls from different level - Others,cause,30-39,count,112
+9-21,470,9-45,2025,inpatient,Male,Falls from different level - Others,cause,40-49,count,96
+9-21,470,9-45,2025,inpatient,Male,Falls from different level - Others,cause,50-59,count,43
+9-21,470,9-45,2025,inpatient,Male,Falls from different level - Others,cause,60+,count,78
+9-21,470,9-45,2025,inpatient,Male,Unspecified Falls,cause,Total,count,620
+9-21,470,9-45,2025,inpatient,Male,Unspecified Falls,cause,0-4,count,74
+9-21,470,9-45,2025,inpatient,Male,Unspecified Falls,cause,5-9,count,118
+9-21,470,9-45,2025,inpatient,Male,Unspecified Falls,cause,10-19,count,166
+9-21,470,9-45,2025,inpatient,Male,Unspecified Falls,cause,20-29,count,64
+9-21,470,9-45,2025,inpatient,Male,Unspecified Falls,cause,30-39,count,67
+9-21,470,9-45,2025,inpatient,Male,Unspecified Falls,cause,40-49,count,34
+9-21,470,9-45,2025,inpatient,Male,Unspecified Falls,cause,50-59,count,19
+9-21,470,9-45,2025,inpatient,Male,Unspecified Falls,cause,60+,count,78
+9-21,470,9-45,2025,inpatient,Male,Exposure to mechanical forces (inanimate/animate),cause,Total,count,1835
+9-21,470,9-45,2025,inpatient,Male,Exposure to mechanical forces (inanimate/animate),cause,0-4,count,209
+9-21,470,9-45,2025,inpatient,Male,Exposure to mechanical forces (inanimate/animate),cause,5-9,count,260
+9-21,470,9-45,2025,inpatient,Male,Exposure to mechanical forces (inanimate/animate),cause,10-19,count,423
+9-21,470,9-45,2025,inpatient,Male,Exposure to mechanical forces (inanimate/animate),cause,20-29,count,287
+9-21,470,9-45,2025,inpatient,Male,Exposure to mechanical forces (inanimate/animate),cause,30-39,count,334
+9-21,470,9-45,2025,inpatient,Male,Exposure to mechanical forces (inanimate/animate),cause,40-49,count,194
+9-21,470,9-45,2025,inpatient,Male,Exposure to mechanical forces (inanimate/animate),cause,50-59,count,70
+9-21,470,9-45,2025,inpatient,Male,Exposure to mechanical forces (inanimate/animate),cause,60+,count,58
+9-21,470,9-45,2025,inpatient,Male,Accidental Drowning/Submersion,cause,Total,count,30
+9-21,470,9-45,2025,inpatient,Male,Accidental Drowning/Submersion,cause,0-4,count,19
+9-21,470,9-45,2025,inpatient,Male,Accidental Drowning/Submersion,cause,5-9,count,3
+9-21,470,9-45,2025,inpatient,Male,Accidental Drowning/Submersion,cause,10-19,count,4
+9-21,470,9-45,2025,inpatient,Male,Accidental Drowning/Submersion,cause,20-29,count,2
+9-21,470,9-45,2025,inpatient,Male,Accidental Drowning/Submersion,cause,30-39,count,1
+9-21,470,9-45,2025,inpatient,Male,Accidental Drowning/Submersion,cause,40-49,count,1
+9-21,470,9-45,2025,inpatient,Male,Accidental Drowning/Submersion,cause,50-59,count,0
+9-21,470,9-45,2025,inpatient,Male,Accidental Drowning/Submersion,cause,60+,count,0
+9-21,470,9-45,2025,inpatient,Male,Other accidental threats to breathing,cause,Total,count,29
+9-21,470,9-45,2025,inpatient,Male,Other accidental threats to breathing,cause,0-4,count,11
+9-21,470,9-45,2025,inpatient,Male,Other accidental threats to breathing,cause,5-9,count,3
+9-21,470,9-45,2025,inpatient,Male,Other accidental threats to breathing,cause,10-19,count,3
+9-21,470,9-45,2025,inpatient,Male,Other accidental threats to breathing,cause,20-29,count,1
+9-21,470,9-45,2025,inpatient,Male,Other accidental threats to breathing,cause,30-39,count,3
+9-21,470,9-45,2025,inpatient,Male,Other accidental threats to breathing,cause,40-49,count,2
+9-21,470,9-45,2025,inpatient,Male,Other accidental threats to breathing,cause,50-59,count,3
+9-21,470,9-45,2025,inpatient,Male,Other accidental threats to breathing,cause,60+,count,3
+9-21,470,9-45,2025,inpatient,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Total,count,29
+9-21,470,9-45,2025,inpatient,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,0-4,count,7
+9-21,470,9-45,2025,inpatient,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,5-9,count,3
+9-21,470,9-45,2025,inpatient,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,10-19,count,11
+9-21,470,9-45,2025,inpatient,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,20-29,count,1
+9-21,470,9-45,2025,inpatient,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,30-39,count,4
+9-21,470,9-45,2025,inpatient,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,40-49,count,1
+9-21,470,9-45,2025,inpatient,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,50-59,count,1
+9-21,470,9-45,2025,inpatient,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,60+,count,1
+9-21,470,9-45,2025,inpatient,Male,"Exposure to smoke, fire and flames",cause,Total,count,128
+9-21,470,9-45,2025,inpatient,Male,"Exposure to smoke, fire and flames",cause,0-4,count,15
+9-21,470,9-45,2025,inpatient,Male,"Exposure to smoke, fire and flames",cause,5-9,count,10
+9-21,470,9-45,2025,inpatient,Male,"Exposure to smoke, fire and flames",cause,10-19,count,18
+9-21,470,9-45,2025,inpatient,Male,"Exposure to smoke, fire and flames",cause,20-29,count,26
+9-21,470,9-45,2025,inpatient,Male,"Exposure to smoke, fire and flames",cause,30-39,count,30
+9-21,470,9-45,2025,inpatient,Male,"Exposure to smoke, fire and flames",cause,40-49,count,13
+9-21,470,9-45,2025,inpatient,Male,"Exposure to smoke, fire and flames",cause,50-59,count,8
+9-21,470,9-45,2025,inpatient,Male,"Exposure to smoke, fire and flames",cause,60+,count,8
+9-21,470,9-45,2025,inpatient,Male,Contact with heat and hot substances,cause,Total,count,253
+9-21,470,9-45,2025,inpatient,Male,Contact with heat and hot substances,cause,0-4,count,137
+9-21,470,9-45,2025,inpatient,Male,Contact with heat and hot substances,cause,5-9,count,32
+9-21,470,9-45,2025,inpatient,Male,Contact with heat and hot substances,cause,10-19,count,17
+9-21,470,9-45,2025,inpatient,Male,Contact with heat and hot substances,cause,20-29,count,18
+9-21,470,9-45,2025,inpatient,Male,Contact with heat and hot substances,cause,30-39,count,20
+9-21,470,9-45,2025,inpatient,Male,Contact with heat and hot substances,cause,40-49,count,12
+9-21,470,9-45,2025,inpatient,Male,Contact with heat and hot substances,cause,50-59,count,6
+9-21,470,9-45,2025,inpatient,Male,Contact with heat and hot substances,cause,60+,count,11
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous snakes & lizards,cause,Total,count,240
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous snakes & lizards,cause,0-4,count,15
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous snakes & lizards,cause,5-9,count,16
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous snakes & lizards,cause,10-19,count,41
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous snakes & lizards,cause,20-29,count,46
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous snakes & lizards,cause,30-39,count,57
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous snakes & lizards,cause,40-49,count,40
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous snakes & lizards,cause,50-59,count,15
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous snakes & lizards,cause,60+,count,10
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous spiders & scorpions,cause,Total,count,24
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous spiders & scorpions,cause,0-4,count,5
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous spiders & scorpions,cause,5-9,count,6
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous spiders & scorpions,cause,10-19,count,7
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous spiders & scorpions,cause,20-29,count,2
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous spiders & scorpions,cause,30-39,count,2
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous spiders & scorpions,cause,40-49,count,1
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous spiders & scorpions,cause,50-59,count,1
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous spiders & scorpions,cause,60+,count,0
+9-21,470,9-45,2025,inpatient,Male,"Contact with hornets, bees & wasps & millipedes",cause,Total,count,8
+9-21,470,9-45,2025,inpatient,Male,"Contact with hornets, bees & wasps & millipedes",cause,0-4,count,3
+9-21,470,9-45,2025,inpatient,Male,"Contact with hornets, bees & wasps & millipedes",cause,5-9,count,1
+9-21,470,9-45,2025,inpatient,Male,"Contact with hornets, bees & wasps & millipedes",cause,10-19,count,3
+9-21,470,9-45,2025,inpatient,Male,"Contact with hornets, bees & wasps & millipedes",cause,20-29,count,1
+9-21,470,9-45,2025,inpatient,Male,"Contact with hornets, bees & wasps & millipedes",cause,30-39,count,0
+9-21,470,9-45,2025,inpatient,Male,"Contact with hornets, bees & wasps & millipedes",cause,40-49,count,0
+9-21,470,9-45,2025,inpatient,Male,"Contact with hornets, bees & wasps & millipedes",cause,50-59,count,0
+9-21,470,9-45,2025,inpatient,Male,"Contact with hornets, bees & wasps & millipedes",cause,60+,count,0
+9-21,470,9-45,2025,inpatient,Male,Contact with other specified venomous arthropods,cause,Total,count,3
+9-21,470,9-45,2025,inpatient,Male,Contact with other specified venomous arthropods,cause,0-4,count,1
+9-21,470,9-45,2025,inpatient,Male,Contact with other specified venomous arthropods,cause,5-9,count,0
+9-21,470,9-45,2025,inpatient,Male,Contact with other specified venomous arthropods,cause,10-19,count,1
+9-21,470,9-45,2025,inpatient,Male,Contact with other specified venomous arthropods,cause,20-29,count,0
+9-21,470,9-45,2025,inpatient,Male,Contact with other specified venomous arthropods,cause,30-39,count,1
+9-21,470,9-45,2025,inpatient,Male,Contact with other specified venomous arthropods,cause,40-49,count,0
+9-21,470,9-45,2025,inpatient,Male,Contact with other specified venomous arthropods,cause,50-59,count,0
+9-21,470,9-45,2025,inpatient,Male,Contact with other specified venomous arthropods,cause,60+,count,0
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous marine animals & plants,cause,Total,count,33
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous marine animals & plants,cause,0-4,count,5
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous marine animals & plants,cause,5-9,count,1
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous marine animals & plants,cause,10-19,count,8
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous marine animals & plants,cause,20-29,count,6
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous marine animals & plants,cause,30-39,count,3
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous marine animals & plants,cause,40-49,count,6
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous marine animals & plants,cause,50-59,count,2
+9-21,470,9-45,2025,inpatient,Male,Contact with venomous marine animals & plants,cause,60+,count,2
+9-21,470,9-45,2025,inpatient,Male,Exposure to forces of nature,cause,Total,count,10
+9-21,470,9-45,2025,inpatient,Male,Exposure to forces of nature,cause,0-4,count,1
+9-21,470,9-45,2025,inpatient,Male,Exposure to forces of nature,cause,5-9,count,0
+9-21,470,9-45,2025,inpatient,Male,Exposure to forces of nature,cause,10-19,count,0
+9-21,470,9-45,2025,inpatient,Male,Exposure to forces of nature,cause,20-29,count,4
+9-21,470,9-45,2025,inpatient,Male,Exposure to forces of nature,cause,30-39,count,3
+9-21,470,9-45,2025,inpatient,Male,Exposure to forces of nature,cause,40-49,count,1
+9-21,470,9-45,2025,inpatient,Male,Exposure to forces of nature,cause,50-59,count,0
+9-21,470,9-45,2025,inpatient,Male,Exposure to forces of nature,cause,60+,count,1
+9-21,470,9-45,2025,inpatient,Male,Accidental poisoning by and exposure to noxious substances,cause,Total,count,200
+9-21,470,9-45,2025,inpatient,Male,Accidental poisoning by and exposure to noxious substances,cause,0-4,count,107
+9-21,470,9-45,2025,inpatient,Male,Accidental poisoning by and exposure to noxious substances,cause,5-9,count,14
+9-21,470,9-45,2025,inpatient,Male,Accidental poisoning by and exposure to noxious substances,cause,10-19,count,17
+9-21,470,9-45,2025,inpatient,Male,Accidental poisoning by and exposure to noxious substances,cause,20-29,count,13
+9-21,470,9-45,2025,inpatient,Male,Accidental poisoning by and exposure to noxious substances,cause,30-39,count,25
+9-21,470,9-45,2025,inpatient,Male,Accidental poisoning by and exposure to noxious substances,cause,40-49,count,15
+9-21,470,9-45,2025,inpatient,Male,Accidental poisoning by and exposure to noxious substances,cause,50-59,count,6
+9-21,470,9-45,2025,inpatient,Male,Accidental poisoning by and exposure to noxious substances,cause,60+,count,3
+9-21,470,9-45,2025,inpatient,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Total,count,145
+9-21,470,9-45,2025,inpatient,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,0-4,count,12
+9-21,470,9-45,2025,inpatient,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,5-9,count,19
+9-21,470,9-45,2025,inpatient,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,10-19,count,25
+9-21,470,9-45,2025,inpatient,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,20-29,count,31
+9-21,470,9-45,2025,inpatient,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,30-39,count,25
+9-21,470,9-45,2025,inpatient,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,40-49,count,21
+9-21,470,9-45,2025,inpatient,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,50-59,count,7
+9-21,470,9-45,2025,inpatient,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,60+,count,5
+9-21,470,9-45,2025,inpatient,Male,Intentional self harm,cause,Total,count,45
+9-21,470,9-45,2025,inpatient,Male,Intentional self harm,cause,0-4,count,1
+9-21,470,9-45,2025,inpatient,Male,Intentional self harm,cause,5-9,count,1
+9-21,470,9-45,2025,inpatient,Male,Intentional self harm,cause,10-19,count,5
+9-21,470,9-45,2025,inpatient,Male,Intentional self harm,cause,20-29,count,12
+9-21,470,9-45,2025,inpatient,Male,Intentional self harm,cause,30-39,count,16
+9-21,470,9-45,2025,inpatient,Male,Intentional self harm,cause,40-49,count,7
+9-21,470,9-45,2025,inpatient,Male,Intentional self harm,cause,50-59,count,1
+9-21,470,9-45,2025,inpatient,Male,Intentional self harm,cause,60+,count,2
+9-21,470,9-45,2025,inpatient,Male,Assault,cause,Total,count,74
+9-21,470,9-45,2025,inpatient,Male,Assault,cause,0-4,count,1
+9-21,470,9-45,2025,inpatient,Male,Assault,cause,5-9,count,3
+9-21,470,9-45,2025,inpatient,Male,Assault,cause,10-19,count,8
+9-21,470,9-45,2025,inpatient,Male,Assault,cause,20-29,count,17
+9-21,470,9-45,2025,inpatient,Male,Assault,cause,30-39,count,18
+9-21,470,9-45,2025,inpatient,Male,Assault,cause,40-49,count,17
+9-21,470,9-45,2025,inpatient,Male,Assault,cause,50-59,count,8
+9-21,470,9-45,2025,inpatient,Male,Assault,cause,60+,count,2
+9-21,470,9-45,2025,inpatient,Male,Event of undetermined intent,cause,Total,count,257
+9-21,470,9-45,2025,inpatient,Male,Event of undetermined intent,cause,0-4,count,36
+9-21,470,9-45,2025,inpatient,Male,Event of undetermined intent,cause,5-9,count,36
+9-21,470,9-45,2025,inpatient,Male,Event of undetermined intent,cause,10-19,count,44
+9-21,470,9-45,2025,inpatient,Male,Event of undetermined intent,cause,20-29,count,51
+9-21,470,9-45,2025,inpatient,Male,Event of undetermined intent,cause,30-39,count,43
+9-21,470,9-45,2025,inpatient,Male,Event of undetermined intent,cause,40-49,count,25
+9-21,470,9-45,2025,inpatient,Male,Event of undetermined intent,cause,50-59,count,11
+9-21,470,9-45,2025,inpatient,Male,Event of undetermined intent,cause,60+,count,11
+9-21,470,9-45,2025,inpatient,Male,Legal intervention and operations of war,cause,Total,count,0
+9-21,470,9-45,2025,inpatient,Male,Legal intervention and operations of war,cause,0-4,count,0
+9-21,470,9-45,2025,inpatient,Male,Legal intervention and operations of war,cause,5-9,count,0
+9-21,470,9-45,2025,inpatient,Male,Legal intervention and operations of war,cause,10-19,count,0
+9-21,470,9-45,2025,inpatient,Male,Legal intervention and operations of war,cause,20-29,count,0
+9-21,470,9-45,2025,inpatient,Male,Legal intervention and operations of war,cause,30-39,count,0
+9-21,470,9-45,2025,inpatient,Male,Legal intervention and operations of war,cause,40-49,count,0
+9-21,470,9-45,2025,inpatient,Male,Legal intervention and operations of war,cause,50-59,count,0
+9-21,470,9-45,2025,inpatient,Male,Legal intervention and operations of war,cause,60+,count,0
+9-21,470,9-45,2025,inpatient,Male,Complications of medical and surgical care,cause,Total,count,516
+9-21,470,9-45,2025,inpatient,Male,Complications of medical and surgical care,cause,0-4,count,51
+9-21,470,9-45,2025,inpatient,Male,Complications of medical and surgical care,cause,5-9,count,46
+9-21,470,9-45,2025,inpatient,Male,Complications of medical and surgical care,cause,10-19,count,46
+9-21,470,9-45,2025,inpatient,Male,Complications of medical and surgical care,cause,20-29,count,40
+9-21,470,9-45,2025,inpatient,Male,Complications of medical and surgical care,cause,30-39,count,56
+9-21,470,9-45,2025,inpatient,Male,Complications of medical and surgical care,cause,40-49,count,59
+9-21,470,9-45,2025,inpatient,Male,Complications of medical and surgical care,cause,50-59,count,66
+9-21,470,9-45,2025,inpatient,Male,Complications of medical and surgical care,cause,60+,count,152
+9-21,470,9-45,2025,inpatient,Male,Sequelae of external causes of morbidity and mortality,cause,Total,count,101
+9-21,470,9-45,2025,inpatient,Male,Sequelae of external causes of morbidity and mortality,cause,0-4,count,10
+9-21,470,9-45,2025,inpatient,Male,Sequelae of external causes of morbidity and mortality,cause,5-9,count,10
+9-21,470,9-45,2025,inpatient,Male,Sequelae of external causes of morbidity and mortality,cause,10-19,count,17
+9-21,470,9-45,2025,inpatient,Male,Sequelae of external causes of morbidity and mortality,cause,20-29,count,20
+9-21,470,9-45,2025,inpatient,Male,Sequelae of external causes of morbidity and mortality,cause,30-39,count,15
+9-21,470,9-45,2025,inpatient,Male,Sequelae of external causes of morbidity and mortality,cause,40-49,count,12
+9-21,470,9-45,2025,inpatient,Male,Sequelae of external causes of morbidity and mortality,cause,50-59,count,8
+9-21,470,9-45,2025,inpatient,Male,Sequelae of external causes of morbidity and mortality,cause,60+,count,9
+9-21,470,9-45,2025,inpatient,Male,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Total,count,7
+9-21,470,9-45,2025,inpatient,Male,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,0-4,count,0
+9-21,470,9-45,2025,inpatient,Male,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,5-9,count,0
+9-21,470,9-45,2025,inpatient,Male,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,10-19,count,0
+9-21,470,9-45,2025,inpatient,Male,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,20-29,count,1
+9-21,470,9-45,2025,inpatient,Male,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,30-39,count,1
+9-21,470,9-45,2025,inpatient,Male,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,40-49,count,0
+9-21,470,9-45,2025,inpatient,Male,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,50-59,count,3
+9-21,470,9-45,2025,inpatient,Male,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,60+,count,2
+9-21,470,9-45,2025,inpatient,Male,Total,total,Total,count,9821
+9-21,470,9-45,2025,inpatient,Male,Total,total,0-4,count,1184
+9-21,470,9-45,2025,inpatient,Male,Total,total,5-9,count,1116
+9-21,470,9-45,2025,inpatient,Male,Total,total,10-19,count,1881
+9-21,470,9-45,2025,inpatient,Male,Total,total,20-29,count,1627
+9-21,470,9-45,2025,inpatient,Male,Total,total,30-39,count,1558
+9-21,470,9-45,2025,inpatient,Male,Total,total,40-49,count,1076
+9-21,470,9-45,2025,inpatient,Male,Total,total,50-59,count,503
+9-21,470,9-45,2025,inpatient,Male,Total,total,60+,count,876
+9-22,471,9-46,2025,inpatient,Female,Road traffic accidents,cause,Total,count,891
+9-22,471,9-46,2025,inpatient,Female,Road traffic accidents,cause,0-4,count,59
+9-22,471,9-46,2025,inpatient,Female,Road traffic accidents,cause,5-9,count,69
+9-22,471,9-46,2025,inpatient,Female,Road traffic accidents,cause,10-19,count,110
+9-22,471,9-46,2025,inpatient,Female,Road traffic accidents,cause,20-29,count,161
+9-22,471,9-46,2025,inpatient,Female,Road traffic accidents,cause,30-39,count,206
+9-22,471,9-46,2025,inpatient,Female,Road traffic accidents,cause,40-49,count,147
+9-22,471,9-46,2025,inpatient,Female,Road traffic accidents,cause,50-59,count,68
+9-22,471,9-46,2025,inpatient,Female,Road traffic accidents,cause,60+,count,71
+9-22,471,9-46,2025,inpatient,Female,Water transport accidents,cause,Total,count,3
+9-22,471,9-46,2025,inpatient,Female,Water transport accidents,cause,0-4,count,0
+9-22,471,9-46,2025,inpatient,Female,Water transport accidents,cause,5-9,count,0
+9-22,471,9-46,2025,inpatient,Female,Water transport accidents,cause,10-19,count,1
+9-22,471,9-46,2025,inpatient,Female,Water transport accidents,cause,20-29,count,1
+9-22,471,9-46,2025,inpatient,Female,Water transport accidents,cause,30-39,count,0
+9-22,471,9-46,2025,inpatient,Female,Water transport accidents,cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,Water transport accidents,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Water transport accidents,cause,60+,count,1
+9-22,471,9-46,2025,inpatient,Female,Other transport accidents,cause,Total,count,2
+9-22,471,9-46,2025,inpatient,Female,Other transport accidents,cause,0-4,count,0
+9-22,471,9-46,2025,inpatient,Female,Other transport accidents,cause,5-9,count,1
+9-22,471,9-46,2025,inpatient,Female,Other transport accidents,cause,10-19,count,0
+9-22,471,9-46,2025,inpatient,Female,Other transport accidents,cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,Other transport accidents,cause,30-39,count,0
+9-22,471,9-46,2025,inpatient,Female,Other transport accidents,cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,Other transport accidents,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Other transport accidents,cause,60+,count,1
+9-22,471,9-46,2025,inpatient,Female,Falls from same level surface,cause,Total,count,1120
+9-22,471,9-46,2025,inpatient,Female,Falls from same level surface,cause,0-4,count,168
+9-22,471,9-46,2025,inpatient,Female,Falls from same level surface,cause,5-9,count,111
+9-22,471,9-46,2025,inpatient,Female,Falls from same level surface,cause,10-19,count,39
+9-22,471,9-46,2025,inpatient,Female,Falls from same level surface,cause,20-29,count,40
+9-22,471,9-46,2025,inpatient,Female,Falls from same level surface,cause,30-39,count,74
+9-22,471,9-46,2025,inpatient,Female,Falls from same level surface,cause,40-49,count,73
+9-22,471,9-46,2025,inpatient,Female,Falls from same level surface,cause,50-59,count,81
+9-22,471,9-46,2025,inpatient,Female,Falls from same level surface,cause,60+,count,534
+9-22,471,9-46,2025,inpatient,Female,Falls from ladder & scaffolding,cause,Total,count,8
+9-22,471,9-46,2025,inpatient,Female,Falls from ladder & scaffolding,cause,0-4,count,2
+9-22,471,9-46,2025,inpatient,Female,Falls from ladder & scaffolding,cause,5-9,count,1
+9-22,471,9-46,2025,inpatient,Female,Falls from ladder & scaffolding,cause,10-19,count,0
+9-22,471,9-46,2025,inpatient,Female,Falls from ladder & scaffolding,cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,Falls from ladder & scaffolding,cause,30-39,count,0
+9-22,471,9-46,2025,inpatient,Female,Falls from ladder & scaffolding,cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,Falls from ladder & scaffolding,cause,50-59,count,1
+9-22,471,9-46,2025,inpatient,Female,Falls from ladder & scaffolding,cause,60+,count,4
+9-22,471,9-46,2025,inpatient,Female,Falls from tree & cliff,cause,Total,count,4
+9-22,471,9-46,2025,inpatient,Female,Falls from tree & cliff,cause,0-4,count,0
+9-22,471,9-46,2025,inpatient,Female,Falls from tree & cliff,cause,5-9,count,0
+9-22,471,9-46,2025,inpatient,Female,Falls from tree & cliff,cause,10-19,count,1
+9-22,471,9-46,2025,inpatient,Female,Falls from tree & cliff,cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,Falls from tree & cliff,cause,30-39,count,0
+9-22,471,9-46,2025,inpatient,Female,Falls from tree & cliff,cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,Falls from tree & cliff,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Falls from tree & cliff,cause,60+,count,3
+9-22,471,9-46,2025,inpatient,Female,Falls from different level - Others,cause,Total,count,342
+9-22,471,9-46,2025,inpatient,Female,Falls from different level - Others,cause,0-4,count,78
+9-22,471,9-46,2025,inpatient,Female,Falls from different level - Others,cause,5-9,count,52
+9-22,471,9-46,2025,inpatient,Female,Falls from different level - Others,cause,10-19,count,41
+9-22,471,9-46,2025,inpatient,Female,Falls from different level - Others,cause,20-29,count,16
+9-22,471,9-46,2025,inpatient,Female,Falls from different level - Others,cause,30-39,count,34
+9-22,471,9-46,2025,inpatient,Female,Falls from different level - Others,cause,40-49,count,21
+9-22,471,9-46,2025,inpatient,Female,Falls from different level - Others,cause,50-59,count,17
+9-22,471,9-46,2025,inpatient,Female,Falls from different level - Others,cause,60+,count,83
+9-22,471,9-46,2025,inpatient,Female,Unspecified Falls,cause,Total,count,346
+9-22,471,9-46,2025,inpatient,Female,Unspecified Falls,cause,0-4,count,50
+9-22,471,9-46,2025,inpatient,Female,Unspecified Falls,cause,5-9,count,63
+9-22,471,9-46,2025,inpatient,Female,Unspecified Falls,cause,10-19,count,23
+9-22,471,9-46,2025,inpatient,Female,Unspecified Falls,cause,20-29,count,18
+9-22,471,9-46,2025,inpatient,Female,Unspecified Falls,cause,30-39,count,40
+9-22,471,9-46,2025,inpatient,Female,Unspecified Falls,cause,40-49,count,24
+9-22,471,9-46,2025,inpatient,Female,Unspecified Falls,cause,50-59,count,15
+9-22,471,9-46,2025,inpatient,Female,Unspecified Falls,cause,60+,count,113
+9-22,471,9-46,2025,inpatient,Female,Exposure to mechanical forces (inanimate/animate),cause,Total,count,597
+9-22,471,9-46,2025,inpatient,Female,Exposure to mechanical forces (inanimate/animate),cause,0-4,count,165
+9-22,471,9-46,2025,inpatient,Female,Exposure to mechanical forces (inanimate/animate),cause,5-9,count,117
+9-22,471,9-46,2025,inpatient,Female,Exposure to mechanical forces (inanimate/animate),cause,10-19,count,79
+9-22,471,9-46,2025,inpatient,Female,Exposure to mechanical forces (inanimate/animate),cause,20-29,count,57
+9-22,471,9-46,2025,inpatient,Female,Exposure to mechanical forces (inanimate/animate),cause,30-39,count,62
+9-22,471,9-46,2025,inpatient,Female,Exposure to mechanical forces (inanimate/animate),cause,40-49,count,57
+9-22,471,9-46,2025,inpatient,Female,Exposure to mechanical forces (inanimate/animate),cause,50-59,count,18
+9-22,471,9-46,2025,inpatient,Female,Exposure to mechanical forces (inanimate/animate),cause,60+,count,42
+9-22,471,9-46,2025,inpatient,Female,Accidental Drowning/Submersion,cause,Total,count,10
+9-22,471,9-46,2025,inpatient,Female,Accidental Drowning/Submersion,cause,0-4,count,8
+9-22,471,9-46,2025,inpatient,Female,Accidental Drowning/Submersion,cause,5-9,count,2
+9-22,471,9-46,2025,inpatient,Female,Accidental Drowning/Submersion,cause,10-19,count,0
+9-22,471,9-46,2025,inpatient,Female,Accidental Drowning/Submersion,cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,Accidental Drowning/Submersion,cause,30-39,count,0
+9-22,471,9-46,2025,inpatient,Female,Accidental Drowning/Submersion,cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,Accidental Drowning/Submersion,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Accidental Drowning/Submersion,cause,60+,count,0
+9-22,471,9-46,2025,inpatient,Female,Other accidental threats to breathing,cause,Total,count,23
+9-22,471,9-46,2025,inpatient,Female,Other accidental threats to breathing,cause,0-4,count,6
+9-22,471,9-46,2025,inpatient,Female,Other accidental threats to breathing,cause,5-9,count,2
+9-22,471,9-46,2025,inpatient,Female,Other accidental threats to breathing,cause,10-19,count,2
+9-22,471,9-46,2025,inpatient,Female,Other accidental threats to breathing,cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,Other accidental threats to breathing,cause,30-39,count,4
+9-22,471,9-46,2025,inpatient,Female,Other accidental threats to breathing,cause,40-49,count,5
+9-22,471,9-46,2025,inpatient,Female,Other accidental threats to breathing,cause,50-59,count,3
+9-22,471,9-46,2025,inpatient,Female,Other accidental threats to breathing,cause,60+,count,1
+9-22,471,9-46,2025,inpatient,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Total,count,7
+9-22,471,9-46,2025,inpatient,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,0-4,count,2
+9-22,471,9-46,2025,inpatient,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,5-9,count,1
+9-22,471,9-46,2025,inpatient,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,10-19,count,2
+9-22,471,9-46,2025,inpatient,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,30-39,count,1
+9-22,471,9-46,2025,inpatient,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,50-59,count,1
+9-22,471,9-46,2025,inpatient,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,60+,count,0
+9-22,471,9-46,2025,inpatient,Female,"Exposure to smoke, fire and flames",cause,Total,count,60
+9-22,471,9-46,2025,inpatient,Female,"Exposure to smoke, fire and flames",cause,0-4,count,16
+9-22,471,9-46,2025,inpatient,Female,"Exposure to smoke, fire and flames",cause,5-9,count,5
+9-22,471,9-46,2025,inpatient,Female,"Exposure to smoke, fire and flames",cause,10-19,count,2
+9-22,471,9-46,2025,inpatient,Female,"Exposure to smoke, fire and flames",cause,20-29,count,4
+9-22,471,9-46,2025,inpatient,Female,"Exposure to smoke, fire and flames",cause,30-39,count,9
+9-22,471,9-46,2025,inpatient,Female,"Exposure to smoke, fire and flames",cause,40-49,count,8
+9-22,471,9-46,2025,inpatient,Female,"Exposure to smoke, fire and flames",cause,50-59,count,10
+9-22,471,9-46,2025,inpatient,Female,"Exposure to smoke, fire and flames",cause,60+,count,6
+9-22,471,9-46,2025,inpatient,Female,Contact with heat and hot substances,cause,Total,count,174
+9-22,471,9-46,2025,inpatient,Female,Contact with heat and hot substances,cause,0-4,count,82
+9-22,471,9-46,2025,inpatient,Female,Contact with heat and hot substances,cause,5-9,count,10
+9-22,471,9-46,2025,inpatient,Female,Contact with heat and hot substances,cause,10-19,count,10
+9-22,471,9-46,2025,inpatient,Female,Contact with heat and hot substances,cause,20-29,count,10
+9-22,471,9-46,2025,inpatient,Female,Contact with heat and hot substances,cause,30-39,count,23
+9-22,471,9-46,2025,inpatient,Female,Contact with heat and hot substances,cause,40-49,count,17
+9-22,471,9-46,2025,inpatient,Female,Contact with heat and hot substances,cause,50-59,count,9
+9-22,471,9-46,2025,inpatient,Female,Contact with heat and hot substances,cause,60+,count,13
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous snakes & lizards,cause,Total,count,42
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous snakes & lizards,cause,0-4,count,6
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous snakes & lizards,cause,5-9,count,6
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous snakes & lizards,cause,10-19,count,6
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous snakes & lizards,cause,20-29,count,3
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous snakes & lizards,cause,30-39,count,8
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous snakes & lizards,cause,40-49,count,3
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous snakes & lizards,cause,50-59,count,3
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous snakes & lizards,cause,60+,count,7
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous spiders & scorpions,cause,Total,count,16
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous spiders & scorpions,cause,0-4,count,6
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous spiders & scorpions,cause,5-9,count,3
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous spiders & scorpions,cause,10-19,count,0
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous spiders & scorpions,cause,20-29,count,1
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous spiders & scorpions,cause,30-39,count,3
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous spiders & scorpions,cause,40-49,count,1
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous spiders & scorpions,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous spiders & scorpions,cause,60+,count,2
+9-22,471,9-46,2025,inpatient,Female,"Contact with hornets, bees & wasps & millipedes",cause,Total,count,0
+9-22,471,9-46,2025,inpatient,Female,"Contact with hornets, bees & wasps & millipedes",cause,0-4,count,0
+9-22,471,9-46,2025,inpatient,Female,"Contact with hornets, bees & wasps & millipedes",cause,5-9,count,0
+9-22,471,9-46,2025,inpatient,Female,"Contact with hornets, bees & wasps & millipedes",cause,10-19,count,0
+9-22,471,9-46,2025,inpatient,Female,"Contact with hornets, bees & wasps & millipedes",cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,"Contact with hornets, bees & wasps & millipedes",cause,30-39,count,0
+9-22,471,9-46,2025,inpatient,Female,"Contact with hornets, bees & wasps & millipedes",cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,"Contact with hornets, bees & wasps & millipedes",cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,"Contact with hornets, bees & wasps & millipedes",cause,60+,count,0
+9-22,471,9-46,2025,inpatient,Female,Contact with other specified venomous arthropods,cause,Total,count,3
+9-22,471,9-46,2025,inpatient,Female,Contact with other specified venomous arthropods,cause,0-4,count,0
+9-22,471,9-46,2025,inpatient,Female,Contact with other specified venomous arthropods,cause,5-9,count,0
+9-22,471,9-46,2025,inpatient,Female,Contact with other specified venomous arthropods,cause,10-19,count,1
+9-22,471,9-46,2025,inpatient,Female,Contact with other specified venomous arthropods,cause,20-29,count,1
+9-22,471,9-46,2025,inpatient,Female,Contact with other specified venomous arthropods,cause,30-39,count,1
+9-22,471,9-46,2025,inpatient,Female,Contact with other specified venomous arthropods,cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,Contact with other specified venomous arthropods,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Contact with other specified venomous arthropods,cause,60+,count,0
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous marine animals & plants,cause,Total,count,11
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous marine animals & plants,cause,0-4,count,3
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous marine animals & plants,cause,5-9,count,1
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous marine animals & plants,cause,10-19,count,2
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous marine animals & plants,cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous marine animals & plants,cause,30-39,count,0
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous marine animals & plants,cause,40-49,count,1
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous marine animals & plants,cause,50-59,count,2
+9-22,471,9-46,2025,inpatient,Female,Contact with venomous marine animals & plants,cause,60+,count,2
+9-22,471,9-46,2025,inpatient,Female,Exposure to forces of nature,cause,Total,count,0
+9-22,471,9-46,2025,inpatient,Female,Exposure to forces of nature,cause,0-4,count,0
+9-22,471,9-46,2025,inpatient,Female,Exposure to forces of nature,cause,5-9,count,0
+9-22,471,9-46,2025,inpatient,Female,Exposure to forces of nature,cause,10-19,count,0
+9-22,471,9-46,2025,inpatient,Female,Exposure to forces of nature,cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,Exposure to forces of nature,cause,30-39,count,0
+9-22,471,9-46,2025,inpatient,Female,Exposure to forces of nature,cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,Exposure to forces of nature,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Exposure to forces of nature,cause,60+,count,0
+9-22,471,9-46,2025,inpatient,Female,Accidental poisoning by and exposure to noxious substances,cause,Total,count,124
+9-22,471,9-46,2025,inpatient,Female,Accidental poisoning by and exposure to noxious substances,cause,0-4,count,77
+9-22,471,9-46,2025,inpatient,Female,Accidental poisoning by and exposure to noxious substances,cause,5-9,count,6
+9-22,471,9-46,2025,inpatient,Female,Accidental poisoning by and exposure to noxious substances,cause,10-19,count,15
+9-22,471,9-46,2025,inpatient,Female,Accidental poisoning by and exposure to noxious substances,cause,20-29,count,7
+9-22,471,9-46,2025,inpatient,Female,Accidental poisoning by and exposure to noxious substances,cause,30-39,count,8
+9-22,471,9-46,2025,inpatient,Female,Accidental poisoning by and exposure to noxious substances,cause,40-49,count,7
+9-22,471,9-46,2025,inpatient,Female,Accidental poisoning by and exposure to noxious substances,cause,50-59,count,2
+9-22,471,9-46,2025,inpatient,Female,Accidental poisoning by and exposure to noxious substances,cause,60+,count,2
+9-22,471,9-46,2025,inpatient,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Total,count,45
+9-22,471,9-46,2025,inpatient,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,0-4,count,4
+9-22,471,9-46,2025,inpatient,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,5-9,count,10
+9-22,471,9-46,2025,inpatient,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,10-19,count,8
+9-22,471,9-46,2025,inpatient,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,20-29,count,1
+9-22,471,9-46,2025,inpatient,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,30-39,count,2
+9-22,471,9-46,2025,inpatient,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,40-49,count,5
+9-22,471,9-46,2025,inpatient,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,50-59,count,2
+9-22,471,9-46,2025,inpatient,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,60+,count,13
+9-22,471,9-46,2025,inpatient,Female,Intentional self harm,cause,Total,count,51
+9-22,471,9-46,2025,inpatient,Female,Intentional self harm,cause,0-4,count,0
+9-22,471,9-46,2025,inpatient,Female,Intentional self harm,cause,5-9,count,0
+9-22,471,9-46,2025,inpatient,Female,Intentional self harm,cause,10-19,count,26
+9-22,471,9-46,2025,inpatient,Female,Intentional self harm,cause,20-29,count,13
+9-22,471,9-46,2025,inpatient,Female,Intentional self harm,cause,30-39,count,9
+9-22,471,9-46,2025,inpatient,Female,Intentional self harm,cause,40-49,count,2
+9-22,471,9-46,2025,inpatient,Female,Intentional self harm,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Intentional self harm,cause,60+,count,1
+9-22,471,9-46,2025,inpatient,Female,Assault,cause,Total,count,25
+9-22,471,9-46,2025,inpatient,Female,Assault,cause,0-4,count,3
+9-22,471,9-46,2025,inpatient,Female,Assault,cause,5-9,count,1
+9-22,471,9-46,2025,inpatient,Female,Assault,cause,10-19,count,5
+9-22,471,9-46,2025,inpatient,Female,Assault,cause,20-29,count,4
+9-22,471,9-46,2025,inpatient,Female,Assault,cause,30-39,count,7
+9-22,471,9-46,2025,inpatient,Female,Assault,cause,40-49,count,4
+9-22,471,9-46,2025,inpatient,Female,Assault,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Assault,cause,60+,count,1
+9-22,471,9-46,2025,inpatient,Female,Event of undetermined intent,cause,Total,count,86
+9-22,471,9-46,2025,inpatient,Female,Event of undetermined intent,cause,0-4,count,22
+9-22,471,9-46,2025,inpatient,Female,Event of undetermined intent,cause,5-9,count,11
+9-22,471,9-46,2025,inpatient,Female,Event of undetermined intent,cause,10-19,count,12
+9-22,471,9-46,2025,inpatient,Female,Event of undetermined intent,cause,20-29,count,8
+9-22,471,9-46,2025,inpatient,Female,Event of undetermined intent,cause,30-39,count,5
+9-22,471,9-46,2025,inpatient,Female,Event of undetermined intent,cause,40-49,count,14
+9-22,471,9-46,2025,inpatient,Female,Event of undetermined intent,cause,50-59,count,5
+9-22,471,9-46,2025,inpatient,Female,Event of undetermined intent,cause,60+,count,9
+9-22,471,9-46,2025,inpatient,Female,Legal intervention and operations of war,cause,Total,count,0
+9-22,471,9-46,2025,inpatient,Female,Legal intervention and operations of war,cause,0-4,count,0
+9-22,471,9-46,2025,inpatient,Female,Legal intervention and operations of war,cause,5-9,count,0
+9-22,471,9-46,2025,inpatient,Female,Legal intervention and operations of war,cause,10-19,count,0
+9-22,471,9-46,2025,inpatient,Female,Legal intervention and operations of war,cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,Legal intervention and operations of war,cause,30-39,count,0
+9-22,471,9-46,2025,inpatient,Female,Legal intervention and operations of war,cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,Legal intervention and operations of war,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Legal intervention and operations of war,cause,60+,count,0
+9-22,471,9-46,2025,inpatient,Female,Complications of medical and surgical care,cause,Total,count,464
+9-22,471,9-46,2025,inpatient,Female,Complications of medical and surgical care,cause,0-4,count,38
+9-22,471,9-46,2025,inpatient,Female,Complications of medical and surgical care,cause,5-9,count,41
+9-22,471,9-46,2025,inpatient,Female,Complications of medical and surgical care,cause,10-19,count,35
+9-22,471,9-46,2025,inpatient,Female,Complications of medical and surgical care,cause,20-29,count,35
+9-22,471,9-46,2025,inpatient,Female,Complications of medical and surgical care,cause,30-39,count,39
+9-22,471,9-46,2025,inpatient,Female,Complications of medical and surgical care,cause,40-49,count,65
+9-22,471,9-46,2025,inpatient,Female,Complications of medical and surgical care,cause,50-59,count,76
+9-22,471,9-46,2025,inpatient,Female,Complications of medical and surgical care,cause,60+,count,135
+9-22,471,9-46,2025,inpatient,Female,Sequelae of external causes of morbidity and mortality,cause,Total,count,36
+9-22,471,9-46,2025,inpatient,Female,Sequelae of external causes of morbidity and mortality,cause,0-4,count,7
+9-22,471,9-46,2025,inpatient,Female,Sequelae of external causes of morbidity and mortality,cause,5-9,count,3
+9-22,471,9-46,2025,inpatient,Female,Sequelae of external causes of morbidity and mortality,cause,10-19,count,5
+9-22,471,9-46,2025,inpatient,Female,Sequelae of external causes of morbidity and mortality,cause,20-29,count,9
+9-22,471,9-46,2025,inpatient,Female,Sequelae of external causes of morbidity and mortality,cause,30-39,count,5
+9-22,471,9-46,2025,inpatient,Female,Sequelae of external causes of morbidity and mortality,cause,40-49,count,4
+9-22,471,9-46,2025,inpatient,Female,Sequelae of external causes of morbidity and mortality,cause,50-59,count,1
+9-22,471,9-46,2025,inpatient,Female,Sequelae of external causes of morbidity and mortality,cause,60+,count,2
+9-22,471,9-46,2025,inpatient,Female,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Total,count,4
+9-22,471,9-46,2025,inpatient,Female,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,0-4,count,0
+9-22,471,9-46,2025,inpatient,Female,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,5-9,count,1
+9-22,471,9-46,2025,inpatient,Female,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,10-19,count,0
+9-22,471,9-46,2025,inpatient,Female,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,20-29,count,0
+9-22,471,9-46,2025,inpatient,Female,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,30-39,count,0
+9-22,471,9-46,2025,inpatient,Female,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,40-49,count,0
+9-22,471,9-46,2025,inpatient,Female,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,50-59,count,0
+9-22,471,9-46,2025,inpatient,Female,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,60+,count,3
+9-22,471,9-46,2025,inpatient,Female,Total,total,Total,count,4494
+9-22,471,9-46,2025,inpatient,Female,Total,total,0-4,count,802
+9-22,471,9-46,2025,inpatient,Female,Total,total,5-9,count,517
+9-22,471,9-46,2025,inpatient,Female,Total,total,10-19,count,425
+9-22,471,9-46,2025,inpatient,Female,Total,total,20-29,count,389
+9-22,471,9-46,2025,inpatient,Female,Total,total,30-39,count,540
+9-22,471,9-46,2025,inpatient,Female,Total,total,40-49,count,458
+9-22,471,9-46,2025,inpatient,Female,Total,total,50-59,count,314
+9-22,471,9-46,2025,inpatient,Female,Total,total,60+,count,1049
+9-23,472,9-47,2025,inpatient,Both,Road traffic accidents,cause,Total,count,3688
+9-23,472,9-47,2025,inpatient,Both,Road traffic accidents,cause,0-4,count,168
+9-23,472,9-47,2025,inpatient,Both,Road traffic accidents,cause,5-9,count,220
+9-23,472,9-47,2025,inpatient,Both,Road traffic accidents,cause,10-19,count,677
+9-23,472,9-47,2025,inpatient,Both,Road traffic accidents,cause,20-29,count,901
+9-23,472,9-47,2025,inpatient,Both,Road traffic accidents,cause,30-39,count,760
+9-23,472,9-47,2025,inpatient,Both,Road traffic accidents,cause,40-49,count,533
+9-23,472,9-47,2025,inpatient,Both,Road traffic accidents,cause,50-59,count,218
+9-23,472,9-47,2025,inpatient,Both,Road traffic accidents,cause,60+,count,211
+9-23,472,9-47,2025,inpatient,Both,Water transport accidents,cause,Total,count,17
+9-23,472,9-47,2025,inpatient,Both,Water transport accidents,cause,0-4,count,0
+9-23,472,9-47,2025,inpatient,Both,Water transport accidents,cause,5-9,count,0
+9-23,472,9-47,2025,inpatient,Both,Water transport accidents,cause,10-19,count,2
+9-23,472,9-47,2025,inpatient,Both,Water transport accidents,cause,20-29,count,6
+9-23,472,9-47,2025,inpatient,Both,Water transport accidents,cause,30-39,count,4
+9-23,472,9-47,2025,inpatient,Both,Water transport accidents,cause,40-49,count,0
+9-23,472,9-47,2025,inpatient,Both,Water transport accidents,cause,50-59,count,2
+9-23,472,9-47,2025,inpatient,Both,Water transport accidents,cause,60+,count,3
+9-23,472,9-47,2025,inpatient,Both,Other transport accidents,cause,Total,count,8
+9-23,472,9-47,2025,inpatient,Both,Other transport accidents,cause,0-4,count,1
+9-23,472,9-47,2025,inpatient,Both,Other transport accidents,cause,5-9,count,1
+9-23,472,9-47,2025,inpatient,Both,Other transport accidents,cause,10-19,count,0
+9-23,472,9-47,2025,inpatient,Both,Other transport accidents,cause,20-29,count,0
+9-23,472,9-47,2025,inpatient,Both,Other transport accidents,cause,30-39,count,4
+9-23,472,9-47,2025,inpatient,Both,Other transport accidents,cause,40-49,count,1
+9-23,472,9-47,2025,inpatient,Both,Other transport accidents,cause,50-59,count,0
+9-23,472,9-47,2025,inpatient,Both,Other transport accidents,cause,60+,count,1
+9-23,472,9-47,2025,inpatient,Both,Falls from same level surface,cause,Total,count,2649
+9-23,472,9-47,2025,inpatient,Both,Falls from same level surface,cause,0-4,count,395
+9-23,472,9-47,2025,inpatient,Both,Falls from same level surface,cause,5-9,count,350
+9-23,472,9-47,2025,inpatient,Both,Falls from same level surface,cause,10-19,count,356
+9-23,472,9-47,2025,inpatient,Both,Falls from same level surface,cause,20-29,count,184
+9-23,472,9-47,2025,inpatient,Both,Falls from same level surface,cause,30-39,count,214
+9-23,472,9-47,2025,inpatient,Both,Falls from same level surface,cause,40-49,count,181
+9-23,472,9-47,2025,inpatient,Both,Falls from same level surface,cause,50-59,count,150
+9-23,472,9-47,2025,inpatient,Both,Falls from same level surface,cause,60+,count,819
+9-23,472,9-47,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Total,count,31
+9-23,472,9-47,2025,inpatient,Both,Falls from ladder & scaffolding,cause,0-4,count,4
+9-23,472,9-47,2025,inpatient,Both,Falls from ladder & scaffolding,cause,5-9,count,2
+9-23,472,9-47,2025,inpatient,Both,Falls from ladder & scaffolding,cause,10-19,count,3
+9-23,472,9-47,2025,inpatient,Both,Falls from ladder & scaffolding,cause,20-29,count,1
+9-23,472,9-47,2025,inpatient,Both,Falls from ladder & scaffolding,cause,30-39,count,4
+9-23,472,9-47,2025,inpatient,Both,Falls from ladder & scaffolding,cause,40-49,count,6
+9-23,472,9-47,2025,inpatient,Both,Falls from ladder & scaffolding,cause,50-59,count,3
+9-23,472,9-47,2025,inpatient,Both,Falls from ladder & scaffolding,cause,60+,count,8
+9-23,472,9-47,2025,inpatient,Both,Falls from tree & cliff,cause,Total,count,64
+9-23,472,9-47,2025,inpatient,Both,Falls from tree & cliff,cause,0-4,count,0
+9-23,472,9-47,2025,inpatient,Both,Falls from tree & cliff,cause,5-9,count,0
+9-23,472,9-47,2025,inpatient,Both,Falls from tree & cliff,cause,10-19,count,9
+9-23,472,9-47,2025,inpatient,Both,Falls from tree & cliff,cause,20-29,count,7
+9-23,472,9-47,2025,inpatient,Both,Falls from tree & cliff,cause,30-39,count,16
+9-23,472,9-47,2025,inpatient,Both,Falls from tree & cliff,cause,40-49,count,18
+9-23,472,9-47,2025,inpatient,Both,Falls from tree & cliff,cause,50-59,count,2
+9-23,472,9-47,2025,inpatient,Both,Falls from tree & cliff,cause,60+,count,12
+9-23,472,9-47,2025,inpatient,Both,Falls from different level - Others,cause,Total,count,1147
+9-23,472,9-47,2025,inpatient,Both,Falls from different level - Others,cause,0-4,count,203
+9-23,472,9-47,2025,inpatient,Both,Falls from different level - Others,cause,5-9,count,195
+9-23,472,9-47,2025,inpatient,Both,Falls from different level - Others,cause,10-19,count,162
+9-23,472,9-47,2025,inpatient,Both,Falls from different level - Others,cause,20-29,count,103
+9-23,472,9-47,2025,inpatient,Both,Falls from different level - Others,cause,30-39,count,146
+9-23,472,9-47,2025,inpatient,Both,Falls from different level - Others,cause,40-49,count,117
+9-23,472,9-47,2025,inpatient,Both,Falls from different level - Others,cause,50-59,count,60
+9-23,472,9-47,2025,inpatient,Both,Falls from different level - Others,cause,60+,count,161
+9-23,472,9-47,2025,inpatient,Both,Unspecified Falls,cause,Total,count,966
+9-23,472,9-47,2025,inpatient,Both,Unspecified Falls,cause,0-4,count,124
+9-23,472,9-47,2025,inpatient,Both,Unspecified Falls,cause,5-9,count,181
+9-23,472,9-47,2025,inpatient,Both,Unspecified Falls,cause,10-19,count,189
+9-23,472,9-47,2025,inpatient,Both,Unspecified Falls,cause,20-29,count,82
+9-23,472,9-47,2025,inpatient,Both,Unspecified Falls,cause,30-39,count,107
+9-23,472,9-47,2025,inpatient,Both,Unspecified Falls,cause,40-49,count,58
+9-23,472,9-47,2025,inpatient,Both,Unspecified Falls,cause,50-59,count,34
+9-23,472,9-47,2025,inpatient,Both,Unspecified Falls,cause,60+,count,191
+9-23,472,9-47,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Total,count,2432
+9-23,472,9-47,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,0-4,count,374
+9-23,472,9-47,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,5-9,count,377
+9-23,472,9-47,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,10-19,count,502
+9-23,472,9-47,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,20-29,count,344
+9-23,472,9-47,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,30-39,count,396
+9-23,472,9-47,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,40-49,count,251
+9-23,472,9-47,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,50-59,count,88
+9-23,472,9-47,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,60+,count,100
+9-23,472,9-47,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Total,count,40
+9-23,472,9-47,2025,inpatient,Both,Accidental Drowning/Submersion,cause,0-4,count,27
+9-23,472,9-47,2025,inpatient,Both,Accidental Drowning/Submersion,cause,5-9,count,5
+9-23,472,9-47,2025,inpatient,Both,Accidental Drowning/Submersion,cause,10-19,count,4
+9-23,472,9-47,2025,inpatient,Both,Accidental Drowning/Submersion,cause,20-29,count,2
+9-23,472,9-47,2025,inpatient,Both,Accidental Drowning/Submersion,cause,30-39,count,1
+9-23,472,9-47,2025,inpatient,Both,Accidental Drowning/Submersion,cause,40-49,count,1
+9-23,472,9-47,2025,inpatient,Both,Accidental Drowning/Submersion,cause,50-59,count,0
+9-23,472,9-47,2025,inpatient,Both,Accidental Drowning/Submersion,cause,60+,count,0
+9-23,472,9-47,2025,inpatient,Both,Other accidental threats to breathing,cause,Total,count,52
+9-23,472,9-47,2025,inpatient,Both,Other accidental threats to breathing,cause,0-4,count,17
+9-23,472,9-47,2025,inpatient,Both,Other accidental threats to breathing,cause,5-9,count,5
+9-23,472,9-47,2025,inpatient,Both,Other accidental threats to breathing,cause,10-19,count,5
+9-23,472,9-47,2025,inpatient,Both,Other accidental threats to breathing,cause,20-29,count,1
+9-23,472,9-47,2025,inpatient,Both,Other accidental threats to breathing,cause,30-39,count,7
+9-23,472,9-47,2025,inpatient,Both,Other accidental threats to breathing,cause,40-49,count,7
+9-23,472,9-47,2025,inpatient,Both,Other accidental threats to breathing,cause,50-59,count,6
+9-23,472,9-47,2025,inpatient,Both,Other accidental threats to breathing,cause,60+,count,4
+9-23,472,9-47,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Total,count,36
+9-23,472,9-47,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,0-4,count,9
+9-23,472,9-47,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,5-9,count,4
+9-23,472,9-47,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,10-19,count,13
+9-23,472,9-47,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,20-29,count,1
+9-23,472,9-47,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,30-39,count,5
+9-23,472,9-47,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,40-49,count,1
+9-23,472,9-47,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,50-59,count,2
+9-23,472,9-47,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,60+,count,1
+9-23,472,9-47,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Total,count,188
+9-23,472,9-47,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,0-4,count,31
+9-23,472,9-47,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,5-9,count,15
+9-23,472,9-47,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,10-19,count,20
+9-23,472,9-47,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,20-29,count,30
+9-23,472,9-47,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,30-39,count,39
+9-23,472,9-47,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,40-49,count,21
+9-23,472,9-47,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,50-59,count,18
+9-23,472,9-47,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,60+,count,14
+9-23,472,9-47,2025,inpatient,Both,Contact with heat and hot substances,cause,Total,count,427
+9-23,472,9-47,2025,inpatient,Both,Contact with heat and hot substances,cause,0-4,count,219
+9-23,472,9-47,2025,inpatient,Both,Contact with heat and hot substances,cause,5-9,count,42
+9-23,472,9-47,2025,inpatient,Both,Contact with heat and hot substances,cause,10-19,count,27
+9-23,472,9-47,2025,inpatient,Both,Contact with heat and hot substances,cause,20-29,count,28
+9-23,472,9-47,2025,inpatient,Both,Contact with heat and hot substances,cause,30-39,count,43
+9-23,472,9-47,2025,inpatient,Both,Contact with heat and hot substances,cause,40-49,count,29
+9-23,472,9-47,2025,inpatient,Both,Contact with heat and hot substances,cause,50-59,count,15
+9-23,472,9-47,2025,inpatient,Both,Contact with heat and hot substances,cause,60+,count,24
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Total,count,282
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,0-4,count,21
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,5-9,count,22
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,10-19,count,47
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,20-29,count,49
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,30-39,count,65
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,40-49,count,43
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,50-59,count,18
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,60+,count,17
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Total,count,40
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,0-4,count,11
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,5-9,count,9
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,10-19,count,7
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,20-29,count,3
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,30-39,count,5
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,40-49,count,2
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,50-59,count,1
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,60+,count,2
+9-23,472,9-47,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Total,count,8
+9-23,472,9-47,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,0-4,count,3
+9-23,472,9-47,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,5-9,count,1
+9-23,472,9-47,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,10-19,count,3
+9-23,472,9-47,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,20-29,count,1
+9-23,472,9-47,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,30-39,count,0
+9-23,472,9-47,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,40-49,count,0
+9-23,472,9-47,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,50-59,count,0
+9-23,472,9-47,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,60+,count,0
+9-23,472,9-47,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Total,count,6
+9-23,472,9-47,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,0-4,count,1
+9-23,472,9-47,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,5-9,count,0
+9-23,472,9-47,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,10-19,count,2
+9-23,472,9-47,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,20-29,count,1
+9-23,472,9-47,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,30-39,count,2
+9-23,472,9-47,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,40-49,count,0
+9-23,472,9-47,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,50-59,count,0
+9-23,472,9-47,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,60+,count,0
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Total,count,44
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,0-4,count,8
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,5-9,count,2
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,10-19,count,10
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,20-29,count,6
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,30-39,count,3
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,40-49,count,7
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,50-59,count,4
+9-23,472,9-47,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,60+,count,4
+9-23,472,9-47,2025,inpatient,Both,Exposure to forces of nature,cause,Total,count,10
+9-23,472,9-47,2025,inpatient,Both,Exposure to forces of nature,cause,0-4,count,1
+9-23,472,9-47,2025,inpatient,Both,Exposure to forces of nature,cause,5-9,count,0
+9-23,472,9-47,2025,inpatient,Both,Exposure to forces of nature,cause,10-19,count,0
+9-23,472,9-47,2025,inpatient,Both,Exposure to forces of nature,cause,20-29,count,4
+9-23,472,9-47,2025,inpatient,Both,Exposure to forces of nature,cause,30-39,count,3
+9-23,472,9-47,2025,inpatient,Both,Exposure to forces of nature,cause,40-49,count,1
+9-23,472,9-47,2025,inpatient,Both,Exposure to forces of nature,cause,50-59,count,0
+9-23,472,9-47,2025,inpatient,Both,Exposure to forces of nature,cause,60+,count,1
+9-23,472,9-47,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Total,count,324
+9-23,472,9-47,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,0-4,count,184
+9-23,472,9-47,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,5-9,count,20
+9-23,472,9-47,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,10-19,count,32
+9-23,472,9-47,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,20-29,count,20
+9-23,472,9-47,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,30-39,count,33
+9-23,472,9-47,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,40-49,count,22
+9-23,472,9-47,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,50-59,count,8
+9-23,472,9-47,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,60+,count,5
+9-23,472,9-47,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Total,count,190
+9-23,472,9-47,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,0-4,count,16
+9-23,472,9-47,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,5-9,count,29
+9-23,472,9-47,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,10-19,count,33
+9-23,472,9-47,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,20-29,count,32
+9-23,472,9-47,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,30-39,count,27
+9-23,472,9-47,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,40-49,count,26
+9-23,472,9-47,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,50-59,count,9
+9-23,472,9-47,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,60+,count,18
+9-23,472,9-47,2025,inpatient,Both,Intentional self harm,cause,Total,count,96
+9-23,472,9-47,2025,inpatient,Both,Intentional self harm,cause,0-4,count,1
+9-23,472,9-47,2025,inpatient,Both,Intentional self harm,cause,5-9,count,1
+9-23,472,9-47,2025,inpatient,Both,Intentional self harm,cause,10-19,count,31
+9-23,472,9-47,2025,inpatient,Both,Intentional self harm,cause,20-29,count,25
+9-23,472,9-47,2025,inpatient,Both,Intentional self harm,cause,30-39,count,25
+9-23,472,9-47,2025,inpatient,Both,Intentional self harm,cause,40-49,count,9
+9-23,472,9-47,2025,inpatient,Both,Intentional self harm,cause,50-59,count,1
+9-23,472,9-47,2025,inpatient,Both,Intentional self harm,cause,60+,count,3
+9-23,472,9-47,2025,inpatient,Both,Assault,cause,Total,count,99
+9-23,472,9-47,2025,inpatient,Both,Assault,cause,0-4,count,4
+9-23,472,9-47,2025,inpatient,Both,Assault,cause,5-9,count,4
+9-23,472,9-47,2025,inpatient,Both,Assault,cause,10-19,count,13
+9-23,472,9-47,2025,inpatient,Both,Assault,cause,20-29,count,21
+9-23,472,9-47,2025,inpatient,Both,Assault,cause,30-39,count,25
+9-23,472,9-47,2025,inpatient,Both,Assault,cause,40-49,count,21
+9-23,472,9-47,2025,inpatient,Both,Assault,cause,50-59,count,8
+9-23,472,9-47,2025,inpatient,Both,Assault,cause,60+,count,3
+9-23,472,9-47,2025,inpatient,Both,Event of undetermined intent,cause,Total,count,343
+9-23,472,9-47,2025,inpatient,Both,Event of undetermined intent,cause,0-4,count,58
+9-23,472,9-47,2025,inpatient,Both,Event of undetermined intent,cause,5-9,count,47
+9-23,472,9-47,2025,inpatient,Both,Event of undetermined intent,cause,10-19,count,56
+9-23,472,9-47,2025,inpatient,Both,Event of undetermined intent,cause,20-29,count,59
+9-23,472,9-47,2025,inpatient,Both,Event of undetermined intent,cause,30-39,count,48
+9-23,472,9-47,2025,inpatient,Both,Event of undetermined intent,cause,40-49,count,39
+9-23,472,9-47,2025,inpatient,Both,Event of undetermined intent,cause,50-59,count,16
+9-23,472,9-47,2025,inpatient,Both,Event of undetermined intent,cause,60+,count,20
+9-23,472,9-47,2025,inpatient,Both,Legal intervention and operations of war,cause,Total,count,0
+9-23,472,9-47,2025,inpatient,Both,Legal intervention and operations of war,cause,0-4,count,0
+9-23,472,9-47,2025,inpatient,Both,Legal intervention and operations of war,cause,5-9,count,0
+9-23,472,9-47,2025,inpatient,Both,Legal intervention and operations of war,cause,10-19,count,0
+9-23,472,9-47,2025,inpatient,Both,Legal intervention and operations of war,cause,20-29,count,0
+9-23,472,9-47,2025,inpatient,Both,Legal intervention and operations of war,cause,30-39,count,0
+9-23,472,9-47,2025,inpatient,Both,Legal intervention and operations of war,cause,40-49,count,0
+9-23,472,9-47,2025,inpatient,Both,Legal intervention and operations of war,cause,50-59,count,0
+9-23,472,9-47,2025,inpatient,Both,Legal intervention and operations of war,cause,60+,count,0
+9-23,472,9-47,2025,inpatient,Both,Complications of medical and surgical care,cause,Total,count,980
+9-23,472,9-47,2025,inpatient,Both,Complications of medical and surgical care,cause,0-4,count,89
+9-23,472,9-47,2025,inpatient,Both,Complications of medical and surgical care,cause,5-9,count,87
+9-23,472,9-47,2025,inpatient,Both,Complications of medical and surgical care,cause,10-19,count,81
+9-23,472,9-47,2025,inpatient,Both,Complications of medical and surgical care,cause,20-29,count,75
+9-23,472,9-47,2025,inpatient,Both,Complications of medical and surgical care,cause,30-39,count,95
+9-23,472,9-47,2025,inpatient,Both,Complications of medical and surgical care,cause,40-49,count,124
+9-23,472,9-47,2025,inpatient,Both,Complications of medical and surgical care,cause,50-59,count,142
+9-23,472,9-47,2025,inpatient,Both,Complications of medical and surgical care,cause,60+,count,287
+9-23,472,9-47,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Total,count,137
+9-23,472,9-47,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,0-4,count,17
+9-23,472,9-47,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,5-9,count,13
+9-23,472,9-47,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,10-19,count,22
+9-23,472,9-47,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,20-29,count,29
+9-23,472,9-47,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,30-39,count,20
+9-23,472,9-47,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,40-49,count,16
+9-23,472,9-47,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,50-59,count,9
+9-23,472,9-47,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,60+,count,11
+9-23,472,9-47,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Total,count,11
+9-23,472,9-47,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,0-4,count,0
+9-23,472,9-47,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,5-9,count,1
+9-23,472,9-47,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,10-19,count,0
+9-23,472,9-47,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,20-29,count,1
+9-23,472,9-47,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,30-39,count,1
+9-23,472,9-47,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,40-49,count,0
+9-23,472,9-47,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,50-59,count,3
+9-23,472,9-47,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,60+,count,5
+9-23,472,9-47,2025,inpatient,Both,Total,total,Total,count,14315
+9-23,472,9-47,2025,inpatient,Both,Total,total,0-4,count,1986
+9-23,472,9-47,2025,inpatient,Both,Total,total,5-9,count,1633
+9-23,472,9-47,2025,inpatient,Both,Total,total,10-19,count,2306
+9-23,472,9-47,2025,inpatient,Both,Total,total,20-29,count,2016
+9-23,472,9-47,2025,inpatient,Both,Total,total,30-39,count,2098
+9-23,472,9-47,2025,inpatient,Both,Total,total,40-49,count,1534
+9-23,472,9-47,2025,inpatient,Both,Total,total,50-59,count,817
+9-23,472,9-47,2025,inpatient,Both,Total,total,60+,count,1925

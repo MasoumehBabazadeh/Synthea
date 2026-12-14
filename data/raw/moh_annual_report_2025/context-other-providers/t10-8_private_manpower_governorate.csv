@@ -1,0 +1,481 @@
+table_no,pdf_page,report_page,year,category,governorate,measure,value
+10-8,521,10-16,2025,1 Health Administrators*,Total,omani,293
+10-8,521,10-16,2025,1 Health Administrators*,Total,total,993
+10-8,521,10-16,2025,1 Health Administrators*,Al Wusta,omani,0
+10-8,521,10-16,2025,1 Health Administrators*,Al Wusta,total,2
+10-8,521,10-16,2025,1 Health Administrators*,Adh Dhahirah,omani,8
+10-8,521,10-16,2025,1 Health Administrators*,Adh Dhahirah,total,14
+10-8,521,10-16,2025,1 Health Administrators*,North Ash Sharqiyah,omani,5
+10-8,521,10-16,2025,1 Health Administrators*,North Ash Sharqiyah,total,17
+10-8,521,10-16,2025,1 Health Administrators*,South Ash Sharqiyah,omani,3
+10-8,521,10-16,2025,1 Health Administrators*,South Ash Sharqiyah,total,17
+10-8,521,10-16,2025,1 Health Administrators*,South Al Batinah,omani,12
+10-8,521,10-16,2025,1 Health Administrators*,South Al Batinah,total,40
+10-8,521,10-16,2025,1 Health Administrators*,North Al Batinah,omani,22
+10-8,521,10-16,2025,1 Health Administrators*,North Al Batinah,total,88
+10-8,521,10-16,2025,1 Health Administrators*,Ad Dakhliyah,omani,13
+10-8,521,10-16,2025,1 Health Administrators*,Ad Dakhliyah,total,25
+10-8,521,10-16,2025,1 Health Administrators*,Al Buraymi,omani,7
+10-8,521,10-16,2025,1 Health Administrators*,Al Buraymi,total,12
+10-8,521,10-16,2025,1 Health Administrators*,Musandam,omani,0
+10-8,521,10-16,2025,1 Health Administrators*,Musandam,total,1
+10-8,521,10-16,2025,1 Health Administrators*,Dhofar,omani,20
+10-8,521,10-16,2025,1 Health Administrators*,Dhofar,total,76
+10-8,521,10-16,2025,1 Health Administrators*,Muscat,omani,203
+10-8,521,10-16,2025,1 Health Administrators*,Muscat,total,701
+10-8,521,10-16,2025,2 Doctors,Total,omani,303
+10-8,521,10-16,2025,2 Doctors,Total,total,3475
+10-8,521,10-16,2025,2 Doctors,Al Wusta,omani,0
+10-8,521,10-16,2025,2 Doctors,Al Wusta,total,33
+10-8,521,10-16,2025,2 Doctors,Adh Dhahirah,omani,12
+10-8,521,10-16,2025,2 Doctors,Adh Dhahirah,total,85
+10-8,521,10-16,2025,2 Doctors,North Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,2 Doctors,North Ash Sharqiyah,total,56
+10-8,521,10-16,2025,2 Doctors,South Ash Sharqiyah,omani,5
+10-8,521,10-16,2025,2 Doctors,South Ash Sharqiyah,total,90
+10-8,521,10-16,2025,2 Doctors,South Al Batinah,omani,7
+10-8,521,10-16,2025,2 Doctors,South Al Batinah,total,200
+10-8,521,10-16,2025,2 Doctors,North Al Batinah,omani,9
+10-8,521,10-16,2025,2 Doctors,North Al Batinah,total,456
+10-8,521,10-16,2025,2 Doctors,Ad Dakhliyah,omani,7
+10-8,521,10-16,2025,2 Doctors,Ad Dakhliyah,total,206
+10-8,521,10-16,2025,2 Doctors,Al Buraymi,omani,1
+10-8,521,10-16,2025,2 Doctors,Al Buraymi,total,30
+10-8,521,10-16,2025,2 Doctors,Musandam,omani,0
+10-8,521,10-16,2025,2 Doctors,Musandam,total,6
+10-8,521,10-16,2025,2 Doctors,Dhofar,omani,12
+10-8,521,10-16,2025,2 Doctors,Dhofar,total,201
+10-8,521,10-16,2025,2 Doctors,Muscat,omani,250
+10-8,521,10-16,2025,2 Doctors,Muscat,total,2112
+10-8,521,10-16,2025,2.1 Consultants,Total,omani,188
+10-8,521,10-16,2025,2.1 Consultants,Total,total,380
+10-8,521,10-16,2025,2.1 Consultants,Al Wusta,omani,0
+10-8,521,10-16,2025,2.1 Consultants,Al Wusta,total,0
+10-8,521,10-16,2025,2.1 Consultants,Adh Dhahirah,omani,5
+10-8,521,10-16,2025,2.1 Consultants,Adh Dhahirah,total,7
+10-8,521,10-16,2025,2.1 Consultants,North Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,2.1 Consultants,North Ash Sharqiyah,total,0
+10-8,521,10-16,2025,2.1 Consultants,South Ash Sharqiyah,omani,4
+10-8,521,10-16,2025,2.1 Consultants,South Ash Sharqiyah,total,4
+10-8,521,10-16,2025,2.1 Consultants,South Al Batinah,omani,5
+10-8,521,10-16,2025,2.1 Consultants,South Al Batinah,total,10
+10-8,521,10-16,2025,2.1 Consultants,North Al Batinah,omani,4
+10-8,521,10-16,2025,2.1 Consultants,North Al Batinah,total,22
+10-8,521,10-16,2025,2.1 Consultants,Ad Dakhliyah,omani,2
+10-8,521,10-16,2025,2.1 Consultants,Ad Dakhliyah,total,2
+10-8,521,10-16,2025,2.1 Consultants,Al Buraymi,omani,1
+10-8,521,10-16,2025,2.1 Consultants,Al Buraymi,total,1
+10-8,521,10-16,2025,2.1 Consultants,Musandam,omani,0
+10-8,521,10-16,2025,2.1 Consultants,Musandam,total,0
+10-8,521,10-16,2025,2.1 Consultants,Dhofar,omani,9
+10-8,521,10-16,2025,2.1 Consultants,Dhofar,total,12
+10-8,521,10-16,2025,2.1 Consultants,Muscat,omani,158
+10-8,521,10-16,2025,2.1 Consultants,Muscat,total,322
+10-8,521,10-16,2025,2.2 Specialists,Total,omani,73
+10-8,521,10-16,2025,2.2 Specialists,Total,total,1747
+10-8,521,10-16,2025,2.2 Specialists,Al Wusta,omani,0
+10-8,521,10-16,2025,2.2 Specialists,Al Wusta,total,5
+10-8,521,10-16,2025,2.2 Specialists,Adh Dhahirah,omani,3
+10-8,521,10-16,2025,2.2 Specialists,Adh Dhahirah,total,32
+10-8,521,10-16,2025,2.2 Specialists,North Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,2.2 Specialists,North Ash Sharqiyah,total,17
+10-8,521,10-16,2025,2.2 Specialists,South Ash Sharqiyah,omani,1
+10-8,521,10-16,2025,2.2 Specialists,South Ash Sharqiyah,total,38
+10-8,521,10-16,2025,2.2 Specialists,South Al Batinah,omani,1
+10-8,521,10-16,2025,2.2 Specialists,South Al Batinah,total,81
+10-8,521,10-16,2025,2.2 Specialists,North Al Batinah,omani,3
+10-8,521,10-16,2025,2.2 Specialists,North Al Batinah,total,225
+10-8,521,10-16,2025,2.2 Specialists,Ad Dakhliyah,omani,4
+10-8,521,10-16,2025,2.2 Specialists,Ad Dakhliyah,total,94
+10-8,521,10-16,2025,2.2 Specialists,Al Buraymi,omani,0
+10-8,521,10-16,2025,2.2 Specialists,Al Buraymi,total,16
+10-8,521,10-16,2025,2.2 Specialists,Musandam,omani,0
+10-8,521,10-16,2025,2.2 Specialists,Musandam,total,2
+10-8,521,10-16,2025,2.2 Specialists,Dhofar,omani,2
+10-8,521,10-16,2025,2.2 Specialists,Dhofar,total,112
+10-8,521,10-16,2025,2.2 Specialists,Muscat,omani,59
+10-8,521,10-16,2025,2.2 Specialists,Muscat,total,1125
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Total,omani,42
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Total,total,1348
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Al Wusta,omani,0
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Al Wusta,total,28
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Adh Dhahirah,omani,4
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Adh Dhahirah,total,46
+10-8,521,10-16,2025,2.3 General Practitioners (GP),North Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,2.3 General Practitioners (GP),North Ash Sharqiyah,total,39
+10-8,521,10-16,2025,2.3 General Practitioners (GP),South Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,2.3 General Practitioners (GP),South Ash Sharqiyah,total,48
+10-8,521,10-16,2025,2.3 General Practitioners (GP),South Al Batinah,omani,1
+10-8,521,10-16,2025,2.3 General Practitioners (GP),South Al Batinah,total,109
+10-8,521,10-16,2025,2.3 General Practitioners (GP),North Al Batinah,omani,2
+10-8,521,10-16,2025,2.3 General Practitioners (GP),North Al Batinah,total,209
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Ad Dakhliyah,omani,1
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Ad Dakhliyah,total,110
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Al Buraymi,omani,0
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Al Buraymi,total,13
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Musandam,omani,0
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Musandam,total,4
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Dhofar,omani,1
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Dhofar,total,77
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Muscat,omani,33
+10-8,521,10-16,2025,2.3 General Practitioners (GP),Muscat,total,665
+10-8,521,10-16,2025,3 Dentists,Total,omani,339
+10-8,521,10-16,2025,3 Dentists,Total,total,1473
+10-8,521,10-16,2025,3 Dentists,Al Wusta,omani,1
+10-8,521,10-16,2025,3 Dentists,Al Wusta,total,7
+10-8,521,10-16,2025,3 Dentists,Adh Dhahirah,omani,14
+10-8,521,10-16,2025,3 Dentists,Adh Dhahirah,total,49
+10-8,521,10-16,2025,3 Dentists,North Ash Sharqiyah,omani,6
+10-8,521,10-16,2025,3 Dentists,North Ash Sharqiyah,total,55
+10-8,521,10-16,2025,3 Dentists,South Ash Sharqiyah,omani,10
+10-8,521,10-16,2025,3 Dentists,South Ash Sharqiyah,total,68
+10-8,521,10-16,2025,3 Dentists,South Al Batinah,omani,30
+10-8,521,10-16,2025,3 Dentists,South Al Batinah,total,106
+10-8,521,10-16,2025,3 Dentists,North Al Batinah,omani,31
+10-8,521,10-16,2025,3 Dentists,North Al Batinah,total,193
+10-8,521,10-16,2025,3 Dentists,Ad Dakhliyah,omani,35
+10-8,521,10-16,2025,3 Dentists,Ad Dakhliyah,total,138
+10-8,521,10-16,2025,3 Dentists,Al Buraymi,omani,7
+10-8,521,10-16,2025,3 Dentists,Al Buraymi,total,25
+10-8,521,10-16,2025,3 Dentists,Musandam,omani,0
+10-8,521,10-16,2025,3 Dentists,Musandam,total,8
+10-8,521,10-16,2025,3 Dentists,Dhofar,omani,1
+10-8,521,10-16,2025,3 Dentists,Dhofar,total,99
+10-8,521,10-16,2025,3 Dentists,Muscat,omani,204
+10-8,521,10-16,2025,3 Dentists,Muscat,total,725
+10-8,521,10-16,2025,4 Pharmacists,Total,omani,283
+10-8,521,10-16,2025,4 Pharmacists,Total,total,2873
+10-8,521,10-16,2025,4 Pharmacists,Al Wusta,omani,2
+10-8,521,10-16,2025,4 Pharmacists,Al Wusta,total,15
+10-8,521,10-16,2025,4 Pharmacists,Adh Dhahirah,omani,9
+10-8,521,10-16,2025,4 Pharmacists,Adh Dhahirah,total,65
+10-8,521,10-16,2025,4 Pharmacists,North Ash Sharqiyah,omani,8
+10-8,521,10-16,2025,4 Pharmacists,North Ash Sharqiyah,total,93
+10-8,521,10-16,2025,4 Pharmacists,South Ash Sharqiyah,omani,17
+10-8,521,10-16,2025,4 Pharmacists,South Ash Sharqiyah,total,128
+10-8,521,10-16,2025,4 Pharmacists,South Al Batinah,omani,15
+10-8,521,10-16,2025,4 Pharmacists,South Al Batinah,total,167
+10-8,521,10-16,2025,4 Pharmacists,North Al Batinah,omani,41
+10-8,521,10-16,2025,4 Pharmacists,North Al Batinah,total,377
+10-8,521,10-16,2025,4 Pharmacists,Ad Dakhliyah,omani,16
+10-8,521,10-16,2025,4 Pharmacists,Ad Dakhliyah,total,162
+10-8,521,10-16,2025,4 Pharmacists,Al Buraymi,omani,5
+10-8,521,10-16,2025,4 Pharmacists,Al Buraymi,total,64
+10-8,521,10-16,2025,4 Pharmacists,Musandam,omani,2
+10-8,521,10-16,2025,4 Pharmacists,Musandam,total,6
+10-8,521,10-16,2025,4 Pharmacists,Dhofar,omani,8
+10-8,521,10-16,2025,4 Pharmacists,Dhofar,total,276
+10-8,521,10-16,2025,4 Pharmacists,Muscat,omani,160
+10-8,521,10-16,2025,4 Pharmacists,Muscat,total,1520
+10-8,521,10-16,2025,5 Nurses,Total,omani,206
+10-8,521,10-16,2025,5 Nurses,Total,total,5014
+10-8,521,10-16,2025,5 Nurses,Al Wusta,omani,18
+10-8,521,10-16,2025,5 Nurses,Al Wusta,total,113
+10-8,521,10-16,2025,5 Nurses,Adh Dhahirah,omani,31
+10-8,521,10-16,2025,5 Nurses,Adh Dhahirah,total,159
+10-8,521,10-16,2025,5 Nurses,North Ash Sharqiyah,omani,11
+10-8,521,10-16,2025,5 Nurses,North Ash Sharqiyah,total,69
+10-8,521,10-16,2025,5 Nurses,South Ash Sharqiyah,omani,6
+10-8,521,10-16,2025,5 Nurses,South Ash Sharqiyah,total,93
+10-8,521,10-16,2025,5 Nurses,South Al Batinah,omani,5
+10-8,521,10-16,2025,5 Nurses,South Al Batinah,total,232
+10-8,521,10-16,2025,5 Nurses,North Al Batinah,omani,13
+10-8,521,10-16,2025,5 Nurses,North Al Batinah,total,645
+10-8,521,10-16,2025,5 Nurses,Ad Dakhliyah,omani,9
+10-8,521,10-16,2025,5 Nurses,Ad Dakhliyah,total,259
+10-8,521,10-16,2025,5 Nurses,Al Buraymi,omani,3
+10-8,521,10-16,2025,5 Nurses,Al Buraymi,total,36
+10-8,521,10-16,2025,5 Nurses,Musandam,omani,0
+10-8,521,10-16,2025,5 Nurses,Musandam,total,9
+10-8,521,10-16,2025,5 Nurses,Dhofar,omani,10
+10-8,521,10-16,2025,5 Nurses,Dhofar,total,340
+10-8,521,10-16,2025,5 Nurses,Muscat,omani,100
+10-8,521,10-16,2025,5 Nurses,Muscat,total,3059
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Total,omani,262
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Total,total,353
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Al Wusta,omani,1
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Al Wusta,total,1
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Adh Dhahirah,omani,30
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Adh Dhahirah,total,30
+10-8,521,10-16,2025,6 Medical / Health Assistants*,North Ash Sharqiyah,omani,6
+10-8,521,10-16,2025,6 Medical / Health Assistants*,North Ash Sharqiyah,total,6
+10-8,521,10-16,2025,6 Medical / Health Assistants*,South Ash Sharqiyah,omani,8
+10-8,521,10-16,2025,6 Medical / Health Assistants*,South Ash Sharqiyah,total,8
+10-8,521,10-16,2025,6 Medical / Health Assistants*,South Al Batinah,omani,20
+10-8,521,10-16,2025,6 Medical / Health Assistants*,South Al Batinah,total,20
+10-8,521,10-16,2025,6 Medical / Health Assistants*,North Al Batinah,omani,17
+10-8,521,10-16,2025,6 Medical / Health Assistants*,North Al Batinah,total,19
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Ad Dakhliyah,omani,12
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Ad Dakhliyah,total,13
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Al Buraymi,omani,0
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Al Buraymi,total,3
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Musandam,omani,0
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Musandam,total,0
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Dhofar,omani,15
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Dhofar,total,15
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Muscat,omani,153
+10-8,521,10-16,2025,6 Medical / Health Assistants*,Muscat,total,238
+10-8,521,10-16,2025,7 Physiotherapists,Total,omani,28
+10-8,521,10-16,2025,7 Physiotherapists,Total,total,457
+10-8,521,10-16,2025,7 Physiotherapists,Al Wusta,omani,0
+10-8,521,10-16,2025,7 Physiotherapists,Al Wusta,total,0
+10-8,521,10-16,2025,7 Physiotherapists,Adh Dhahirah,omani,1
+10-8,521,10-16,2025,7 Physiotherapists,Adh Dhahirah,total,10
+10-8,521,10-16,2025,7 Physiotherapists,North Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,7 Physiotherapists,North Ash Sharqiyah,total,5
+10-8,521,10-16,2025,7 Physiotherapists,South Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,7 Physiotherapists,South Ash Sharqiyah,total,9
+10-8,521,10-16,2025,7 Physiotherapists,South Al Batinah,omani,0
+10-8,521,10-16,2025,7 Physiotherapists,South Al Batinah,total,29
+10-8,521,10-16,2025,7 Physiotherapists,North Al Batinah,omani,1
+10-8,521,10-16,2025,7 Physiotherapists,North Al Batinah,total,58
+10-8,521,10-16,2025,7 Physiotherapists,Ad Dakhliyah,omani,2
+10-8,521,10-16,2025,7 Physiotherapists,Ad Dakhliyah,total,28
+10-8,521,10-16,2025,7 Physiotherapists,Al Buraymi,omani,0
+10-8,521,10-16,2025,7 Physiotherapists,Al Buraymi,total,3
+10-8,521,10-16,2025,7 Physiotherapists,Musandam,omani,0
+10-8,521,10-16,2025,7 Physiotherapists,Musandam,total,0
+10-8,521,10-16,2025,7 Physiotherapists,Dhofar,omani,0
+10-8,521,10-16,2025,7 Physiotherapists,Dhofar,total,16
+10-8,521,10-16,2025,7 Physiotherapists,Muscat,omani,24
+10-8,521,10-16,2025,7 Physiotherapists,Muscat,total,299
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Total,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Total,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Al Wusta,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Al Wusta,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Adh Dhahirah,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Adh Dhahirah,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,North Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,North Ash Sharqiyah,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,South Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,South Ash Sharqiyah,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,South Al Batinah,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,South Al Batinah,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,North Al Batinah,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,North Al Batinah,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Ad Dakhliyah,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Ad Dakhliyah,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Al Buraymi,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Al Buraymi,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Musandam,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Musandam,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Dhofar,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Dhofar,total,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Muscat,omani,0
+10-8,521,10-16,2025,8 Sanitary Inspectors/Supervisors,Muscat,total,0
+10-8,521,10-16,2025,9 Radiographers,Total,omani,4
+10-8,521,10-16,2025,9 Radiographers,Total,total,401
+10-8,521,10-16,2025,9 Radiographers,Al Wusta,omani,0
+10-8,521,10-16,2025,9 Radiographers,Al Wusta,total,6
+10-8,521,10-16,2025,9 Radiographers,Adh Dhahirah,omani,0
+10-8,521,10-16,2025,9 Radiographers,Adh Dhahirah,total,8
+10-8,521,10-16,2025,9 Radiographers,North Ash Sharqiyah,omani,1
+10-8,521,10-16,2025,9 Radiographers,North Ash Sharqiyah,total,13
+10-8,521,10-16,2025,9 Radiographers,South Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,9 Radiographers,South Ash Sharqiyah,total,12
+10-8,521,10-16,2025,9 Radiographers,South Al Batinah,omani,0
+10-8,521,10-16,2025,9 Radiographers,South Al Batinah,total,27
+10-8,521,10-16,2025,9 Radiographers,North Al Batinah,omani,0
+10-8,521,10-16,2025,9 Radiographers,North Al Batinah,total,45
+10-8,521,10-16,2025,9 Radiographers,Ad Dakhliyah,omani,0
+10-8,521,10-16,2025,9 Radiographers,Ad Dakhliyah,total,32
+10-8,521,10-16,2025,9 Radiographers,Al Buraymi,omani,0
+10-8,521,10-16,2025,9 Radiographers,Al Buraymi,total,6
+10-8,521,10-16,2025,9 Radiographers,Musandam,omani,0
+10-8,521,10-16,2025,9 Radiographers,Musandam,total,0
+10-8,521,10-16,2025,9 Radiographers,Dhofar,omani,0
+10-8,521,10-16,2025,9 Radiographers,Dhofar,total,30
+10-8,521,10-16,2025,9 Radiographers,Muscat,omani,3
+10-8,521,10-16,2025,9 Radiographers,Muscat,total,222
+10-8,521,10-16,2025,10 Laboratory Technicians,Total,omani,17
+10-8,521,10-16,2025,10 Laboratory Technicians,Total,total,859
+10-8,521,10-16,2025,10 Laboratory Technicians,Al Wusta,omani,0
+10-8,521,10-16,2025,10 Laboratory Technicians,Al Wusta,total,10
+10-8,521,10-16,2025,10 Laboratory Technicians,Adh Dhahirah,omani,0
+10-8,521,10-16,2025,10 Laboratory Technicians,Adh Dhahirah,total,25
+10-8,521,10-16,2025,10 Laboratory Technicians,North Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,10 Laboratory Technicians,North Ash Sharqiyah,total,33
+10-8,521,10-16,2025,10 Laboratory Technicians,South Ash Sharqiyah,omani,0
+10-8,521,10-16,2025,10 Laboratory Technicians,South Ash Sharqiyah,total,31
+10-8,521,10-16,2025,10 Laboratory Technicians,South Al Batinah,omani,1
+10-8,521,10-16,2025,10 Laboratory Technicians,South Al Batinah,total,48
+10-8,521,10-16,2025,10 Laboratory Technicians,North Al Batinah,omani,0
+10-8,521,10-16,2025,10 Laboratory Technicians,North Al Batinah,total,85
+10-8,521,10-16,2025,10 Laboratory Technicians,Ad Dakhliyah,omani,2
+10-8,521,10-16,2025,10 Laboratory Technicians,Ad Dakhliyah,total,68
+10-8,521,10-16,2025,10 Laboratory Technicians,Al Buraymi,omani,0
+10-8,521,10-16,2025,10 Laboratory Technicians,Al Buraymi,total,15
+10-8,521,10-16,2025,10 Laboratory Technicians,Musandam,omani,0
+10-8,521,10-16,2025,10 Laboratory Technicians,Musandam,total,2
+10-8,521,10-16,2025,10 Laboratory Technicians,Dhofar,omani,0
+10-8,521,10-16,2025,10 Laboratory Technicians,Dhofar,total,86
+10-8,521,10-16,2025,10 Laboratory Technicians,Muscat,omani,14
+10-8,521,10-16,2025,10 Laboratory Technicians,Muscat,total,456
+10-8,521,10-16,2025,11 Asst. Pharmacists,Total,omani,121
+10-8,521,10-16,2025,11 Asst. Pharmacists,Total,total,451
+10-8,521,10-16,2025,11 Asst. Pharmacists,Al Wusta,omani,0
+10-8,521,10-16,2025,11 Asst. Pharmacists,Al Wusta,total,2
+10-8,521,10-16,2025,11 Asst. Pharmacists,Adh Dhahirah,omani,7
+10-8,521,10-16,2025,11 Asst. Pharmacists,Adh Dhahirah,total,14
+10-8,521,10-16,2025,11 Asst. Pharmacists,North Ash Sharqiyah,omani,2
+10-8,521,10-16,2025,11 Asst. Pharmacists,North Ash Sharqiyah,total,11
+10-8,521,10-16,2025,11 Asst. Pharmacists,South Ash Sharqiyah,omani,6
+10-8,521,10-16,2025,11 Asst. Pharmacists,South Ash Sharqiyah,total,25
+10-8,521,10-16,2025,11 Asst. Pharmacists,South Al Batinah,omani,13
+10-8,521,10-16,2025,11 Asst. Pharmacists,South Al Batinah,total,30
+10-8,521,10-16,2025,11 Asst. Pharmacists,North Al Batinah,omani,12
+10-8,521,10-16,2025,11 Asst. Pharmacists,North Al Batinah,total,64
+10-8,521,10-16,2025,11 Asst. Pharmacists,Ad Dakhliyah,omani,21
+10-8,521,10-16,2025,11 Asst. Pharmacists,Ad Dakhliyah,total,29
+10-8,521,10-16,2025,11 Asst. Pharmacists,Al Buraymi,omani,1
+10-8,521,10-16,2025,11 Asst. Pharmacists,Al Buraymi,total,7
+10-8,521,10-16,2025,11 Asst. Pharmacists,Musandam,omani,0
+10-8,521,10-16,2025,11 Asst. Pharmacists,Musandam,total,0
+10-8,521,10-16,2025,11 Asst. Pharmacists,Dhofar,omani,2
+10-8,521,10-16,2025,11 Asst. Pharmacists,Dhofar,total,32
+10-8,521,10-16,2025,11 Asst. Pharmacists,Muscat,omani,57
+10-8,521,10-16,2025,11 Asst. Pharmacists,Muscat,total,237
+10-8,521,10-16,2025,12 Medical Orderlies*,Total,omani,474
+10-8,521,10-16,2025,12 Medical Orderlies*,Total,total,476
+10-8,521,10-16,2025,12 Medical Orderlies*,Al Wusta,omani,0
+10-8,521,10-16,2025,12 Medical Orderlies*,Al Wusta,total,0
+10-8,521,10-16,2025,12 Medical Orderlies*,Adh Dhahirah,omani,7
+10-8,521,10-16,2025,12 Medical Orderlies*,Adh Dhahirah,total,7
+10-8,521,10-16,2025,12 Medical Orderlies*,North Ash Sharqiyah,omani,2
+10-8,521,10-16,2025,12 Medical Orderlies*,North Ash Sharqiyah,total,2
+10-8,521,10-16,2025,12 Medical Orderlies*,South Ash Sharqiyah,omani,3
+10-8,521,10-16,2025,12 Medical Orderlies*,South Ash Sharqiyah,total,3
+10-8,521,10-16,2025,12 Medical Orderlies*,South Al Batinah,omani,13
+10-8,521,10-16,2025,12 Medical Orderlies*,South Al Batinah,total,13
+10-8,521,10-16,2025,12 Medical Orderlies*,North Al Batinah,omani,47
+10-8,521,10-16,2025,12 Medical Orderlies*,North Al Batinah,total,47
+10-8,521,10-16,2025,12 Medical Orderlies*,Ad Dakhliyah,omani,20
+10-8,521,10-16,2025,12 Medical Orderlies*,Ad Dakhliyah,total,20
+10-8,521,10-16,2025,12 Medical Orderlies*,Al Buraymi,omani,4
+10-8,521,10-16,2025,12 Medical Orderlies*,Al Buraymi,total,6
+10-8,521,10-16,2025,12 Medical Orderlies*,Musandam,omani,0
+10-8,521,10-16,2025,12 Medical Orderlies*,Musandam,total,0
+10-8,521,10-16,2025,12 Medical Orderlies*,Dhofar,omani,23
+10-8,521,10-16,2025,12 Medical Orderlies*,Dhofar,total,23
+10-8,521,10-16,2025,12 Medical Orderlies*,Muscat,omani,355
+10-8,521,10-16,2025,12 Medical Orderlies*,Muscat,total,355
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Total,omani,237
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Total,total,1715
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Al Wusta,omani,0
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Al Wusta,total,3
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Adh Dhahirah,omani,12
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Adh Dhahirah,total,50
+10-8,521,10-16,2025,13 Other Para-Medical Staff,North Ash Sharqiyah,omani,3
+10-8,521,10-16,2025,13 Other Para-Medical Staff,North Ash Sharqiyah,total,22
+10-8,521,10-16,2025,13 Other Para-Medical Staff,South Ash Sharqiyah,omani,5
+10-8,521,10-16,2025,13 Other Para-Medical Staff,South Ash Sharqiyah,total,28
+10-8,521,10-16,2025,13 Other Para-Medical Staff,South Al Batinah,omani,8
+10-8,521,10-16,2025,13 Other Para-Medical Staff,South Al Batinah,total,78
+10-8,521,10-16,2025,13 Other Para-Medical Staff,North Al Batinah,omani,44
+10-8,521,10-16,2025,13 Other Para-Medical Staff,North Al Batinah,total,203
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Ad Dakhliyah,omani,6
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Ad Dakhliyah,total,113
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Al Buraymi,omani,7
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Al Buraymi,total,30
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Musandam,omani,0
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Musandam,total,1
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Dhofar,omani,0
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Dhofar,total,103
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Muscat,omani,152
+10-8,521,10-16,2025,13 Other Para-Medical Staff,Muscat,total,1084
+10-8,521,10-16,2025,14 Other Technical Staff*,Total,omani,184
+10-8,521,10-16,2025,14 Other Technical Staff*,Total,total,873
+10-8,521,10-16,2025,14 Other Technical Staff*,Al Wusta,omani,1
+10-8,521,10-16,2025,14 Other Technical Staff*,Al Wusta,total,1
+10-8,521,10-16,2025,14 Other Technical Staff*,Adh Dhahirah,omani,4
+10-8,521,10-16,2025,14 Other Technical Staff*,Adh Dhahirah,total,23
+10-8,521,10-16,2025,14 Other Technical Staff*,North Ash Sharqiyah,omani,10
+10-8,521,10-16,2025,14 Other Technical Staff*,North Ash Sharqiyah,total,30
+10-8,521,10-16,2025,14 Other Technical Staff*,South Ash Sharqiyah,omani,3
+10-8,521,10-16,2025,14 Other Technical Staff*,South Ash Sharqiyah,total,20
+10-8,521,10-16,2025,14 Other Technical Staff*,South Al Batinah,omani,22
+10-8,521,10-16,2025,14 Other Technical Staff*,South Al Batinah,total,36
+10-8,521,10-16,2025,14 Other Technical Staff*,North Al Batinah,omani,21
+10-8,521,10-16,2025,14 Other Technical Staff*,North Al Batinah,total,71
+10-8,521,10-16,2025,14 Other Technical Staff*,Ad Dakhliyah,omani,11
+10-8,521,10-16,2025,14 Other Technical Staff*,Ad Dakhliyah,total,49
+10-8,521,10-16,2025,14 Other Technical Staff*,Al Buraymi,omani,5
+10-8,521,10-16,2025,14 Other Technical Staff*,Al Buraymi,total,17
+10-8,521,10-16,2025,14 Other Technical Staff*,Musandam,omani,0
+10-8,521,10-16,2025,14 Other Technical Staff*,Musandam,total,0
+10-8,521,10-16,2025,14 Other Technical Staff*,Dhofar,omani,20
+10-8,521,10-16,2025,14 Other Technical Staff*,Dhofar,total,58
+10-8,521,10-16,2025,14 Other Technical Staff*,Muscat,omani,87
+10-8,521,10-16,2025,14 Other Technical Staff*,Muscat,total,568
+10-8,521,10-16,2025,15 Other Support Staff*,Total,omani,2762
+10-8,521,10-16,2025,15 Other Support Staff*,Total,total,9682
+10-8,521,10-16,2025,15 Other Support Staff*,Al Wusta,omani,5
+10-8,521,10-16,2025,15 Other Support Staff*,Al Wusta,total,17
+10-8,521,10-16,2025,15 Other Support Staff*,Adh Dhahirah,omani,64
+10-8,521,10-16,2025,15 Other Support Staff*,Adh Dhahirah,total,194
+10-8,521,10-16,2025,15 Other Support Staff*,North Ash Sharqiyah,omani,39
+10-8,521,10-16,2025,15 Other Support Staff*,North Ash Sharqiyah,total,150
+10-8,521,10-16,2025,15 Other Support Staff*,South Ash Sharqiyah,omani,65
+10-8,521,10-16,2025,15 Other Support Staff*,South Ash Sharqiyah,total,240
+10-8,521,10-16,2025,15 Other Support Staff*,South Al Batinah,omani,142
+10-8,521,10-16,2025,15 Other Support Staff*,South Al Batinah,total,489
+10-8,521,10-16,2025,15 Other Support Staff*,North Al Batinah,omani,305
+10-8,521,10-16,2025,15 Other Support Staff*,North Al Batinah,total,968
+10-8,521,10-16,2025,15 Other Support Staff*,Ad Dakhliyah,omani,130
+10-8,521,10-16,2025,15 Other Support Staff*,Ad Dakhliyah,total,412
+10-8,521,10-16,2025,15 Other Support Staff*,Al Buraymi,omani,32
+10-8,521,10-16,2025,15 Other Support Staff*,Al Buraymi,total,94
+10-8,521,10-16,2025,15 Other Support Staff*,Musandam,omani,4
+10-8,521,10-16,2025,15 Other Support Staff*,Musandam,total,14
+10-8,521,10-16,2025,15 Other Support Staff*,Dhofar,omani,159
+10-8,521,10-16,2025,15 Other Support Staff*,Dhofar,total,572
+10-8,521,10-16,2025,15 Other Support Staff*,Muscat,omani,1817
+10-8,521,10-16,2025,15 Other Support Staff*,Muscat,total,6532
+10-8,521,10-16,2025,16 Teachers/Tutors,Total,omani,8
+10-8,521,10-16,2025,16 Teachers/Tutors,Total,total,8
+10-8,521,10-16,2025,16 Teachers/Tutors,Al Wusta,omani,0
+10-8,521,10-16,2025,16 Teachers/Tutors,Al Wusta,total,0
+10-8,521,10-16,2025,16 Teachers/Tutors,Adh Dhahirah,omani,0
+10-8,521,10-16,2025,16 Teachers/Tutors,Adh Dhahirah,total,0
+10-8,521,10-16,2025,16 Teachers/Tutors,North Ash Sharqiyah,omani,2
+10-8,521,10-16,2025,16 Teachers/Tutors,North Ash Sharqiyah,total,2
+10-8,521,10-16,2025,16 Teachers/Tutors,South Ash Sharqiyah,omani,1
+10-8,521,10-16,2025,16 Teachers/Tutors,South Ash Sharqiyah,total,1
+10-8,521,10-16,2025,16 Teachers/Tutors,South Al Batinah,omani,1
+10-8,521,10-16,2025,16 Teachers/Tutors,South Al Batinah,total,1
+10-8,521,10-16,2025,16 Teachers/Tutors,North Al Batinah,omani,0
+10-8,521,10-16,2025,16 Teachers/Tutors,North Al Batinah,total,0
+10-8,521,10-16,2025,16 Teachers/Tutors,Ad Dakhliyah,omani,1
+10-8,521,10-16,2025,16 Teachers/Tutors,Ad Dakhliyah,total,1
+10-8,521,10-16,2025,16 Teachers/Tutors,Al Buraymi,omani,0
+10-8,521,10-16,2025,16 Teachers/Tutors,Al Buraymi,total,0
+10-8,521,10-16,2025,16 Teachers/Tutors,Musandam,omani,0
+10-8,521,10-16,2025,16 Teachers/Tutors,Musandam,total,0
+10-8,521,10-16,2025,16 Teachers/Tutors,Dhofar,omani,0
+10-8,521,10-16,2025,16 Teachers/Tutors,Dhofar,total,0
+10-8,521,10-16,2025,16 Teachers/Tutors,Muscat,omani,3
+10-8,521,10-16,2025,16 Teachers/Tutors,Muscat,total,3
+10-8,521,10-16,2025,Total,Total,omani,5521
+10-8,521,10-16,2025,Total,Total,total,29103
+10-8,521,10-16,2025,Total,Al Wusta,omani,28
+10-8,521,10-16,2025,Total,Al Wusta,total,210
+10-8,521,10-16,2025,Total,Adh Dhahirah,omani,199
+10-8,521,10-16,2025,Total,Adh Dhahirah,total,733
+10-8,521,10-16,2025,Total,North Ash Sharqiyah,omani,95
+10-8,521,10-16,2025,Total,North Ash Sharqiyah,total,564
+10-8,521,10-16,2025,Total,South Ash Sharqiyah,omani,132
+10-8,521,10-16,2025,Total,South Ash Sharqiyah,total,773
+10-8,521,10-16,2025,Total,South Al Batinah,omani,289
+10-8,521,10-16,2025,Total,South Al Batinah,total,1516
+10-8,521,10-16,2025,Total,North Al Batinah,omani,563
+10-8,521,10-16,2025,Total,North Al Batinah,total,3319
+10-8,521,10-16,2025,Total,Ad Dakhliyah,omani,285
+10-8,521,10-16,2025,Total,Ad Dakhliyah,total,1555
+10-8,521,10-16,2025,Total,Al Buraymi,omani,72
+10-8,521,10-16,2025,Total,Al Buraymi,total,348
+10-8,521,10-16,2025,Total,Musandam,omani,6
+10-8,521,10-16,2025,Total,Musandam,total,47
+10-8,521,10-16,2025,Total,Dhofar,omani,270
+10-8,521,10-16,2025,Total,Dhofar,total,1927
+10-8,521,10-16,2025,Total,Muscat,omani,3582
+10-8,521,10-16,2025,Total,Muscat,total,18111

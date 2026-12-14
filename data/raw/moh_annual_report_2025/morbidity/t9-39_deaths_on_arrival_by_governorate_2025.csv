@@ -1,0 +1,169 @@
+table_no,pdf_page,report_page,year,block,nationality,sex,cause,governorate_or_hospital,measure,value,value_as_printed
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,National Total,deaths_on_arrival_or_before_admission_count,2694,2694
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Al Wusta,deaths_on_arrival_or_before_admission_count,37,37
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,149,149
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,210,210
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,179,179
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Al Batinah South,deaths_on_arrival_or_before_admission_count,374,374
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Al Batinah North,deaths_on_arrival_or_before_admission_count,502,502
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,415,415
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Al Buraymi,deaths_on_arrival_or_before_admission_count,53,53
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Musandam,deaths_on_arrival_or_before_admission_count,21,21
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Dhofar,deaths_on_arrival_or_before_admission_count,272,272
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,375,375
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Khoula Hospital,deaths_on_arrival_or_before_admission_count,9,9
+9-39,498,9-73,2025,nationality_sex,Omani,Both,All causes,Royal Hospital,deaths_on_arrival_or_before_admission_count,98,98
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,National Total,deaths_on_arrival_or_before_admission_count,1652,1652
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Al Wusta,deaths_on_arrival_or_before_admission_count,28,28
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,92,92
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,140,140
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,91,91
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Al Batinah South,deaths_on_arrival_or_before_admission_count,209,209
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Al Batinah North,deaths_on_arrival_or_before_admission_count,311,311
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,260,260
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Al Buraymi,deaths_on_arrival_or_before_admission_count,42,42
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Musandam,deaths_on_arrival_or_before_admission_count,15,15
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Dhofar,deaths_on_arrival_or_before_admission_count,155,155
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,237,237
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Khoula Hospital,deaths_on_arrival_or_before_admission_count,9,9
+9-39,498,9-73,2025,nationality_sex,Omani,Male,All causes,Royal Hospital,deaths_on_arrival_or_before_admission_count,63,63
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,National Total,deaths_on_arrival_or_before_admission_count,1042,1042
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Al Wusta,deaths_on_arrival_or_before_admission_count,9,9
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,57,57
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,70,70
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,88,88
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Al Batinah South,deaths_on_arrival_or_before_admission_count,165,165
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Al Batinah North,deaths_on_arrival_or_before_admission_count,191,191
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,155,155
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Al Buraymi,deaths_on_arrival_or_before_admission_count,11,11
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Musandam,deaths_on_arrival_or_before_admission_count,6,6
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Dhofar,deaths_on_arrival_or_before_admission_count,117,117
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,138,138
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Khoula Hospital,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,nationality_sex,Omani,Female,All causes,Royal Hospital,deaths_on_arrival_or_before_admission_count,35,35
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,National Total,deaths_on_arrival_or_before_admission_count,847,847
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Al Wusta,deaths_on_arrival_or_before_admission_count,62,62
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,46,46
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,46,46
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,59,59
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Al Batinah South,deaths_on_arrival_or_before_admission_count,76,76
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Al Batinah North,deaths_on_arrival_or_before_admission_count,109,109
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,78,78
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Al Buraymi,deaths_on_arrival_or_before_admission_count,40,40
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Musandam,deaths_on_arrival_or_before_admission_count,20,20
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Dhofar,deaths_on_arrival_or_before_admission_count,193,193
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,70,70
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Khoula Hospital,deaths_on_arrival_or_before_admission_count,14,14
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Both,All causes,Royal Hospital,deaths_on_arrival_or_before_admission_count,34,34
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,National Total,deaths_on_arrival_or_before_admission_count,713,713
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Al Wusta,deaths_on_arrival_or_before_admission_count,57,57
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,44,44
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,40,40
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,55,55
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Al Batinah South,deaths_on_arrival_or_before_admission_count,66,66
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Al Batinah North,deaths_on_arrival_or_before_admission_count,92,92
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,64,64
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Al Buraymi,deaths_on_arrival_or_before_admission_count,28,28
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Musandam,deaths_on_arrival_or_before_admission_count,19,19
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Dhofar,deaths_on_arrival_or_before_admission_count,164,164
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,48,48
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Khoula Hospital,deaths_on_arrival_or_before_admission_count,13,13
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Male,All causes,Royal Hospital,deaths_on_arrival_or_before_admission_count,23,23
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,National Total,deaths_on_arrival_or_before_admission_count,134,134
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Al Wusta,deaths_on_arrival_or_before_admission_count,5,5
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,2,2
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,6,6
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,4,4
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Al Batinah South,deaths_on_arrival_or_before_admission_count,10,10
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Al Batinah North,deaths_on_arrival_or_before_admission_count,17,17
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,14,14
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Al Buraymi,deaths_on_arrival_or_before_admission_count,12,12
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Musandam,deaths_on_arrival_or_before_admission_count,1,1
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Dhofar,deaths_on_arrival_or_before_admission_count,29,29
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,22,22
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Khoula Hospital,deaths_on_arrival_or_before_admission_count,1,1
+9-39,498,9-73,2025,nationality_sex,Non-Omani,Female,All causes,Royal Hospital,deaths_on_arrival_or_before_admission_count,11,11
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,National Total,deaths_on_arrival_or_before_admission_count,3541,3541
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Al Wusta,deaths_on_arrival_or_before_admission_count,99,99
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,195,195
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,256,256
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,238,238
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Al Batinah South,deaths_on_arrival_or_before_admission_count,450,450
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Al Batinah North,deaths_on_arrival_or_before_admission_count,611,611
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,493,493
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Al Buraymi,deaths_on_arrival_or_before_admission_count,93,93
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Musandam,deaths_on_arrival_or_before_admission_count,41,41
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Dhofar,deaths_on_arrival_or_before_admission_count,465,465
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,445,445
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Khoula Hospital,deaths_on_arrival_or_before_admission_count,23,23
+9-39,498,9-73,2025,nationality_sex,All,Both,All causes,Royal Hospital,deaths_on_arrival_or_before_admission_count,132,132
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,National Total,deaths_on_arrival_or_before_admission_count,264,264
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Al Wusta,deaths_on_arrival_or_before_admission_count,19,19
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,13,13
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,26,26
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,11,11
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Al Batinah South,deaths_on_arrival_or_before_admission_count,26,26
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Al Batinah North,deaths_on_arrival_or_before_admission_count,43,43
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,51,51
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Al Buraymi,deaths_on_arrival_or_before_admission_count,12,12
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Musandam,deaths_on_arrival_or_before_admission_count,1,1
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Dhofar,deaths_on_arrival_or_before_admission_count,50,50
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,,-
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Khoula Hospital,deaths_on_arrival_or_before_admission_count,10,10
+9-39,498,9-73,2025,cause,All,Both,Accidents - RTA,Royal Hospital,deaths_on_arrival_or_before_admission_count,2,2
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,National Total,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Al Wusta,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Al Batinah South,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Al Batinah North,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Al Buraymi,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Musandam,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Dhofar,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Khoula Hospital,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Accidents - Falls,Royal Hospital,deaths_on_arrival_or_before_admission_count,0,0
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,National Total,deaths_on_arrival_or_before_admission_count,91,91
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Al Wusta,deaths_on_arrival_or_before_admission_count,4,4
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,2,2
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,8,8
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,7,7
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Al Batinah South,deaths_on_arrival_or_before_admission_count,4,4
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Al Batinah North,deaths_on_arrival_or_before_admission_count,14,14
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,17,17
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Al Buraymi,deaths_on_arrival_or_before_admission_count,2,2
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Musandam,deaths_on_arrival_or_before_admission_count,4,4
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Dhofar,deaths_on_arrival_or_before_admission_count,20,20
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,2,2
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Khoula Hospital,deaths_on_arrival_or_before_admission_count,5,5
+9-39,498,9-73,2025,cause,All,Both,Other External Causes,Royal Hospital,deaths_on_arrival_or_before_admission_count,2,2
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,National Total,deaths_on_arrival_or_before_admission_count,3186,3186
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Al Wusta,deaths_on_arrival_or_before_admission_count,76,76
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,180,180
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,222,222
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,220,220
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Al Batinah South,deaths_on_arrival_or_before_admission_count,420,420
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Al Batinah North,deaths_on_arrival_or_before_admission_count,554,554
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,425,425
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Al Buraymi,deaths_on_arrival_or_before_admission_count,79,79
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Musandam,deaths_on_arrival_or_before_admission_count,36,36
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Dhofar,deaths_on_arrival_or_before_admission_count,395,395
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,443,443
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Khoula Hospital,deaths_on_arrival_or_before_admission_count,8,8
+9-39,498,9-73,2025,cause,All,Both,Natural Deaths,Royal Hospital,deaths_on_arrival_or_before_admission_count,128,128
+9-39,498,9-73,2025,cause,All,Both,National Total,National Total,deaths_on_arrival_or_before_admission_count,3541,3541
+9-39,498,9-73,2025,cause,All,Both,National Total,Al Wusta,deaths_on_arrival_or_before_admission_count,99,99
+9-39,498,9-73,2025,cause,All,Both,National Total,Adh Dhahirah,deaths_on_arrival_or_before_admission_count,195,195
+9-39,498,9-73,2025,cause,All,Both,National Total,Ash Sharqiyah North,deaths_on_arrival_or_before_admission_count,256,256
+9-39,498,9-73,2025,cause,All,Both,National Total,Ash Sharqiyah South,deaths_on_arrival_or_before_admission_count,238,238
+9-39,498,9-73,2025,cause,All,Both,National Total,Al Batinah South,deaths_on_arrival_or_before_admission_count,450,450
+9-39,498,9-73,2025,cause,All,Both,National Total,Al Batinah North,deaths_on_arrival_or_before_admission_count,611,611
+9-39,498,9-73,2025,cause,All,Both,National Total,Ad Dakhliyah,deaths_on_arrival_or_before_admission_count,493,493
+9-39,498,9-73,2025,cause,All,Both,National Total,Al Buraymi,deaths_on_arrival_or_before_admission_count,93,93
+9-39,498,9-73,2025,cause,All,Both,National Total,Musandam,deaths_on_arrival_or_before_admission_count,41,41
+9-39,498,9-73,2025,cause,All,Both,National Total,Dhofar,deaths_on_arrival_or_before_admission_count,465,465
+9-39,498,9-73,2025,cause,All,Both,National Total,Muscat (excl. Royal & Khoula hospitals),deaths_on_arrival_or_before_admission_count,445,445
+9-39,498,9-73,2025,cause,All,Both,National Total,Khoula Hospital,deaths_on_arrival_or_before_admission_count,23,23
+9-39,498,9-73,2025,cause,All,Both,National Total,Royal Hospital,deaths_on_arrival_or_before_admission_count,132,132

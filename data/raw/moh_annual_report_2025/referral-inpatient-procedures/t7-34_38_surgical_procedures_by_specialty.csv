@@ -1,0 +1,1304 @@
+table_no,pdf_page,report_page,year,coverage,dimension,unit,sex,surgical_specialty,value
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,General Surgery,24613
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,General Surgery,7877
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,General Surgery,16736
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Ophthalmology,10668
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Ophthalmology,5200
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Ophthalmology,5468
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Dental,3185
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Dental,1728
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Dental,1457
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Cardiology (7-34: Respiratory & Cardiovascular system),2123
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Cardiology (7-34: Respiratory & Cardiovascular system),813
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Cardiology (7-34: Respiratory & Cardiovascular system),1310
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Digestive system,1517
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Digestive system,737
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Digestive system,780
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Urinary tract & Genital,2317
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Urinary tract & Genital,613
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Urinary tract & Genital,1704
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Obstetrics & Gynecology,23765
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Obstetrics & Gynecology,23747
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Obstetrics & Gynecology,18
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Orthopedics,12294
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Orthopedics,4411
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Orthopedics,7883
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Hand Surgery,2323
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Hand Surgery,1031
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Hand Surgery,1292
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Plastic,3624
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Plastic,1585
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Plastic,2039
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,ENT,12282
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,ENT,5306
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,ENT,6976
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Others Surgery,2971
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Others Surgery,1464
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Others Surgery,1507
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Total,Total,101682
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Female,Total,54512
+7-34,272,7-65,2025,MOH,national,All MOH institutions,Male,Total,47170
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Total,17195
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Others Surgery,1201
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,ENT,1750
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Plastic,1543
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Hand Surgery,1292
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Orthopedics,2691
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Obstetrics & Gynecology,18
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Urinary tract & Genital,1075
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Digestive system,780
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Cardiology (7-34: Respiratory & Cardiovascular system),1128
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Dental,770
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,Ophthalmology,1865
+7-35,273,7-66,2025,MOH,governorate,Muscat,Male,General Surgery,3082
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Total,20725
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Others Surgery,1282
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,ENT,1366
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Plastic,1221
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Hand Surgery,1031
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Orthopedics,2050
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Obstetrics & Gynecology,7459
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Urinary tract & Genital,440
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Digestive system,737
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Cardiology (7-34: Respiratory & Cardiovascular system),701
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Dental,1034
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,Ophthalmology,1936
+7-35,273,7-66,2025,MOH,governorate,Muscat,Female,General Surgery,1468
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Total,37920
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Others Surgery,2483
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,ENT,3116
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Plastic,2764
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Hand Surgery,2323
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Orthopedics,4741
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Obstetrics & Gynecology,7477
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Urinary tract & Genital,1515
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Digestive system,1517
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Cardiology (7-34: Respiratory & Cardiovascular system),1829
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Dental,1804
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,Ophthalmology,3801
+7-35,273,7-66,2025,MOH,governorate,Muscat,Total,General Surgery,4550
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Total,3381
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Others Surgery,110
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,ENT,448
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Plastic,193
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Orthopedics,550
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Obstetrics & Gynecology,0
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Urinary tract & Genital,277
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Cardiology (7-34: Respiratory & Cardiovascular system),50
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Dental,65
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,Ophthalmology,484
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Male,General Surgery,1204
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Total,4282
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Others Surgery,44
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,ENT,417
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Plastic,128
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Orthopedics,207
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Obstetrics & Gynecology,1908
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Urinary tract & Genital,73
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Cardiology (7-34: Respiratory & Cardiovascular system),8
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Dental,52
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,Ophthalmology,521
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Female,General Surgery,924
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Total,7663
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Others Surgery,154
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,ENT,865
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Plastic,321
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Orthopedics,757
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Obstetrics & Gynecology,1908
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Urinary tract & Genital,350
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Cardiology (7-34: Respiratory & Cardiovascular system),58
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Dental,117
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,Ophthalmology,1005
+7-35,273,7-66,2025,MOH,governorate,Dhofar,Total,General Surgery,2128
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Total,438
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Others Surgery,1
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,ENT,74
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Plastic,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Orthopedics,14
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Obstetrics & Gynecology,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Urinary tract & Genital,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Dental,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,Ophthalmology,37
+7-35,273,7-66,2025,MOH,governorate,Musandam,Male,General Surgery,312
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Total,271
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Others Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,ENT,58
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Plastic,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Orthopedics,6
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Obstetrics & Gynecology,90
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Urinary tract & Genital,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Dental,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,Ophthalmology,43
+7-35,273,7-66,2025,MOH,governorate,Musandam,Female,General Surgery,74
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Total,709
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Others Surgery,1
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,ENT,132
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Plastic,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Orthopedics,20
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Obstetrics & Gynecology,90
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Urinary tract & Genital,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Dental,0
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,Ophthalmology,80
+7-35,273,7-66,2025,MOH,governorate,Musandam,Total,General Surgery,386
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Total,1638
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Others Surgery,3
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,ENT,117
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Plastic,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Orthopedics,186
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Obstetrics & Gynecology,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Urinary tract & Genital,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Dental,122
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,Ophthalmology,319
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Male,General Surgery,891
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Total,1545
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Others Surgery,3
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,ENT,82
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Plastic,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Orthopedics,163
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Obstetrics & Gynecology,631
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Urinary tract & Genital,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Dental,137
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,Ophthalmology,243
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Female,General Surgery,286
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Total,3183
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Others Surgery,6
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,ENT,199
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Plastic,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Orthopedics,349
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Obstetrics & Gynecology,631
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Urinary tract & Genital,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Dental,259
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,Ophthalmology,562
+7-35,273,7-66,2025,MOH,governorate,Al Buraymi,Total,General Surgery,1177
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Total,5053
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Others Surgery,46
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,ENT,931
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Plastic,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Orthopedics,1178
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Obstetrics & Gynecology,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Urinary tract & Genital,46
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Dental,1
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,Ophthalmology,303
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Male,General Surgery,2548
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Total,5786
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Others Surgery,42
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,ENT,669
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Plastic,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Orthopedics,592
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Obstetrics & Gynecology,2715
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Urinary tract & Genital,14
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Dental,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,Ophthalmology,386
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Female,General Surgery,1368
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Total,10839
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Others Surgery,88
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,ENT,1600
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Plastic,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Orthopedics,1770
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Obstetrics & Gynecology,2715
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Urinary tract & Genital,60
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Dental,1
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,Ophthalmology,689
+7-35,273,7-66,2025,MOH,governorate,Ad Dakhliyah,Total,General Surgery,3916
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Total,7063
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Others Surgery,125
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,ENT,1512
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Plastic,303
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Orthopedics,1270
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Obstetrics & Gynecology,0
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Urinary tract & Genital,289
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Cardiology (7-34: Respiratory & Cardiovascular system),132
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Dental,428
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,Ophthalmology,326
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Male,General Surgery,2678
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Total,8076
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Others Surgery,69
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,ENT,1135
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Plastic,236
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Orthopedics,551
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Obstetrics & Gynecology,4085
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Urinary tract & Genital,83
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Cardiology (7-34: Respiratory & Cardiovascular system),104
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Dental,409
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,Ophthalmology,283
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Female,General Surgery,1121
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Total,15139
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Others Surgery,194
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,ENT,2647
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Plastic,539
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Hand Surgery,0
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Orthopedics,1821
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Obstetrics & Gynecology,4085
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Urinary tract & Genital,372
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Digestive system,0
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Cardiology (7-34: Respiratory & Cardiovascular system),236
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Dental,837
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,Ophthalmology,609
+7-35,273,7-66,2025,MOH,governorate,Al Batinah North,Total,General Surgery,3799
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Total,3380
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Others Surgery,12
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,ENT,573
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Orthopedics,771
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Obstetrics & Gynecology,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,Ophthalmology,366
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Male,General Surgery,1658
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Total,4006
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Others Surgery,17
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,ENT,397
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Orthopedics,283
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Obstetrics & Gynecology,2100
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,Ophthalmology,357
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Female,General Surgery,852
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Total,7386
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Others Surgery,29
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,ENT,970
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Orthopedics,1054
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Obstetrics & Gynecology,2100
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,Ophthalmology,723
+7-35,274,7-67,2025,MOH,governorate,Al Batinah South,Total,General Surgery,2510
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Total,2817
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Others Surgery,2
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,ENT,653
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Orthopedics,290
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Obstetrics & Gynecology,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,Ophthalmology,731
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Male,General Surgery,1141
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Total,3617
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Others Surgery,2
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,ENT,447
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Orthopedics,160
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Obstetrics & Gynecology,1952
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,Ophthalmology,621
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Female,General Surgery,435
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Total,6434
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Others Surgery,4
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,ENT,1100
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Orthopedics,450
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Obstetrics & Gynecology,1952
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,Ophthalmology,1352
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah South,Total,General Surgery,1576
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Total,2809
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Others Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,ENT,458
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Orthopedics,482
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Obstetrics & Gynecology,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Urinary tract & Genital,17
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,Ophthalmology,581
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Male,General Surgery,1271
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Total,2918
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Others Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,ENT,374
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Orthopedics,192
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Obstetrics & Gynecology,1322
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Urinary tract & Genital,3
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,Ophthalmology,478
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Female,General Surgery,549
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Total,5727
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Others Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,ENT,832
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Orthopedics,674
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Obstetrics & Gynecology,1322
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Urinary tract & Genital,20
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,Ophthalmology,1059
+7-35,274,7-67,2025,MOH,governorate,Ash Sharqiyah North,Total,General Surgery,1820
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Total,3381
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Others Surgery,7
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,ENT,460
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Orthopedics,451
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Obstetrics & Gynecology,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Dental,71
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,Ophthalmology,456
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Male,General Surgery,1936
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Total,3285
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Others Surgery,5
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,ENT,361
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Orthopedics,207
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Obstetrics & Gynecology,1485
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Dental,96
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,Ophthalmology,332
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Female,General Surgery,799
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Total,6666
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Others Surgery,12
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,ENT,821
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Orthopedics,658
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Obstetrics & Gynecology,1485
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Dental,167
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,Ophthalmology,788
+7-35,274,7-67,2025,MOH,governorate,Adh Dhahirah,Total,General Surgery,2735
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Total,15
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Others Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,ENT,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Orthopedics,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Obstetrics & Gynecology,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,Ophthalmology,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Male,General Surgery,15
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Total,1
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Others Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,ENT,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Orthopedics,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Obstetrics & Gynecology,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,Ophthalmology,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Female,General Surgery,1
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Total,16
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Others Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,ENT,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Plastic,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Hand Surgery,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Orthopedics,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Obstetrics & Gynecology,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Urinary tract & Genital,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Digestive system,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Dental,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,Ophthalmology,0
+7-35,274,7-67,2025,MOH,governorate,Al Wusta,Total,General Surgery,16
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Total,47170
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Others Surgery,1507
+7-35,274,7-67,2025,MOH,governorate,Total,Male,ENT,6976
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Plastic,2039
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Hand Surgery,1292
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Orthopedics,7883
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Obstetrics & Gynecology,18
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Urinary tract & Genital,1704
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Digestive system,780
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Cardiology (7-34: Respiratory & Cardiovascular system),1310
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Dental,1457
+7-35,274,7-67,2025,MOH,governorate,Total,Male,Ophthalmology,5468
+7-35,274,7-67,2025,MOH,governorate,Total,Male,General Surgery,16736
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Total,54512
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Others Surgery,1464
+7-35,274,7-67,2025,MOH,governorate,Total,Female,ENT,5306
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Plastic,1585
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Hand Surgery,1031
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Orthopedics,4411
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Obstetrics & Gynecology,23747
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Urinary tract & Genital,613
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Digestive system,737
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Cardiology (7-34: Respiratory & Cardiovascular system),813
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Dental,1728
+7-35,274,7-67,2025,MOH,governorate,Total,Female,Ophthalmology,5200
+7-35,274,7-67,2025,MOH,governorate,Total,Female,General Surgery,7877
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Total,101682
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Others Surgery,2971
+7-35,274,7-67,2025,MOH,governorate,Total,Total,ENT,12282
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Plastic,3624
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Hand Surgery,2323
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Orthopedics,12294
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Obstetrics & Gynecology,23765
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Urinary tract & Genital,2317
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Digestive system,1517
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Cardiology (7-34: Respiratory & Cardiovascular system),2123
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Dental,3185
+7-35,274,7-67,2025,MOH,governorate,Total,Total,Ophthalmology,10668
+7-35,274,7-67,2025,MOH,governorate,Total,Total,General Surgery,24613
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Total,4991
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Others Surgery,553
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,ENT,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Orthopedics,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Obstetrics & Gynecology,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Urinary tract & Genital,1075
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Digestive system,780
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),1128
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Dental,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,Ophthalmology,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Male,General Surgery,1455
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Total,7075
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Others Surgery,877
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,ENT,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Orthopedics,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Obstetrics & Gynecology,3840
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Urinary tract & Genital,440
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Digestive system,737
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),701
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Dental,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,Ophthalmology,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Female,General Surgery,480
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Total,12066
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Others Surgery,1430
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,ENT,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Orthopedics,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Obstetrics & Gynecology,3840
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Urinary tract & Genital,1515
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Digestive system,1517
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),1829
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Dental,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,Ophthalmology,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Royal Hospital,Total,General Surgery,1935
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Total,9114
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Others Surgery,646
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,ENT,502
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Plastic,1543
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Hand Surgery,1292
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Orthopedics,2691
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Obstetrics & Gynecology,18
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Dental,277
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,Ophthalmology,518
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Male,General Surgery,1627
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Total,10845
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Others Surgery,402
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,ENT,406
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Plastic,1221
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Hand Surgery,1031
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Orthopedics,2050
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Obstetrics & Gynecology,3619
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Dental,375
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,Ophthalmology,753
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Female,General Surgery,988
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Total,19959
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Others Surgery,1048
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,ENT,908
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Plastic,2764
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Hand Surgery,2323
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Orthopedics,4741
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Obstetrics & Gynecology,3637
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Dental,652
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,Ophthalmology,1271
+7-37,276,7-69,2025,MOH,governorate_hospital,Khawlah Hospital,Total,General Surgery,2615
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Total,3090
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Others Surgery,2
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,ENT,1248
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Orthopedics,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Obstetrics & Gynecology,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Dental,493
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,Ophthalmology,1347
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Male,General Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Total,2805
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Others Surgery,3
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,ENT,960
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Orthopedics,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Obstetrics & Gynecology,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Dental,659
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,Ophthalmology,1183
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Female,General Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Total,5895
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Others Surgery,5
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,ENT,2208
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Orthopedics,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Obstetrics & Gynecology,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Dental,1152
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,Ophthalmology,2530
+7-37,276,7-69,2025,MOH,governorate_hospital,An Nahdah Hospital,Total,General Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Total,3381
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Others Surgery,110
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,ENT,448
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Plastic,193
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Orthopedics,550
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Obstetrics & Gynecology,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Urinary tract & Genital,277
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),50
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Dental,65
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,Ophthalmology,484
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Male,General Surgery,1204
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Total,4282
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Others Surgery,44
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,ENT,417
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Plastic,128
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Orthopedics,207
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Obstetrics & Gynecology,1908
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Urinary tract & Genital,73
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),8
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Dental,52
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,Ophthalmology,521
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Female,General Surgery,924
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Total,7663
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Others Surgery,154
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,ENT,865
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Plastic,321
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Orthopedics,757
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Obstetrics & Gynecology,1908
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Urinary tract & Genital,350
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),58
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Dental,117
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,Ophthalmology,1005
+7-37,276,7-69,2025,MOH,governorate_hospital,Sultan Qaboos Hospital,Total,General Surgery,2128
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Total,438
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Others Surgery,1
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,ENT,74
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Orthopedics,14
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Obstetrics & Gynecology,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Dental,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,Ophthalmology,37
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Male,General Surgery,312
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Total,271
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Others Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,ENT,58
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Orthopedics,6
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Obstetrics & Gynecology,90
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Dental,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,Ophthalmology,43
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Female,General Surgery,74
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Total,709
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Others Surgery,1
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,ENT,132
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Orthopedics,20
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Obstetrics & Gynecology,90
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Dental,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,Ophthalmology,80
+7-37,276,7-69,2025,MOH,governorate_hospital,Khasab Hospital,Total,General Surgery,386
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Total,1638
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Others Surgery,3
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,ENT,117
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Orthopedics,186
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Obstetrics & Gynecology,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Dental,122
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,Ophthalmology,319
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Male,General Surgery,891
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Total,1545
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Others Surgery,3
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,ENT,82
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Orthopedics,163
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Obstetrics & Gynecology,631
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Dental,137
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,Ophthalmology,243
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Female,General Surgery,286
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Total,3183
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Others Surgery,6
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,ENT,199
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Plastic,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Hand Surgery,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Orthopedics,349
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Obstetrics & Gynecology,631
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Urinary tract & Genital,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Digestive system,0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Dental,259
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,Ophthalmology,562
+7-37,276,7-69,2025,MOH,governorate_hospital,Buraymi Hospital,Total,General Surgery,1177
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Total,4844
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Others Surgery,46
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,ENT,842
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Orthopedics,1177
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Obstetrics & Gynecology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Urinary tract & Genital,46
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,Ophthalmology,298
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Male,General Surgery,2435
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Total,5443
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Others Surgery,42
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,ENT,615
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Orthopedics,592
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Obstetrics & Gynecology,2487
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Urinary tract & Genital,14
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,Ophthalmology,382
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Female,General Surgery,1311
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Total,10287
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Others Surgery,88
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,ENT,1457
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Orthopedics,1769
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Obstetrics & Gynecology,2487
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Urinary tract & Genital,60
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,Ophthalmology,680
+7-37,277,7-70,2025,MOH,governorate_hospital,Nizwa Hospital,Total,General Surgery,3746
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Total,7014
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Others Surgery,125
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,ENT,1512
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Plastic,303
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Orthopedics,1262
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Obstetrics & Gynecology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Urinary tract & Genital,289
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),132
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Dental,428
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,Ophthalmology,289
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Male,General Surgery,2674
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Total,7991
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Others Surgery,69
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,ENT,1135
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Plastic,236
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Orthopedics,544
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Obstetrics & Gynecology,4052
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Urinary tract & Genital,83
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),104
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Dental,409
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,Ophthalmology,239
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Female,General Surgery,1120
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Total,15005
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Others Surgery,194
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,ENT,2647
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Plastic,539
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Orthopedics,1806
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Obstetrics & Gynecology,4052
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Urinary tract & Genital,372
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),236
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Dental,837
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,Ophthalmology,528
+7-37,277,7-70,2025,MOH,governorate_hospital,Sohar Hospital,Total,General Surgery,3794
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Total,3380
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Others Surgery,12
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,ENT,573
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Orthopedics,771
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Obstetrics & Gynecology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,Ophthalmology,366
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Male,General Surgery,1658
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Total,4006
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Others Surgery,17
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,ENT,397
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Orthopedics,283
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Obstetrics & Gynecology,2100
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,Ophthalmology,357
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Female,General Surgery,852
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Total,7386
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Others Surgery,29
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,ENT,970
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Orthopedics,1054
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Obstetrics & Gynecology,2100
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,Ophthalmology,723
+7-37,277,7-70,2025,MOH,governorate_hospital,Rustaq Hospital,Total,General Surgery,2510
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Total,2163
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Others Surgery,2
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,ENT,564
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Orthopedics,287
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Obstetrics & Gynecology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,Ophthalmology,731
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Male,General Surgery,579
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Total,2520
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Others Surgery,2
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,ENT,371
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Orthopedics,159
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Obstetrics & Gynecology,1035
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,Ophthalmology,621
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Female,General Surgery,332
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Total,4683
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Others Surgery,4
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,ENT,935
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Orthopedics,446
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Obstetrics & Gynecology,1035
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,Ophthalmology,1352
+7-37,277,7-70,2025,MOH,governorate_hospital,Sur Hospital,Total,General Surgery,911
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Total,2358
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Others Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,ENT,361
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Orthopedics,482
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Obstetrics & Gynecology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Urinary tract & Genital,17
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,Ophthalmology,578
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Male,General Surgery,920
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Total,2474
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Others Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,ENT,294
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Orthopedics,191
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Obstetrics & Gynecology,1012
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Urinary tract & Genital,3
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,Ophthalmology,473
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Female,General Surgery,501
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Total,4832
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Others Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,ENT,655
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Orthopedics,673
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Obstetrics & Gynecology,1012
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Urinary tract & Genital,20
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,Ophthalmology,1051
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibra Hospital,Total,General Surgery,1421
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Total,3381
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Others Surgery,7
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,ENT,460
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Orthopedics,451
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Obstetrics & Gynecology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Dental,71
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,Ophthalmology,456
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Male,General Surgery,1936
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Total,3285
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Others Surgery,5
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,ENT,361
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Orthopedics,207
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Obstetrics & Gynecology,1485
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Dental,96
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,Ophthalmology,332
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Female,General Surgery,799
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Total,6666
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Others Surgery,12
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,ENT,821
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Orthopedics,658
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Obstetrics & Gynecology,1485
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Dental,167
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,Ophthalmology,788
+7-37,277,7-70,2025,MOH,governorate_hospital,Ibri Hospital,Total,General Surgery,2735
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Total,15
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Others Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,ENT,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Orthopedics,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Obstetrics & Gynecology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,Ophthalmology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Male,General Surgery,15
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Total,1
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Others Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,ENT,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Orthopedics,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Obstetrics & Gynecology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,Ophthalmology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Female,General Surgery,1
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Total,16
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Others Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,ENT,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Plastic,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Hand Surgery,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Orthopedics,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Obstetrics & Gynecology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Urinary tract & Genital,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Digestive system,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Dental,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,Ophthalmology,0
+7-37,277,7-70,2025,MOH,governorate_hospital,Hayma Hospital,Total,General Surgery,16
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Total,45807
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Others Surgery,1507
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,ENT,6701
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Plastic,2039
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Hand Surgery,1292
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Orthopedics,7871
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Obstetrics & Gynecology,18
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Urinary tract & Genital,1704
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Digestive system,780
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Cardiology (7-34: Respiratory & Cardiovascular system),1310
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Dental,1456
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,Ophthalmology,5423
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Male,General Surgery,15706
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Total,52543
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Others Surgery,1464
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,ENT,5096
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Plastic,1585
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Hand Surgery,1031
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Orthopedics,4402
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Obstetrics & Gynecology,22259
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Urinary tract & Genital,613
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Digestive system,737
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Cardiology (7-34: Respiratory & Cardiovascular system),813
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Dental,1728
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,Ophthalmology,5147
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Female,General Surgery,7668
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Total,98350
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Others Surgery,2971
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,ENT,11797
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Plastic,3624
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Hand Surgery,2323
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Orthopedics,12273
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Obstetrics & Gynecology,22277
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Urinary tract & Genital,2317
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Digestive system,1517
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Cardiology (7-34: Respiratory & Cardiovascular system),2123
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Dental,3184
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,Ophthalmology,10570
+7-37,277,7-70,2025,MOH,governorate_hospital,Total,Total,General Surgery,23374
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Total,209
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,ENT,89
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Orthopedics,1
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Obstetrics & Gynecology,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Dental,1
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,Ophthalmology,5
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Male,General Surgery,113
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Total,343
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,ENT,54
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Orthopedics,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Obstetrics & Gynecology,228
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,Ophthalmology,4
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Female,General Surgery,57
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Total,552
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,ENT,143
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Orthopedics,1
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Obstetrics & Gynecology,228
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Dental,1
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,Ophthalmology,9
+7-38,278,7-71,2025,MOH,wilayat_hospital,Samail Hospital,Total,General Surgery,170
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Total,654
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,ENT,89
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Orthopedics,3
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Obstetrics & Gynecology,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,Ophthalmology,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Male,General Surgery,562
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Total,1097
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,ENT,76
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Orthopedics,1
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Obstetrics & Gynecology,917
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,Ophthalmology,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Female,General Surgery,103
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Total,1751
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,ENT,165
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Orthopedics,4
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Obstetrics & Gynecology,917
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,Ophthalmology,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Jaalan Bani Bu Ali Hospital,Total,General Surgery,665
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Total,451
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,ENT,97
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Orthopedics,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Obstetrics & Gynecology,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,Ophthalmology,3
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Male,General Surgery,351
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Total,444
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,ENT,80
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Orthopedics,1
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Obstetrics & Gynecology,310
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,Ophthalmology,5
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Female,General Surgery,48
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Total,895
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,ENT,177
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Orthopedics,1
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Obstetrics & Gynecology,310
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,Ophthalmology,8
+7-38,278,7-71,2025,MOH,wilayat_hospital,Sinaw Hospital,Total,General Surgery,399
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Total,49
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,ENT,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Orthopedics,8
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Obstetrics & Gynecology,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,Ophthalmology,37
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Male,General Surgery,4
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Total,85
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,ENT,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Orthopedics,7
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Obstetrics & Gynecology,33
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,Ophthalmology,44
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Female,General Surgery,1
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Total,134
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,ENT,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Orthopedics,15
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Obstetrics & Gynecology,33
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,Ophthalmology,81
+7-38,278,7-71,2025,MOH,wilayat_hospital,Saham Hospital,Total,General Surgery,5
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Total,1363
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,ENT,275
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Orthopedics,12
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Obstetrics & Gynecology,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Dental,1
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,Ophthalmology,45
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Male,General Surgery,1030
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Total,1969
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,ENT,210
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Orthopedics,9
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Obstetrics & Gynecology,1488
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Dental,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,Ophthalmology,53
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Female,General Surgery,209
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Total,3332
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Others Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,ENT,485
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Plastic,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Hand Surgery,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Orthopedics,21
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Obstetrics & Gynecology,1488
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Urinary tract & Genital,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Digestive system,0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Dental,1
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,Ophthalmology,98
+7-38,278,7-71,2025,MOH,wilayat_hospital,Total,Total,General Surgery,1239
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,pct_of_all_procedures,96.7
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Total,98350
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Others Surgery,2971
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,ENT,11797
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Plastic,3624
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Hand Surgery,2323
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Orthopedics,12273
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Obstetrics & Gynecology,22277
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Urinary tract & Genital,2317
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Digestive system,1517
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),2123
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Dental,3184
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,Ophthalmology,10570
+7-36,275,7-68,2025,MOH,institution_type,Governorate Hospital,Total,General Surgery,23374
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,pct_of_all_procedures,3.3
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Total,3332
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Others Surgery,0
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,ENT,485
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Plastic,0
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Hand Surgery,0
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Orthopedics,21
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Obstetrics & Gynecology,1488
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Urinary tract & Genital,0
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Digestive system,0
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Cardiology (7-34: Respiratory & Cardiovascular system),0
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Dental,1
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,Ophthalmology,98
+7-36,275,7-68,2025,MOH,institution_type,Wilayat Hospital,Total,General Surgery,1239
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,pct_of_all_procedures,100
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Total,101682
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Others Surgery,2971
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,ENT,12282
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Plastic,3624
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Hand Surgery,2323
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Orthopedics,12294
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Obstetrics & Gynecology,23765
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Urinary tract & Genital,2317
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Digestive system,1517
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Cardiology (7-34: Respiratory & Cardiovascular system),2123
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Dental,3185
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,Ophthalmology,10668
+7-36,275,7-68,2025,MOH,institution_type,Grand Total,Total,General Surgery,24613
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Total,100
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Others Surgery,2.92
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,ENT,12.08
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Plastic,3.56
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Hand Surgery,2.28
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Orthopedics,12.09
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Obstetrics & Gynecology,23.37
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Urinary tract & Genital,2.28
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Digestive system,1.49
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Cardiology (7-34: Respiratory & Cardiovascular system),2.09
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Dental,3.13
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,Ophthalmology,10.49
+7-36,275,7-68,2025,MOH,institution_type,Percentage of Grand Total (printed row; values are percentages not counts),Total,General Surgery,24.21

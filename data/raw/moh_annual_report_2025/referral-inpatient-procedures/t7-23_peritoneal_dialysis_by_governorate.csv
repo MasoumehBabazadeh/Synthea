@@ -1,0 +1,53 @@
+table_no,pdf_page,report_page,year,coverage,governorate,hospital,measure,value
+7-23,251,7-44,2025,MOH,Muscat,Royal Hospital (Adult),total_pd_patients,50
+7-23,251,7-44,2025,MOH,Muscat,Royal Hospital (Adult),apd_automated_pd,45
+7-23,251,7-44,2025,MOH,Muscat,Royal Hospital (Adult),capd_continuous_ambulatory_pd,5
+7-23,251,7-44,2025,MOH,Muscat,Royal Hospital (Adult),new_pd_patients,15
+7-23,251,7-44,2025,MOH,Muscat,Royal Hospital (Pediatric),total_pd_patients,26
+7-23,251,7-44,2025,MOH,Muscat,Royal Hospital (Pediatric),apd_automated_pd,26
+7-23,251,7-44,2025,MOH,Muscat,Royal Hospital (Pediatric),capd_continuous_ambulatory_pd,0
+7-23,251,7-44,2025,MOH,Muscat,Royal Hospital (Pediatric),new_pd_patients,7
+7-23,251,7-44,2025,MOH,Dhofar,Sultan Qaboos,total_pd_patients,6
+7-23,251,7-44,2025,MOH,Dhofar,Sultan Qaboos,apd_automated_pd,6
+7-23,251,7-44,2025,MOH,Dhofar,Sultan Qaboos,capd_continuous_ambulatory_pd,0
+7-23,251,7-44,2025,MOH,Dhofar,Sultan Qaboos,new_pd_patients,3
+7-23,251,7-44,2025,MOH,Musandam,PD Not available,total_pd_patients,
+7-23,251,7-44,2025,MOH,Musandam,PD Not available,apd_automated_pd,
+7-23,251,7-44,2025,MOH,Musandam,PD Not available,capd_continuous_ambulatory_pd,
+7-23,251,7-44,2025,MOH,Musandam,PD Not available,new_pd_patients,
+7-23,251,7-44,2025,MOH,Buraimi,Buraimi Hospital,total_pd_patients,21
+7-23,251,7-44,2025,MOH,Buraimi,Buraimi Hospital,apd_automated_pd,18
+7-23,251,7-44,2025,MOH,Buraimi,Buraimi Hospital,capd_continuous_ambulatory_pd,3
+7-23,251,7-44,2025,MOH,Buraimi,Buraimi Hospital,new_pd_patients,10
+7-23,251,7-44,2025,MOH,Ad Dakhliyah,Nizwa Hospital,total_pd_patients,80
+7-23,251,7-44,2025,MOH,Ad Dakhliyah,Nizwa Hospital,apd_automated_pd,62
+7-23,251,7-44,2025,MOH,Ad Dakhliyah,Nizwa Hospital,capd_continuous_ambulatory_pd,18
+7-23,251,7-44,2025,MOH,Ad Dakhliyah,Nizwa Hospital,new_pd_patients,31
+7-23,251,7-44,2025,MOH,North Al Batinah,Sohar Hospital,total_pd_patients,32
+7-23,251,7-44,2025,MOH,North Al Batinah,Sohar Hospital,apd_automated_pd,26
+7-23,251,7-44,2025,MOH,North Al Batinah,Sohar Hospital,capd_continuous_ambulatory_pd,6
+7-23,251,7-44,2025,MOH,North Al Batinah,Sohar Hospital,new_pd_patients,16
+7-23,251,7-44,2025,MOH,South Al Batinah,Rustaq Hospital,total_pd_patients,27
+7-23,251,7-44,2025,MOH,South Al Batinah,Rustaq Hospital,apd_automated_pd,24
+7-23,251,7-44,2025,MOH,South Al Batinah,Rustaq Hospital,capd_continuous_ambulatory_pd,3
+7-23,251,7-44,2025,MOH,South Al Batinah,Rustaq Hospital,new_pd_patients,10
+7-23,251,7-44,2025,MOH,South Ash Sharqiyah,PD Not available,total_pd_patients,
+7-23,251,7-44,2025,MOH,South Ash Sharqiyah,PD Not available,apd_automated_pd,
+7-23,251,7-44,2025,MOH,South Ash Sharqiyah,PD Not available,capd_continuous_ambulatory_pd,
+7-23,251,7-44,2025,MOH,South Ash Sharqiyah,PD Not available,new_pd_patients,
+7-23,251,7-44,2025,MOH,North Ash Sharqiyah,Ibra Hospital,total_pd_patients,7
+7-23,251,7-44,2025,MOH,North Ash Sharqiyah,Ibra Hospital,apd_automated_pd,6
+7-23,251,7-44,2025,MOH,North Ash Sharqiyah,Ibra Hospital,capd_continuous_ambulatory_pd,1
+7-23,251,7-44,2025,MOH,North Ash Sharqiyah,Ibra Hospital,new_pd_patients,2
+7-23,251,7-44,2025,MOH,Adh Dhahirah,Ibri Hospital,total_pd_patients,52
+7-23,251,7-44,2025,MOH,Adh Dhahirah,Ibri Hospital,apd_automated_pd,43
+7-23,251,7-44,2025,MOH,Adh Dhahirah,Ibri Hospital,capd_continuous_ambulatory_pd,9
+7-23,251,7-44,2025,MOH,Adh Dhahirah,Ibri Hospital,new_pd_patients,8
+7-23,251,7-44,2025,MOH,Al Wusta,PD Not available,total_pd_patients,
+7-23,251,7-44,2025,MOH,Al Wusta,PD Not available,apd_automated_pd,
+7-23,251,7-44,2025,MOH,Al Wusta,PD Not available,capd_continuous_ambulatory_pd,
+7-23,251,7-44,2025,MOH,Al Wusta,PD Not available,new_pd_patients,
+7-23,251,7-44,2025,MOH,Total,Total,total_pd_patients,301
+7-23,251,7-44,2025,MOH,Total,Total,apd_automated_pd,256
+7-23,251,7-44,2025,MOH,Total,Total,capd_continuous_ambulatory_pd,45
+7-23,251,7-44,2025,MOH,Total,Total,new_pd_patients,102

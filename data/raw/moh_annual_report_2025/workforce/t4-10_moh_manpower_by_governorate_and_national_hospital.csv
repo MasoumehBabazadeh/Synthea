@@ -1,0 +1,451 @@
+table_no,pdf_page,report_page,coverage,year,category_code,category,parent_code,unit,unit_type,total,omani,pct_omani_printed
+4-10,145,4-22,MOH only,2025,1,Health Administrators,,Muscat Governorate (excl. national hospitals),governorate,7,7,100%
+4-10,145,4-22,MOH only,2025,1,Health Administrators,,Al Masarra Hospital,national hospital,1,1,100%
+4-10,145,4-22,MOH only,2025,1,Health Administrators,,Al Nahdah Hospital,national hospital,0,0,
+4-10,145,4-22,MOH only,2025,1,Health Administrators,,Khawlah Hospital,national hospital,5,5,100%
+4-10,145,4-22,MOH only,2025,1,Health Administrators,,Royal Hospital,national hospital,10,10,100%
+4-10,145,4-22,MOH only,2025,1,Health Administrators,,Total MOH,total,123,123,100%
+4-10,145,4-22,MOH only,2025,2,Doctors,,Muscat Governorate (excl. national hospitals),governorate,662,486,73%
+4-10,145,4-22,MOH only,2025,2,Doctors,,Al Masarra Hospital,national hospital,70,38,54%
+4-10,145,4-22,MOH only,2025,2,Doctors,,Al Nahdah Hospital,national hospital,166,104,63%
+4-10,145,4-22,MOH only,2025,2,Doctors,,Khawlah Hospital,national hospital,423,184,43%
+4-10,145,4-22,MOH only,2025,2,Doctors,,Royal Hospital,national hospital,706,371,53%
+4-10,145,4-22,MOH only,2025,2,Doctors,,Total MOH,total,7910,3674,46%
+4-10,145,4-22,MOH only,2025,2.1,Consultants,2,Muscat Governorate (excl. national hospitals),governorate,40,40,100%
+4-10,145,4-22,MOH only,2025,2.1,Consultants,2,Al Masarra Hospital,national hospital,17,17,100%
+4-10,145,4-22,MOH only,2025,2.1,Consultants,2,Al Nahdah Hospital,national hospital,56,46,82%
+4-10,145,4-22,MOH only,2025,2.1,Consultants,2,Khawlah Hospital,national hospital,80,61,76%
+4-10,145,4-22,MOH only,2025,2.1,Consultants,2,Royal Hospital,national hospital,244,213,87%
+4-10,145,4-22,MOH only,2025,2.1,Consultants,2,Total MOH,total,772,616,80%
+4-10,145,4-22,MOH only,2025,2.2,Specialists,2,Muscat Governorate (excl. national hospitals),governorate,148,108,73%
+4-10,145,4-22,MOH only,2025,2.2,Specialists,2,Al Masarra Hospital,national hospital,38,17,45%
+4-10,145,4-22,MOH only,2025,2.2,Specialists,2,Al Nahdah Hospital,national hospital,85,47,55%
+4-10,145,4-22,MOH only,2025,2.2,Specialists,2,Khawlah Hospital,national hospital,221,66,30%
+4-10,145,4-22,MOH only,2025,2.2,Specialists,2,Royal Hospital,national hospital,297,111,37%
+4-10,145,4-22,MOH only,2025,2.2,Specialists,2,Total MOH,total,2495,878,35%
+4-10,145,4-22,MOH only,2025,2.3,General Practitioners (GP),2,Muscat Governorate (excl. national hospitals),governorate,474,338,71%
+4-10,145,4-22,MOH only,2025,2.3,General Practitioners (GP),2,Al Masarra Hospital,national hospital,15,4,27%
+4-10,145,4-22,MOH only,2025,2.3,General Practitioners (GP),2,Al Nahdah Hospital,national hospital,25,11,44%
+4-10,145,4-22,MOH only,2025,2.3,General Practitioners (GP),2,Khawlah Hospital,national hospital,122,57,47%
+4-10,145,4-22,MOH only,2025,2.3,General Practitioners (GP),2,Royal Hospital,national hospital,165,47,28%
+4-10,145,4-22,MOH only,2025,2.3,General Practitioners (GP),2,Total MOH,total,4643,2180,47%
+4-10,145,4-22,MOH only,2025,3,Dentists,,Muscat Governorate (excl. national hospitals),governorate,59,58,98%
+4-10,145,4-22,MOH only,2025,3,Dentists,,Al Masarra Hospital,national hospital,1,1,100%
+4-10,145,4-22,MOH only,2025,3,Dentists,,Al Nahdah Hospital,national hospital,21,20,95%
+4-10,145,4-22,MOH only,2025,3,Dentists,,Khawlah Hospital,national hospital,0,0,
+4-10,145,4-22,MOH only,2025,3,Dentists,,Royal Hospital,national hospital,2,0,0%
+4-10,145,4-22,MOH only,2025,3,Dentists,,Total MOH,total,349,336,96%
+4-10,145,4-22,MOH only,2025,4,Pharmacists,,Muscat Governorate (excl. national hospitals),governorate,87,87,100%
+4-10,145,4-22,MOH only,2025,4,Pharmacists,,Al Masarra Hospital,national hospital,15,15,100%
+4-10,145,4-22,MOH only,2025,4,Pharmacists,,Al Nahdah Hospital,national hospital,21,21,100%
+4-10,145,4-22,MOH only,2025,4,Pharmacists,,Khawlah Hospital,national hospital,54,51,94%
+4-10,145,4-22,MOH only,2025,4,Pharmacists,,Royal Hospital,national hospital,84,83,99%
+4-10,145,4-22,MOH only,2025,4,Pharmacists,,Total MOH,total,1134,1104,97%
+4-10,145,4-22,MOH only,2025,5,Nurses,,Muscat Governorate (excl. national hospitals),governorate,1029,853,83%
+4-10,145,4-22,MOH only,2025,5,Nurses,,Al Masarra Hospital,national hospital,520,394,76%
+4-10,145,4-22,MOH only,2025,5,Nurses,,Al Nahdah Hospital,national hospital,386,155,40%
+4-10,145,4-22,MOH only,2025,5,Nurses,,Khawlah Hospital,national hospital,1329,478,36%
+4-10,145,4-22,MOH only,2025,5,Nurses,,Royal Hospital,national hospital,2235,701,31%
+4-10,145,4-22,MOH only,2025,5,Nurses,,Total MOH,total,17416,10235,59%
+4-10,145,4-22,MOH only,2025,6,Health Assistants,,Muscat Governorate (excl. national hospitals),governorate,130,130,100%
+4-10,145,4-22,MOH only,2025,6,Health Assistants,,Al Masarra Hospital,national hospital,46,46,100%
+4-10,145,4-22,MOH only,2025,6,Health Assistants,,Al Nahdah Hospital,national hospital,43,43,100%
+4-10,145,4-22,MOH only,2025,6,Health Assistants,,Khawlah Hospital,national hospital,84,84,100%
+4-10,145,4-22,MOH only,2025,6,Health Assistants,,Royal Hospital,national hospital,62,62,100%
+4-10,145,4-22,MOH only,2025,6,Health Assistants,,Total MOH,total,1308,1307,100%
+4-10,145,4-22,MOH only,2025,7,Physiotherapists,,Muscat Governorate (excl. national hospitals),governorate,20,15,75%
+4-10,145,4-22,MOH only,2025,7,Physiotherapists,,Al Masarra Hospital,national hospital,7,3,43%
+4-10,145,4-22,MOH only,2025,7,Physiotherapists,,Al Nahdah Hospital,national hospital,4,0,0%
+4-10,145,4-22,MOH only,2025,7,Physiotherapists,,Khawlah Hospital,national hospital,62,35,56%
+4-10,145,4-22,MOH only,2025,7,Physiotherapists,,Royal Hospital,national hospital,45,28,62%
+4-10,145,4-22,MOH only,2025,7,Physiotherapists,,Total MOH,total,412,268,65%
+4-10,145,4-22,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Muscat Governorate (excl. national hospitals),governorate,6,6,100%
+4-10,145,4-22,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Al Masarra Hospital,national hospital,0,0,-100%
+4-10,145,4-22,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Al Nahdah Hospital,national hospital,0,0,-100%
+4-10,145,4-22,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Khawlah Hospital,national hospital,0,0,
+4-10,145,4-22,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Royal Hospital,national hospital,1,1,-100%
+4-10,145,4-22,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Total MOH,total,148,116,78%
+4-10,145,4-22,MOH only,2025,9,Radiographers / X-Ray Technicians,,Muscat Governorate (excl. national hospitals),governorate,54,46,85%
+4-10,145,4-22,MOH only,2025,9,Radiographers / X-Ray Technicians,,Al Masarra Hospital,national hospital,6,6,100%
+4-10,145,4-22,MOH only,2025,9,Radiographers / X-Ray Technicians,,Al Nahdah Hospital,national hospital,16,8,50%
+4-10,145,4-22,MOH only,2025,9,Radiographers / X-Ray Technicians,,Khawlah Hospital,national hospital,67,23,34%
+4-10,145,4-22,MOH only,2025,9,Radiographers / X-Ray Technicians,,Royal Hospital,national hospital,100,30,30%
+4-10,145,4-22,MOH only,2025,9,Radiographers / X-Ray Technicians,,Total MOH,total,884,550,62%
+4-10,145,4-22,MOH only,2025,10,Laboratory Technicians,,Muscat Governorate (excl. national hospitals),governorate,138,99,72%
+4-10,145,4-22,MOH only,2025,10,Laboratory Technicians,,Al Masarra Hospital,national hospital,23,15,65%
+4-10,145,4-22,MOH only,2025,10,Laboratory Technicians,,Al Nahdah Hospital,national hospital,31,14,45%
+4-10,145,4-22,MOH only,2025,10,Laboratory Technicians,,Khawlah Hospital,national hospital,82,40,49%
+4-10,145,4-22,MOH only,2025,10,Laboratory Technicians,,Royal Hospital,national hospital,211,152,72%
+4-10,145,4-22,MOH only,2025,10,Laboratory Technicians,,Total MOH,total,1898,1296,68%
+4-10,145,4-22,MOH only,2025,11,Asst. Pharmacists,,Muscat Governorate (excl. national hospitals),governorate,122,112,92%
+4-10,145,4-22,MOH only,2025,11,Asst. Pharmacists,,Al Masarra Hospital,national hospital,13,13,100%
+4-10,145,4-22,MOH only,2025,11,Asst. Pharmacists,,Al Nahdah Hospital,national hospital,18,17,94%
+4-10,145,4-22,MOH only,2025,11,Asst. Pharmacists,,Khawlah Hospital,national hospital,33,25,76%
+4-10,145,4-22,MOH only,2025,11,Asst. Pharmacists,,Royal Hospital,national hospital,42,41,98%
+4-10,145,4-22,MOH only,2025,11,Asst. Pharmacists,,Total MOH,total,1155,1047,91%
+4-10,145,4-22,MOH only,2025,12,Medical Orderlies,,Muscat Governorate (excl. national hospitals),governorate,130,130,100%
+4-10,145,4-22,MOH only,2025,12,Medical Orderlies,,Al Masarra Hospital,national hospital,99,99,100%
+4-10,145,4-22,MOH only,2025,12,Medical Orderlies,,Al Nahdah Hospital,national hospital,46,46,100%
+4-10,145,4-22,MOH only,2025,12,Medical Orderlies,,Khawlah Hospital,national hospital,73,73,100%
+4-10,145,4-22,MOH only,2025,12,Medical Orderlies,,Royal Hospital,national hospital,227,227,100%
+4-10,145,4-22,MOH only,2025,12,Medical Orderlies,,Total MOH,total,1879,1879,100%
+4-10,145,4-22,MOH only,2025,13,All Other Para-Medical Staff,,Muscat Governorate (excl. national hospitals),governorate,172,164,95%
+4-10,145,4-22,MOH only,2025,13,All Other Para-Medical Staff,,Al Masarra Hospital,national hospital,46,40,87%
+4-10,145,4-22,MOH only,2025,13,All Other Para-Medical Staff,,Al Nahdah Hospital,national hospital,81,67,83%
+4-10,145,4-22,MOH only,2025,13,All Other Para-Medical Staff,,Khawlah Hospital,national hospital,152,123,81%
+4-10,145,4-22,MOH only,2025,13,All Other Para-Medical Staff,,Royal Hospital,national hospital,277,179,65%
+4-10,145,4-22,MOH only,2025,13,All Other Para-Medical Staff,,Total MOH,total,2294,1908,83%
+4-10,145,4-22,MOH only,2025,14,Other Technical Staff,,Muscat Governorate (excl. national hospitals),governorate,27,27,100%
+4-10,145,4-22,MOH only,2025,14,Other Technical Staff,,Al Masarra Hospital,national hospital,13,12,92%
+4-10,145,4-22,MOH only,2025,14,Other Technical Staff,,Al Nahdah Hospital,national hospital,5,5,100%
+4-10,145,4-22,MOH only,2025,14,Other Technical Staff,,Khawlah Hospital,national hospital,12,12,100%
+4-10,145,4-22,MOH only,2025,14,Other Technical Staff,,Royal Hospital,national hospital,33,33,100%
+4-10,145,4-22,MOH only,2025,14,Other Technical Staff,,Total MOH,total,695,667,96%
+4-10,145,4-22,MOH only,2025,14.1,Scientists/Engineers,14,Muscat Governorate (excl. national hospitals),governorate,6,6,100%
+4-10,145,4-22,MOH only,2025,14.1,Scientists/Engineers,14,Al Masarra Hospital,national hospital,9,8,89%
+4-10,145,4-22,MOH only,2025,14.1,Scientists/Engineers,14,Al Nahdah Hospital,national hospital,4,4,100%
+4-10,145,4-22,MOH only,2025,14.1,Scientists/Engineers,14,Khawlah Hospital,national hospital,4,4,100%
+4-10,145,4-22,MOH only,2025,14.1,Scientists/Engineers,14,Royal Hospital,national hospital,17,17,100%
+4-10,145,4-22,MOH only,2025,14.1,Scientists/Engineers,14,Total MOH,total,398,370,93%
+4-10,145,4-22,MOH only,2025,14.2,Technicians,14,Muscat Governorate (excl. national hospitals),governorate,21,21,100%
+4-10,145,4-22,MOH only,2025,14.2,Technicians,14,Al Masarra Hospital,national hospital,4,4,100%
+4-10,145,4-22,MOH only,2025,14.2,Technicians,14,Al Nahdah Hospital,national hospital,1,1,100%
+4-10,145,4-22,MOH only,2025,14.2,Technicians,14,Khawlah Hospital,national hospital,8,8,100%
+4-10,145,4-22,MOH only,2025,14.2,Technicians,14,Royal Hospital,national hospital,16,16,100%
+4-10,145,4-22,MOH only,2025,14.2,Technicians,14,Total MOH,total,297,297,100%
+4-10,145,4-22,MOH only,2025,15,Other Support Staff,,Muscat Governorate (excl. national hospitals),governorate,470,470,100%
+4-10,145,4-22,MOH only,2025,15,Other Support Staff,,Al Masarra Hospital,national hospital,92,92,100%
+4-10,145,4-22,MOH only,2025,15,Other Support Staff,,Al Nahdah Hospital,national hospital,81,81,100%
+4-10,145,4-22,MOH only,2025,15,Other Support Staff,,Khawlah Hospital,national hospital,110,110,100%
+4-10,145,4-22,MOH only,2025,15,Other Support Staff,,Royal Hospital,national hospital,215,214,100%
+4-10,145,4-22,MOH only,2025,15,Other Support Staff,,Total MOH,total,6724,6720,100%
+4-10,145,4-22,MOH only,2025,15.1,White Collar Workers,15,Muscat Governorate (excl. national hospitals),governorate,249,249,100%
+4-10,145,4-22,MOH only,2025,15.1,White Collar Workers,15,Al Masarra Hospital,national hospital,71,71,100%
+4-10,145,4-22,MOH only,2025,15.1,White Collar Workers,15,Al Nahdah Hospital,national hospital,66,66,100%
+4-10,145,4-22,MOH only,2025,15.1,White Collar Workers,15,Khawlah Hospital,national hospital,93,93,100%
+4-10,145,4-22,MOH only,2025,15.1,White Collar Workers,15,Royal Hospital,national hospital,193,192,99%
+4-10,145,4-22,MOH only,2025,15.1,White Collar Workers,15,Total MOH,total,4604,4598,100%
+4-10,145,4-22,MOH only,2025,15.2,Skilled Labour,15,Muscat Governorate (excl. national hospitals),governorate,118,118,100%
+4-10,145,4-22,MOH only,2025,15.2,Skilled Labour,15,Al Masarra Hospital,national hospital,12,12,100%
+4-10,145,4-22,MOH only,2025,15.2,Skilled Labour,15,Al Nahdah Hospital,national hospital,12,12,100%
+4-10,145,4-22,MOH only,2025,15.2,Skilled Labour,15,Khawlah Hospital,national hospital,10,10,100%
+4-10,145,4-22,MOH only,2025,15.2,Skilled Labour,15,Royal Hospital,national hospital,20,20,100%
+4-10,145,4-22,MOH only,2025,15.2,Skilled Labour,15,Total MOH,total,1281,1280,100%
+4-10,145,4-22,MOH only,2025,15.3,Unskilled Labour,15,Muscat Governorate (excl. national hospitals),governorate,103,103,100%
+4-10,145,4-22,MOH only,2025,15.3,Unskilled Labour,15,Al Masarra Hospital,national hospital,9,9,100%
+4-10,145,4-22,MOH only,2025,15.3,Unskilled Labour,15,Al Nahdah Hospital,national hospital,3,3,100%
+4-10,145,4-22,MOH only,2025,15.3,Unskilled Labour,15,Khawlah Hospital,national hospital,7,7,100%
+4-10,145,4-22,MOH only,2025,15.3,Unskilled Labour,15,Royal Hospital,national hospital,2,2,100%
+4-10,145,4-22,MOH only,2025,15.3,Unskilled Labour,15,Total MOH,total,839,839,100%
+4-10,145,4-22,MOH only,2025,16,Teachers/Tutors,,Muscat Governorate (excl. national hospitals),governorate,1,1,100%
+4-10,145,4-22,MOH only,2025,16,Teachers/Tutors,,Al Masarra Hospital,national hospital,0,0,
+4-10,145,4-22,MOH only,2025,16,Teachers/Tutors,,Al Nahdah Hospital,national hospital,0,0,-100%
+4-10,145,4-22,MOH only,2025,16,Teachers/Tutors,,Khawlah Hospital,national hospital,0,0,
+4-10,145,4-22,MOH only,2025,16,Teachers/Tutors,,Royal Hospital,national hospital,1,1,100%
+4-10,145,4-22,MOH only,2025,16,Teachers/Tutors,,Total MOH,total,11,9,82%
+4-10,145,4-22,MOH only,2025,,Total,,Muscat Governorate (excl. national hospitals),governorate,3114,2691,86%
+4-10,145,4-22,MOH only,2025,,Total,,Al Masarra Hospital,national hospital,952,775,81%
+4-10,145,4-22,MOH only,2025,,Total,,Al Nahdah Hospital,national hospital,919,581,63%
+4-10,145,4-22,MOH only,2025,,Total,,Khawlah Hospital,national hospital,2486,1243,50%
+4-10,145,4-22,MOH only,2025,,Total,,Royal Hospital,national hospital,4251,2133,50%
+4-10,145,4-22,MOH only,2025,,Total,,Total MOH,total,44340,31239,70%
+4-10,146,4-23,MOH only,2025,1,Health Administrators,,South Al Batinah,governorate,3,3,100%
+4-10,146,4-23,MOH only,2025,1,Health Administrators,,North Al Batinah,governorate,3,3,100%
+4-10,146,4-23,MOH only,2025,1,Health Administrators,,Ad Dakhliyah,governorate,3,3,100%
+4-10,146,4-23,MOH only,2025,1,Health Administrators,,Al Buraymi,governorate,4,4,100%
+4-10,146,4-23,MOH only,2025,1,Health Administrators,,Musandam,governorate,4,4,100%
+4-10,146,4-23,MOH only,2025,1,Health Administrators,,Dhofar,governorate,9,9,100%
+4-10,146,4-23,MOH only,2025,2,Doctors,,South Al Batinah,governorate,568,204,36%
+4-10,146,4-23,MOH only,2025,2,Doctors,,North Al Batinah,governorate,948,385,41%
+4-10,146,4-23,MOH only,2025,2,Doctors,,Ad Dakhliyah,governorate,758,250,33%
+4-10,146,4-23,MOH only,2025,2,Doctors,,Al Buraymi,governorate,228,54,24%
+4-10,146,4-23,MOH only,2025,2,Doctors,,Musandam,governorate,172,40,23%
+4-10,146,4-23,MOH only,2025,2,Doctors,,Dhofar,governorate,588,86,15%
+4-10,146,4-23,MOH only,2025,2.1,Consultants,2,South Al Batinah,governorate,26,21,81%
+4-10,146,4-23,MOH only,2025,2.1,Consultants,2,North Al Batinah,governorate,63,38,60%
+4-10,146,4-23,MOH only,2025,2.1,Consultants,2,Ad Dakhliyah,governorate,59,48,81%
+4-10,146,4-23,MOH only,2025,2.1,Consultants,2,Al Buraymi,governorate,16,11,69%
+4-10,146,4-23,MOH only,2025,2.1,Consultants,2,Musandam,governorate,5,4,80%
+4-10,146,4-23,MOH only,2025,2.1,Consultants,2,Dhofar,governorate,47,26,55%
+4-10,146,4-23,MOH only,2025,2.2,Specialists,2,South Al Batinah,governorate,192,70,36%
+4-10,146,4-23,MOH only,2025,2.2,Specialists,2,North Al Batinah,governorate,331,114,34%
+4-10,146,4-23,MOH only,2025,2.2,Specialists,2,Ad Dakhliyah,governorate,301,101,34%
+4-10,146,4-23,MOH only,2025,2.2,Specialists,2,Al Buraymi,governorate,83,21,25%
+4-10,146,4-23,MOH only,2025,2.2,Specialists,2,Musandam,governorate,60,12,20%
+4-10,146,4-23,MOH only,2025,2.2,Specialists,2,Dhofar,governorate,196,30,15%
+4-10,146,4-23,MOH only,2025,2.3,General Practitioners (GP),2,South Al Batinah,governorate,350,113,32%
+4-10,146,4-23,MOH only,2025,2.3,General Practitioners (GP),2,North Al Batinah,governorate,554,233,42%
+4-10,146,4-23,MOH only,2025,2.3,General Practitioners (GP),2,Ad Dakhliyah,governorate,398,101,25%
+4-10,146,4-23,MOH only,2025,2.3,General Practitioners (GP),2,Al Buraymi,governorate,129,22,17%
+4-10,146,4-23,MOH only,2025,2.3,General Practitioners (GP),2,Musandam,governorate,107,24,22%
+4-10,146,4-23,MOH only,2025,2.3,General Practitioners (GP),2,Dhofar,governorate,345,30,9%
+4-10,146,4-23,MOH only,2025,3,Dentists,,South Al Batinah,governorate,34,34,100%
+4-10,146,4-23,MOH only,2025,3,Dentists,,North Al Batinah,governorate,45,44,98%
+4-10,146,4-23,MOH only,2025,3,Dentists,,Ad Dakhliyah,governorate,31,31,100%
+4-10,146,4-23,MOH only,2025,3,Dentists,,Al Buraymi,governorate,13,11,85%
+4-10,146,4-23,MOH only,2025,3,Dentists,,Musandam,governorate,7,7,100%
+4-10,146,4-23,MOH only,2025,3,Dentists,,Dhofar,governorate,33,32,97%
+4-10,146,4-23,MOH only,2025,4,Pharmacists,,South Al Batinah,governorate,103,103,100%
+4-10,146,4-23,MOH only,2025,4,Pharmacists,,North Al Batinah,governorate,128,128,100%
+4-10,146,4-23,MOH only,2025,4,Pharmacists,,Ad Dakhliyah,governorate,111,111,100%
+4-10,146,4-23,MOH only,2025,4,Pharmacists,,Al Buraymi,governorate,32,32,100%
+4-10,146,4-23,MOH only,2025,4,Pharmacists,,Musandam,governorate,39,36,92%
+4-10,146,4-23,MOH only,2025,4,Pharmacists,,Dhofar,governorate,68,58,85%
+4-10,146,4-23,MOH only,2025,5,Nurses,,South Al Batinah,governorate,1297,1097,85%
+4-10,146,4-23,MOH only,2025,5,Nurses,,North Al Batinah,governorate,2436,1836,75%
+4-10,146,4-23,MOH only,2025,5,Nurses,,Ad Dakhliyah,governorate,1916,1050,55%
+4-10,146,4-23,MOH only,2025,5,Nurses,,Al Buraymi,governorate,461,267,58%
+4-10,146,4-23,MOH only,2025,5,Nurses,,Musandam,governorate,250,113,45%
+4-10,146,4-23,MOH only,2025,5,Nurses,,Dhofar,governorate,1690,753,45%
+4-10,146,4-23,MOH only,2025,6,Health Assistants,,South Al Batinah,governorate,125,125,100%
+4-10,146,4-23,MOH only,2025,6,Health Assistants,,North Al Batinah,governorate,138,138,100%
+4-10,146,4-23,MOH only,2025,6,Health Assistants,,Ad Dakhliyah,governorate,116,116,100%
+4-10,146,4-23,MOH only,2025,6,Health Assistants,,Al Buraymi,governorate,36,36,100%
+4-10,146,4-23,MOH only,2025,6,Health Assistants,,Musandam,governorate,51,51,100%
+4-10,146,4-23,MOH only,2025,6,Health Assistants,,Dhofar,governorate,76,76,100%
+4-10,146,4-23,MOH only,2025,7,Physiotherapists,,South Al Batinah,governorate,18,16,89%
+4-10,146,4-23,MOH only,2025,7,Physiotherapists,,North Al Batinah,governorate,44,34,77%
+4-10,146,4-23,MOH only,2025,7,Physiotherapists,,Ad Dakhliyah,governorate,47,29,62%
+4-10,146,4-23,MOH only,2025,7,Physiotherapists,,Al Buraymi,governorate,18,17,94%
+4-10,146,4-23,MOH only,2025,7,Physiotherapists,,Musandam,governorate,13,11,85%
+4-10,146,4-23,MOH only,2025,7,Physiotherapists,,Dhofar,governorate,35,16,46%
+4-10,146,4-23,MOH only,2025,8,Sanitary Inspectors/Supervisors,,South Al Batinah,governorate,4,4,100%
+4-10,146,4-23,MOH only,2025,8,Sanitary Inspectors/Supervisors,,North Al Batinah,governorate,44,39,89%
+4-10,146,4-23,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Ad Dakhliyah,governorate,5,5,100%
+4-10,146,4-23,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Al Buraymi,governorate,12,7,58%
+4-10,146,4-23,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Musandam,governorate,4,1,25%
+4-10,146,4-23,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Dhofar,governorate,20,10,50%
+4-10,146,4-23,MOH only,2025,9,Radiographers / X-Ray Technicians,,South Al Batinah,governorate,60,51,85%
+4-10,146,4-23,MOH only,2025,9,Radiographers / X-Ray Technicians,,North Al Batinah,governorate,107,74,69%
+4-10,146,4-23,MOH only,2025,9,Radiographers / X-Ray Technicians,,Ad Dakhliyah,governorate,94,57,61%
+4-10,146,4-23,MOH only,2025,9,Radiographers / X-Ray Technicians,,Al Buraymi,governorate,27,15,56%
+4-10,146,4-23,MOH only,2025,9,Radiographers / X-Ray Technicians,,Musandam,governorate,26,15,58%
+4-10,146,4-23,MOH only,2025,9,Radiographers / X-Ray Technicians,,Dhofar,governorate,91,44,48%
+4-10,146,4-23,MOH only,2025,10,Laboratory Technicians,,South Al Batinah,governorate,133,129,97%
+4-10,146,4-23,MOH only,2025,10,Laboratory Technicians,,North Al Batinah,governorate,203,152,75%
+4-10,146,4-23,MOH only,2025,10,Laboratory Technicians,,Ad Dakhliyah,governorate,198,157,79%
+4-10,146,4-23,MOH only,2025,10,Laboratory Technicians,,Al Buraymi,governorate,70,39,56%
+4-10,146,4-23,MOH only,2025,10,Laboratory Technicians,,Musandam,governorate,50,30,60%
+4-10,146,4-23,MOH only,2025,10,Laboratory Technicians,,Dhofar,governorate,152,52,34%
+4-10,146,4-23,MOH only,2025,11,Asst. Pharmacists,,South Al Batinah,governorate,96,95,99%
+4-10,146,4-23,MOH only,2025,11,Asst. Pharmacists,,North Al Batinah,governorate,133,131,98%
+4-10,146,4-23,MOH only,2025,11,Asst. Pharmacists,,Ad Dakhliyah,governorate,140,135,96%
+4-10,146,4-23,MOH only,2025,11,Asst. Pharmacists,,Al Buraymi,governorate,31,27,87%
+4-10,146,4-23,MOH only,2025,11,Asst. Pharmacists,,Musandam,governorate,27,24,89%
+4-10,146,4-23,MOH only,2025,11,Asst. Pharmacists,,Dhofar,governorate,129,97,75%
+4-10,146,4-23,MOH only,2025,12,Medical Orderlies,,South Al Batinah,governorate,96,96,100%
+4-10,146,4-23,MOH only,2025,12,Medical Orderlies,,North Al Batinah,governorate,165,165,100%
+4-10,146,4-23,MOH only,2025,12,Medical Orderlies,,Ad Dakhliyah,governorate,252,252,100%
+4-10,146,4-23,MOH only,2025,12,Medical Orderlies,,Al Buraymi,governorate,69,69,100%
+4-10,146,4-23,MOH only,2025,12,Medical Orderlies,,Musandam,governorate,28,28,100%
+4-10,146,4-23,MOH only,2025,12,Medical Orderlies,,Dhofar,governorate,316,316,100%
+4-10,146,4-23,MOH only,2025,13,All Other Para-Medical Staff,,South Al Batinah,governorate,165,150,91%
+4-10,146,4-23,MOH only,2025,13,All Other Para-Medical Staff,,North Al Batinah,governorate,218,192,88%
+4-10,146,4-23,MOH only,2025,13,All Other Para-Medical Staff,,Ad Dakhliyah,governorate,264,211,80%
+4-10,146,4-23,MOH only,2025,13,All Other Para-Medical Staff,,Al Buraymi,governorate,72,69,96%
+4-10,146,4-23,MOH only,2025,13,All Other Para-Medical Staff,,Musandam,governorate,41,36,88%
+4-10,146,4-23,MOH only,2025,13,All Other Para-Medical Staff,,Dhofar,governorate,131,80,61%
+4-10,146,4-23,MOH only,2025,14,Other Technical Staff,,South Al Batinah,governorate,47,47,100%
+4-10,146,4-23,MOH only,2025,14,Other Technical Staff,,North Al Batinah,governorate,77,77,100%
+4-10,146,4-23,MOH only,2025,14,Other Technical Staff,,Ad Dakhliyah,governorate,52,52,100%
+4-10,146,4-23,MOH only,2025,14,Other Technical Staff,,Al Buraymi,governorate,24,24,100%
+4-10,146,4-23,MOH only,2025,14,Other Technical Staff,,Musandam,governorate,29,26,90%
+4-10,146,4-23,MOH only,2025,14,Other Technical Staff,,Dhofar,governorate,46,45,98%
+4-10,146,4-23,MOH only,2025,14.1,Scientists/Engineers,14,South Al Batinah,governorate,12,12,100%
+4-10,146,4-23,MOH only,2025,14.1,Scientists/Engineers,14,North Al Batinah,governorate,57,57,100%
+4-10,146,4-23,MOH only,2025,14.1,Scientists/Engineers,14,Ad Dakhliyah,governorate,20,20,100%
+4-10,146,4-23,MOH only,2025,14.1,Scientists/Engineers,14,Al Buraymi,governorate,15,15,100%
+4-10,146,4-23,MOH only,2025,14.1,Scientists/Engineers,14,Musandam,governorate,16,13,81%
+4-10,146,4-23,MOH only,2025,14.1,Scientists/Engineers,14,Dhofar,governorate,20,19,95%
+4-10,146,4-23,MOH only,2025,14.2,Technicians,14,South Al Batinah,governorate,35,35,100%
+4-10,146,4-23,MOH only,2025,14.2,Technicians,14,North Al Batinah,governorate,20,20,100%
+4-10,146,4-23,MOH only,2025,14.2,Technicians,14,Ad Dakhliyah,governorate,32,32,100%
+4-10,146,4-23,MOH only,2025,14.2,Technicians,14,Al Buraymi,governorate,9,9,100%
+4-10,146,4-23,MOH only,2025,14.2,Technicians,14,Musandam,governorate,13,13,100%
+4-10,146,4-23,MOH only,2025,14.2,Technicians,14,Dhofar,governorate,26,26,100%
+4-10,146,4-23,MOH only,2025,15,Other Support Staff,,South Al Batinah,governorate,484,484,100%
+4-10,146,4-23,MOH only,2025,15,Other Support Staff,,North Al Batinah,governorate,714,714,100%
+4-10,146,4-23,MOH only,2025,15,Other Support Staff,,Ad Dakhliyah,governorate,653,653,100%
+4-10,146,4-23,MOH only,2025,15,Other Support Staff,,Al Buraymi,governorate,269,269,100%
+4-10,146,4-23,MOH only,2025,15,Other Support Staff,,Musandam,governorate,250,250,100%
+4-10,146,4-23,MOH only,2025,15,Other Support Staff,,Dhofar,governorate,947,947,100%
+4-10,146,4-23,MOH only,2025,15.1,White Collar Workers,15,South Al Batinah,governorate,301,301,100%
+4-10,146,4-23,MOH only,2025,15.1,White Collar Workers,15,North Al Batinah,governorate,479,479,100%
+4-10,146,4-23,MOH only,2025,15.1,White Collar Workers,15,Ad Dakhliyah,governorate,422,422,100%
+4-10,146,4-23,MOH only,2025,15.1,White Collar Workers,15,Al Buraymi,governorate,180,180,100%
+4-10,146,4-23,MOH only,2025,15.1,White Collar Workers,15,Musandam,governorate,165,165,100%
+4-10,146,4-23,MOH only,2025,15.1,White Collar Workers,15,Dhofar,governorate,717,717,100%
+4-10,146,4-23,MOH only,2025,15.2,Skilled Labour,15,South Al Batinah,governorate,112,112,100%
+4-10,146,4-23,MOH only,2025,15.2,Skilled Labour,15,North Al Batinah,governorate,136,136,100%
+4-10,146,4-23,MOH only,2025,15.2,Skilled Labour,15,Ad Dakhliyah,governorate,151,151,100%
+4-10,146,4-23,MOH only,2025,15.2,Skilled Labour,15,Al Buraymi,governorate,61,61,100%
+4-10,146,4-23,MOH only,2025,15.2,Skilled Labour,15,Musandam,governorate,52,52,100%
+4-10,146,4-23,MOH only,2025,15.2,Skilled Labour,15,Dhofar,governorate,138,138,100%
+4-10,146,4-23,MOH only,2025,15.3,Unskilled Labour,15,South Al Batinah,governorate,71,71,100%
+4-10,146,4-23,MOH only,2025,15.3,Unskilled Labour,15,North Al Batinah,governorate,99,99,100%
+4-10,146,4-23,MOH only,2025,15.3,Unskilled Labour,15,Ad Dakhliyah,governorate,80,80,100%
+4-10,146,4-23,MOH only,2025,15.3,Unskilled Labour,15,Al Buraymi,governorate,28,28,100%
+4-10,146,4-23,MOH only,2025,15.3,Unskilled Labour,15,Musandam,governorate,33,33,100%
+4-10,146,4-23,MOH only,2025,15.3,Unskilled Labour,15,Dhofar,governorate,92,92,100%
+4-10,146,4-23,MOH only,2025,16,Teachers/Tutors,,South Al Batinah,governorate,0,0,0%
+4-10,146,4-23,MOH only,2025,16,Teachers/Tutors,,North Al Batinah,governorate,1,1,100%
+4-10,146,4-23,MOH only,2025,16,Teachers/Tutors,,Ad Dakhliyah,governorate,0,0,0%
+4-10,146,4-23,MOH only,2025,16,Teachers/Tutors,,Al Buraymi,governorate,0,0,0%
+4-10,146,4-23,MOH only,2025,16,Teachers/Tutors,,Musandam,governorate,0,0,0%
+4-10,146,4-23,MOH only,2025,16,Teachers/Tutors,,Dhofar,governorate,29,19,0%
+4-10,146,4-23,MOH only,2025,,Total,,South Al Batinah,governorate,3233,2638,82%
+4-10,146,4-23,MOH only,2025,,Total,,North Al Batinah,governorate,5422,4131,76%
+4-10,146,4-23,MOH only,2025,,Total,,Ad Dakhliyah,governorate,4640,3112,67%
+4-10,146,4-23,MOH only,2025,,Total,,Al Buraymi,governorate,1366,940,69%
+4-10,146,4-23,MOH only,2025,,Total,,Musandam,governorate,991,672,68%
+4-10,146,4-23,MOH only,2025,,Total,,Dhofar,governorate,4331,2621,61%
+4-10,147,4-24,MOH only,2025,1,Health Administrators,,National HQ,headquarters,52,52,100%
+4-10,147,4-24,MOH only,2025,1,Health Administrators,,Medical Services,directorate,7,7,100%
+4-10,147,4-24,MOH only,2025,1,Health Administrators,,Al Wusta,governorate,3,3,100%
+4-10,147,4-24,MOH only,2025,1,Health Administrators,,Adh Dhahirah,governorate,4,4,100%
+4-10,147,4-24,MOH only,2025,1,Health Administrators,,North Ash Sharqiyah,governorate,4,4,100%
+4-10,147,4-24,MOH only,2025,1,Health Administrators,,South Ash Sharqiyah,governorate,5,5,100%
+4-10,147,4-24,MOH only,2025,2,Doctors,,National HQ,headquarters,1087,1069,98%
+4-10,147,4-24,MOH only,2025,2,Doctors,,Medical Services,directorate,88,56,64%
+4-10,147,4-24,MOH only,2025,2,Doctors,,Al Wusta,governorate,88,4,5%
+4-10,147,4-24,MOH only,2025,2,Doctors,,Adh Dhahirah,governorate,380,115,30%
+4-10,147,4-24,MOH only,2025,2,Doctors,,North Ash Sharqiyah,governorate,405,75,19%
+4-10,147,4-24,MOH only,2025,2,Doctors,,South Ash Sharqiyah,governorate,501,92,18%
+4-10,147,4-24,MOH only,2025,2.1,Consultants,2,National HQ,headquarters,41,38,93%
+4-10,147,4-24,MOH only,2025,2.1,Consultants,2,Medical Services,directorate,15,13,87%
+4-10,147,4-24,MOH only,2025,2.1,Consultants,2,Al Wusta,governorate,0,0,
+4-10,147,4-24,MOH only,2025,2.1,Consultants,2,Adh Dhahirah,governorate,30,26,87%
+4-10,147,4-24,MOH only,2025,2.1,Consultants,2,North Ash Sharqiyah,governorate,17,7,41%
+4-10,147,4-24,MOH only,2025,2.1,Consultants,2,South Ash Sharqiyah,governorate,16,7,44%
+4-10,147,4-24,MOH only,2025,2.2,Specialists,2,National HQ,headquarters,45,39,87%
+4-10,147,4-24,MOH only,2025,2.2,Specialists,2,Medical Services,directorate,38,27,71%
+4-10,147,4-24,MOH only,2025,2.2,Specialists,2,Al Wusta,governorate,15,4,27%
+4-10,147,4-24,MOH only,2025,2.2,Specialists,2,Adh Dhahirah,governorate,115,33,29%
+4-10,147,4-24,MOH only,2025,2.2,Specialists,2,North Ash Sharqiyah,governorate,143,33,23%
+4-10,147,4-24,MOH only,2025,2.2,Specialists,2,South Ash Sharqiyah,governorate,164,27,16%
+4-10,147,4-24,MOH only,2025,2.3,General Practitioners (GP),2,National HQ,headquarters,1001,992,99%
+4-10,147,4-24,MOH only,2025,2.3,General Practitioners (GP),2,Medical Services,directorate,35,16,46%
+4-10,147,4-24,MOH only,2025,2.3,General Practitioners (GP),2,Al Wusta,governorate,73,0,0%
+4-10,147,4-24,MOH only,2025,2.3,General Practitioners (GP),2,Adh Dhahirah,governorate,235,56,24%
+4-10,147,4-24,MOH only,2025,2.3,General Practitioners (GP),2,North Ash Sharqiyah,governorate,245,35,14%
+4-10,147,4-24,MOH only,2025,2.3,General Practitioners (GP),2,South Ash Sharqiyah,governorate,321,58,18%
+4-10,147,4-24,MOH only,2025,3,Dentists,,National HQ,headquarters,2,2,100%
+4-10,147,4-24,MOH only,2025,3,Dentists,,Medical Services,directorate,15,13,87%
+4-10,147,4-24,MOH only,2025,3,Dentists,,Al Wusta,governorate,7,5,71%
+4-10,147,4-24,MOH only,2025,3,Dentists,,Adh Dhahirah,governorate,23,22,96%
+4-10,147,4-24,MOH only,2025,3,Dentists,,North Ash Sharqiyah,governorate,23,23,100%
+4-10,147,4-24,MOH only,2025,3,Dentists,,South Ash Sharqiyah,governorate,30,30,100%
+4-10,147,4-24,MOH only,2025,4,Pharmacists,,National HQ,headquarters,130,127,98%
+4-10,147,4-24,MOH only,2025,4,Pharmacists,,Medical Services,directorate,31,30,97%
+4-10,147,4-24,MOH only,2025,4,Pharmacists,,Al Wusta,governorate,19,12,63%
+4-10,147,4-24,MOH only,2025,4,Pharmacists,,Adh Dhahirah,governorate,48,47,98%
+4-10,147,4-24,MOH only,2025,4,Pharmacists,,North Ash Sharqiyah,governorate,67,66,99%
+4-10,147,4-24,MOH only,2025,4,Pharmacists,,South Ash Sharqiyah,governorate,98,98,100%
+4-10,147,4-24,MOH only,2025,5,Nurses,,National HQ,headquarters,141,121,86%
+4-10,147,4-24,MOH only,2025,5,Nurses,,Medical Services,directorate,90,56,62%
+4-10,147,4-24,MOH only,2025,5,Nurses,,Al Wusta,governorate,195,53,27%
+4-10,147,4-24,MOH only,2025,5,Nurses,,Adh Dhahirah,governorate,1064,754,71%
+4-10,147,4-24,MOH only,2025,5,Nurses,,North Ash Sharqiyah,governorate,1028,638,62%
+4-10,147,4-24,MOH only,2025,5,Nurses,,South Ash Sharqiyah,governorate,1347,912,68%
+4-10,147,4-24,MOH only,2025,6,Health Assistants,,National HQ,headquarters,1,1,100%
+4-10,147,4-24,MOH only,2025,6,Health Assistants,,Medical Services,directorate,63,63,100%
+4-10,147,4-24,MOH only,2025,6,Health Assistants,,Al Wusta,governorate,39,39,100%
+4-10,147,4-24,MOH only,2025,6,Health Assistants,,Adh Dhahirah,governorate,56,55,98%
+4-10,147,4-24,MOH only,2025,6,Health Assistants,,North Ash Sharqiyah,governorate,118,118,100%
+4-10,147,4-24,MOH only,2025,6,Health Assistants,,South Ash Sharqiyah,governorate,123,123,100%
+4-10,147,4-24,MOH only,2025,7,Physiotherapists,,National HQ,headquarters,1,1,100%
+4-10,147,4-24,MOH only,2025,7,Physiotherapists,,Medical Services,directorate,6,2,33%
+4-10,147,4-24,MOH only,2025,7,Physiotherapists,,Al Wusta,governorate,3,1,33%
+4-10,147,4-24,MOH only,2025,7,Physiotherapists,,Adh Dhahirah,governorate,22,15,68%
+4-10,147,4-24,MOH only,2025,7,Physiotherapists,,North Ash Sharqiyah,governorate,29,17,59%
+4-10,147,4-24,MOH only,2025,7,Physiotherapists,,South Ash Sharqiyah,governorate,38,27,71%
+4-10,147,4-24,MOH only,2025,8,Sanitary Inspectors/Supervisors,,National HQ,headquarters,8,8,100%
+4-10,147,4-24,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Medical Services,directorate,1,1,100%
+4-10,147,4-24,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Al Wusta,governorate,6,1,17%
+4-10,147,4-24,MOH only,2025,8,Sanitary Inspectors/Supervisors,,Adh Dhahirah,governorate,19,16,84%
+4-10,147,4-24,MOH only,2025,8,Sanitary Inspectors/Supervisors,,North Ash Sharqiyah,governorate,10,9,90%
+4-10,147,4-24,MOH only,2025,8,Sanitary Inspectors/Supervisors,,South Ash Sharqiyah,governorate,8,8,100%
+4-10,147,4-24,MOH only,2025,9,Radiographers / X-Ray Technicians,,National HQ,headquarters,3,3,100%
+4-10,147,4-24,MOH only,2025,9,Radiographers / X-Ray Technicians,,Medical Services,directorate,16,12,75%
+4-10,147,4-24,MOH only,2025,9,Radiographers / X-Ray Technicians,,Al Wusta,governorate,16,5,31%
+4-10,147,4-24,MOH only,2025,9,Radiographers / X-Ray Technicians,,Adh Dhahirah,governorate,52,44,85%
+4-10,147,4-24,MOH only,2025,9,Radiographers / X-Ray Technicians,,North Ash Sharqiyah,governorate,57,40,70%
+4-10,147,4-24,MOH only,2025,9,Radiographers / X-Ray Technicians,,South Ash Sharqiyah,governorate,93,77,83%
+4-10,147,4-24,MOH only,2025,10,Laboratory Technicians,,National HQ,headquarters,168,115,68%
+4-10,147,4-24,MOH only,2025,10,Laboratory Technicians,,Medical Services,directorate,22,15,68%
+4-10,147,4-24,MOH only,2025,10,Laboratory Technicians,,Al Wusta,governorate,34,2,6%
+4-10,147,4-24,MOH only,2025,10,Laboratory Technicians,,Adh Dhahirah,governorate,105,79,75%
+4-10,147,4-24,MOH only,2025,10,Laboratory Technicians,,North Ash Sharqiyah,governorate,114,81,71%
+4-10,147,4-24,MOH only,2025,10,Laboratory Technicians,,South Ash Sharqiyah,governorate,161,124,77%
+4-10,147,4-24,MOH only,2025,11,Asst. Pharmacists,,National HQ,headquarters,49,46,94%
+4-10,147,4-24,MOH only,2025,11,Asst. Pharmacists,,Medical Services,directorate,20,19,95%
+4-10,147,4-24,MOH only,2025,11,Asst. Pharmacists,,Al Wusta,governorate,37,12,32%
+4-10,147,4-24,MOH only,2025,11,Asst. Pharmacists,,Adh Dhahirah,governorate,88,87,99%
+4-10,147,4-24,MOH only,2025,11,Asst. Pharmacists,,North Ash Sharqiyah,governorate,95,86,91%
+4-10,147,4-24,MOH only,2025,11,Asst. Pharmacists,,South Ash Sharqiyah,governorate,82,80,98%
+4-10,147,4-24,MOH only,2025,12,Medical Orderlies,,National HQ,headquarters,27,27,100%
+4-10,147,4-24,MOH only,2025,12,Medical Orderlies,,Medical Services,directorate,0,0,
+4-10,147,4-24,MOH only,2025,12,Medical Orderlies,,Al Wusta,governorate,42,42,100%
+4-10,147,4-24,MOH only,2025,12,Medical Orderlies,,Adh Dhahirah,governorate,82,82,100%
+4-10,147,4-24,MOH only,2025,12,Medical Orderlies,,North Ash Sharqiyah,governorate,114,114,100%
+4-10,147,4-24,MOH only,2025,12,Medical Orderlies,,South Ash Sharqiyah,governorate,114,114,100%
+4-10,147,4-24,MOH only,2025,13,All Other Para-Medical Staff,,National HQ,headquarters,142,140,99%
+4-10,147,4-24,MOH only,2025,13,All Other Para-Medical Staff,,Medical Services,directorate,53,37,70%
+4-10,147,4-24,MOH only,2025,13,All Other Para-Medical Staff,,Al Wusta,governorate,14,12,86%
+4-10,147,4-24,MOH only,2025,13,All Other Para-Medical Staff,,Adh Dhahirah,governorate,142,122,86%
+4-10,147,4-24,MOH only,2025,13,All Other Para-Medical Staff,,North Ash Sharqiyah,governorate,134,118,88%
+4-10,147,4-24,MOH only,2025,13,All Other Para-Medical Staff,,South Ash Sharqiyah,governorate,183,164,90%
+4-10,147,4-24,MOH only,2025,14,Other Technical Staff,,National HQ,headquarters,170,152,89%
+4-10,147,4-24,MOH only,2025,14,Other Technical Staff,,Medical Services,directorate,1,1,100%
+4-10,147,4-24,MOH only,2025,14,Other Technical Staff,,Al Wusta,governorate,14,12,86%
+4-10,147,4-24,MOH only,2025,14,Other Technical Staff,,Adh Dhahirah,governorate,33,33,100%
+4-10,147,4-24,MOH only,2025,14,Other Technical Staff,,North Ash Sharqiyah,governorate,50,50,100%
+4-10,147,4-24,MOH only,2025,14,Other Technical Staff,,South Ash Sharqiyah,governorate,59,56,95%
+4-10,147,4-24,MOH only,2025,14.1,Scientists/Engineers,14,National HQ,headquarters,139,121,87%
+4-10,147,4-24,MOH only,2025,14.1,Scientists/Engineers,14,Medical Services,directorate,1,1,100%
+4-10,147,4-24,MOH only,2025,14.1,Scientists/Engineers,14,Al Wusta,governorate,9,7,78%
+4-10,147,4-24,MOH only,2025,14.1,Scientists/Engineers,14,Adh Dhahirah,governorate,18,18,100%
+4-10,147,4-24,MOH only,2025,14.1,Scientists/Engineers,14,North Ash Sharqiyah,governorate,24,24,100%
+4-10,147,4-24,MOH only,2025,14.1,Scientists/Engineers,14,South Ash Sharqiyah,governorate,25,22,88%
+4-10,147,4-24,MOH only,2025,14.2,Technicians,14,National HQ,headquarters,3,31,1033%
+4-10,147,4-24,MOH only,2025,14.2,Technicians,14,Medical Services,directorate,0,0,
+4-10,147,4-24,MOH only,2025,14.2,Technicians,14,Al Wusta,governorate,5,5,100%
+4-10,147,4-24,MOH only,2025,14.2,Technicians,14,Adh Dhahirah,governorate,15,15,100%
+4-10,147,4-24,MOH only,2025,14.2,Technicians,14,North Ash Sharqiyah,governorate,26,26,100%
+4-10,147,4-24,MOH only,2025,14.2,Technicians,14,South Ash Sharqiyah,governorate,34,34,100%
+4-10,147,4-24,MOH only,2025,15,Other Support Staff,,National HQ,headquarters,566,564,100%
+4-10,147,4-24,MOH only,2025,15,Other Support Staff,,Medical Services,directorate,124,124,100%
+4-10,147,4-24,MOH only,2025,15,Other Support Staff,,Al Wusta,governorate,251,250,100%
+4-10,147,4-24,MOH only,2025,15,Other Support Staff,,Adh Dhahirah,governorate,422,422,100%
+4-10,147,4-24,MOH only,2025,15,Other Support Staff,,North Ash Sharqiyah,governorate,450,450,100%
+4-10,147,4-24,MOH only,2025,15,Other Support Staff,,South Ash Sharqiyah,governorate,599,599,100%
+4-10,147,4-24,MOH only,2025,15.1,White Collar Workers,15,National HQ,headquarters,509,507,100%
+4-10,147,4-24,MOH only,2025,15.1,White Collar Workers,15,Medical Services,directorate,100,100,100%
+4-10,147,4-24,MOH only,2025,15.1,White Collar Workers,15,Al Wusta,governorate,140,140,100%
+4-10,147,4-24,MOH only,2025,15.1,White Collar Workers,15,Adh Dhahirah,governorate,246,246,100%
+4-10,147,4-24,MOH only,2025,15.1,White Collar Workers,15,North Ash Sharqiyah,governorate,276,276,100%
+4-10,147,4-24,MOH only,2025,15.1,White Collar Workers,15,South Ash Sharqiyah,governorate,373,373,100%
+4-10,147,4-24,MOH only,2025,15.2,Skilled Labour,15,National HQ,headquarters,10,10,100%
+4-10,147,4-24,MOH only,2025,15.2,Skilled Labour,15,Medical Services,directorate,5,5,100%
+4-10,147,4-24,MOH only,2025,15.2,Skilled Labour,15,Al Wusta,governorate,68,67,99%
+4-10,147,4-24,MOH only,2025,15.2,Skilled Labour,15,Adh Dhahirah,governorate,115,115,100%
+4-10,147,4-24,MOH only,2025,15.2,Skilled Labour,15,North Ash Sharqiyah,governorate,115,115,100%
+4-10,147,4-24,MOH only,2025,15.2,Skilled Labour,15,South Ash Sharqiyah,governorate,145,145,100%
+4-10,147,4-24,MOH only,2025,15.3,Unskilled Labour,15,National HQ,headquarters,47,47,100%
+4-10,147,4-24,MOH only,2025,15.3,Unskilled Labour,15,Medical Services,directorate,19,19,100%
+4-10,147,4-24,MOH only,2025,15.3,Unskilled Labour,15,Al Wusta,governorate,43,43,100%
+4-10,147,4-24,MOH only,2025,15.3,Unskilled Labour,15,Adh Dhahirah,governorate,61,61,100%
+4-10,147,4-24,MOH only,2025,15.3,Unskilled Labour,15,North Ash Sharqiyah,governorate,59,59,100%
+4-10,147,4-24,MOH only,2025,15.3,Unskilled Labour,15,South Ash Sharqiyah,governorate,81,81,100%
+4-10,147,4-24,MOH only,2025,16,Teachers/Tutors,,National HQ,headquarters,7,5,71%
+4-10,147,4-24,MOH only,2025,16,Teachers/Tutors,,Medical Services,directorate,0,0,
+4-10,147,4-24,MOH only,2025,16,Teachers/Tutors,,Al Wusta,governorate,0,0,
+4-10,147,4-24,MOH only,2025,16,Teachers/Tutors,,Adh Dhahirah,governorate,0,0,
+4-10,147,4-24,MOH only,2025,16,Teachers/Tutors,,North Ash Sharqiyah,governorate,1,1,100%
+4-10,147,4-24,MOH only,2025,16,Teachers/Tutors,,South Ash Sharqiyah,governorate,0,0,
+4-10,147,4-24,MOH only,2025,,Total,,National HQ,headquarters,2554,2433,95%
+4-10,147,4-24,MOH only,2025,,Total,,Medical Services,directorate,537,436,81%
+4-10,147,4-24,MOH only,2025,,Total,,Al Wusta,governorate,768,453,59%
+4-10,147,4-24,MOH only,2025,,Total,,Adh Dhahirah,governorate,2540,1897,75%
+4-10,147,4-24,MOH only,2025,,Total,,North Ash Sharqiyah,governorate,2699,1890,70%
+4-10,147,4-24,MOH only,2025,,Total,,South Ash Sharqiyah,governorate,3441,2509,73%

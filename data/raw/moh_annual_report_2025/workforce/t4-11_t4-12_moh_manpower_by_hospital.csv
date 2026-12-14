@@ -1,0 +1,303 @@
+table_no,pdf_page,report_page,coverage,year,hospital_level,hospital,category_code,category,parent,measure,value
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,1,Health Administrators,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,1,Health Administrators,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,1,Health Administrators,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,1,Health Administrators,,number,1
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,1,Health Administrators,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,1,Health Administrators,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,1,Health Administrators,,number,1
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,1,Health Administrators,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,1,Health Administrators,,number,2
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),1,Health Administrators,,number,1
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,2,Doctors,,number,25
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,2,Doctors,,number,63
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,2,Doctors,,number,146
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,2,Doctors,,number,204
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,2,Doctors,,number,237
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,2,Doctors,,number,397
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,2,Doctors,,number,134
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,2,Doctors,,number,179
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,2,Doctors,,number,342
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),2,Doctors,,number,330
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,2.1,Consultants,2,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,2.1,Consultants,2,number,1
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,2.1,Consultants,2,number,16
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,2.1,Consultants,2,number,27
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,2.1,Consultants,2,number,23
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,2.1,Consultants,2,number,52
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,2.1,Consultants,2,number,12
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,2.1,Consultants,2,number,15
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,2.1,Consultants,2,number,51
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),2.1,Consultants,2,number,41
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,2.2,Specialists,2,number,7
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,2.2,Specialists,2,number,34
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,2.2,Specialists,2,number,71
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,2.2,Specialists,2,number,89
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,2.2,Specialists,2,number,116
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,2.2,Specialists,2,number,233
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,2.2,Specialists,2,number,78
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,2.2,Specialists,2,number,89
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,2.2,Specialists,2,number,183
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),2.2,Specialists,2,number,173
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,2.3,General Practitioners (GP),2,number,18
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,2.3,General Practitioners (GP),2,number,28
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,2.3,General Practitioners (GP),2,number,59
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,2.3,General Practitioners (GP),2,number,88
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,2.3,General Practitioners (GP),2,number,98
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,2.3,General Practitioners (GP),2,number,112
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,2.3,General Practitioners (GP),2,number,44
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,2.3,General Practitioners (GP),2,number,75
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,2.3,General Practitioners (GP),2,number,108
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),2.3,General Practitioners (GP),2,number,116
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,3,Dentists,,number,2
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,3,Dentists,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,3,Dentists,,number,5
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,3,Dentists,,number,4
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,3,Dentists,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,3,Dentists,,number,5
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,3,Dentists,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,3,Dentists,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,3,Dentists,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),3,Dentists,,number,2
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,4,Pharmacists,,number,5
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,4,Pharmacists,,number,13
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,4,Pharmacists,,number,15
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,4,Pharmacists,,number,17
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,4,Pharmacists,,number,21
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,4,Pharmacists,,number,33
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,4,Pharmacists,,number,19
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,4,Pharmacists,,number,21
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,4,Pharmacists,,number,37
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),4,Pharmacists,,number,28
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,5,Nurses,,number,48
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,5,Nurses,,number,107
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,5,Nurses,,number,303
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,5,Nurses,,number,509
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,5,Nurses,,number,672
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,5,Nurses,,number,1331
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,5,Nurses,,number,465
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,5,Nurses,,number,430
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,5,Nurses,,number,979
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),5,Nurses,,number,1073
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,6,Health Assistants,,number,2
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,6,Health Assistants,,number,13
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,6,Health Assistants,,number,12
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,6,Health Assistants,,number,13
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,6,Health Assistants,,number,35
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,6,Health Assistants,,number,34
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,6,Health Assistants,,number,26
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,6,Health Assistants,,number,50
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,6,Health Assistants,,number,30
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),6,Health Assistants,,number,32
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,7,Physiotherapists,,number,1
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,7,Physiotherapists,,number,7
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,7,Physiotherapists,,number,13
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,7,Physiotherapists,,number,18
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,7,Physiotherapists,,number,14
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,7,Physiotherapists,,number,29
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,7,Physiotherapists,,number,11
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,7,Physiotherapists,,number,16
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,7,Physiotherapists,,number,31
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),7,Physiotherapists,,number,22
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,8,Sanitary Inspectors/Supervisors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,8,Sanitary Inspectors/Supervisors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,8,Sanitary Inspectors/Supervisors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,8,Sanitary Inspectors/Supervisors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,8,Sanitary Inspectors/Supervisors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,8,Sanitary Inspectors/Supervisors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,8,Sanitary Inspectors/Supervisors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,8,Sanitary Inspectors/Supervisors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,8,Sanitary Inspectors/Supervisors,,number,1
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),8,Sanitary Inspectors/Supervisors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,9,Radiographers / X-Ray Technicians,,number,6
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,9,Radiographers / X-Ray Technicians,,number,10
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,9,Radiographers / X-Ray Technicians,,number,22
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,9,Radiographers / X-Ray Technicians,,number,30
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,9,Radiographers / X-Ray Technicians,,number,24
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,9,Radiographers / X-Ray Technicians,,number,32
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,9,Radiographers / X-Ray Technicians,,number,28
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,9,Radiographers / X-Ray Technicians,,number,26
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,9,Radiographers / X-Ray Technicians,,number,38
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),9,Radiographers / X-Ray Technicians,,number,54
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,10,Laboratory Technicians,,number,9
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,10,Laboratory Technicians,,number,18
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,10,Laboratory Technicians,,number,31
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,10,Laboratory Technicians,,number,42
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,10,Laboratory Technicians,,number,38
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,10,Laboratory Technicians,,number,55
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,10,Laboratory Technicians,,number,34
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,10,Laboratory Technicians,,number,34
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,10,Laboratory Technicians,,number,58
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),10,Laboratory Technicians,,number,76
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,11,Asst. Pharmacists,,number,8
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,11,Asst. Pharmacists,,number,3
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,11,Asst. Pharmacists,,number,13
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,11,Asst. Pharmacists,,number,23
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,11,Asst. Pharmacists,,number,14
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,11,Asst. Pharmacists,,number,24
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,11,Asst. Pharmacists,,number,14
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,11,Asst. Pharmacists,,number,18
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,11,Asst. Pharmacists,,number,22
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),11,Asst. Pharmacists,,number,45
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,12,Medical Orderlies,,number,2
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,12,Medical Orderlies,,number,10
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,12,Medical Orderlies,,number,31
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,12,Medical Orderlies,,number,40
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,12,Medical Orderlies,,number,34
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,12,Medical Orderlies,,number,47
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,12,Medical Orderlies,,number,27
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,12,Medical Orderlies,,number,13
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,12,Medical Orderlies,,number,114
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),12,Medical Orderlies,,number,84
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,13,All Other Para-Medical Staff,,number,3
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,13,All Other Para-Medical Staff,,number,11
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,13,All Other Para-Medical Staff,,number,34
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,13,All Other Para-Medical Staff,,number,73
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,13,All Other Para-Medical Staff,,number,59
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,13,All Other Para-Medical Staff,,number,70
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,13,All Other Para-Medical Staff,,number,50
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,13,All Other Para-Medical Staff,,number,46
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,13,All Other Para-Medical Staff,,number,117
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),13,All Other Para-Medical Staff,,number,84
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,14,Other Technical Staff,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,14,Other Technical Staff,,number,2
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,14,Other Technical Staff,,number,8
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,14,Other Technical Staff,,number,10
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,14,Other Technical Staff,,number,10
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,14,Other Technical Staff,,number,9
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,14,Other Technical Staff,,number,7
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,14,Other Technical Staff,,number,4
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,14,Other Technical Staff,,number,9
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),14,Other Technical Staff,,number,17
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,15,Other Support Staff,,number,21
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,15,Other Support Staff,,number,38
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,15,Other Support Staff,,number,69
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,15,Other Support Staff,,number,98
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,15,Other Support Staff,,number,68
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,15,Other Support Staff,,number,99
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,15,Other Support Staff,,number,61
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,15,Other Support Staff,,number,76
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,15,Other Support Staff,,number,102
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),15,Other Support Staff,,number,138
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,16,Teachers/Tutors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,16,Teachers/Tutors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,16,Teachers/Tutors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,16,Teachers/Tutors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,16,Teachers/Tutors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,16,Teachers/Tutors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,16,Teachers/Tutors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,16,Teachers/Tutors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,16,Teachers/Tutors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),16,Teachers/Tutors,,number,0
+4-11,148,4-25,MOH only,2025,Governorate hospital,Hayma,,Total,,number,132
+4-11,148,4-25,MOH only,2025,Governorate hospital,Khasab,,Total,,number,295
+4-11,148,4-25,MOH only,2025,Governorate hospital,Al Buraymi,,Total,,number,702
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibri,,Total,,number,1110
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ar Rustaq,,Total,,number,1226
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sohar,,Total,,number,2165
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sur,,Total,,number,877
+4-11,148,4-25,MOH only,2025,Governorate hospital,Ibra,,Total,,number,913
+4-11,148,4-25,MOH only,2025,Governorate hospital,Nizwa,,Total,,number,1882
+4-11,148,4-25,MOH only,2025,Governorate hospital,Sultan Qaboos (Salalah),,Total,,number,1986
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Doctors,,number,7
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Doctors,,number,68
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Doctors,,number,89
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Doctors,,number,41
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Doctors,,number,21
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Doctors,,number,27
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Consultants,Doctors,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Consultants,Doctors,number,2
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Consultants,Doctors,number,1
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Consultants,Doctors,number,2
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Consultants,Doctors,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Consultants,Doctors,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Specialists,Doctors,number,2
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Specialists,Doctors,number,34
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Specialists,Doctors,number,41
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Specialists,Doctors,number,27
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Specialists,Doctors,number,8
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Specialists,Doctors,number,2
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,General Practitioners,Doctors,number,5
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,General Practitioners,Doctors,number,32
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,General Practitioners,Doctors,number,47
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,General Practitioners,Doctors,number,12
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,General Practitioners,Doctors,number,13
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,General Practitioners,Doctors,number,25
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Dentists,,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Dentists,,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Dentists,,number,6
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Dentists,,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Dentists,,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Dentists,,number,3
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Pharmacists,,number,1
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Pharmacists,,number,9
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Pharmacists,,number,15
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Pharmacists,,number,5
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Pharmacists,,number,8
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Pharmacists,,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Nurses,,number,60
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Nurses,,number,220
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Nurses,,number,208
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Nurses,,number,185
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Nurses,,number,118
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Nurses,,number,65
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Physiotherapists,,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Physiotherapists,,number,10
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Physiotherapists,,number,10
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Physiotherapists,,number,4
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Physiotherapists,,number,6
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Physiotherapists,,number,1
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Radiographers,,number,2
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Radiographers,,number,15
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Radiographers,,number,11
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Radiographers,,number,3
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Radiographers,,number,6
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Radiographers,,number,6
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Lab. Technicians,,number,6
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Lab. Technicians,,number,28
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Lab. Technicians,,number,16
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Lab. Technicians,,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Lab. Technicians,,number,13
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Lab. Technicians,,number,9
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Asst. Pharmacists,,number,0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Asst. Pharmacists,,number,5
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Asst. Pharmacists,,number,13
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Asst. Pharmacists,,number,2
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Asst. Pharmacists,,number,3
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Asst. Pharmacists,,number,4
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Others,,number,30
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Others,,number,98
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Others,,number,119
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Others,,number,84
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Others,,number,75
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Others,,number,70
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Total,,number,106
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Total,,number,453
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Total,,number,487
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Total,,number,324
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Total,,number,250
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Total,,number,185
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Beds per Doctor,,indicator,7.9
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Beds per Doctor,,indicator,1.3
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Beds per Doctor,,indicator,1.0
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Beds per Doctor,,indicator,2.3
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Beds per Doctor,,indicator,2.8
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Beds per Doctor,,indicator,1.3
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Beds per Nurse,,indicator,0.9
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Beds per Nurse,,indicator,0.4
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Beds per Nurse,,indicator,0.4
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Beds per Nurse,,indicator,0.5
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Beds per Nurse,,indicator,0.5
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Beds per Nurse,,indicator,0.6
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,Nurse - Doctor Ratio,,indicator,8.6
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,Nurse - Doctor Ratio,,indicator,3.2
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,Nurse - Doctor Ratio,,indicator,2.3
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,Nurse - Doctor Ratio,,indicator,4.5
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,Nurse - Doctor Ratio,,indicator,5.6
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,Nurse - Doctor Ratio,,indicator,2.4
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Saham,,General Practitioners - Specialist Ratio,,indicator,2.5
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Jaalan Bani Bu Ali (JBB Ali),,General Practitioners - Specialist Ratio,,indicator,0.9
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Sinaw,,General Practitioners - Specialist Ratio,,indicator,1.1
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Samail,,General Practitioners - Specialist Ratio,,indicator,0.4
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Bahla,,General Practitioners - Specialist Ratio,,indicator,1.6
+4-12,149,4-26,MOH only,2025,Wilayat hospital,Al Mazyunah,,General Practitioners - Specialist Ratio,,indicator,12.5

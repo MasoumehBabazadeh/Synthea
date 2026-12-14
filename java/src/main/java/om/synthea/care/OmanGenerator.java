@@ -47,6 +47,8 @@ public final class OmanGenerator extends Generator {
   // the fallback target for unrelated renewals from another disease module.
   static final class CareRecord extends HealthRecord {
     final transient Set<UUID> closedVisits = new HashSet<>();
+    /** Clinic that handled each encounter, for the service and care team exports. */
+    final transient Map<UUID, Network.Assignment> services = new java.util.HashMap<>();
 
     CareRecord(Person p) {
       super(p);
@@ -118,6 +120,10 @@ public final class OmanGenerator extends Generator {
       }
     }
     super.updatePerson(person);
+    // The whole chart is known now: send each encounter to the clinic that owns its problem.
+    if (settings != null && person.record instanceof CareRecord chart) {
+      settings.network.routeAll(person, chart.services);
+    }
     // The upstream export clock adds a whole step after the last update.
     // Bound the snapshot by the simulation end and existing coverage so the
     // C-CDA summary cannot create a claim in a subsequent insurance period.
@@ -145,12 +151,15 @@ public final class OmanGenerator extends Generator {
       Config.set("oman.snapshot", Long.toString(options.endTime - 1));
       CareModule.Settings settings = args[6].isEmpty() ? null : new Gson().fromJson(
           Files.readString(Path.of(args[6])), CareModule.Settings.class);
+      if (settings != null) {
+        settings.network = new Gson().fromJson(Files.readString(Path.of(args[7])), Network.class);
+      }
       PopulationProfile population = new Gson().fromJson(Files.readString(
           Path.of(args[0]).resolveSibling("population_profile.json")), PopulationProfile.class);
       OmanGenerator generator = new OmanGenerator(options, settings, population);
       Path output = Files.createDirectories(Path.of(Config.get("exporter.baseDirectory")));
       if (settings != null) {
-        Files.writeString(output.resolve("care_roster.json"), new Gson().toJson(settings.roster));
+        Files.writeString(output.resolve("care_roster.json"), new Gson().toJson(settings.network.roster));
       }
       generator.run();
       if (generator.stats.get("alive").get() != options.population) {

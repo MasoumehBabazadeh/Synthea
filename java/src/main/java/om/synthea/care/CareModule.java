@@ -11,7 +11,6 @@ import org.mitre.synthea.world.agents.Person;
 import org.mitre.synthea.world.agents.Provider;
 import org.mitre.synthea.world.concepts.ClinicianSpecialty;
 import org.mitre.synthea.world.concepts.HealthRecord.*;
-import org.mitre.synthea.world.concepts.Names;
 import org.mitre.synthea.world.concepts.VitalSign;
 
 /** Runs after disease modules on each living patient's simulation step. */
@@ -22,7 +21,7 @@ public final class CareModule extends Module {
   private static final String ENDO = ClinicianSpecialty.ENDOCRINOLOGY;
 
   static final class Visit {
-    String role, specialty, site, service;
+    String role, specialty, site, service, clinic;
     int delay_days, repeat_days;
     Double attendance;
     double referral_probability = 1.0;
@@ -39,8 +38,7 @@ public final class CareModule extends Module {
     double attendance, education_attendance_delta, transport_attendance_delta;
     double repeat_scale = 1;
     TreeMap<Integer, Double> hospital_attendance_by_wait = new TreeMap<>();
-    Map<String, Integer> staffing;
-    final Map<String, Integer> roster = new TreeMap<>();
+    transient Network network;
 
     double probability(Referral r, long time) {
       if (r.visit.attendance != null) {
@@ -59,7 +57,6 @@ public final class CareModule extends Module {
     boolean medication_review;
     List<Pathway> pathways;
     final Map<String, Pathway> byCode = new LinkedHashMap<>();
-    final Map<String, List<Provider>> sites = new HashMap<>();
 
     void prepare(long seed) {
       if (!(attendance >= 0 && attendance <= 1 && education_attendance_delta >= 0
@@ -70,7 +67,7 @@ public final class CareModule extends Module {
               e.getKey() <= 0 || !(e.getValue() >= 0 && e.getValue() <= 1))) {
         throw new IllegalArgumentException("Invalid attendance or retry settings");
       }
-      Map<String, Set<String>> staff = new TreeMap<>();
+      network.prepare(seed);
       for (Pathway path : pathways) {
         for (String code : path.codes) {
           if (byCode.put(code, path) != null) {
@@ -82,108 +79,12 @@ public final class CareModule extends Module {
           if ((visit.attendance != null && !(visit.attendance >= 0 && visit.attendance <= 1))
               || !(visit.referral_probability >= 0 && visit.referral_probability <= 1)
               || visit.delay_days < 1 || visit.repeat_days < 0 || !roles.add(visit.role)
+              || !network.services.containsKey(visit.clinic)
               || !Arrays.asList(ClinicianSpecialty.getSpecialties()).contains(visit.specialty)) {
             throw new IllegalArgumentException("Invalid visit in " + path.name + ": " + visit.role);
           }
-          staff.computeIfAbsent(visit.site, k -> new TreeSet<>()).add(visit.specialty);
         }
       }
-      // Start with a minimum of one clinician per configured specialty. Synthea's CSV loader reuses
-      // the same numeric identifier for position zero in different specialties.
-      List<Provider> facilities = new ArrayList<>(Provider.getProviderList());
-      facilities.sort(Comparator.comparing(Provider::getResourceID));
-      int index = 10000000;
-      for (Provider org : facilities) {
-        String type = org.type.name();
-        if (!staff.containsKey(type)) {
-          continue;
-        }
-        sites.computeIfAbsent(type, k -> new ArrayList<>()).add(org);
-        for (String specialty : staff.get(type)) {
-          if (!org.clinicianMap.containsKey(specialty)) {
-            Clinician c = clinician(org, specialty, seed, index++);
-            org.clinicianMap.put(specialty, new ArrayList<>(List.of(c)));
-          }
-        }
-      }
-      if (!sites.keySet().containsAll(staff.keySet())) {
-        throw new IllegalArgumentException("Missing facility type for requested care pathway");
-      }
-      // Scale the workforce mix to the represented network, independent of sample size.
-      if (staffing != null) {
-        for (String key : List.of("gp", "specialists", "nurses")) {
-          if (staffing.getOrDefault(key, 0) <= 0) {
-            throw new IllegalArgumentException("Invalid staffing benchmark " + key);
-          }
-        }
-        List<Provider> network = facilities.stream().filter(o -> sites.containsKey(o.type.name())).toList();
-        String gp = ClinicianSpecialty.GENERAL_PRACTICE;
-        String rn = ClinicianSpecialty.CLINICAL_NURSE_SPECIALIST;
-        String rd = ClinicianSpecialty.REGISTERED_DIETITIAN_OR_NUTRITION_PROFESSIONAL;
-        int specialists = network.stream().flatMap(o -> o.clinicianMap.entrySet().stream())
-            .filter(e -> !Set.of(gp, rn, rd).contains(e.getKey()))
-            .mapToInt(e -> e.getValue().size()).sum();
-        int general = count(network, gp);
-        int target = (int) Math.round(specialists * (double) staffing.get("gp") / staffing.get("specialists"));
-        List<Provider> primary = sites.getOrDefault("PRIMARY", network);
-        for (int i = 0; i < target - general; i++) {
-          add(primary.get(i % primary.size()), gp, seed, index++);
-        }
-        general = count(network, gp);
-        int doctors = general + specialists;
-        int nurses = (int) Math.round(doctors * (double) staffing.get("nurses")
-            / (staffing.get("gp") + staffing.get("specialists")));
-        // Cumulative rounding preserves the network total across small sites.
-        int cumulative = 0;
-        for (Provider org : network) {
-          int before = cumulative;
-          org.clinicianMap.computeIfAbsent(rn, k -> new ArrayList<>());
-          cumulative += org.clinicianMap.entrySet().stream()
-              .filter(e -> !rn.equals(e.getKey()) && !rd.equals(e.getKey()))
-              .mapToInt(e -> e.getValue().size()).sum();
-          long slots = Math.round(cumulative * (double) nurses / Math.max(1, doctors))
-              - Math.round(before * (double) nurses / Math.max(1, doctors));
-          while (org.clinicianMap.get(rn).size() < slots) {
-            add(org, rn, seed, index++);
-          }
-        }
-        roster.put("sites", network.size());
-        roster.put("gp", general);
-        roster.put("specialists", specialists);
-        roster.put("nurses", count(network, rn));
-        roster.put("dietitians", count(network, rd));
-      }
-    }
-
-    private int count(List<Provider> orgs, String specialty) {
-      return orgs.stream().mapToInt(o -> o.clinicianMap.getOrDefault(specialty, new ArrayList<>()).size()).sum();
-    }
-
-    private void add(Provider site, String specialty, long seed, int index) {
-      site.clinicianMap.computeIfAbsent(specialty, k -> new ArrayList<>())
-          .add(clinician(site, specialty, seed, index));
-    }
-
-    private Clinician clinician(Provider org, String specialty, long seed, int id) {
-      Person rng = new Person(seed ^ (id * 1000003L));
-      Clinician c = new Clinician(seed, rng, id, org);
-      String gender = rng.randBoolean() ? "F" : "M";
-      String first = Names.fakeFirstName(gender, "english", rng);
-      String last = Names.fakeLastName("english", rng);
-      Map<String, Object> a = c.attributes;
-      a.put(Clinician.FIRST_NAME, first);
-      a.put(Clinician.LAST_NAME, last);
-      a.put(Clinician.NAME, first + " " + last);
-      a.put(Clinician.GENDER, gender);
-      a.put(Clinician.SPECIALTY, specialty);
-      a.put(Clinician.NAME_PREFIX, specialty.contains("NURSE") ? "CNS"
-          : specialty.contains("DIETITIAN") ? "RD" : "Dr.");
-      a.put(Clinician.ADDRESS, org.address);
-      a.put(Clinician.CITY, org.city);
-      a.put(Clinician.STATE, org.state);
-      a.put(Clinician.ZIP, org.zip);
-      a.put(Person.COORDINATE, org.getLonLat());
-      return c;
     }
   }
 
@@ -191,40 +92,48 @@ public final class CareModule extends Module {
     return UUID.nameUUIDFromBytes(key.getBytes(StandardCharsets.UTF_8)).toString();
   }
 
+  /** One attended pathway visit. */
+  static final class Seen {
+    String encounter, provider, providerName, organization, facility, speciality, clinic, role;
+    long time;
+  }
+
   static final class Referral {
     final transient Entry diagnosis;
-    final transient Clinician clinician;
+    final transient Encounter source;
     final Visit visit;
-    final String team, referral, pathway, code, origin, referrer, provider, organization;
-    final String providerName, facility;
+    final String team, referral, pathway, code, origin;
+    String referrer = "", provider, organization, providerName, facility;
     final long ordered;
     long closed;
-    final Map<String, Long> times = new LinkedHashMap<>();
     transient long due, booked;
-    final List<String> encounters = new ArrayList<>();
+    final List<Seen> visits = new ArrayList<>();
     final List<Long> missed = new ArrayList<>();
 
-    Referral(Entry dx, Encounter source, Pathway path, Visit visit, long time, Clinician c) {
+    Referral(Entry dx, Encounter source, Pathway path, Visit visit, long time) {
       diagnosis = dx;
-      clinician = c;
+      this.source = source;
       this.visit = visit;
       team = id("oman-team-" + dx.uuid);
       referral = id(team + "-" + visit.role);
       pathway = path.name;
       code = dx.type;
       origin = source.uuid.toString();
-      referrer = source.clinician == null ? "" : source.clinician.getResourceID();
+      ordered = booked = time;
+      due = time + visit.delay_days * DAY;
+    }
+
+    /** The clinic the order is addressed to; replaced by the clinician first seen. */
+    void book(Clinician c) {
       provider = c.getResourceID();
       organization = c.getOrganization().getResourceID();
       providerName = (String) c.attributes.get(Clinician.NAME);
       facility = c.getOrganization().name;
-      ordered = booked = time;
-      due = time + visit.delay_days * DAY;
     }
   }
 
   final List<Referral> referrals = new ArrayList<>();
-  private final Settings settings;
+  final Settings settings;
   private final long stop;
   private final Map<String, Entry> active = new HashMap<>();
   private final List<Referral> queue = new ArrayList<>();
@@ -312,16 +221,13 @@ public final class CareModule extends Module {
       // Separate, stable episode-level draw. Rejected referrals are never retried.
       UUID draw = UUID.fromString(id(dx.uuid + "-" + visit.role));
       double u = (draw.getMostSignificantBits() >>> 11) * 0x1.0p-53;
-      if (u >= visit.referral_probability) {
+      // The share of patients a specialist clinic follows is fitted to its reported visits.
+      if (u >= visit.referral_probability
+          * settings.network.rules.pathway_share.getOrDefault(visit.clinic, 1.0)) {
         continue;
       }
-      Provider site = settings.sites.get(visit.site).stream()
-          .min(Comparator.comparingDouble(o -> o.getLonLat().distanceSq(p.getLonLat())))
-          .orElseThrow();
-      List<Clinician> pool = site.clinicianMap.get(visit.specialty);
-      Clinician c = pool.get(Math.floorMod(Objects.hash(p.attributes.get(Person.ID),
-          visit.specialty), pool.size()));
-      Referral r = new Referral(dx, origin, path, visit, time, c);
+      Referral r = new Referral(dx, origin, path, visit, time);
+      r.book(settings.network.appoint(p, visit.clinic, visit.role, time).clinician);
       referrals.add(r);
       queue.add(r);
     }
@@ -331,7 +237,10 @@ public final class CareModule extends Module {
     if (!p.reserveCurrentEncounter(time, name)) {
       throw new IllegalStateException("Encounter already reserved");
     }
-    Provider site = r.clinician.getOrganization();
+    // The post may have changed hands since the order was written.
+    Network.Assignment seat = settings.network.appoint(p, r.visit.clinic, r.visit.role, time);
+    Clinician doctor = seat.clinician;
+    Provider site = seat.facility.provider;
     // In some Synthea builds addCurrentProvider only populates a new map.
     // Preserve all other module contexts and restore them when the visit ends.
     Object previous = p.attributes.remove(Person.CURRENTPROVIDER);
@@ -342,10 +251,10 @@ public final class CareModule extends Module {
       e.codes.add(new Code("SNOMED-CT", "185349003", "Encounter for check up (procedure)"));
       e.reason = r.diagnosis.codes.get(0);
       e.provider = site;
-      e.clinician = r.clinician;
+      e.clinician = doctor;
       e.stop = time + DURATION;
       site.incrementEncounters(EncounterType.AMBULATORY, Utilities.getYear(time));
-      r.clinician.incrementEncounters();
+      doctor.incrementEncounters();
       Observation reason = p.record.observation(time, "29299-5", r.visit.service);
       reason.codes.add(new Code("LOINC", "29299-5", "Reason for visit Narrative"));
       reason.category = "survey";
@@ -366,9 +275,25 @@ public final class CareModule extends Module {
         observe(p, time, VitalSign.DIASTOLIC_BLOOD_PRESSURE, "8462-4", "Diastolic blood pressure", "mm[Hg]", "vital-signs");
       }
       p.record.encounterEnd(e.stop, EncounterType.AMBULATORY);
-      ((OmanGenerator.CareRecord) p.record).closedVisits.add(e.uuid);
-      r.encounters.add(e.uuid.toString());
-      r.times.put(e.uuid.toString(), e.start);
+      OmanGenerator.CareRecord chart = (OmanGenerator.CareRecord) p.record;
+      chart.closedVisits.add(e.uuid);
+      chart.services.put(e.uuid, seat);
+      if (r.visits.isEmpty()) {
+        r.book(doctor);
+      }
+      Seen seen = new Seen();
+      seen.encounter = e.uuid.toString();
+      seen.time = e.start;
+      seen.provider = doctor.getResourceID();
+      seen.providerName = (String) doctor.attributes.get(Clinician.NAME);
+      seen.organization = site.getResourceID();
+      seen.facility = site.name;
+      seen.speciality = (String) doctor.attributes.get(Clinician.SPECIALTY);
+      seen.clinic = seat.service;
+      // A substitute clinic is named for what it is (a child sees the paediatrician).
+      seen.role = r.visit.specialty.equals(seen.speciality) ? r.visit.role
+          : settings.network.title(doctor);
+      r.visits.add(seen);
     } finally {
       p.attributes.remove(Person.CURRENTPROVIDER);
       if (previous != null) {

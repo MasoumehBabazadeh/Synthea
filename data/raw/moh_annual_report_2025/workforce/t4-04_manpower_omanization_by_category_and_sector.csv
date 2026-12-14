@@ -1,0 +1,81 @@
+table_no,pdf_page,report_page,year,category_code,category,parent_code,sector,total,omani,non_omani_derived,pct_omani_printed
+4-4,130,4-7,2025,1,Health Administrators,,Total (all sectors),1151,448,703,39%
+4-4,130,4-7,2025,1,Health Administrators,,Private Sector,993,293,700,30%
+4-4,130,4-7,2025,1,Health Administrators,,Governmental Non-MOH,35,32,3,91%
+4-4,130,4-7,2025,1,Health Administrators,,Ministry of Health,123,123,0,100%
+4-4,130,4-7,2025,2,Doctors,,Total (all sectors),12021,4287,7734,36%
+4-4,130,4-7,2025,2,Doctors,,Private Sector,3475,303,3172,9%
+4-4,130,4-7,2025,2,Doctors,,Governmental Non-MOH,636,310,326,49%
+4-4,130,4-7,2025,2,Doctors,,Ministry of Health,7910,3674,4236,46%
+4-4,130,4-7,2025,2.1,Consultants,2,Total (all sectors),1424,1005,419,71%
+4-4,130,4-7,2025,2.1,Consultants,2,Private Sector,380,188,192,49%
+4-4,130,4-7,2025,2.1,Consultants,2,Governmental Non-MOH,272,201,71,74%
+4-4,130,4-7,2025,2.1,Consultants,2,Ministry of Health,772,616,156,80%
+4-4,130,4-7,2025,2.2,Specialists,2,Total (all sectors),4499,1018,3481,23%
+4-4,130,4-7,2025,2.2,Specialists,2,Private Sector,1747,73,1674,4%
+4-4,130,4-7,2025,2.2,Specialists,2,Governmental Non-MOH,257,67,190,26%
+4-4,130,4-7,2025,2.2,Specialists,2,Ministry of Health,2495,878,1617,35%
+4-4,130,4-7,2025,2.3,General Practitioners (GP),2,Total (all sectors),6098,2264,3834,37%
+4-4,130,4-7,2025,2.3,General Practitioners (GP),2,Private Sector,1348,42,1306,3%
+4-4,130,4-7,2025,2.3,General Practitioners (GP),2,Governmental Non-MOH,107,42,65,39%
+4-4,130,4-7,2025,2.3,General Practitioners (GP),2,Ministry of Health,4643,2180,2463,47%
+4-4,130,4-7,2025,3,Dentists,,Total (all sectors),1841,690,1151,37%
+4-4,130,4-7,2025,3,Dentists,,Private Sector,1473,339,1134,23%
+4-4,130,4-7,2025,3,Dentists,,Governmental Non-MOH,19,15,4,79%
+4-4,130,4-7,2025,3,Dentists,,Ministry of Health,349,336,13,96%
+4-4,130,4-7,2025,4,Pharmacists,,Total (all sectors),4191,1537,2654,37%
+4-4,130,4-7,2025,4,Pharmacists,,Private Sector,2873,283,2590,10%
+4-4,130,4-7,2025,4,Pharmacists,,Governmental Non-MOH,184,150,34,82%
+4-4,130,4-7,2025,4,Pharmacists,,Ministry of Health,1134,1104,30,97%
+4-4,130,4-7,2025,5,Nurses,,Total (all sectors),24437,11385,13052,47%
+4-4,130,4-7,2025,5,Nurses,,Private Sector,5014,206,4808,4%
+4-4,130,4-7,2025,5,Nurses,,Governmental Non-MOH,2007,944,1063,47%
+4-4,130,4-7,2025,5,Nurses,,Ministry of Health,17416,10235,7181,59%
+4-4,130,4-7,2025,6,Medical / Health Assistants,,Total (all sectors),1675,1583,92,95%
+4-4,130,4-7,2025,6,Medical / Health Assistants,,Private Sector,353,262,91,74%
+4-4,130,4-7,2025,6,Medical / Health Assistants,,Governmental Non-MOH,14,14,0,100%
+4-4,130,4-7,2025,6,Medical / Health Assistants,,Ministry of Health,1308,1307,1,100%
+4-4,130,4-7,2025,7,Physiotherapists,,Total (all sectors),910,336,574,37%
+4-4,130,4-7,2025,7,Physiotherapists,,Private Sector,457,28,429,6%
+4-4,130,4-7,2025,7,Physiotherapists,,Governmental Non-MOH,41,40,1,98%
+4-4,130,4-7,2025,7,Physiotherapists,,Ministry of Health,412,268,144,65%
+4-4,130,4-7,2025,8,Sanitary Inspectors/Supervisors,,Total (all sectors),148,116,32,78%
+4-4,130,4-7,2025,8,Sanitary Inspectors/Supervisors,,Private Sector,0,0,0,
+4-4,130,4-7,2025,8,Sanitary Inspectors/Supervisors,,Governmental Non-MOH,0,0,0,
+4-4,130,4-7,2025,8,Sanitary Inspectors/Supervisors,,Ministry of Health,148,116,32,78%
+4-4,130,4-7,2025,9,Radiographers,,Total (all sectors),1382,614,768,44%
+4-4,130,4-7,2025,9,Radiographers,,Private Sector,401,4,397,1%
+4-4,130,4-7,2025,9,Radiographers,,Governmental Non-MOH,97,60,37,62%
+4-4,130,4-7,2025,9,Radiographers,,Ministry of Health,884,550,334,62%
+4-4,130,4-7,2025,10,Laboratory Technicians,,Total (all sectors),2985,1515,1470,51%
+4-4,130,4-7,2025,10,Laboratory Technicians,,Private Sector,859,17,842,2%
+4-4,130,4-7,2025,10,Laboratory Technicians,,Governmental Non-MOH,228,202,26,89%
+4-4,130,4-7,2025,10,Laboratory Technicians,,Ministry of Health,1898,1296,602,68%
+4-4,130,4-7,2025,11,Asst. Pharmacists,,Total (all sectors),1628,1190,438,73%
+4-4,130,4-7,2025,11,Asst. Pharmacists,,Private Sector,451,121,330,27%
+4-4,130,4-7,2025,11,Asst. Pharmacists,,Governmental Non-MOH,22,22,0,100%
+4-4,130,4-7,2025,11,Asst. Pharmacists,,Ministry of Health,1155,1047,108,91%
+4-4,130,4-7,2025,12,Medical Orderlies,,Total (all sectors),2632,2630,2,100%
+4-4,130,4-7,2025,12,Medical Orderlies,,Private Sector,476,474,2,100%
+4-4,130,4-7,2025,12,Medical Orderlies,,Governmental Non-MOH,277,277,0,100%
+4-4,130,4-7,2025,12,Medical Orderlies,,Ministry of Health,1879,1879,0,100%
+4-4,130,4-7,2025,13,Other Para-Medical Staff,,Total (all sectors),4351,2418,1933,56%
+4-4,130,4-7,2025,13,Other Para-Medical Staff,,Private Sector,1715,237,1478,14%
+4-4,130,4-7,2025,13,Other Para-Medical Staff,,Governmental Non-MOH,342,273,69,80%
+4-4,130,4-7,2025,13,Other Para-Medical Staff,,Ministry of Health,2294,1908,386,83%
+4-4,130,4-7,2025,14,Other Technical Staff,,Total (all sectors),1776,1039,737,59%
+4-4,130,4-7,2025,14,Other Technical Staff,,Private Sector,873,184,689,21%
+4-4,130,4-7,2025,14,Other Technical Staff,,Governmental Non-MOH,208,188,20,90%
+4-4,130,4-7,2025,14,Other Technical Staff,,Ministry of Health,695,667,28,96%
+4-4,130,4-7,2025,15,Other Support Staff,,Total (all sectors),17457,10496,6961,60%
+4-4,130,4-7,2025,15,Other Support Staff,,Private Sector,9682,2762,6920,29%
+4-4,130,4-7,2025,15,Other Support Staff,,Governmental Non-MOH,1051,1014,37,96%
+4-4,130,4-7,2025,15,Other Support Staff,,Ministry of Health,6724,6720,4,99.9%
+4-4,130,4-7,2025,16,Teachers/Tutors,,Total (all sectors),408,273,135,67%
+4-4,130,4-7,2025,16,Teachers/Tutors,,Private Sector,8,8,0,100%
+4-4,130,4-7,2025,16,Teachers/Tutors,,Governmental Non-MOH,389,256,133,66%
+4-4,130,4-7,2025,16,Teachers/Tutors,,Ministry of Health,11,9,2,82%
+4-4,130,4-7,2025,,Grand Total,,Total (all sectors),78993,40557,38436,51%
+4-4,130,4-7,2025,,Grand Total,,Private Sector,29103,5521,23582,19%
+4-4,130,4-7,2025,,Grand Total,,Governmental Non-MOH,5550,3797,1753,68%
+4-4,130,4-7,2025,,Grand Total,,Ministry of Health,44340,31239,13101,70%

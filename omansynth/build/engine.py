@@ -91,11 +91,13 @@ def ext_jar() -> Path:
 def run_synthea(*, overlay: Path, modules_dir: Path, properties: Path, population: int,
                 seed: int, clinician_seed: int, reference_date: str | None, heap: str,
                 log_file: Path, care_pathways: Path | None = None,
-                extra_args: list[str] | None = None) -> int:
+                care_network: Path | None = None, extra_args: list[str] | None = None) -> int:
     jar = ensure_jar()
     sep = os.pathsep
     cp = sep.join(str(p) for p in (overlay, jar, ext_jar()) if Path(p).exists())
-    cmd = ["java", f"-Xmx{heap}", "-cp", cp, "App",
+    # Dates must not depend on the time zone of the machine that runs the simulation.
+    jvm = ["java", f"-Xmx{heap}", "-Duser.timezone=UTC", "-cp", cp]
+    cmd = jvm + ["App",
            "-p", str(population), "-s", str(seed), "-cs", str(clinician_seed),
            "-c", str(properties), "-d", str(modules_dir)]
     if reference_date:
@@ -109,11 +111,13 @@ def run_synthea(*, overlay: Path, modules_dir: Path, properties: Path, populatio
                                      and properties.with_name("population_profile.json").exists()):
         if extra_args:
             raise ValueError("Extra App flags require --no-care-teams")
-        cmd = ["java", f"-Xmx{heap}", "-cp", cp, "om.synthea.care.OmanGenerator$Launcher",
-               str(properties), str(modules_dir), str(population), str(seed),
-               str(clinician_seed), reference_date or "", str(care_pathways) if care_pathways else ""]
+        cmd = jvm + ["om.synthea.care.OmanGenerator$Launcher",
+                     str(properties), str(modules_dir), str(population), str(seed),
+                     str(clinician_seed), reference_date or "",
+                     str(care_pathways) if care_pathways else "",
+                     str(care_network) if care_network else ""]
     log_file.parent.mkdir(parents=True, exist_ok=True)
-    print("[engine] " + " ".join(cmd[:4]) + " ... " + " ".join(cmd[5:]))
+    print("[engine] " + " ".join(cmd[:5]) + " ... " + " ".join(cmd[6:]))
     with open(log_file, "w") as log:
         proc = subprocess.run(cmd, stdout=log, stderr=subprocess.STDOUT)
     return proc.returncode

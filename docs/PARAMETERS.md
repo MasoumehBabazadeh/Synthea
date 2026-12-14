@@ -131,8 +131,8 @@ Expected Omani genotype prevalence (analytic): SS 0.19%, SB 0.08%, AS 5.74%, AB 
 | osteoporosis.json | tune | Coded osteoporosis lower (DXA access, younger population); postmenopausal osteoporosis 20-35% in GCC | C: Sadat-Ali 2012; Oman Al-Kindi 2018 hospital DXA series; D: coding fraction |
 | gout.json | tune | Gout less common in GCC (low alcohol intake) | C: GBD 2021 North Africa & Middle East gout prevalence ~0.4% |
 | self_harm.json | tune | Oman suicide mortality ~1-2/100,000 vs US 14/100,000 | C: WHO Global Health Estimates 2019 (Oman age-standardised suicide rate 1.6/100k) |
-| opioid_addiction.json | tune | Opioid misuse / addiction is rare in Oman; opioids tightly controlled | C: UNODC World Drug Report 2024 (GCC); D |
-| injuries.json | tune | Firearm injuries are very rare in Oman | C: WHO; D |
+| opioid_addiction.json | tune | Opioid misuse / addiction is rare in Oman; opioids tightly controlled; entry into misuse is fitted to MOH visits for substance use | C: UNODC World Drug Report 2024 (GCC); A: MOH Annual Health Report 2025 Table 8-41 (5,205 visits); D |
+| injuries.json | tune | Firearm injuries are very rare in Oman; injuries seen as outpatients fitted to the report (upstream US rates gave about three times as many) | C: WHO; D (firearms). A: MOH Annual Health Report 2025 Tables 9-3/9-4, Injuries (all injuries) |
 | pregnancy.json | tune | Elective termination of pregnancy is illegal in Oman (permitted only to save the mother's life) | A: Omani Penal Code (Royal Decree 7/2018) art. 315-318 |
 | hiv_diagnosis.json | tune | Oman HIV prevalence <0.1% (221 new notifications in 2025 for 5.4M residents) | A: MOH Health Facts 2025 notifiable diseases; C: UNAIDS 2024 |
 | cystic_fibrosis.json | tune | CF is rare among Omanis (distinct Arab mutation spectrum; ~1/10,000 births) | B/C: Al-Mahroos 1998; Banjar 2003 (Arabian Peninsula CF incidence) |
@@ -144,21 +144,75 @@ Expected Omani genotype prevalence (analytic): SS 0.19%, SB 0.08%, AS 5.74%, AB 
 | asthma.json | tune | Oman ISAAC: current wheeze 6-7y ~10%, 13-14y ~8-9%; STEPS 2025 adults ever-diagnosed asthma/COPD 3.9% | B: Al-Riyami et al. 2003 (ISAAC Oman); A: STEPS 2025 p.112 |
 | dementia.json | tune | Lower coded dementia prevalence in GCC (diagnosis gap, family care) | C: Alzheimer's Disease International MENA report; D |
 | hypothyroidism.json | tune | Hypothyroidism in GCC women 5-8% (iodine sufficiency, autoimmune) | C: Saudi/UAE thyroid surveys; Oman MOH NCD clinic data |
-| chronic_kidney_disease.json | tune | Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded | C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); D: coding of early CKD |
+| chronic_kidney_disease.json | tune | Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded; progression to end-stage disease fitted to MOH haemodialysis patients; symptom scores lowered because upstream scores send patients to urgent care weekly, which blocks dialysis sessions | C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on haemodialysis); D: coding of early CKD, symptom scores |
 | encounter/anxiety_screening.json | tune | Upstream GAD-7 positivity (US 14-23%) far above Omani anxiety prevalence; screening not routine in MOH primary care | C: GCC/MENA anxiety prevalence 3-6% (WMH surveys); D |
-| contraceptives.json | tune | Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8) | A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users) |
+| contraceptives.json | tune | Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8); the share of injections against pills and the time between two method choices are fitted to MOH birth-spacing clinic visits | A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users); A: MOH Annual Health Report 2025 Table 7-9 (birth-spacing clinics) |
+| female_reproduction.json | tune | Upstream gives a sexually active woman without contraception a 19.3% chance of conceiving per cycle at every age and has no birth spacing: about four times the Omani birth rate, with a mean age at delivery of 35. An age gate after conception reproduces Omani fertility by age of mother | B: age-specific fertility of Omani women 2023, NCSI as tabulated by the Gulf Labour Markets and Migration programme (15-19: 3.94, 20-24: 57.71, 25-29: 152.38, 30-34: 160.44, 35-39: 130.24, 40-44: 62.53, 45-49: 6.84 per 1,000; a total fertility rate of 2.87 against the 2.90 printed with them), scaled to the total fertility rate 2.8 of MOH Annual Health Report 2025 Table 1-2; the share that passes the gate is fitted per age band |
+| dental_and_oral_examination.json | tune | Upstream sends every patient to the dentist after each routine examination (US recall practice); the share that attends is fitted to MOH dental clinic visits | A: MOH Annual Health Report 2025 Table 7-9 (544,787 dental clinic visits) |
+| dialysis.json | tune | Upstream starts dialysis at CKD stage 4 with a session every 3 days; in Oman renal replacement is for end-stage disease, 11.8 sessions per patient per month (one every 62 hours) | A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on dialysis, 401,560 sessions, 11.8 sessions per patient per month) |
+| ear_infections.json | tune | Upstream US incidence of otitis media gives more outpatient episodes than MOH records; the chance of an infection is fitted to the reported episodes | A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (otitis media by age and sex) |
+| bronchitis.json | tune | Upstream US incidence of acute bronchitis gives more outpatient episodes than MOH records for lower respiratory infections; the chance of an infection is fitted to the reported episodes | A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (lower respiratory infections by age and sex) |
+| kidney_transplant.json | tune | Upstream transplants every patient about five years after stage 4 kidney disease; Oman did 38 kidney transplants in 2025 for some 3,100 patients on dialysis | A: MOH Annual Health Report 2025 Table 8-55 (38 kidney transplants), Table 7-1 (2,842 on haemodialysis), Table 7-22 (301 on peritoneal dialysis); D: share derived (38 a year against about 3,143 / 7 new patients a year, five in six alive after the wait) |
+| allergies/immunotherapy.json | tune | Upstream gives 75% of referred patients 60 allergen injections; the MOH clinic tables list no allergy or immunology clinic | A: MOH Annual Health Report 2025 Tables 7-16 to 7-19 (no such clinic); D: share treated |
 
 ## Calibration factors (frozen)
 
-_3 iterations (seeds 101, 102), population 4000, damping 0.8; cardiovascular manually set to 1.5 after a seed-31 check_
+_utilisation fit on 20 cohorts of 2,000 (seeds 401-420), damping 0.8; end_stage_kidney and addiction pooled over the rounds (docs/UTILISATION.md)_
 
 | key | factor |
 |---|---:|
-| asthma | 0.5419 |
-| cardiovascular | 1.5 |
-| ckd | 2.6347 |
-| hypertension | 0.7859 |
-| oman_dyslipidemia | 1.0002 |
-| oman_iron_deficiency_anemia | 0.9144 |
-| oman_masld | 1.1404 |
-| type2_diabetes | 0.9831 |
+| addiction | 0.0107 |
+| asthma | 0.5148 |
+| birth_spacing | 0.0501 |
+| birth_spacing_review | 2.8082 |
+| cardiovascular | 1.5737 |
+| ckd | 2.4344 |
+| dental_visits | 0.3857 |
+| end_stage_kidney | 0.137 |
+| fertility_15 | 8.0216 |
+| fertility_20 | 0.3893 |
+| fertility_25 | 0.2282 |
+| fertility_30 | 0.1637 |
+| fertility_35 | 0.1465 |
+| fertility_40 | 0.116 |
+| fertility_45 | 0.0024 |
+| followup_dermatology | 2.6031 |
+| followup_ent | 1.9337 |
+| followup_general_medicine | 4.4489 |
+| followup_general_surgery | 2.6968 |
+| followup_obgyn | 3.0 |
+| followup_ophthalmology | 2.0992 |
+| followup_orthopaedics | 2.1296 |
+| followup_psychiatry | 3.0 |
+| followup_urology | 3.0 |
+| hypertension | 0.849 |
+| injuries | 0.3339 |
+| lower_respiratory | 0.5528 |
+| oman_dyslipidemia | 1.0637 |
+| oman_iron_deficiency_anemia | 0.8595 |
+| oman_masld | 1.2318 |
+| otitis_media | 0.6085 |
+| outpatient_emergency | 1.465 |
+| outpatient_morbidity | 1.0 |
+| outpatient_non_curative | 0.0558 |
+| pathway_cardiology | 0.02 |
+| pathway_dermatology | 0.9614 |
+| pathway_diabetes_endocrine | 0.3638 |
+| pathway_gastroenterology | 0.0343 |
+| pathway_nephrology | 0.0379 |
+| pathway_neurology | 0.7356 |
+| pathway_obgyn | 1.0 |
+| pathway_oncology | 0.036 |
+| pathway_ophthalmology | 0.0215 |
+| pathway_orthopaedics | 1.0 |
+| pathway_psychiatry | 1.0 |
+| referral_dermatology | 2.0306 |
+| referral_ent | 2.0563 |
+| referral_general_medicine | 3.5 |
+| referral_general_surgery | 1.7298 |
+| referral_obgyn | 3.5 |
+| referral_ophthalmology | 3.5 |
+| referral_orthopaedics | 3.5 |
+| referral_psychiatry | 1.0 |
+| referral_urology | 1.6109 |
+| type2_diabetes | 0.9086 |

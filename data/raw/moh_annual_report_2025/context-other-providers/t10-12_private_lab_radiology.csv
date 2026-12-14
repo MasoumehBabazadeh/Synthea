@@ -1,0 +1,31 @@
+table_no,pdf_page,report_page,section,procedure,year,value,unit
+10-12,525,10-20,Laboratory Procedures,Haematology,2025,3317460,count
+10-12,525,10-20,Laboratory Procedures,Haematology,2024,1594303,count
+10-12,525,10-20,Laboratory Procedures,Haematology,2025 vs 2024,108,pct_change_as_printed
+10-12,525,10-20,Laboratory Procedures,Biochemistry,2025,3730053,count
+10-12,525,10-20,Laboratory Procedures,Biochemistry,2024,1220138,count
+10-12,525,10-20,Laboratory Procedures,Biochemistry,2025 vs 2024,206,pct_change_as_printed
+10-12,525,10-20,Laboratory Procedures,Bacteriology,2025,733762,count
+10-12,525,10-20,Laboratory Procedures,Bacteriology,2024,198101,count
+10-12,525,10-20,Laboratory Procedures,Bacteriology,2025 vs 2024,270,pct_change_as_printed
+10-12,525,10-20,Laboratory Procedures,Others,2025,1736633,count
+10-12,525,10-20,Laboratory Procedures,Others,2024,1096398,count
+10-12,525,10-20,Laboratory Procedures,Others,2025 vs 2024,58,pct_change_as_printed
+10-12,525,10-20,Laboratory Procedures,Total,2025,9517908,count
+10-12,525,10-20,Laboratory Procedures,Total,2024,4108940,count
+10-12,525,10-20,Laboratory Procedures,Total,2025 vs 2024,132,pct_change_as_printed
+10-12,525,10-20,Radiological Procedures,Plain X-Ray,2025,909009,count
+10-12,525,10-20,Radiological Procedures,Plain X-Ray,2024,485053,count
+10-12,525,10-20,Radiological Procedures,Plain X-Ray,2025 vs 2024,87,pct_change_as_printed
+10-12,525,10-20,Radiological Procedures,Contrast X-Ray,2025,2584,count
+10-12,525,10-20,Radiological Procedures,Contrast X-Ray,2024,39617,count
+10-12,525,10-20,Radiological Procedures,Contrast X-Ray,2025 vs 2024,-93,pct_change_as_printed
+10-12,525,10-20,Radiological Procedures,Ultra-Sono-graphic Examination,2025,343999,count
+10-12,525,10-20,Radiological Procedures,Ultra-Sono-graphic Examination,2024,230710,count
+10-12,525,10-20,Radiological Procedures,Ultra-Sono-graphic Examination,2025 vs 2024,49,pct_change_as_printed
+10-12,525,10-20,Radiological Procedures,"Others (e.g. MRI, ...)",2025,81685,count
+10-12,525,10-20,Radiological Procedures,"Others (e.g. MRI, ...)",2024,44122,count
+10-12,525,10-20,Radiological Procedures,"Others (e.g. MRI, ...)",2025 vs 2024,85,pct_change_as_printed
+10-12,525,10-20,Radiological Procedures,Total,2025,1337277,count
+10-12,525,10-20,Radiological Procedures,Total,2024,799502,count
+10-12,525,10-20,Radiological Procedures,Total,2025 vs 2024,67,pct_change_as_printed

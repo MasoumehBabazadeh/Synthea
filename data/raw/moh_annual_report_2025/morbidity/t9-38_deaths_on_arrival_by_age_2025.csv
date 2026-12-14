@@ -1,0 +1,145 @@
+table_no,pdf_page,report_page,year,block,nationality,sex,cause,age_group,measure,value,value_as_printed
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,Total,deaths_on_arrival_or_before_admission_count,2694,2694
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,<1,deaths_on_arrival_or_before_admission_count,63,63
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,1-4,deaths_on_arrival_or_before_admission_count,61,61
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,5-9,deaths_on_arrival_or_before_admission_count,34,34
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,10-19,deaths_on_arrival_or_before_admission_count,108,108
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,20-29,deaths_on_arrival_or_before_admission_count,134,134
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,30-39,deaths_on_arrival_or_before_admission_count,186,186
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,40-49,deaths_on_arrival_or_before_admission_count,231,231
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,50-59,deaths_on_arrival_or_before_admission_count,265,265
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,60-69,deaths_on_arrival_or_before_admission_count,364,364
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,70-79,deaths_on_arrival_or_before_admission_count,509,509
+9-38,497,9-72,2025,nationality_sex,Omani,Both,All causes,80+,deaths_on_arrival_or_before_admission_count,739,739
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,Total,deaths_on_arrival_or_before_admission_count,1652,1652
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,<1,deaths_on_arrival_or_before_admission_count,33,33
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,1-4,deaths_on_arrival_or_before_admission_count,31,31
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,5-9,deaths_on_arrival_or_before_admission_count,23,23
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,10-19,deaths_on_arrival_or_before_admission_count,79,79
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,20-29,deaths_on_arrival_or_before_admission_count,105,105
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,30-39,deaths_on_arrival_or_before_admission_count,145,145
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,40-49,deaths_on_arrival_or_before_admission_count,171,171
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,50-59,deaths_on_arrival_or_before_admission_count,203,203
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,60-69,deaths_on_arrival_or_before_admission_count,234,234
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,70-79,deaths_on_arrival_or_before_admission_count,279,279
+9-38,497,9-72,2025,nationality_sex,Omani,Male,All causes,80+,deaths_on_arrival_or_before_admission_count,349,349
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,Total,deaths_on_arrival_or_before_admission_count,1042,1042
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,<1,deaths_on_arrival_or_before_admission_count,30,30
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,1-4,deaths_on_arrival_or_before_admission_count,30,30
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,5-9,deaths_on_arrival_or_before_admission_count,11,11
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,10-19,deaths_on_arrival_or_before_admission_count,29,29
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,20-29,deaths_on_arrival_or_before_admission_count,29,29
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,30-39,deaths_on_arrival_or_before_admission_count,41,41
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,40-49,deaths_on_arrival_or_before_admission_count,60,60
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,50-59,deaths_on_arrival_or_before_admission_count,62,62
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,60-69,deaths_on_arrival_or_before_admission_count,130,130
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,70-79,deaths_on_arrival_or_before_admission_count,230,230
+9-38,497,9-72,2025,nationality_sex,Omani,Female,All causes,80+,deaths_on_arrival_or_before_admission_count,390,390
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,Total,deaths_on_arrival_or_before_admission_count,847,847
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,<1,deaths_on_arrival_or_before_admission_count,2,2
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,1-4,deaths_on_arrival_or_before_admission_count,4,4
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,5-9,deaths_on_arrival_or_before_admission_count,6,6
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,10-19,deaths_on_arrival_or_before_admission_count,5,5
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,20-29,deaths_on_arrival_or_before_admission_count,106,106
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,30-39,deaths_on_arrival_or_before_admission_count,184,184
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,40-49,deaths_on_arrival_or_before_admission_count,199,199
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,50-59,deaths_on_arrival_or_before_admission_count,181,181
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,60-69,deaths_on_arrival_or_before_admission_count,82,82
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,70-79,deaths_on_arrival_or_before_admission_count,48,48
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Both,All causes,80+,deaths_on_arrival_or_before_admission_count,30,30
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,Total,deaths_on_arrival_or_before_admission_count,713,713
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,<1,deaths_on_arrival_or_before_admission_count,2,2
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,1-4,deaths_on_arrival_or_before_admission_count,3,3
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,5-9,deaths_on_arrival_or_before_admission_count,4,4
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,10-19,deaths_on_arrival_or_before_admission_count,4,4
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,20-29,deaths_on_arrival_or_before_admission_count,88,88
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,30-39,deaths_on_arrival_or_before_admission_count,163,163
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,40-49,deaths_on_arrival_or_before_admission_count,175,175
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,50-59,deaths_on_arrival_or_before_admission_count,162,162
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,60-69,deaths_on_arrival_or_before_admission_count,66,66
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,70-79,deaths_on_arrival_or_before_admission_count,32,32
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Male,All causes,80+,deaths_on_arrival_or_before_admission_count,14,14
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,Total,deaths_on_arrival_or_before_admission_count,134,134
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,<1,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,1-4,deaths_on_arrival_or_before_admission_count,1,1
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,5-9,deaths_on_arrival_or_before_admission_count,2,2
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,10-19,deaths_on_arrival_or_before_admission_count,1,1
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,20-29,deaths_on_arrival_or_before_admission_count,18,18
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,30-39,deaths_on_arrival_or_before_admission_count,21,21
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,40-49,deaths_on_arrival_or_before_admission_count,24,24
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,50-59,deaths_on_arrival_or_before_admission_count,19,19
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,60-69,deaths_on_arrival_or_before_admission_count,16,16
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,70-79,deaths_on_arrival_or_before_admission_count,16,16
+9-38,497,9-72,2025,nationality_sex,Non-Omani,Female,All causes,80+,deaths_on_arrival_or_before_admission_count,16,16
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,Total,deaths_on_arrival_or_before_admission_count,3541,3541
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,<1,deaths_on_arrival_or_before_admission_count,65,65
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,1-4,deaths_on_arrival_or_before_admission_count,65,65
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,5-9,deaths_on_arrival_or_before_admission_count,40,40
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,10-19,deaths_on_arrival_or_before_admission_count,113,113
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,20-29,deaths_on_arrival_or_before_admission_count,240,240
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,30-39,deaths_on_arrival_or_before_admission_count,370,370
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,40-49,deaths_on_arrival_or_before_admission_count,430,430
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,50-59,deaths_on_arrival_or_before_admission_count,446,446
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,60-69,deaths_on_arrival_or_before_admission_count,446,446
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,70-79,deaths_on_arrival_or_before_admission_count,557,557
+9-38,497,9-72,2025,nationality_sex,All,Both,All causes,80+,deaths_on_arrival_or_before_admission_count,769,769
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,Total,deaths_on_arrival_or_before_admission_count,264,264
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,<1,deaths_on_arrival_or_before_admission_count,1,1
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,1-4,deaths_on_arrival_or_before_admission_count,7,7
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,5-9,deaths_on_arrival_or_before_admission_count,8,8
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,10-19,deaths_on_arrival_or_before_admission_count,25,25
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,20-29,deaths_on_arrival_or_before_admission_count,68,68
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,30-39,deaths_on_arrival_or_before_admission_count,54,54
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,40-49,deaths_on_arrival_or_before_admission_count,51,51
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,50-59,deaths_on_arrival_or_before_admission_count,37,37
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,60-69,deaths_on_arrival_or_before_admission_count,8,8
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,70-79,deaths_on_arrival_or_before_admission_count,5,5
+9-38,497,9-72,2025,cause,All,Both,Accidents - RTA,80+,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,Total,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,<1,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,1-4,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,5-9,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,10-19,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,20-29,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,30-39,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,40-49,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,50-59,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,60-69,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,70-79,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Accidents - Falls,80+,deaths_on_arrival_or_before_admission_count,0,0
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,Total,deaths_on_arrival_or_before_admission_count,91,91
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,<1,deaths_on_arrival_or_before_admission_count,2,2
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,1-4,deaths_on_arrival_or_before_admission_count,6,6
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,5-9,deaths_on_arrival_or_before_admission_count,4,4
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,10-19,deaths_on_arrival_or_before_admission_count,10,10
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,20-29,deaths_on_arrival_or_before_admission_count,20,20
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,30-39,deaths_on_arrival_or_before_admission_count,20,20
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,40-49,deaths_on_arrival_or_before_admission_count,13,13
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,50-59,deaths_on_arrival_or_before_admission_count,6,6
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,60-69,deaths_on_arrival_or_before_admission_count,6,6
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,70-79,deaths_on_arrival_or_before_admission_count,3,3
+9-38,497,9-72,2025,cause,All,Both,Other External Causes,80+,deaths_on_arrival_or_before_admission_count,1,1
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),Total,deaths_on_arrival_or_before_admission_count,3186,3186
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),<1,deaths_on_arrival_or_before_admission_count,62,62
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),1-4,deaths_on_arrival_or_before_admission_count,52,52
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),5-9,deaths_on_arrival_or_before_admission_count,28,28
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),10-19,deaths_on_arrival_or_before_admission_count,78,78
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),20-29,deaths_on_arrival_or_before_admission_count,152,152
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),30-39,deaths_on_arrival_or_before_admission_count,296,296
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),40-49,deaths_on_arrival_or_before_admission_count,366,366
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),50-59,deaths_on_arrival_or_before_admission_count,403,403
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),60-69,deaths_on_arrival_or_before_admission_count,432,432
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),70-79,deaths_on_arrival_or_before_admission_count,549,549
+9-38,497,9-72,2025,cause,All,Both,Natural Deaths (Non-Accident),80+,deaths_on_arrival_or_before_admission_count,768,768
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,Total,deaths_on_arrival_or_before_admission_count,3541,3541
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,<1,deaths_on_arrival_or_before_admission_count,65,65
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,1-4,deaths_on_arrival_or_before_admission_count,65,65
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,5-9,deaths_on_arrival_or_before_admission_count,40,40
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,10-19,deaths_on_arrival_or_before_admission_count,113,113
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,20-29,deaths_on_arrival_or_before_admission_count,240,240
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,30-39,deaths_on_arrival_or_before_admission_count,370,370
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,40-49,deaths_on_arrival_or_before_admission_count,430,430
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,50-59,deaths_on_arrival_or_before_admission_count,446,446
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,60-69,deaths_on_arrival_or_before_admission_count,446,446
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,70-79,deaths_on_arrival_or_before_admission_count,557,557
+9-38,497,9-72,2025,cause,All,Both,Total Deaths,80+,deaths_on_arrival_or_before_admission_count,769,769

@@ -13,7 +13,7 @@ The Synthea profile uses these definitions. See [localization](OMAN_LOCALIZATION
 | `allergies/drug_allergy_incidence.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `allergies/environmental_allergy_incidence.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `allergies/food_allergy_incidence.json` | synthea | keep | No Oman-specific parameter override | synthea |
-| `allergies/immunotherapy.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `allergies/immunotherapy.json` | synthea | tune | Upstream gives 75% of referred patients 60 allergen injections; the MOH clinic tables list no allergy or immunology clinic | A: MOH Annual Health Report 2025 Tables 7-16 to 7-19 (no such clinic); D: share treated |
 | `allergies/outgrow_env_allergies.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `allergies/outgrow_food_allergies.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `allergies/severe_allergic_reaction.json` | synthea | keep | No Oman-specific parameter override | synthea |
@@ -32,14 +32,14 @@ The Synthea profile uses these definitions. See [localization](OMAN_LOCALIZATION
 | `breast_cancer/hormonetherapy_breast.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `breast_cancer/surgery_therapy_breast.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `breast_cancer/tnm_diagnosis.json` | synthea | keep | No Oman-specific parameter override | synthea |
-| `bronchitis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `bronchitis.json` | synthea | tune | Upstream US incidence of acute bronchitis gives more outpatient episodes than MOH records for lower respiratory infections; the chance of an infection is fitted to the reported episodes | A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (lower respiratory infections by age and sex) |
 | `cerebral_palsy.json` | synthea | keep | No Oman-specific parameter override | synthea |
-| `chronic_kidney_disease.json` | synthea | tune | Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded | C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); D: coding of early CKD |
+| `chronic_kidney_disease.json` | synthea | tune | Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded; progression to end-stage disease fitted to MOH haemodialysis patients; symptom scores lowered because upstream scores send patients to urgent care weekly, which blocks dialysis sessions | C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on haemodialysis); D: coding of early CKD, symptom scores |
 | `cirrhosis.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GBD 2021 Oman - cirrhosis & chronic liver disease prevalence ~0.15-0.25% (MASLD/HBV dominant aetiology) |
 | `colorectal_cancer.json` | synthea | tune | No population colonoscopy screening in Oman; CRC incidence (registry) lower than US | A: Oman Cancer Registry 2020-21; B: no national CRC screening programme |
 | `congestive_heart_failure.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `contraceptive_maintenance.json` | synthea | keep | No Oman-specific parameter override | synthea |
-| `contraceptives.json` | synthea | tune | Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8) | A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users) |
+| `contraceptives.json` | synthea | tune | Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8); the share of injections against pills and the time between two method choices are fitted to MOH birth-spacing clinic visits | A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users); A: MOH Annual Health Report 2025 Table 7-9 (birth-spacing clinics) |
 | `contraceptives/clear_contraceptive.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `contraceptives/female_sterilization.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `contraceptives/implant_contraceptive.json` | synthea | keep | No Oman-specific parameter override | synthea |
@@ -72,7 +72,7 @@ The Synthea profile uses these definitions. See [localization](OMAN_LOCALIZATION
 | `covid19/treat_blood_clot.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `cystic_fibrosis.json` | synthea | tune | CF is rare among Omanis (distinct Arab mutation spectrum; ~1/10,000 births) | B/C: Al-Mahroos 1998; Banjar 2003 (Arabian Peninsula CF incidence) |
 | `dementia.json` | synthea | tune | Lower coded dementia prevalence in GCC (diagnosis gap, family care) | C: Alzheimer's Disease International MENA report; D |
-| `dental_and_oral_examination.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dental_and_oral_examination.json` | synthea | tune | Upstream sends every patient to the dentist after each routine examination (US recall practice); the share that attends is fitted to MOH dental clinic visits | A: MOH Annual Health Report 2025 Table 7-9 (544,787 dental clinic visits) |
 | `dentures.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `dermatitis.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `dermatitis/early_moderate_eczema_obs.json` | synthea | keep | No Oman-specific parameter override | synthea |
@@ -82,10 +82,10 @@ The Synthea profile uses these definitions. See [localization](OMAN_LOCALIZATION
 | `dermatitis/moderate_cd_obs.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `dermatitis/severe_cd_obs.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `diabetic_retinopathy_treatment.json` | synthea | keep | No Oman-specific parameter override | synthea |
-| `dialysis.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `dialysis.json` | synthea | tune | Upstream starts dialysis at CKD stage 4 with a session every 3 days; in Oman renal replacement is for end-stage disease, 11.8 sessions per patient per month (one every 62 hours) | A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on dialysis, 401,560 sessions, 11.8 sessions per patient per month) |
 | `dme/wheelchair.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `dme/wheelchair_end.json` | synthea | keep | No Oman-specific parameter override | synthea |
-| `ear_infections.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `ear_infections.json` | synthea | tune | Upstream US incidence of otitis media gives more outpatient episodes than MOH records; the chance of an infection is fitted to the reported episodes | A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (otitis media by age and sex) |
 | `encounter/anxiety_screening.json` | synthea | tune | Upstream GAD-7 positivity (US 14-23%) far above Omani anxiety prevalence; screening not routine in MOH primary care | C: GCC/MENA anxiety prevalence 3-6% (WMH surveys); D |
 | `encounter/depression_screening.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `encounter/fall_risk_screening.json` | synthea | keep | No Oman-specific parameter override | synthea |
@@ -99,7 +99,7 @@ The Synthea profile uses these definitions. See [localization](OMAN_LOCALIZATION
 | `eye/ophthalmic_progression.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `eye/ophthalmic_tomography.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `eye/visual_acuity.json` | synthea | keep | No Oman-specific parameter override | synthea |
-| `female_reproduction.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `female_reproduction.json` | synthea | tune | Upstream gives a sexually active woman without contraception a 19.3% chance of conceiving per cycle at every age and has no birth spacing: about four times the Omani birth rate, with a mean age at delivery of 35. An age gate after conception reproduces Omani fertility by age of mother | B: age-specific fertility of Omani women 2023, NCSI as tabulated by the Gulf Labour Markets and Migration programme (15-19: 3.94, 20-24: 57.71, 25-29: 152.38, 30-34: 160.44, 35-39: 130.24, 40-44: 62.53, 45-49: 6.84 per 1,000; a total fertility rate of 2.87 against the 2.90 printed with them), scaled to the total fertility rate 2.8 of MOH Annual Health Report 2025 Table 1-2; the share that passes the gate is fitted per age band |
 | `fibromyalgia.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `food_allergies.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `gallstones.json` | synthea | keep | No Oman-specific parameter override | synthea |
@@ -178,9 +178,9 @@ The Synthea profile uses these definitions. See [localization](OMAN_LOCALIZATION
 | `hypertension.json` | synthea | oman | Onset fitted to STEPS 2025 + undiagnosed phase | A: STEPS 2025 |
 | `hypothyroidism.json` | synthea | tune | Hypothyroidism in GCC women 5-8% (iodine sufficiency, autoimmune) | C: Saudi/UAE thyroid surveys; Oman MOH NCD clinic data |
 | `inflammatory_bowel_disease.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | B/C: Oman & GCC IBD prevalence ~30-60 per 100,000, rising (Al-Shamsi 2019; Mosli 2021) |
-| `injuries.json` | synthea | tune | Firearm injuries are very rare in Oman | C: WHO; D |
+| `injuries.json` | synthea | tune | Firearm injuries are very rare in Oman; injuries seen as outpatients fitted to the report (upstream US rates gave about three times as many) | C: WHO; D (firearms). A: MOH Annual Health Report 2025 Tables 9-3/9-4, Injuries (all injuries) |
 | `injuries/broken_jaw.json` | synthea | keep | No Oman-specific parameter override | synthea |
-| `kidney_transplant.json` | synthea | keep | No Oman-specific parameter override | synthea |
+| `kidney_transplant.json` | synthea | tune | Upstream transplants every patient about five years after stage 4 kidney disease; Oman did 38 kidney transplants in 2025 for some 3,100 patients on dialysis | A: MOH Annual Health Report 2025 Table 8-55 (38 kidney transplants), Table 7-1 (2,842 on haemodialysis), Table 7-22 (301 on peritoneal dialysis); D: share derived (38 a year against about 3,143 / 7 new patients a year, five in six alive after the wait) |
 | `lung_cancer.json` | synthea | tune | Registry lung-cancer risk lower than US even after smoking prevalence adjustment | A: Oman Cancer Registry 2020-21 |
 | `lung_cancer/lung_cancer_probabilities.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `lupus.json` | synthea | keep | No Oman-specific parameter override | synthea |
@@ -239,7 +239,10 @@ The Synthea profile uses these definitions. See [localization](OMAN_LOCALIZATION
 | `oman_thyroid_cancer.json` | oman | new | Registry-derived cancer incidence | A: Oman NCR 2020-21 |
 | `oman_type1_diabetes.json` | oman | new | Oman Type 1 diabetes | B: Al-Yaarubi et al. 2014; Soliman 1996 - Oman T1D incidence 2.5-7/100,000 children <15y (rising); C: IDF Atlas 2025 MENA - T1D prevalence ~0.1-0.2% under 20 |
 | `oman_vitamin_d_deficiency.json` | oman | new | Oman Vitamin D deficiency | B: Abiaka et al. 2013; Al-Kindi 2011 (Oman): 25(OH)D <50 nmol/L in 60-90% of Omani women and children; C: GCC systematic reviews (Bassil 2013; Chakhtoura 2018) - very high deficiency prevalence; D: coded diagnosis only after testing (~20-30% of deficient adults ever coded) |
-| `opioid_addiction.json` | synthea | tune | Opioid misuse / addiction is rare in Oman; opioids tightly controlled | C: UNODC World Drug Report 2024 (GCC); D |
+| `oman_outpatient_course.json` | oman | new | Closes the longer-lasting problems of the outpatient morbidity module (acne, kidney stone ...) after weeks or months ([use of services](UTILISATION.md)) | D |
+| `oman_outpatient_morbidity.json` | oman | new | Common outpatient presentations by condition, age and sex, with a first visit in general practice or A&E; adds what the disease modules do not produce ([use of services](UTILISATION.md)) | A: MOH Annual Health Report 2025 Tables 9-3, 9-4, 7-2; D: diagnoses within a row, age ranges, courses |
+| `oman_specialist_referral.json` | oman | new | New-patient and follow-up visits at the specialist clinic for referred outpatient problems, after the waiting time for a new appointment ([use of services](UTILISATION.md)) | A: MOH Annual Health Report 2025 Figures 7-12, 7-13, Tables 7-16 to 7-19; D: follow-up interval |
+| `opioid_addiction.json` | synthea | tune | Opioid misuse / addiction is rare in Oman; opioids tightly controlled; entry into misuse is fitted to MOH visits for substance use | C: UNODC World Drug Report 2024 (GCC); A: MOH Annual Health Report 2025 Table 8-41 (5,205 visits); D |
 | `osteoarthritis.json` | synthea | keep | No Oman-specific parameter override | synthea |
 | `osteoporosis.json` | synthea | tune | Coded osteoporosis lower (DXA access, younger population); postmenopausal osteoporosis 20-35% in GCC | C: Sadat-Ali 2012; Oman Al-Kindi 2018 hospital DXA series; D: coding fraction |
 | `parkinsons_disease.json` | tietai | vendor+oman | TIET-AI module with Oman onset/undiagnosed model | C: GBD 2021 MENA - Parkinson's prevalence ~0.5-1% of 60+ |

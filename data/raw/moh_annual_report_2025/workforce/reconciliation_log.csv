@@ -1,0 +1,500 @@
+table,check,computed_or_lhs,printed_or_rhs,result
+4-1,2025: Consultants+Specialists+GP = Doctors,12021,12021,OK
+4-1,2024: Consultants+Specialists+GP = Doctors,11287,11287,OK
+4-1,2023: Consultants+Specialists+GP = Doctors,9933,9933,OK
+4-1,2022: Consultants+Specialists+GP = Doctors,9420,9420,OK
+4-1,2021: Consultants+Specialists+GP = Doctors,9026,9026,OK
+4-1,2020: Consultants+Specialists+GP = Doctors,9058,9058,OK
+4-1,2015: Consultants+Specialists+GP = Doctors,8914,8236,MISMATCH
+4-3,"all 20 rows: private+nonMOH+MOH = total (mismatches, if any, listed above)",0,0,OK
+4-3,total: sum of 16 categories = Grand Total,78993,78993,OK
+4-3,total: Consultants+Specialists+GP = Doctors,12021,12021,OK
+4-3,private: sum of 16 categories = Grand Total,29103,29103,OK
+4-3,private: Consultants+Specialists+GP = Doctors,3475,3475,OK
+4-3,nonmoh: sum of 16 categories = Grand Total,5550,5550,OK
+4-3,nonmoh: Consultants+Specialists+GP = Doctors,636,636,OK
+4-3,moh: sum of 16 categories = Grand Total,44340,44340,OK
+4-3,moh: Consultants+Specialists+GP = Doctors,7910,7910,OK
+4-4,rows x sectors where totals differ from 4-3 or Omani sector sum differs from Omani total (listed above),0,0,OK
+4-4,Total (all sectors): Omani sum of 16 categories = Grand Total Omani,40557,40557,OK
+4-4,Private Sector: Omani sum of 16 categories = Grand Total Omani,5521,5521,OK
+4-4,Governmental Non-MOH: Omani sum of 16 categories = Grand Total Omani,3797,3797,OK
+4-4,Ministry of Health: Omani sum of 16 categories = Grand Total Omani,31239,31239,OK
+4-5,cells failing sex x nationality sum or agreement with 4-4 (listed above),0,0,OK
+4-6,2025: Consultants+Specialists+GP = Doctors (Medical Administrators not additive),7910,7910,OK
+4-6,2024: Consultants+Specialists+GP = Doctors (Medical Administrators not additive),7225,7225,OK
+4-6,2023: Consultants+Specialists+GP = Doctors (Medical Administrators not additive),6137,6137,OK
+4-6,2022: Consultants+Specialists+GP = Doctors (Medical Administrators not additive),5999,5999,OK
+4-6,2021: Consultants+Specialists+GP = Doctors (Medical Administrators not additive),5807,5807,OK
+4-6,2020: Consultants+Specialists+GP = Doctors (Medical Administrators not additive),5960,5960,OK
+4-6,2025: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,44340,44340,OK
+4-6,2024: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,42631,42631,OK
+4-6,2023: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,39542,39542,OK
+4-6,2022: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,39188,39188,OK
+4-6,2021: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,37732,37732,OK
+4-6,2020: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,38566,38566,OK
+4-6,2010: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,26592,26592,OK
+4-6,2005: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,20438,20438,OK
+4-6,2000: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,16503,16503,OK
+4-6,1995: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,15451,15451,OK
+4-6,1990: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,11743,11743,OK
+4-6,1985: sum of categories (doctors counted once; n.a as 0) = Total MOH Staff,8501,8501,OK
+4-7,2025: sum of 16 categories total = Grand Total,44340,44340,OK
+4-7,2025: sum of 16 categories Omani = Grand Total Omani,31239,31239,OK
+4-7,2025: Consultants+Specialists+GP = Doctors,7910,7910,OK
+4-7,2024: sum of 16 categories total = Grand Total,42631,42631,OK
+4-7,2024: sum of 16 categories Omani = Grand Total Omani,30064,30064,OK
+4-7,2024: Consultants+Specialists+GP = Doctors,7225,7225,OK
+4-7,2023: sum of 16 categories total = Grand Total,39542,39542,OK
+4-7,2023: sum of 16 categories Omani = Grand Total Omani,27926,27926,OK
+4-7,2023: Consultants+Specialists+GP = Doctors,6137,6137,OK
+4-7,2020: sum of 16 categories total = Grand Total,38566,38566,OK
+4-7,2020: sum of 16 categories Omani = Grand Total Omani,28242,28242,OK
+4-7,2020: Consultants+Specialists+GP = Doctors,5960,5960,OK
+4-7,2015: sum of 16 categories total = Grand Total,40264,40264,OK
+4-7,2015: sum of 16 categories Omani = Grand Total Omani,27482,27482,OK
+4-7,2015: Consultants+Specialists+GP = Doctors,6393,6393,OK
+4-8,White Collar Workers: OF+OM = OT,4601,4598,MISMATCH
+4-8,White Collar Workers: NT+OT = T,4601,4603,MISMATCH
+4-8,White Collar Workers: NM+OM = TM,2947,2946,MISMATCH
+4-8,Social Worker: OF+OM = OT,84,83,MISMATCH
+4-8,Social Worker: NT+OT = T,83,84,MISMATCH
+4-8,internal F+M / Omani+Non-Omani identities failing over 130 rows (listed above),5,0,MISMATCH
+4-8,"children of 2 (Doctors), T: sum of 3 sub-rows = parent",7910,7910,OK
+4-8,"children of 2 (Doctors), OT: sum of 3 sub-rows = parent",3674,3674,OK
+4-8,"children of 2 (Doctors), NT: sum of 3 sub-rows = parent",4236,4236,OK
+4-8,"children of 5 (Staff Nurses), T: sum of 2 sub-rows = parent",17416,17416,OK
+4-8,"children of 5 (Staff Nurses), OT: sum of 2 sub-rows = parent",10235,10235,OK
+4-8,"children of 5 (Staff Nurses), NT: sum of 2 sub-rows = parent",7181,7181,OK
+4-8,"children of 5.A (General Nursing - Non specialized Clinical Area), T: sum of 13 sub-rows = parent",9167,9167,OK
+4-8,"children of 5.A (General Nursing - Non specialized Clinical Area), OT: sum of 13 sub-rows = parent",5479,5479,OK
+4-8,"children of 5.A (General Nursing - Non specialized Clinical Area), NT: sum of 13 sub-rows = parent",3688,3688,OK
+4-8,"children of 5.B (Specialized Clinical Area), T: sum of 19 sub-rows = parent",8249,8249,OK
+4-8,"children of 5.B (Specialized Clinical Area), OT: sum of 19 sub-rows = parent",4756,4756,OK
+4-8,"children of 5.B (Specialized Clinical Area), NT: sum of 19 sub-rows = parent",3493,3493,OK
+4-8,"children of 13 (All Other Para-Medical Staff), T: sum of 40 sub-rows = parent",2294,2294,OK
+4-8,"children of 13 (All Other Para-Medical Staff), OT: sum of 40 sub-rows = parent",1908,1908,OK
+4-8,"children of 13 (All Other Para-Medical Staff), NT: sum of 40 sub-rows = parent",386,386,OK
+4-8,"children of 14 (Other Technical Staff), T: sum of 2 sub-rows = parent",695,695,OK
+4-8,"children of 14 (Other Technical Staff), OT: sum of 2 sub-rows = parent",667,667,OK
+4-8,"children of 14 (Other Technical Staff), NT: sum of 2 sub-rows = parent",28,28,OK
+4-8,"children of 14.1 (Scientists/Engineers), T: sum of 14 sub-rows = parent",398,398,OK
+4-8,"children of 14.1 (Scientists/Engineers), OT: sum of 14 sub-rows = parent",370,370,OK
+4-8,"children of 14.1 (Scientists/Engineers), NT: sum of 14 sub-rows = parent",28,28,OK
+4-8,"children of 14.2 (Technicians), T: sum of 9 sub-rows = parent",297,297,OK
+4-8,"children of 14.2 (Technicians), OT: sum of 9 sub-rows = parent",297,297,OK
+4-8,"children of 14.2 (Technicians), NT: sum of 9 sub-rows = parent",0,0,OK
+4-8,"children of 15 (Other Support Staff), T: sum of 3 sub-rows = parent",6723,6724,MISMATCH
+4-8,"children of 15 (Other Support Staff), OT: sum of 3 sub-rows = parent",6717,6720,MISMATCH
+4-8,"children of 15 (Other Support Staff), NT: sum of 3 sub-rows = parent",4,4,OK
+4-8,"children of 15.1 (White Collar Workers), T: sum of 3 sub-rows = parent",4604,4603,MISMATCH
+4-8,"children of 15.1 (White Collar Workers), OT: sum of 3 sub-rows = parent",4600,4598,MISMATCH
+4-8,"children of 15.1 (White Collar Workers), NT: sum of 3 sub-rows = parent",3,3,OK
+4-8,"children of 15.2 (Skilled Labour), T: sum of 3 sub-rows = parent",1281,1281,OK
+4-8,"children of 15.2 (Skilled Labour), OT: sum of 3 sub-rows = parent",1280,1280,OK
+4-8,"children of 15.2 (Skilled Labour), NT: sum of 3 sub-rows = parent",1,1,OK
+4-8,"children of 15.3 (Unskilled Labour), T: sum of 2 sub-rows = parent",839,839,OK
+4-8,"children of 15.3 (Unskilled Labour), OT: sum of 2 sub-rows = parent",839,839,OK
+4-8,"children of 15.3 (Unskilled Labour), NT: sum of 2 sub-rows = parent",0,0,OK
+4-8,T: sum of 16 categories = GRAND TOTAL,44340,44340,OK
+4-8,TF: sum of 16 categories = GRAND TOTAL,29059,29059,OK
+4-8,TM: sum of 16 categories = GRAND TOTAL,15281,15281,OK
+4-8,NT: sum of 16 categories = GRAND TOTAL,13101,13101,OK
+4-8,OT: sum of 16 categories = GRAND TOTAL,31239,31239,OK
+4-8 vs 4-3,MOH grand total,44340,44340,OK
+4-10,Health Administrators: sum of 17 units total = Total MOH column,124,123,MISMATCH
+4-10,Health Administrators: sum of 17 units Omani = Total MOH Omani,124,123,MISMATCH
+4-10,Doctors: sum of 17 units total = Total MOH column,7838,7910,MISMATCH
+4-10,Doctors: sum of 17 units Omani = Total MOH Omani,3613,3674,MISMATCH
+4-10,Consultants: sum of 17 units total = Total MOH column,772,772,OK
+4-10,Consultants: sum of 17 units Omani = Total MOH Omani,616,616,OK
+4-10,Specialists: sum of 17 units total = Total MOH column,2472,2495,MISMATCH
+4-10,Specialists: sum of 17 units Omani = Total MOH Omani,860,878,MISMATCH
+4-10,General Practitioners (GP): sum of 17 units total = Total MOH column,4594,4643,MISMATCH
+4-10,General Practitioners (GP): sum of 17 units Omani = Total MOH Omani,2137,2180,MISMATCH
+4-10,Dentists: sum of 17 units total = Total MOH column,346,349,MISMATCH
+4-10,Dentists: sum of 17 units Omani = Total MOH Omani,333,336,MISMATCH
+4-10,Pharmacists: sum of 17 units total = Total MOH column,1135,1134,MISMATCH
+4-10,Pharmacists: sum of 17 units Omani = Total MOH Omani,1105,1104,MISMATCH
+4-10,Nurses: sum of 17 units total = Total MOH column,17414,17416,MISMATCH
+4-10,Nurses: sum of 17 units Omani = Total MOH Omani,10231,10235,MISMATCH
+4-10,Health Assistants: sum of 17 units total = Total MOH column,1307,1308,MISMATCH
+4-10,Health Assistants: sum of 17 units Omani = Total MOH Omani,1306,1307,MISMATCH
+4-10,Physiotherapists: sum of 17 units total = Total MOH column,412,412,OK
+4-10,Physiotherapists: sum of 17 units Omani = Total MOH Omani,267,268,MISMATCH
+4-10,Sanitary Inspectors/Supervisors: sum of 17 units total = Total MOH column,148,148,OK
+4-10,Sanitary Inspectors/Supervisors: sum of 17 units Omani = Total MOH Omani,116,116,OK
+4-10,Radiographers / X-Ray Technicians: sum of 17 units total = Total MOH column,885,884,MISMATCH
+4-10,Radiographers / X-Ray Technicians: sum of 17 units Omani = Total MOH Omani,550,550,OK
+4-10,Laboratory Technicians: sum of 17 units total = Total MOH column,1895,1898,MISMATCH
+4-10,Laboratory Technicians: sum of 17 units Omani = Total MOH Omani,1295,1296,MISMATCH
+4-10,Asst. Pharmacists: sum of 17 units total = Total MOH column,1155,1155,OK
+4-10,Asst. Pharmacists: sum of 17 units Omani = Total MOH Omani,1047,1047,OK
+4-10,Medical Orderlies: sum of 17 units total = Total MOH column,1880,1879,MISMATCH
+4-10,Medical Orderlies: sum of 17 units Omani = Total MOH Omani,1880,1879,MISMATCH
+4-10,All Other Para-Medical Staff: sum of 17 units total = Total MOH column,2287,2294,MISMATCH
+4-10,All Other Para-Medical Staff: sum of 17 units Omani = Total MOH Omani,1904,1908,MISMATCH
+4-10,Other Technical Staff: sum of 17 units total = Total MOH column,692,695,MISMATCH
+4-10,Other Technical Staff: sum of 17 units Omani = Total MOH Omani,664,667,MISMATCH
+4-10,Scientists/Engineers: sum of 17 units total = Total MOH column,396,398,MISMATCH
+4-10,Scientists/Engineers: sum of 17 units Omani = Total MOH Omani,368,370,MISMATCH
+4-10,Technicians: sum of 17 units total = Total MOH column,268,297,MISMATCH
+4-10,Technicians: sum of 17 units Omani = Total MOH Omani,296,297,MISMATCH
+4-10,Other Support Staff: sum of 17 units total = Total MOH column,6697,6724,MISMATCH
+4-10,Other Support Staff: sum of 17 units Omani = Total MOH Omani,6693,6720,MISMATCH
+4-10,White Collar Workers: sum of 17 units total = Total MOH column,4580,4604,MISMATCH
+4-10,White Collar Workers: sum of 17 units Omani = Total MOH Omani,4577,4598,MISMATCH
+4-10,Skilled Labour: sum of 17 units total = Total MOH column,1280,1281,MISMATCH
+4-10,Skilled Labour: sum of 17 units Omani = Total MOH Omani,1279,1280,MISMATCH
+4-10,Unskilled Labour: sum of 17 units total = Total MOH column,837,839,MISMATCH
+4-10,Unskilled Labour: sum of 17 units Omani = Total MOH Omani,837,839,MISMATCH
+4-10,Teachers/Tutors: sum of 17 units total = Total MOH column,40,11,MISMATCH
+4-10,Teachers/Tutors: sum of 17 units Omani = Total MOH Omani,28,9,MISMATCH
+4-10,Total: sum of 17 units total = Total MOH column,44244,44340,MISMATCH
+4-10,Total: sum of 17 units Omani = Total MOH Omani,31155,31239,MISMATCH
+4-10,Muscat Governorate (excl. national hospitals): sum of 16 categories = Total row,3114,3114,OK
+4-10,Muscat Governorate (excl. national hospitals): Consultants+Specialists+GP = Doctors,662,662,OK
+4-10,Al Masarra Hospital: sum of 16 categories = Total row,952,952,OK
+4-10,Al Masarra Hospital: Consultants+Specialists+GP = Doctors,70,70,OK
+4-10,Al Nahdah Hospital: sum of 16 categories = Total row,919,919,OK
+4-10,Al Nahdah Hospital: Consultants+Specialists+GP = Doctors,166,166,OK
+4-10,Khawlah Hospital: sum of 16 categories = Total row,2486,2486,OK
+4-10,Khawlah Hospital: Consultants+Specialists+GP = Doctors,423,423,OK
+4-10,Royal Hospital: sum of 16 categories = Total row,4251,4251,OK
+4-10,Royal Hospital: Consultants+Specialists+GP = Doctors,706,706,OK
+4-10,South Al Batinah: sum of 16 categories = Total row,3233,3233,OK
+4-10,South Al Batinah: Consultants+Specialists+GP = Doctors,568,568,OK
+4-10,North Al Batinah: sum of 16 categories = Total row,5404,5422,MISMATCH
+4-10,North Al Batinah: Consultants+Specialists+GP = Doctors,948,948,OK
+4-10,Ad Dakhliyah: sum of 16 categories = Total row,4640,4640,OK
+4-10,Ad Dakhliyah: Consultants+Specialists+GP = Doctors,758,758,OK
+4-10,Al Buraymi: sum of 16 categories = Total row,1366,1366,OK
+4-10,Al Buraymi: Consultants+Specialists+GP = Doctors,228,228,OK
+4-10,Musandam: sum of 16 categories = Total row,991,991,OK
+4-10,Musandam: Consultants+Specialists+GP = Doctors,172,172,OK
+4-10,Dhofar: sum of 16 categories = Total row,4360,4331,MISMATCH
+4-10,Dhofar: Consultants+Specialists+GP = Doctors,588,588,OK
+4-10,National HQ: sum of 16 categories = Total row,2554,2554,OK
+4-10,National HQ: Consultants+Specialists+GP = Doctors,1087,1087,OK
+4-10,Medical Services: sum of 16 categories = Total row,537,537,OK
+4-10,Medical Services: Consultants+Specialists+GP = Doctors,88,88,OK
+4-10,Al Wusta: sum of 16 categories = Total row,768,768,OK
+4-10,Al Wusta: Consultants+Specialists+GP = Doctors,88,88,OK
+4-10,Adh Dhahirah: sum of 16 categories = Total row,2540,2540,OK
+4-10,Adh Dhahirah: Consultants+Specialists+GP = Doctors,380,380,OK
+4-10,North Ash Sharqiyah: sum of 16 categories = Total row,2699,2699,OK
+4-10,North Ash Sharqiyah: Consultants+Specialists+GP = Doctors,405,405,OK
+4-10,South Ash Sharqiyah: sum of 16 categories = Total row,3441,3441,OK
+4-10,South Ash Sharqiyah: Consultants+Specialists+GP = Doctors,501,501,OK
+4-10,Total MOH: sum of 16 categories = Total row,44340,44340,OK
+4-10,Total MOH: Consultants+Specialists+GP = Doctors,7910,7910,OK
+4-10,Technicians / National HQ: Omani <= Total,31,3,MISMATCH
+4-10,cells with Omani > Total (listed above),1,0,MISMATCH
+4-11,Hayma: sum of 16 categories = Total,132,132,OK
+4-11,Hayma: Consultants+Specialists+GP = Doctors,25,25,OK
+4-11,Khasab: sum of 16 categories = Total,295,295,OK
+4-11,Khasab: Consultants+Specialists+GP = Doctors,63,63,OK
+4-11,Al Buraymi: sum of 16 categories = Total,702,702,OK
+4-11,Al Buraymi: Consultants+Specialists+GP = Doctors,146,146,OK
+4-11,Ibri: sum of 16 categories = Total,1082,1110,MISMATCH
+4-11,Ibri: Consultants+Specialists+GP = Doctors,204,204,OK
+4-11,Ar Rustaq: sum of 16 categories = Total,1226,1226,OK
+4-11,Ar Rustaq: Consultants+Specialists+GP = Doctors,237,237,OK
+4-11,Sohar: sum of 16 categories = Total,2165,2165,OK
+4-11,Sohar: Consultants+Specialists+GP = Doctors,397,397,OK
+4-11,Sur: sum of 16 categories = Total,877,877,OK
+4-11,Sur: Consultants+Specialists+GP = Doctors,134,134,OK
+4-11,Ibra: sum of 16 categories = Total,913,913,OK
+4-11,Ibra: Consultants+Specialists+GP = Doctors,179,179,OK
+4-11,Nizwa: sum of 16 categories = Total,1882,1882,OK
+4-11,Nizwa: Consultants+Specialists+GP = Doctors,342,342,OK
+4-11,Sultan Qaboos (Salalah): sum of 16 categories = Total,1986,1986,OK
+4-11,Sultan Qaboos (Salalah): Consultants+Specialists+GP = Doctors,330,330,OK
+4-12,Saham: sum of categories = Total,106,106,OK
+4-12,Saham: Consultants+Specialists+GP = Doctors,7,7,OK
+4-12,Jaalan Bani Bu Ali (JBB Ali): sum of categories = Total,453,453,OK
+4-12,Jaalan Bani Bu Ali (JBB Ali): Consultants+Specialists+GP = Doctors,68,68,OK
+4-12,Sinaw: sum of categories = Total,487,487,OK
+4-12,Sinaw: Consultants+Specialists+GP = Doctors,89,89,OK
+4-12,Samail: sum of categories = Total,324,324,OK
+4-12,Samail: Consultants+Specialists+GP = Doctors,41,41,OK
+4-12,Bahla: sum of categories = Total,250,250,OK
+4-12,Bahla: Consultants+Specialists+GP = Doctors,21,21,OK
+4-12,Al Mazyunah: sum of categories = Total,185,185,OK
+4-12,Al Mazyunah: Consultants+Specialists+GP = Doctors,27,27,OK
+4-13,Total: sum of 29 specialties total = Grand Total row,3503,3518,MISMATCH
+4-13,Total: sum of specialties Omani = Grand Total row Omani,1561,1561,OK
+4-13,Al Wusta: sum of 29 specialties total = Grand Total row,15,15,OK
+4-13,Al Wusta: sum of specialties Omani = Grand Total row Omani,4,4,OK
+4-13,Adh Dhahirah: sum of 29 specialties total = Grand Total row,378,380,MISMATCH
+4-13,Adh Dhahirah: sum of specialties Omani = Grand Total row Omani,115,115,OK
+4-13,North Ash Sharqiyah: sum of 29 specialties total = Grand Total row,159,160,MISMATCH
+4-13,North Ash Sharqiyah: sum of specialties Omani = Grand Total row Omani,40,40,OK
+4-13,South Ash Sharqiyah: sum of 29 specialties total = Grand Total row,176,180,MISMATCH
+4-13,South Ash Sharqiyah: sum of specialties Omani = Grand Total row Omani,34,34,OK
+4-13,South Al Batinah: sum of 29 specialties total = Grand Total row,216,218,MISMATCH
+4-13,South Al Batinah: sum of specialties Omani = Grand Total row Omani,91,91,OK
+4-13,North Al Batinah: sum of 29 specialties total = Grand Total row,388,389,MISMATCH
+4-13,North Al Batinah: sum of specialties Omani = Grand Total row Omani,149,149,OK
+4-13,Ad Dakhliyah: sum of 29 specialties total = Grand Total row,358,360,MISMATCH
+4-13,Ad Dakhliyah: sum of specialties Omani = Grand Total row Omani,149,149,OK
+4-13,Al Buraymi: sum of 29 specialties total = Grand Total row,99,99,OK
+4-13,Al Buraymi: sum of specialties Omani = Grand Total row Omani,32,32,OK
+4-13,Musandam: sum of 29 specialties total = Grand Total row,65,65,OK
+4-13,Musandam: sum of specialties Omani = Grand Total row Omani,16,16,OK
+4-13,Dhofar: sum of 29 specialties total = Grand Total row,242,243,MISMATCH
+4-13,Dhofar: sum of specialties Omani = Grand Total row Omani,56,56,OK
+4-13,Muscat: sum of 29 specialties total = Grand Total row,188,188,OK
+4-13,Muscat: sum of specialties Omani = Grand Total row Omani,148,148,OK
+4-13,Al Masarra Hospital: sum of 29 specialties total = Grand Total row,55,55,OK
+4-13,Al Masarra Hospital: sum of specialties Omani = Grand Total row Omani,34,34,OK
+4-13,Al Nahdah Hospital: sum of 29 specialties total = Grand Total row,238,238,OK
+4-13,Al Nahdah Hospital: sum of specialties Omani = Grand Total row Omani,165,165,OK
+4-13,Khawlah Hospital: sum of 29 specialties total = Grand Total row,301,301,OK
+4-13,Khawlah Hospital: sum of specialties Omani = Grand Total row Omani,127,127,OK
+4-13,Royal Hospital: sum of 29 specialties total = Grand Total row,541,541,OK
+4-13,Royal Hospital: sum of specialties Omani = Grand Total row Omani,324,324,OK
+4-13,National HQ: sum of 29 specialties total = Grand Total row,84,86,MISMATCH
+4-13,National HQ: sum of specialties Omani = Grand Total row Omani,77,77,OK
+4-13,"specialty rows where unit sums differ from Total column, or Omani > Total (listed above)",0,0,OK
+4-13 vs 4-10,Total: Grand Total (4-13) = Consultants+Specialists (4-10),3518,3267,MISMATCH
+4-13 vs 4-10,Total: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),1561,1494,MISMATCH
+4-13 vs 4-10,Al Wusta: Grand Total (4-13) = Consultants+Specialists (4-10),15,15,OK
+4-13 vs 4-10,Al Wusta: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),4,4,OK
+4-13 vs 4-10,Adh Dhahirah: Grand Total (4-13) = Consultants+Specialists (4-10),380,145,MISMATCH
+4-13 vs 4-10,Adh Dhahirah: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),115,59,MISMATCH
+4-13 vs 4-10,North Ash Sharqiyah: Grand Total (4-13) = Consultants+Specialists (4-10),160,160,OK
+4-13 vs 4-10,North Ash Sharqiyah: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),40,40,OK
+4-13 vs 4-10,South Ash Sharqiyah: Grand Total (4-13) = Consultants+Specialists (4-10),180,180,OK
+4-13 vs 4-10,South Ash Sharqiyah: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),34,34,OK
+4-13 vs 4-10,South Al Batinah: Grand Total (4-13) = Consultants+Specialists (4-10),218,218,OK
+4-13 vs 4-10,South Al Batinah: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),91,91,OK
+4-13 vs 4-10,North Al Batinah: Grand Total (4-13) = Consultants+Specialists (4-10),389,394,MISMATCH
+4-13 vs 4-10,North Al Batinah: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),149,152,MISMATCH
+4-13 vs 4-10,Ad Dakhliyah: Grand Total (4-13) = Consultants+Specialists (4-10),360,360,OK
+4-13 vs 4-10,Ad Dakhliyah: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),149,149,OK
+4-13 vs 4-10,Al Buraymi: Grand Total (4-13) = Consultants+Specialists (4-10),99,99,OK
+4-13 vs 4-10,Al Buraymi: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),32,32,OK
+4-13 vs 4-10,Musandam: Grand Total (4-13) = Consultants+Specialists (4-10),65,65,OK
+4-13 vs 4-10,Musandam: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),16,16,OK
+4-13 vs 4-10,Dhofar: Grand Total (4-13) = Consultants+Specialists (4-10),243,243,OK
+4-13 vs 4-10,Dhofar: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),56,56,OK
+4-13 vs 4-10,Muscat: Grand Total (4-13) = Consultants+Specialists (4-10),188,188,OK
+4-13 vs 4-10,Muscat: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),148,148,OK
+4-13 vs 4-10,Al Masarra Hospital: Grand Total (4-13) = Consultants+Specialists (4-10),55,55,OK
+4-13 vs 4-10,Al Masarra Hospital: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),34,34,OK
+4-13 vs 4-10,Al Nahdah Hospital: Grand Total (4-13) = Consultants+Specialists (4-10),238,141,MISMATCH
+4-13 vs 4-10,Al Nahdah Hospital: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),165,93,MISMATCH
+4-13 vs 4-10,Khawlah Hospital: Grand Total (4-13) = Consultants+Specialists (4-10),301,301,OK
+4-13 vs 4-10,Khawlah Hospital: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),127,127,OK
+4-13 vs 4-10,Royal Hospital: Grand Total (4-13) = Consultants+Specialists (4-10),541,541,OK
+4-13 vs 4-10,Royal Hospital: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),324,324,OK
+4-13 vs 4-10,National HQ: Grand Total (4-13) = Consultants+Specialists (4-10),86,86,OK
+4-13 vs 4-10,National HQ: Grand Total Omani (4-13) = Omani Consultants+Specialists (4-10),77,77,OK
+4-14,Muscat / Other Para-Medical Staff: sum of wilayats = Governorate Total,227,227,OK
+4-14,Muscat / Asst. Pharmacists: sum of wilayats = Governorate Total,81,81,OK
+4-14,Muscat / Laboratory Technicians: sum of wilayats = Governorate Total,79,79,OK
+4-14,Muscat / Radiographers: sum of wilayats = Governorate Total,35,35,OK
+4-14,Muscat / Physiotherapists: sum of wilayats = Governorate Total,6,6,OK
+4-14,Muscat / Pharmacists: sum of wilayats = Governorate Total,54,54,OK
+4-14,Muscat / Dentists: sum of wilayats = Governorate Total,71,71,OK
+4-14,Muscat / Nurses: sum of wilayats = Governorate Total,556,556,OK
+4-14,Muscat / Doctors: sum of wilayats = Governorate Total,405,405,OK
+4-14,Dhofar / Other Para-Medical Staff: sum of wilayats = Governorate Total,300,300,OK
+4-14,Dhofar / Asst. Pharmacists: sum of wilayats = Governorate Total,67,67,OK
+4-14,Dhofar / Laboratory Technicians: sum of wilayats = Governorate Total,64,64,OK
+4-14,Dhofar / Radiographers: sum of wilayats = Governorate Total,36,36,OK
+4-14,Dhofar / Physiotherapists: sum of wilayats = Governorate Total,10,10,OK
+4-14,Dhofar / Pharmacists: sum of wilayats = Governorate Total,20,20,OK
+4-14,Dhofar / Dentists: sum of wilayats = Governorate Total,26,26,OK
+4-14,Dhofar / Nurses: sum of wilayats = Governorate Total,549,549,OK
+4-14,Dhofar / Doctors: sum of wilayats = Governorate Total,240,240,OK
+4-14,Musandam / Other Para-Medical Staff: sum of wilayats = Governorate Total,124,124,OK
+4-14,Musandam / Asst. Pharmacists: sum of wilayats = Governorate Total,27,27,OK
+4-14,Musandam / Laboratory Technicians: sum of wilayats = Governorate Total,50,50,OK
+4-14,Musandam / Radiographers: sum of wilayats = Governorate Total,26,26,OK
+4-14,Musandam / Physiotherapists: sum of wilayats = Governorate Total,13,13,OK
+4-14,Musandam / Pharmacists: sum of wilayats = Governorate Total,39,39,OK
+4-14,Musandam / Dentists: sum of wilayats = Governorate Total,7,7,OK
+4-14,Musandam / Nurses: sum of wilayats = Governorate Total,250,250,OK
+4-14,Musandam / Doctors: sum of wilayats = Governorate Total,172,172,OK
+4-14,Al Buraymi / Other Para-Medical Staff: sum of wilayats = Governorate Total,112,113,MISMATCH
+4-14,Al Buraymi / Asst. Pharmacists: sum of wilayats = Governorate Total,18,20,MISMATCH
+4-14,Al Buraymi / Laboratory Technicians: sum of wilayats = Governorate Total,39,37,MISMATCH
+4-14,Al Buraymi / Radiographers: sum of wilayats = Governorate Total,5,3,MISMATCH
+4-14,Al Buraymi / Physiotherapists: sum of wilayats = Governorate Total,5,5,OK
+4-14,Al Buraymi / Pharmacists: sum of wilayats = Governorate Total,17,15,MISMATCH
+4-14,Al Buraymi / Dentists: sum of wilayats = Governorate Total,8,7,MISMATCH
+4-14,Al Buraymi / Nurses: sum of wilayats = Governorate Total,158,158,OK
+4-14,Al Buraymi / Doctors: sum of wilayats = Governorate Total,82,82,OK
+4-14,Ad Dakhliyah / Other Para-Medical Staff: sum of wilayats = Governorate Total,125,125,OK
+4-14,Ad Dakhliyah / Asst. Pharmacists: sum of wilayats = Governorate Total,113,113,OK
+4-14,Ad Dakhliyah / Laboratory Technicians: sum of wilayats = Governorate Total,126,126,OK
+4-14,Ad Dakhliyah / Radiographers: sum of wilayats = Governorate Total,47,47,OK
+4-14,Ad Dakhliyah / Physiotherapists: sum of wilayats = Governorate Total,6,6,OK
+4-14,Ad Dakhliyah / Pharmacists: sum of wilayats = Governorate Total,61,61,OK
+4-14,Ad Dakhliyah / Dentists: sum of wilayats = Governorate Total,31,31,OK
+4-14,Ad Dakhliyah / Nurses: sum of wilayats = Governorate Total,631,631,OK
+4-14,Ad Dakhliyah / Doctors: sum of wilayats = Governorate Total,354,354,OK
+4-14,North Al Batinah / Other Para-Medical Staff: sum of wilayats = Governorate Total,136,136,OK
+4-14,North Al Batinah / Asst. Pharmacists: sum of wilayats = Governorate Total,103,103,OK
+4-14,North Al Batinah / Laboratory Technicians: sum of wilayats = Governorate Total,138,138,OK
+4-14,North Al Batinah / Radiographers: sum of wilayats = Governorate Total,71,71,OK
+4-14,North Al Batinah / Physiotherapists: sum of wilayats = Governorate Total,12,12,OK
+4-14,North Al Batinah / Pharmacists: sum of wilayats = Governorate Total,88,88,OK
+4-14,North Al Batinah / Dentists: sum of wilayats = Governorate Total,40,40,OK
+4-14,North Al Batinah / Nurses: sum of wilayats = Governorate Total,1019,1019,OK
+4-14,North Al Batinah / Doctors: sum of wilayats = Governorate Total,504,474,MISMATCH
+4-14,South Al Batinah / Other Para-Medical Staff: sum of wilayats = Governorate Total,244,244,OK
+4-14,South Al Batinah / Asst. Pharmacists: sum of wilayats = Governorate Total,75,75,OK
+4-14,South Al Batinah / Laboratory Technicians: sum of wilayats = Governorate Total,91,91,OK
+4-14,South Al Batinah / Radiographers: sum of wilayats = Governorate Total,35,35,OK
+4-14,South Al Batinah / Physiotherapists: sum of wilayats = Governorate Total,3,3,OK
+4-14,South Al Batinah / Pharmacists: sum of wilayats = Governorate Total,78,78,OK
+4-14,South Al Batinah / Dentists: sum of wilayats = Governorate Total,33,33,OK
+4-14,South Al Batinah / Nurses: sum of wilayats = Governorate Total,595,595,OK
+4-14,South Al Batinah / Doctors: sum of wilayats = Governorate Total,318,318,OK
+4-14,South Ash Sharqiyah / Other Para-Medical Staff: sum of wilayats = Governorate Total,243,243,OK
+4-14,South Ash Sharqiyah / Asst. Pharmacists: sum of wilayats = Governorate Total,60,60,OK
+4-14,South Ash Sharqiyah / Laboratory Technicians: sum of wilayats = Governorate Total,91,91,OK
+4-14,South Ash Sharqiyah / Radiographers: sum of wilayats = Governorate Total,48,48,OK
+4-14,South Ash Sharqiyah / Physiotherapists: sum of wilayats = Governorate Total,17,17,OK
+4-14,South Ash Sharqiyah / Pharmacists: sum of wilayats = Governorate Total,69,69,OK
+4-14,South Ash Sharqiyah / Dentists: sum of wilayats = Governorate Total,28,28,OK
+4-14,South Ash Sharqiyah / Nurses: sum of wilayats = Governorate Total,592,592,OK
+4-14,South Ash Sharqiyah / Doctors: sum of wilayats = Governorate Total,284,284,OK
+4-14,North Ash Sharqiyah / Other Para-Medical Staff: sum of wilayats = Governorate Total,161,161,OK
+4-14,North Ash Sharqiyah / Asst. Pharmacists: sum of wilayats = Governorate Total,56,56,OK
+4-14,North Ash Sharqiyah / Laboratory Technicians: sum of wilayats = Governorate Total,60,60,OK
+4-14,North Ash Sharqiyah / Radiographers: sum of wilayats = Governorate Total,19,19,OK
+4-14,North Ash Sharqiyah / Physiotherapists: sum of wilayats = Governorate Total,3,3,OK
+4-14,North Ash Sharqiyah / Pharmacists: sum of wilayats = Governorate Total,28,28,OK
+4-14,North Ash Sharqiyah / Dentists: sum of wilayats = Governorate Total,15,15,OK
+4-14,North Ash Sharqiyah / Nurses: sum of wilayats = Governorate Total,285,285,OK
+4-14,North Ash Sharqiyah / Doctors: sum of wilayats = Governorate Total,127,127,OK
+4-14,Adh Dhahirah / Other Para-Medical Staff: sum of wilayats = Governorate Total,69,69,OK
+4-14,Adh Dhahirah / Asst. Pharmacists: sum of wilayats = Governorate Total,65,65,OK
+4-14,Adh Dhahirah / Laboratory Technicians: sum of wilayats = Governorate Total,63,63,OK
+4-14,Adh Dhahirah / Radiographers: sum of wilayats = Governorate Total,22,22,OK
+4-14,Adh Dhahirah / Physiotherapists: sum of wilayats = Governorate Total,4,4,OK
+4-14,Adh Dhahirah / Pharmacists: sum of wilayats = Governorate Total,31,31,OK
+4-14,Adh Dhahirah / Dentists: sum of wilayats = Governorate Total,19,19,OK
+4-14,Adh Dhahirah / Nurses: sum of wilayats = Governorate Total,530,530,OK
+4-14,Adh Dhahirah / Doctors: sum of wilayats = Governorate Total,173,173,OK
+4-14,Al Wusta / Other Para-Medical Staff: sum of wilayats = Governorate Total,94,94,OK
+4-14,Al Wusta / Asst. Pharmacists: sum of wilayats = Governorate Total,36,36,OK
+4-14,Al Wusta / Laboratory Technicians: sum of wilayats = Governorate Total,34,34,OK
+4-14,Al Wusta / Radiographers: sum of wilayats = Governorate Total,16,16,OK
+4-14,Al Wusta / Physiotherapists: sum of wilayats = Governorate Total,3,3,OK
+4-14,Al Wusta / Pharmacists: sum of wilayats = Governorate Total,18,18,OK
+4-14,Al Wusta / Dentists: sum of wilayats = Governorate Total,7,7,OK
+4-14,Al Wusta / Nurses: sum of wilayats = Governorate Total,181,181,OK
+4-14,Al Wusta / Doctors: sum of wilayats = Governorate Total,81,81,OK
+4-14 vs 4-10,Muscat / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],405,662,INFO
+4-14 vs 4-10,Muscat / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],556,1029,INFO
+4-14 vs 4-10,Muscat / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],71,59,INFO
+4-14 vs 4-10,Muscat / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],54,87,INFO
+4-14 vs 4-10,Muscat / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],6,20,INFO
+4-14 vs 4-10,Muscat / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],35,54,INFO
+4-14 vs 4-10,Muscat / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],79,138,INFO
+4-14 vs 4-10,Muscat / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],81,122,INFO
+4-14 vs 4-10,Dhofar / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],240,588,INFO
+4-14 vs 4-10,Dhofar / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],549,1690,INFO
+4-14 vs 4-10,Dhofar / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],26,33,INFO
+4-14 vs 4-10,Dhofar / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],20,68,INFO
+4-14 vs 4-10,Dhofar / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],10,35,INFO
+4-14 vs 4-10,Dhofar / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],36,91,INFO
+4-14 vs 4-10,Dhofar / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],64,152,INFO
+4-14 vs 4-10,Dhofar / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],67,129,INFO
+4-14 vs 4-10,Musandam / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],172,172,INFO
+4-14 vs 4-10,Musandam / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],250,250,INFO
+4-14 vs 4-10,Musandam / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],7,7,INFO
+4-14 vs 4-10,Musandam / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],39,39,INFO
+4-14 vs 4-10,Musandam / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],13,13,INFO
+4-14 vs 4-10,Musandam / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],26,26,INFO
+4-14 vs 4-10,Musandam / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],50,50,INFO
+4-14 vs 4-10,Musandam / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],27,27,INFO
+4-14 vs 4-10,Al Buraymi / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],82,228,INFO
+4-14 vs 4-10,Al Buraymi / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],158,461,INFO
+4-14 vs 4-10,Al Buraymi / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],7,13,INFO
+4-14 vs 4-10,Al Buraymi / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],15,32,INFO
+4-14 vs 4-10,Al Buraymi / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],5,18,INFO
+4-14 vs 4-10,Al Buraymi / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],3,27,INFO
+4-14 vs 4-10,Al Buraymi / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],37,70,INFO
+4-14 vs 4-10,Al Buraymi / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],20,31,INFO
+4-14 vs 4-10,Ad Dakhliyah / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],354,758,INFO
+4-14 vs 4-10,Ad Dakhliyah / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],631,1916,INFO
+4-14 vs 4-10,Ad Dakhliyah / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],31,31,INFO
+4-14 vs 4-10,Ad Dakhliyah / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],61,111,INFO
+4-14 vs 4-10,Ad Dakhliyah / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],6,47,INFO
+4-14 vs 4-10,Ad Dakhliyah / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],47,94,INFO
+4-14 vs 4-10,Ad Dakhliyah / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],126,198,INFO
+4-14 vs 4-10,Ad Dakhliyah / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],113,140,INFO
+4-14 vs 4-10,North Al Batinah / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],474,948,INFO
+4-14 vs 4-10,North Al Batinah / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],1019,2436,INFO
+4-14 vs 4-10,North Al Batinah / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],40,45,INFO
+4-14 vs 4-10,North Al Batinah / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],88,128,INFO
+4-14 vs 4-10,North Al Batinah / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],12,44,INFO
+4-14 vs 4-10,North Al Batinah / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],71,107,INFO
+4-14 vs 4-10,North Al Batinah / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],138,203,INFO
+4-14 vs 4-10,North Al Batinah / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],103,133,INFO
+4-14 vs 4-10,South Al Batinah / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],318,568,INFO
+4-14 vs 4-10,South Al Batinah / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],595,1297,INFO
+4-14 vs 4-10,South Al Batinah / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],33,34,INFO
+4-14 vs 4-10,South Al Batinah / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],78,103,INFO
+4-14 vs 4-10,South Al Batinah / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],3,18,INFO
+4-14 vs 4-10,South Al Batinah / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],35,60,INFO
+4-14 vs 4-10,South Al Batinah / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],91,133,INFO
+4-14 vs 4-10,South Al Batinah / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],75,96,INFO
+4-14 vs 4-10,South Ash Sharqiyah / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],284,501,INFO
+4-14 vs 4-10,South Ash Sharqiyah / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],592,1347,INFO
+4-14 vs 4-10,South Ash Sharqiyah / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],28,30,INFO
+4-14 vs 4-10,South Ash Sharqiyah / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],69,98,INFO
+4-14 vs 4-10,South Ash Sharqiyah / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],17,38,INFO
+4-14 vs 4-10,South Ash Sharqiyah / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],48,93,INFO
+4-14 vs 4-10,South Ash Sharqiyah / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],91,161,INFO
+4-14 vs 4-10,South Ash Sharqiyah / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],60,82,INFO
+4-14 vs 4-10,North Ash Sharqiyah / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],127,405,INFO
+4-14 vs 4-10,North Ash Sharqiyah / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],285,1028,INFO
+4-14 vs 4-10,North Ash Sharqiyah / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],15,23,INFO
+4-14 vs 4-10,North Ash Sharqiyah / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],28,67,INFO
+4-14 vs 4-10,North Ash Sharqiyah / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],3,29,INFO
+4-14 vs 4-10,North Ash Sharqiyah / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],19,57,INFO
+4-14 vs 4-10,North Ash Sharqiyah / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],60,114,INFO
+4-14 vs 4-10,North Ash Sharqiyah / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],56,95,INFO
+4-14 vs 4-10,Adh Dhahirah / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],173,380,INFO
+4-14 vs 4-10,Adh Dhahirah / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],530,1064,INFO
+4-14 vs 4-10,Adh Dhahirah / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],19,23,INFO
+4-14 vs 4-10,Adh Dhahirah / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],31,48,INFO
+4-14 vs 4-10,Adh Dhahirah / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],4,22,INFO
+4-14 vs 4-10,Adh Dhahirah / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],22,52,INFO
+4-14 vs 4-10,Adh Dhahirah / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],63,105,INFO
+4-14 vs 4-10,Adh Dhahirah / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],65,88,INFO
+4-14 vs 4-10,Al Wusta / Doctors: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],81,88,INFO
+4-14 vs 4-10,Al Wusta / Nurses: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],181,195,INFO
+4-14 vs 4-10,Al Wusta / Dentists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],7,7,INFO
+4-14 vs 4-10,Al Wusta / Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],18,19,INFO
+4-14 vs 4-10,Al Wusta / Physiotherapists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],3,3,INFO
+4-14 vs 4-10,Al Wusta / Radiographers: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],16,16,INFO
+4-14 vs 4-10,Al Wusta / Laboratory Technicians: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],34,34,INFO
+4-14 vs 4-10,Al Wusta / Asst. Pharmacists: PHC-level number (4-14) vs all-MOH number in governorate (4-10) [informational: 4-14 is a subset],36,37,INFO
+4-15,row identities failing (listed above),0,0,OK
+4-15,Total: sum of main categories = GRAND TOTAL,2116,2116,OK
+4-15,Non-Omani total: sum of main categories = GRAND TOTAL,825,825,OK
+4-15,Omani total: sum of main categories = GRAND TOTAL,1291,1291,OK
+4-16,Staff Nurses: NonOmani F+M=NonOmani total (blank cells as 0),247,0,MISMATCH
+4-16,Staff Nurses: Omani F+M=Omani total (blank cells as 0),97,0,MISMATCH
+4-16,Staff Nurses: NonOmani+Omani=Total (blank cells as 0),0,344,MISMATCH
+4-16,All Other Para-Medical Staff: NonOmani F+M=NonOmani total (blank cells as 0),25,0,MISMATCH
+4-16,All Other Para-Medical Staff: Omani F+M=Omani total (blank cells as 0),23,1,MISMATCH
+4-16,All Other Para-Medical Staff: NonOmani+Omani=Total (blank cells as 0),1,48,MISMATCH
+4-16,Other Support Staff: NonOmani F+M=NonOmani total (blank cells as 0),4,0,MISMATCH
+4-16,Other Support Staff: Omani F+M=Omani total (blank cells as 0),170,2,MISMATCH
+4-16,Other Support Staff: NonOmani+Omani=Total (blank cells as 0),2,174,MISMATCH
+4-16,White Collar Workers: NonOmani F+M=NonOmani total (blank cells as 0),4,0,MISMATCH
+4-16,White Collar Workers: Omani F+M=Omani total (blank cells as 0),168,0,MISMATCH
+4-16,White Collar Workers: NonOmani+Omani=Total (blank cells as 0),0,172,MISMATCH
+4-16,row identities failing (listed above),12,0,MISMATCH
+4-16,Total: sum of main categories = GRAND TOTAL,1086,1086,OK
+4-16,Non-Omani total: sum of main categories = GRAND TOTAL,365,641,MISMATCH
+4-16,Omani total: sum of main categories = GRAND TOTAL,158,445,MISMATCH

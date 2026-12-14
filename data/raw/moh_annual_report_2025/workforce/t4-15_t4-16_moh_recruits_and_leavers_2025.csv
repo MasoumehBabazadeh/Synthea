@@ -1,0 +1,406 @@
+table_no,pdf_page,report_page,coverage,year,flow,category_code,category,parent_code,nationality,sex,number
+4-15,157,4-34,MOH only,2025,new recruits in 2025,1,Health Administrators,,All,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,1,Health Administrators,,All,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,1,Health Administrators,,All,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,1,Health Administrators,,Non-Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,1,Health Administrators,,Non-Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,1,Health Administrators,,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,1,Health Administrators,,Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,1,Health Administrators,,Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,1,Health Administrators,,Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2,Doctors,,All,All,670
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2,Doctors,,All,Female,397
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2,Doctors,,All,Male,273
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2,Doctors,,Non-Omani,All,376
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2,Doctors,,Non-Omani,Female,166
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2,Doctors,,Non-Omani,Male,210
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2,Doctors,,Omani,All,294
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2,Doctors,,Omani,Female,231
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2,Doctors,,Omani,Male,63
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.1,Consultants,2,All,All,22
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.1,Consultants,2,All,Female,7
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.1,Consultants,2,All,Male,15
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.1,Consultants,2,Non-Omani,All,19
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.1,Consultants,2,Non-Omani,Female,5
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.1,Consultants,2,Non-Omani,Male,14
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.1,Consultants,2,Omani,All,3
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.1,Consultants,2,Omani,Female,2
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.1,Consultants,2,Omani,Male,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.2,Specialists,2,All,All,131
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.2,Specialists,2,All,Female,42
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.2,Specialists,2,All,Male,89
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.2,Specialists,2,Non-Omani,All,131
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.2,Specialists,2,Non-Omani,Female,42
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.2,Specialists,2,Non-Omani,Male,89
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.2,Specialists,2,Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.2,Specialists,2,Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.2,Specialists,2,Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.3,Medical Officers (General Practitioners),2,All,All,517
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.3,Medical Officers (General Practitioners),2,All,Female,348
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.3,Medical Officers (General Practitioners),2,All,Male,169
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.3,Medical Officers (General Practitioners),2,Non-Omani,All,226
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.3,Medical Officers (General Practitioners),2,Non-Omani,Female,119
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.3,Medical Officers (General Practitioners),2,Non-Omani,Male,107
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.3,Medical Officers (General Practitioners),2,Omani,All,291
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.3,Medical Officers (General Practitioners),2,Omani,Female,229
+4-15,157,4-34,MOH only,2025,new recruits in 2025,2.3,Medical Officers (General Practitioners),2,Omani,Male,62
+4-15,157,4-34,MOH only,2025,new recruits in 2025,3,Dentists,,All,All,18
+4-15,157,4-34,MOH only,2025,new recruits in 2025,3,Dentists,,All,Female,18
+4-15,157,4-34,MOH only,2025,new recruits in 2025,3,Dentists,,All,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,3,Dentists,,Non-Omani,All,2
+4-15,157,4-34,MOH only,2025,new recruits in 2025,3,Dentists,,Non-Omani,Female,2
+4-15,157,4-34,MOH only,2025,new recruits in 2025,3,Dentists,,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,3,Dentists,,Omani,All,16
+4-15,157,4-34,MOH only,2025,new recruits in 2025,3,Dentists,,Omani,Female,16
+4-15,157,4-34,MOH only,2025,new recruits in 2025,3,Dentists,,Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,4,Pharmacists,,All,All,31
+4-15,157,4-34,MOH only,2025,new recruits in 2025,4,Pharmacists,,All,Female,27
+4-15,157,4-34,MOH only,2025,new recruits in 2025,4,Pharmacists,,All,Male,4
+4-15,157,4-34,MOH only,2025,new recruits in 2025,4,Pharmacists,,Non-Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,4,Pharmacists,,Non-Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,4,Pharmacists,,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,4,Pharmacists,,Omani,All,31
+4-15,157,4-34,MOH only,2025,new recruits in 2025,4,Pharmacists,,Omani,Female,27
+4-15,157,4-34,MOH only,2025,new recruits in 2025,4,Pharmacists,,Omani,Male,4
+4-15,157,4-34,MOH only,2025,new recruits in 2025,5,Staff Nurses,,All,All,820
+4-15,157,4-34,MOH only,2025,new recruits in 2025,5,Staff Nurses,,All,Female,701
+4-15,157,4-34,MOH only,2025,new recruits in 2025,5,Staff Nurses,,All,Male,119
+4-15,157,4-34,MOH only,2025,new recruits in 2025,5,Staff Nurses,,Non-Omani,All,309
+4-15,157,4-34,MOH only,2025,new recruits in 2025,5,Staff Nurses,,Non-Omani,Female,252
+4-15,157,4-34,MOH only,2025,new recruits in 2025,5,Staff Nurses,,Non-Omani,Male,57
+4-15,157,4-34,MOH only,2025,new recruits in 2025,5,Staff Nurses,,Omani,All,511
+4-15,157,4-34,MOH only,2025,new recruits in 2025,5,Staff Nurses,,Omani,Female,449
+4-15,157,4-34,MOH only,2025,new recruits in 2025,5,Staff Nurses,,Omani,Male,62
+4-15,157,4-34,MOH only,2025,new recruits in 2025,6,Health Assistants,,All,All,20
+4-15,157,4-34,MOH only,2025,new recruits in 2025,6,Health Assistants,,All,Female,12
+4-15,157,4-34,MOH only,2025,new recruits in 2025,6,Health Assistants,,All,Male,8
+4-15,157,4-34,MOH only,2025,new recruits in 2025,6,Health Assistants,,Non-Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,6,Health Assistants,,Non-Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,6,Health Assistants,,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,6,Health Assistants,,Omani,All,20
+4-15,157,4-34,MOH only,2025,new recruits in 2025,6,Health Assistants,,Omani,Female,12
+4-15,157,4-34,MOH only,2025,new recruits in 2025,6,Health Assistants,,Omani,Male,8
+4-15,157,4-34,MOH only,2025,new recruits in 2025,7,Physiotherapists,,All,All,4
+4-15,157,4-34,MOH only,2025,new recruits in 2025,7,Physiotherapists,,All,Female,2
+4-15,157,4-34,MOH only,2025,new recruits in 2025,7,Physiotherapists,,All,Male,2
+4-15,157,4-34,MOH only,2025,new recruits in 2025,7,Physiotherapists,,Non-Omani,All,4
+4-15,157,4-34,MOH only,2025,new recruits in 2025,7,Physiotherapists,,Non-Omani,Female,2
+4-15,157,4-34,MOH only,2025,new recruits in 2025,7,Physiotherapists,,Non-Omani,Male,2
+4-15,157,4-34,MOH only,2025,new recruits in 2025,7,Physiotherapists,,Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,7,Physiotherapists,,Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,7,Physiotherapists,,Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,9,Radiographers / X-Ray Technicians,,All,All,45
+4-15,157,4-34,MOH only,2025,new recruits in 2025,9,Radiographers / X-Ray Technicians,,All,Female,14
+4-15,157,4-34,MOH only,2025,new recruits in 2025,9,Radiographers / X-Ray Technicians,,All,Male,31
+4-15,157,4-34,MOH only,2025,new recruits in 2025,9,Radiographers / X-Ray Technicians,,Non-Omani,All,45
+4-15,157,4-34,MOH only,2025,new recruits in 2025,9,Radiographers / X-Ray Technicians,,Non-Omani,Female,14
+4-15,157,4-34,MOH only,2025,new recruits in 2025,9,Radiographers / X-Ray Technicians,,Non-Omani,Male,31
+4-15,157,4-34,MOH only,2025,new recruits in 2025,9,Radiographers / X-Ray Technicians,,Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,9,Radiographers / X-Ray Technicians,,Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,9,Radiographers / X-Ray Technicians,,Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,10,Laboratory Technicians,,All,All,45
+4-15,157,4-34,MOH only,2025,new recruits in 2025,10,Laboratory Technicians,,All,Female,26
+4-15,157,4-34,MOH only,2025,new recruits in 2025,10,Laboratory Technicians,,All,Male,19
+4-15,157,4-34,MOH only,2025,new recruits in 2025,10,Laboratory Technicians,,Non-Omani,All,44
+4-15,157,4-34,MOH only,2025,new recruits in 2025,10,Laboratory Technicians,,Non-Omani,Female,26
+4-15,157,4-34,MOH only,2025,new recruits in 2025,10,Laboratory Technicians,,Non-Omani,Male,18
+4-15,157,4-34,MOH only,2025,new recruits in 2025,10,Laboratory Technicians,,Omani,All,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,10,Laboratory Technicians,,Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,10,Laboratory Technicians,,Omani,Male,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,11,Asst. Pharmacists,,All,All,5
+4-15,157,4-34,MOH only,2025,new recruits in 2025,11,Asst. Pharmacists,,All,Female,4
+4-15,157,4-34,MOH only,2025,new recruits in 2025,11,Asst. Pharmacists,,All,Male,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,11,Asst. Pharmacists,,Non-Omani,All,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,11,Asst. Pharmacists,,Non-Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,11,Asst. Pharmacists,,Non-Omani,Male,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,11,Asst. Pharmacists,,Omani,All,4
+4-15,157,4-34,MOH only,2025,new recruits in 2025,11,Asst. Pharmacists,,Omani,Female,4
+4-15,157,4-34,MOH only,2025,new recruits in 2025,11,Asst. Pharmacists,,Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,12,Medical Orderlies,,All,All,49
+4-15,157,4-34,MOH only,2025,new recruits in 2025,12,Medical Orderlies,,All,Female,22
+4-15,157,4-34,MOH only,2025,new recruits in 2025,12,Medical Orderlies,,All,Male,27
+4-15,157,4-34,MOH only,2025,new recruits in 2025,12,Medical Orderlies,,Non-Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,12,Medical Orderlies,,Non-Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,12,Medical Orderlies,,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,12,Medical Orderlies,,Omani,All,49
+4-15,157,4-34,MOH only,2025,new recruits in 2025,12,Medical Orderlies,,Omani,Female,22
+4-15,157,4-34,MOH only,2025,new recruits in 2025,12,Medical Orderlies,,Omani,Male,27
+4-15,157,4-34,MOH only,2025,new recruits in 2025,13,All Other Para-Medical Staff,,All,All,210
+4-15,157,4-34,MOH only,2025,new recruits in 2025,13,All Other Para-Medical Staff,,All,Female,159
+4-15,157,4-34,MOH only,2025,new recruits in 2025,13,All Other Para-Medical Staff,,All,Male,51
+4-15,157,4-34,MOH only,2025,new recruits in 2025,13,All Other Para-Medical Staff,,Non-Omani,All,43
+4-15,157,4-34,MOH only,2025,new recruits in 2025,13,All Other Para-Medical Staff,,Non-Omani,Female,17
+4-15,157,4-34,MOH only,2025,new recruits in 2025,13,All Other Para-Medical Staff,,Non-Omani,Male,26
+4-15,157,4-34,MOH only,2025,new recruits in 2025,13,All Other Para-Medical Staff,,Omani,All,167
+4-15,157,4-34,MOH only,2025,new recruits in 2025,13,All Other Para-Medical Staff,,Omani,Female,142
+4-15,157,4-34,MOH only,2025,new recruits in 2025,13,All Other Para-Medical Staff,,Omani,Male,25
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14,Other Technical Staff,,All,All,47
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14,Other Technical Staff,,All,Female,17
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14,Other Technical Staff,,All,Male,30
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14,Other Technical Staff,,Non-Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14,Other Technical Staff,,Non-Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14,Other Technical Staff,,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14,Other Technical Staff,,Omani,All,47
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14,Other Technical Staff,,Omani,Female,17
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14,Other Technical Staff,,Omani,Male,30
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.1,Scientists/Engineers,14,All,All,38
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.1,Scientists/Engineers,14,All,Female,15
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.1,Scientists/Engineers,14,All,Male,23
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.1,Scientists/Engineers,14,Non-Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.1,Scientists/Engineers,14,Non-Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.1,Scientists/Engineers,14,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.1,Scientists/Engineers,14,Omani,All,38
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.1,Scientists/Engineers,14,Omani,Female,15
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.1,Scientists/Engineers,14,Omani,Male,23
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.2,Technicians,14,All,All,9
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.2,Technicians,14,All,Female,2
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.2,Technicians,14,All,Male,7
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.2,Technicians,14,Non-Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.2,Technicians,14,Non-Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.2,Technicians,14,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.2,Technicians,14,Omani,All,9
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.2,Technicians,14,Omani,Female,2
+4-15,157,4-34,MOH only,2025,new recruits in 2025,14.2,Technicians,14,Omani,Male,7
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15,Other Support Staff,,All,All,152
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15,Other Support Staff,,All,Female,71
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15,Other Support Staff,,All,Male,81
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15,Other Support Staff,,Non-Omani,All,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15,Other Support Staff,,Non-Omani,Female,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15,Other Support Staff,,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15,Other Support Staff,,Omani,All,151
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15,Other Support Staff,,Omani,Female,70
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15,Other Support Staff,,Omani,Male,81
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.1,White Collar Workers,15,All,All,146
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.1,White Collar Workers,15,All,Female,71
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.1,White Collar Workers,15,All,Male,75
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.1,White Collar Workers,15,Non-Omani,All,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.1,White Collar Workers,15,Non-Omani,Female,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.1,White Collar Workers,15,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.1,White Collar Workers,15,Omani,All,145
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.1,White Collar Workers,15,Omani,Female,70
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.1,White Collar Workers,15,Omani,Male,75
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.2,Skilled Labour,15,All,All,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.2,Skilled Labour,15,All,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.2,Skilled Labour,15,All,Male,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.2,Skilled Labour,15,Non-Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.2,Skilled Labour,15,Non-Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.2,Skilled Labour,15,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.2,Skilled Labour,15,Omani,All,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.2,Skilled Labour,15,Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.2,Skilled Labour,15,Omani,Male,1
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.3,Unskilled Labour,15,All,All,5
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.3,Unskilled Labour,15,All,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.3,Unskilled Labour,15,All,Male,5
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.3,Unskilled Labour,15,Non-Omani,All,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.3,Unskilled Labour,15,Non-Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.3,Unskilled Labour,15,Non-Omani,Male,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.3,Unskilled Labour,15,Omani,All,5
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.3,Unskilled Labour,15,Omani,Female,0
+4-15,157,4-34,MOH only,2025,new recruits in 2025,15.3,Unskilled Labour,15,Omani,Male,5
+4-15,157,4-34,MOH only,2025,new recruits in 2025,,Grand Total,,All,All,2116
+4-15,157,4-34,MOH only,2025,new recruits in 2025,,Grand Total,,All,Female,1470
+4-15,157,4-34,MOH only,2025,new recruits in 2025,,Grand Total,,All,Male,646
+4-15,157,4-34,MOH only,2025,new recruits in 2025,,Grand Total,,Non-Omani,All,825
+4-15,157,4-34,MOH only,2025,new recruits in 2025,,Grand Total,,Non-Omani,Female,480
+4-15,157,4-34,MOH only,2025,new recruits in 2025,,Grand Total,,Non-Omani,Male,345
+4-15,157,4-34,MOH only,2025,new recruits in 2025,,Grand Total,,Omani,All,1291
+4-15,157,4-34,MOH only,2025,new recruits in 2025,,Grand Total,,Omani,Female,990
+4-15,157,4-34,MOH only,2025,new recruits in 2025,,Grand Total,,Omani,Male,301
+4-16,158,4-35,MOH only,2025,left the service in 2025,1,Health Administrators,,All,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,1,Health Administrators,,All,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,1,Health Administrators,,All,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,1,Health Administrators,,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,1,Health Administrators,,Non-Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,1,Health Administrators,,Non-Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,1,Health Administrators,,Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,1,Health Administrators,,Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,1,Health Administrators,,Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,2,Doctors,,All,All,381
+4-16,158,4-35,MOH only,2025,left the service in 2025,2,Doctors,,All,Female,157
+4-16,158,4-35,MOH only,2025,left the service in 2025,2,Doctors,,All,Male,224
+4-16,158,4-35,MOH only,2025,left the service in 2025,2,Doctors,,Non-Omani,All,312
+4-16,158,4-35,MOH only,2025,left the service in 2025,2,Doctors,,Non-Omani,Female,107
+4-16,158,4-35,MOH only,2025,left the service in 2025,2,Doctors,,Non-Omani,Male,205
+4-16,158,4-35,MOH only,2025,left the service in 2025,2,Doctors,,Omani,All,69
+4-16,158,4-35,MOH only,2025,left the service in 2025,2,Doctors,,Omani,Female,50
+4-16,158,4-35,MOH only,2025,left the service in 2025,2,Doctors,,Omani,Male,19
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.1,Consultants,2,All,All,33
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.1,Consultants,2,All,Female,10
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.1,Consultants,2,All,Male,23
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.1,Consultants,2,Non-Omani,All,24
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.1,Consultants,2,Non-Omani,Female,5
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.1,Consultants,2,Non-Omani,Male,19
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.1,Consultants,2,Omani,All,9
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.1,Consultants,2,Omani,Female,5
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.1,Consultants,2,Omani,Male,4
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.2,Specialists,2,All,All,177
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.2,Specialists,2,All,Female,74
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.2,Specialists,2,All,Male,103
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.2,Specialists,2,Non-Omani,All,129
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.2,Specialists,2,Non-Omani,Female,40
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.2,Specialists,2,Non-Omani,Male,89
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.2,Specialists,2,Omani,All,48
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.2,Specialists,2,Omani,Female,34
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.2,Specialists,2,Omani,Male,14
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.3,Medical Officers (General Practitioners),2,All,All,171
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.3,Medical Officers (General Practitioners),2,All,Female,73
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.3,Medical Officers (General Practitioners),2,All,Male,98
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.3,Medical Officers (General Practitioners),2,Non-Omani,All,159
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.3,Medical Officers (General Practitioners),2,Non-Omani,Female,62
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.3,Medical Officers (General Practitioners),2,Non-Omani,Male,97
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.3,Medical Officers (General Practitioners),2,Omani,All,12
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.3,Medical Officers (General Practitioners),2,Omani,Female,11
+4-16,158,4-35,MOH only,2025,left the service in 2025,2.3,Medical Officers (General Practitioners),2,Omani,Male,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,3,Dentists,,All,All,2
+4-16,158,4-35,MOH only,2025,left the service in 2025,3,Dentists,,All,Female,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,3,Dentists,,All,Male,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,3,Dentists,,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,3,Dentists,,Non-Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,3,Dentists,,Non-Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,3,Dentists,,Omani,All,2
+4-16,158,4-35,MOH only,2025,left the service in 2025,3,Dentists,,Omani,Female,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,3,Dentists,,Omani,Male,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,4,Pharmacists,,All,All,9
+4-16,158,4-35,MOH only,2025,left the service in 2025,4,Pharmacists,,All,Female,6
+4-16,158,4-35,MOH only,2025,left the service in 2025,4,Pharmacists,,All,Male,3
+4-16,158,4-35,MOH only,2025,left the service in 2025,4,Pharmacists,,Non-Omani,All,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,4,Pharmacists,,Non-Omani,Female,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,4,Pharmacists,,Non-Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,4,Pharmacists,,Omani,All,8
+4-16,158,4-35,MOH only,2025,left the service in 2025,4,Pharmacists,,Omani,Female,5
+4-16,158,4-35,MOH only,2025,left the service in 2025,4,Pharmacists,,Omani,Male,3
+4-16,158,4-35,MOH only,2025,left the service in 2025,5,Staff Nurses,,All,All,344
+4-16,158,4-35,MOH only,2025,left the service in 2025,5,Staff Nurses,,All,Female,281
+4-16,158,4-35,MOH only,2025,left the service in 2025,5,Staff Nurses,,All,Male,63
+4-16,158,4-35,MOH only,2025,left the service in 2025,5,Staff Nurses,,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,5,Staff Nurses,,Non-Omani,Female,211
+4-16,158,4-35,MOH only,2025,left the service in 2025,5,Staff Nurses,,Non-Omani,Male,36
+4-16,158,4-35,MOH only,2025,left the service in 2025,5,Staff Nurses,,Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,5,Staff Nurses,,Omani,Female,70
+4-16,158,4-35,MOH only,2025,left the service in 2025,5,Staff Nurses,,Omani,Male,27
+4-16,158,4-35,MOH only,2025,left the service in 2025,6,Health Assistants,,All,All,19
+4-16,158,4-35,MOH only,2025,left the service in 2025,6,Health Assistants,,All,Female,7
+4-16,158,4-35,MOH only,2025,left the service in 2025,6,Health Assistants,,All,Male,12
+4-16,158,4-35,MOH only,2025,left the service in 2025,6,Health Assistants,,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,6,Health Assistants,,Non-Omani,Female,
+4-16,158,4-35,MOH only,2025,left the service in 2025,6,Health Assistants,,Non-Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,6,Health Assistants,,Omani,All,19
+4-16,158,4-35,MOH only,2025,left the service in 2025,6,Health Assistants,,Omani,Female,7
+4-16,158,4-35,MOH only,2025,left the service in 2025,6,Health Assistants,,Omani,Male,12
+4-16,158,4-35,MOH only,2025,left the service in 2025,7,Physiotherapists,,All,All,8
+4-16,158,4-35,MOH only,2025,left the service in 2025,7,Physiotherapists,,All,Female,4
+4-16,158,4-35,MOH only,2025,left the service in 2025,7,Physiotherapists,,All,Male,4
+4-16,158,4-35,MOH only,2025,left the service in 2025,7,Physiotherapists,,Non-Omani,All,7
+4-16,158,4-35,MOH only,2025,left the service in 2025,7,Physiotherapists,,Non-Omani,Female,3
+4-16,158,4-35,MOH only,2025,left the service in 2025,7,Physiotherapists,,Non-Omani,Male,4
+4-16,158,4-35,MOH only,2025,left the service in 2025,7,Physiotherapists,,Omani,All,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,7,Physiotherapists,,Omani,Female,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,7,Physiotherapists,,Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,8,Sanitary Inspectors/Supervisors,,All,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,8,Sanitary Inspectors/Supervisors,,All,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,8,Sanitary Inspectors/Supervisors,,All,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,8,Sanitary Inspectors/Supervisors,,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,8,Sanitary Inspectors/Supervisors,,Non-Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,8,Sanitary Inspectors/Supervisors,,Non-Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,8,Sanitary Inspectors/Supervisors,,Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,8,Sanitary Inspectors/Supervisors,,Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,8,Sanitary Inspectors/Supervisors,,Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,9,Radiographers / X-Ray Technicians,,All,All,18
+4-16,158,4-35,MOH only,2025,left the service in 2025,9,Radiographers / X-Ray Technicians,,All,Female,4
+4-16,158,4-35,MOH only,2025,left the service in 2025,9,Radiographers / X-Ray Technicians,,All,Male,14
+4-16,158,4-35,MOH only,2025,left the service in 2025,9,Radiographers / X-Ray Technicians,,Non-Omani,All,11
+4-16,158,4-35,MOH only,2025,left the service in 2025,9,Radiographers / X-Ray Technicians,,Non-Omani,Female,
+4-16,158,4-35,MOH only,2025,left the service in 2025,9,Radiographers / X-Ray Technicians,,Non-Omani,Male,11
+4-16,158,4-35,MOH only,2025,left the service in 2025,9,Radiographers / X-Ray Technicians,,Omani,All,7
+4-16,158,4-35,MOH only,2025,left the service in 2025,9,Radiographers / X-Ray Technicians,,Omani,Female,4
+4-16,158,4-35,MOH only,2025,left the service in 2025,9,Radiographers / X-Ray Technicians,,Omani,Male,3
+4-16,158,4-35,MOH only,2025,left the service in 2025,10,Laboratory Technicians,,All,All,45
+4-16,158,4-35,MOH only,2025,left the service in 2025,10,Laboratory Technicians,,All,Female,25
+4-16,158,4-35,MOH only,2025,left the service in 2025,10,Laboratory Technicians,,All,Male,20
+4-16,158,4-35,MOH only,2025,left the service in 2025,10,Laboratory Technicians,,Non-Omani,All,31
+4-16,158,4-35,MOH only,2025,left the service in 2025,10,Laboratory Technicians,,Non-Omani,Female,16
+4-16,158,4-35,MOH only,2025,left the service in 2025,10,Laboratory Technicians,,Non-Omani,Male,15
+4-16,158,4-35,MOH only,2025,left the service in 2025,10,Laboratory Technicians,,Omani,All,14
+4-16,158,4-35,MOH only,2025,left the service in 2025,10,Laboratory Technicians,,Omani,Female,9
+4-16,158,4-35,MOH only,2025,left the service in 2025,10,Laboratory Technicians,,Omani,Male,5
+4-16,158,4-35,MOH only,2025,left the service in 2025,11,Asst. Pharmacists,,All,All,11
+4-16,158,4-35,MOH only,2025,left the service in 2025,11,Asst. Pharmacists,,All,Female,7
+4-16,158,4-35,MOH only,2025,left the service in 2025,11,Asst. Pharmacists,,All,Male,4
+4-16,158,4-35,MOH only,2025,left the service in 2025,11,Asst. Pharmacists,,Non-Omani,All,3
+4-16,158,4-35,MOH only,2025,left the service in 2025,11,Asst. Pharmacists,,Non-Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,11,Asst. Pharmacists,,Non-Omani,Male,3
+4-16,158,4-35,MOH only,2025,left the service in 2025,11,Asst. Pharmacists,,Omani,All,8
+4-16,158,4-35,MOH only,2025,left the service in 2025,11,Asst. Pharmacists,,Omani,Female,7
+4-16,158,4-35,MOH only,2025,left the service in 2025,11,Asst. Pharmacists,,Omani,Male,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,12,Medical Orderlies,,All,All,27
+4-16,158,4-35,MOH only,2025,left the service in 2025,12,Medical Orderlies,,All,Female,13
+4-16,158,4-35,MOH only,2025,left the service in 2025,12,Medical Orderlies,,All,Male,14
+4-16,158,4-35,MOH only,2025,left the service in 2025,12,Medical Orderlies,,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,12,Medical Orderlies,,Non-Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,12,Medical Orderlies,,Non-Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,12,Medical Orderlies,,Omani,All,27
+4-16,158,4-35,MOH only,2025,left the service in 2025,12,Medical Orderlies,,Omani,Female,13
+4-16,158,4-35,MOH only,2025,left the service in 2025,12,Medical Orderlies,,Omani,Male,14
+4-16,158,4-35,MOH only,2025,left the service in 2025,13,All Other Para-Medical Staff,,All,All,48
+4-16,158,4-35,MOH only,2025,left the service in 2025,13,All Other Para-Medical Staff,,All,Female,20
+4-16,158,4-35,MOH only,2025,left the service in 2025,13,All Other Para-Medical Staff,,All,Male,28
+4-16,158,4-35,MOH only,2025,left the service in 2025,13,All Other Para-Medical Staff,,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,13,All Other Para-Medical Staff,,Non-Omani,Female,13
+4-16,158,4-35,MOH only,2025,left the service in 2025,13,All Other Para-Medical Staff,,Non-Omani,Male,12
+4-16,158,4-35,MOH only,2025,left the service in 2025,13,All Other Para-Medical Staff,,Omani,All,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,13,All Other Para-Medical Staff,,Omani,Female,7
+4-16,158,4-35,MOH only,2025,left the service in 2025,13,All Other Para-Medical Staff,,Omani,Male,16
+4-16,158,4-35,MOH only,2025,left the service in 2025,14,Other Technical Staff,,All,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,14,Other Technical Staff,,All,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,14,Other Technical Staff,,All,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,14,Other Technical Staff,,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,14,Other Technical Staff,,Non-Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,14,Other Technical Staff,,Non-Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,14,Other Technical Staff,,Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,14,Other Technical Staff,,Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,14,Other Technical Staff,,Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15,Other Support Staff,,All,All,174
+4-16,158,4-35,MOH only,2025,left the service in 2025,15,Other Support Staff,,All,Female,44
+4-16,158,4-35,MOH only,2025,left the service in 2025,15,Other Support Staff,,All,Male,130
+4-16,158,4-35,MOH only,2025,left the service in 2025,15,Other Support Staff,,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15,Other Support Staff,,Non-Omani,Female,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,15,Other Support Staff,,Non-Omani,Male,3
+4-16,158,4-35,MOH only,2025,left the service in 2025,15,Other Support Staff,,Omani,All,2
+4-16,158,4-35,MOH only,2025,left the service in 2025,15,Other Support Staff,,Omani,Female,43
+4-16,158,4-35,MOH only,2025,left the service in 2025,15,Other Support Staff,,Omani,Male,127
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.1,White Collar Workers,15,All,All,172
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.1,White Collar Workers,15,All,Female,44
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.1,White Collar Workers,15,All,Male,128
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.1,White Collar Workers,15,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.1,White Collar Workers,15,Non-Omani,Female,1
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.1,White Collar Workers,15,Non-Omani,Male,3
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.1,White Collar Workers,15,Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.1,White Collar Workers,15,Omani,Female,43
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.1,White Collar Workers,15,Omani,Male,125
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.2,Skilled Labour,15,All,All,2
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.2,Skilled Labour,15,All,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.2,Skilled Labour,15,All,Male,2
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.2,Skilled Labour,15,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.2,Skilled Labour,15,Non-Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.2,Skilled Labour,15,Non-Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.2,Skilled Labour,15,Omani,All,2
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.2,Skilled Labour,15,Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.2,Skilled Labour,15,Omani,Male,2
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.3,Unskilled Labour,15,All,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.3,Unskilled Labour,15,All,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.3,Unskilled Labour,15,All,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.3,Unskilled Labour,15,Non-Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.3,Unskilled Labour,15,Non-Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.3,Unskilled Labour,15,Non-Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.3,Unskilled Labour,15,Omani,All,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.3,Unskilled Labour,15,Omani,Female,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,15.3,Unskilled Labour,15,Omani,Male,0
+4-16,158,4-35,MOH only,2025,left the service in 2025,,Grand Total,,All,All,1086
+4-16,158,4-35,MOH only,2025,left the service in 2025,,Grand Total,,All,Female,569
+4-16,158,4-35,MOH only,2025,left the service in 2025,,Grand Total,,All,Male,517
+4-16,158,4-35,MOH only,2025,left the service in 2025,,Grand Total,,Non-Omani,All,641
+4-16,158,4-35,MOH only,2025,left the service in 2025,,Grand Total,,Non-Omani,Female,352
+4-16,158,4-35,MOH only,2025,left the service in 2025,,Grand Total,,Non-Omani,Male,289
+4-16,158,4-35,MOH only,2025,left the service in 2025,,Grand Total,,Omani,All,445
+4-16,158,4-35,MOH only,2025,left the service in 2025,,Grand Total,,Omani,Female,217
+4-16,158,4-35,MOH only,2025,left the service in 2025,,Grand Total,,Omani,Male,228

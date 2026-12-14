@@ -2,6 +2,7 @@
 import csv
 import json
 import os
+from collections import Counter
 from datetime import datetime
 from pathlib import Path
 
@@ -55,6 +56,23 @@ def audit(out: Path):
     providers = list(rows("providers"))
     staff = {r["Id"]: r for r in providers}
     assert len(staff) == len(providers) == len({r["NPI"] for r in providers})
+    # Every encounter is attributed to an MOH institution, a clinic and a listed clinician.
+    sites = {r["Id"]: r for r in rows("organizations")}
+    assert all(r["FACILITY_LEVEL"] for r in sites.values())
+    clinic = {r["ENCOUNTER"]: r for r in rows("encounter_services")}
+    seen = Counter()
+    for e in rows("encounters"):
+        assert e["ORGANIZATION"] in sites and e["Id"] in clinic
+        assert staff[e["PROVIDER"]]["ORGANIZATION"] == e["ORGANIZATION"]
+        assert clinic[e["Id"]]["FACILITY_LEVEL"] == sites[e["ORGANIZATION"]]["FACILITY_LEVEL"]
+        if e["ENCOUNTERCLASS"] in ("inpatient", "emergency"):
+            assert "hospital" in clinic[e["Id"]]["FACILITY_LEVEL"] or e["ENCOUNTERCLASS"] == "emergency"
+        seen[e["PROVIDER"]] += 1
+    assert {k: int(v["ENCOUNTERS"]) for k, v in staff.items() if int(v["ENCOUNTERS"])} == dict(seen)
+    members = list(rows("care_team_members"))
+    assert members and all(m["PROVIDER"] in staff and m["SPECIALITY"] == staff[m["PROVIDER"]]["SPECIALITY"]
+                           for m in members)
+    assert len({m["ROLE"] for m in members}) > 5
     teams = {r["Id"]: r for r in rows("care_teams")}
     orders = {r["Id"]: r for r in rows("referrals")}
     diagnoses = {(r["PATIENT"], r["ENCOUNTER"], r["CODE"]) for r in rows("conditions")}
@@ -71,7 +89,9 @@ def audit(out: Path):
         t = teams[v["TEAM"]]
         assert v["PATIENT"] == e["PATIENT"] == t["PATIENT"] == order["PATIENT"]
         assert v["REASONCODE"] == e["REASONCODE"] == t["CODE"]
-        assert v["PROVIDER"] == e["PROVIDER"] == order["PROVIDER"]
+        assert v["PROVIDER"] == e["PROVIDER"]
+        if order["FIRST_VISIT"] == eid:      # later visits may meet the successor in the post
+            assert order["PROVIDER"] == v["PROVIDER"]
         assert v["ORGANIZATION"] == e["ORGANIZATION"] == staff[v["PROVIDER"]]["ORGANIZATION"]
         assert v["SPECIALITY"] == staff[v["PROVIDER"]]["SPECIALITY"]
         assert t["START"] < v["START"] and (not t["STOP"] or v["START"] < t["STOP"])
@@ -114,11 +134,11 @@ def audit(out: Path):
 def test_native_care(tmp_path):
     out = tmp_path / "native"
     cfg = RunConfig.from_yaml(population=30, clinician_seed=42, seed=42, formats=["all"],
-                              output_dir=str(out), dashboard=False, validate=False)
+                              output_dir=str(out), dashboard=False)
     result = run(cfg)
     assert result["exported_patients"] == result["localization"]["sdoh_patients"] == 30
     assert result["localization"]["pathways"] == 40
-    assert result["localization"]["route_codes"] == 94
+    assert result["localization"]["route_codes"] == 99
     with (out / "csv/sdoh.csv").open() as stream:
         for row in csv.DictReader(stream):
             assert row["NATIONALITY"] == "omani"
@@ -126,8 +146,10 @@ def test_native_care(tmp_path):
                 assert 19 <= int(row["AGE"]) <= 60
     assert result["care"]["missed_visits"] > 0
     roster = result["care"]["roster"]
-    assert abs(roster["gp"] / roster["specialists"] - 4157 / 3068) < 0.01
-    assert abs(roster["nurses"] / (roster["gp"] + roster["specialists"]) - 16837 / 7225) < 0.01
+    assert roster["sites"] == 273 and min(roster.values()) > 0
+    assert result["care"]["network"]["organizations"] <= 273
+    assert result["care_delivery"]["share_mismatch_pp"].keys() == {
+        "clinic_type", "specialist_mix", "institution"}
     assert result["engine"] == json.loads((out / "engine.json").read_text())
     audit(out)
 

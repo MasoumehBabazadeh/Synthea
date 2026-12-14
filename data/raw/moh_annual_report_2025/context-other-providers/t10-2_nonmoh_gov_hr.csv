@@ -1,0 +1,985 @@
+table_no,pdf_page,report_page,year,provider,category,measure,value
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,1 Health Administrators,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,1 Health Administrators,total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,1 Health Administrators,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,1 Health Administrators,non_omani_female,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,1 Health Administrators,non_omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,1 Health Administrators,omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,1 Health Administrators,omani_female,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,1 Health Administrators,omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,1 Health Administrators,pct_omani,67
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,1 Health Administrators,total,9
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,1 Health Administrators,non_omani_total,3
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,1 Health Administrators,non_omani_female,2
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,1 Health Administrators,non_omani_male,1
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,1 Health Administrators,omani_total,6
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,1 Health Administrators,omani_female,6
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,1 Health Administrators,omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2 Doctors,pct_omani,55
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2 Doctors,total,444
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2 Doctors,non_omani_total,201
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2 Doctors,non_omani_female,65
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2 Doctors,non_omani_male,136
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2 Doctors,omani_total,243
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2 Doctors,omani_female,132
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2 Doctors,omani_male,111
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2 Doctors,pct_omani,29
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2 Doctors,total,174
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2 Doctors,non_omani_total,124
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2 Doctors,non_omani_female,54
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2 Doctors,non_omani_male,70
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2 Doctors,omani_total,50
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2 Doctors,omani_female,27
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2 Doctors,omani_male,23
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.1 Consultants,pct_omani,82
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.1 Consultants,total,199
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.1 Consultants,non_omani_total,36
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.1 Consultants,non_omani_female,7
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.1 Consultants,non_omani_male,29
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.1 Consultants,omani_total,163
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.1 Consultants,omani_female,78
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.1 Consultants,omani_male,85
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.1 Consultants,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.1 Consultants,total,71
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.1 Consultants,non_omani_total,35
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.1 Consultants,non_omani_female,8
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.1 Consultants,non_omani_male,27
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.1 Consultants,omani_total,36
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.1 Consultants,omani_female,17
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.1 Consultants,omani_male,19
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.2 Specialists,pct_omani,32
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.2 Specialists,total,188
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.2 Specialists,non_omani_total,127
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.2 Specialists,non_omani_female,40
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.2 Specialists,non_omani_male,87
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.2 Specialists,omani_total,61
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.2 Specialists,omani_female,44
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.2 Specialists,omani_male,17
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.2 Specialists,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.2 Specialists,total,68
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.2 Specialists,non_omani_total,63
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.2 Specialists,non_omani_female,29
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.2 Specialists,non_omani_male,34
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.2 Specialists,omani_total,5
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.2 Specialists,omani_female,4
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.2 Specialists,omani_male,1
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.3 Medical Officers,pct_omani,33
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.3 Medical Officers,total,57
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.3 Medical Officers,non_omani_total,38
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.3 Medical Officers,non_omani_female,18
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.3 Medical Officers,non_omani_male,20
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.3 Medical Officers,omani_total,19
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.3 Medical Officers,omani_female,10
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,2.3 Medical Officers,omani_male,9
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.3 Medical Officers,pct_omani,26
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.3 Medical Officers,total,35
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.3 Medical Officers,non_omani_total,26
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.3 Medical Officers,non_omani_female,17
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.3 Medical Officers,non_omani_male,9
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.3 Medical Officers,omani_total,9
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.3 Medical Officers,omani_female,6
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2.3 Medical Officers,omani_male,3
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,3 Dentists,pct_omani,80
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,3 Dentists,total,15
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,3 Dentists,non_omani_total,3
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,3 Dentists,non_omani_female,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,3 Dentists,non_omani_male,3
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,3 Dentists,omani_total,12
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,3 Dentists,omani_female,5
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,3 Dentists,omani_male,7
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,3 Dentists,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,3 Dentists,total,4
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,3 Dentists,non_omani_total,1
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,3 Dentists,non_omani_female,1
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,3 Dentists,non_omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,3 Dentists,omani_total,3
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,3 Dentists,omani_female,3
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,3 Dentists,omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,4 Pharmacists,pct_omani,84
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,4 Pharmacists,total,107
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,4 Pharmacists,non_omani_total,17
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,4 Pharmacists,non_omani_female,11
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,4 Pharmacists,non_omani_male,6
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,4 Pharmacists,omani_total,90
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,4 Pharmacists,omani_female,67
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,4 Pharmacists,omani_male,23
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,4 Pharmacists,pct_omani,77
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,4 Pharmacists,total,73
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,4 Pharmacists,non_omani_total,17
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,4 Pharmacists,non_omani_female,11
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,4 Pharmacists,non_omani_male,6
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,4 Pharmacists,omani_total,56
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,4 Pharmacists,omani_female,42
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,4 Pharmacists,omani_male,14
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,5 Staff Nurses,pct_omani,45
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,5 Staff Nurses,total,1619
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,5 Staff Nurses,non_omani_total,897
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,5 Staff Nurses,non_omani_female,788
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,5 Staff Nurses,non_omani_male,109
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,5 Staff Nurses,omani_total,722
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,5 Staff Nurses,omani_female,546
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,5 Staff Nurses,omani_male,176
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,5 Staff Nurses,pct_omani,48
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,5 Staff Nurses,total,317
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,5 Staff Nurses,non_omani_total,165
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,5 Staff Nurses,non_omani_female,109
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,5 Staff Nurses,non_omani_male,56
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,5 Staff Nurses,omani_total,152
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,5 Staff Nurses,omani_female,124
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,5 Staff Nurses,omani_male,28
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,6 Medical / Health Assistants,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,6 Medical / Health Assistants,total,2
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,6 Medical / Health Assistants,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,6 Medical / Health Assistants,non_omani_female,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,6 Medical / Health Assistants,non_omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,6 Medical / Health Assistants,omani_total,2
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,6 Medical / Health Assistants,omani_female,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,6 Medical / Health Assistants,omani_male,2
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,6 Medical / Health Assistants,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,6 Medical / Health Assistants,total,12
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,6 Medical / Health Assistants,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,6 Medical / Health Assistants,non_omani_female,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,6 Medical / Health Assistants,non_omani_male,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,6 Medical / Health Assistants,omani_total,12
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,6 Medical / Health Assistants,omani_female,10
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,6 Medical / Health Assistants,omani_male,2
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,7 Physiotherapists,pct_omani,96
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,7 Physiotherapists,total,28
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,7 Physiotherapists,non_omani_total,1
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,7 Physiotherapists,non_omani_female,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,7 Physiotherapists,non_omani_male,1
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,7 Physiotherapists,omani_total,27
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,7 Physiotherapists,omani_female,20
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,7 Physiotherapists,omani_male,7
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,7 Physiotherapists,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,7 Physiotherapists,total,13
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,7 Physiotherapists,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,7 Physiotherapists,non_omani_female,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,7 Physiotherapists,non_omani_male,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,7 Physiotherapists,omani_total,13
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,7 Physiotherapists,omani_female,9
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,7 Physiotherapists,omani_male,4
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,8 Sanitary Inspectors / Supervisors,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,8 Sanitary Inspectors / Supervisors,total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,8 Sanitary Inspectors / Supervisors,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,8 Sanitary Inspectors / Supervisors,non_omani_female,
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,8 Sanitary Inspectors / Supervisors,non_omani_male,
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,8 Sanitary Inspectors / Supervisors,omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,8 Sanitary Inspectors / Supervisors,omani_female,
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,8 Sanitary Inspectors / Supervisors,omani_male,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,8 Sanitary Inspectors / Supervisors,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,8 Sanitary Inspectors / Supervisors,total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,8 Sanitary Inspectors / Supervisors,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,8 Sanitary Inspectors / Supervisors,non_omani_female,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,8 Sanitary Inspectors / Supervisors,non_omani_male,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,8 Sanitary Inspectors / Supervisors,omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,8 Sanitary Inspectors / Supervisors,omani_female,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,8 Sanitary Inspectors / Supervisors,omani_male,
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,9 Radiographers / X-Ray Technicians,pct_omani,62
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,9 Radiographers / X-Ray Technicians,total,68
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,9 Radiographers / X-Ray Technicians,non_omani_total,26
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,9 Radiographers / X-Ray Technicians,non_omani_female,10
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,9 Radiographers / X-Ray Technicians,non_omani_male,16
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,9 Radiographers / X-Ray Technicians,omani_total,42
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,9 Radiographers / X-Ray Technicians,omani_female,29
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,9 Radiographers / X-Ray Technicians,omani_male,13
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,9 Radiographers / X-Ray Technicians,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,9 Radiographers / X-Ray Technicians,total,29
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,9 Radiographers / X-Ray Technicians,non_omani_total,11
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,9 Radiographers / X-Ray Technicians,non_omani_female,8
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,9 Radiographers / X-Ray Technicians,non_omani_male,3
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,9 Radiographers / X-Ray Technicians,omani_total,18
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,9 Radiographers / X-Ray Technicians,omani_female,9
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,9 Radiographers / X-Ray Technicians,omani_male,9
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,10 Laboratory Technicians,pct_omani,94
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,10 Laboratory Technicians,total,143
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,10 Laboratory Technicians,non_omani_total,8
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,10 Laboratory Technicians,non_omani_female,3
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,10 Laboratory Technicians,non_omani_male,5
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,10 Laboratory Technicians,omani_total,135
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,10 Laboratory Technicians,omani_female,96
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,10 Laboratory Technicians,omani_male,39
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,10 Laboratory Technicians,pct_omani,77
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,10 Laboratory Technicians,total,73
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,10 Laboratory Technicians,non_omani_total,17
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,10 Laboratory Technicians,non_omani_female,5
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,10 Laboratory Technicians,non_omani_male,12
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,10 Laboratory Technicians,omani_total,56
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,10 Laboratory Technicians,omani_female,41
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,10 Laboratory Technicians,omani_male,15
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,11 Asst. Pharmacists,pct_omani,100
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,11 Asst. Pharmacists,total,22
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,11 Asst. Pharmacists,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,11 Asst. Pharmacists,non_omani_female,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,11 Asst. Pharmacists,non_omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,11 Asst. Pharmacists,omani_total,22
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,11 Asst. Pharmacists,omani_female,12
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,11 Asst. Pharmacists,omani_male,10
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,11 Asst. Pharmacists,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,11 Asst. Pharmacists,total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,11 Asst. Pharmacists,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,11 Asst. Pharmacists,non_omani_female,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,11 Asst. Pharmacists,non_omani_male,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,11 Asst. Pharmacists,omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,11 Asst. Pharmacists,omani_female,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,11 Asst. Pharmacists,omani_male,
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,12 Medical Orderlies,pct_omani,100
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,12 Medical Orderlies,total,204
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,12 Medical Orderlies,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,12 Medical Orderlies,non_omani_female,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,12 Medical Orderlies,non_omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,12 Medical Orderlies,omani_total,204
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,12 Medical Orderlies,omani_female,84
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,12 Medical Orderlies,omani_male,120
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,12 Medical Orderlies,pct_omani,100
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,12 Medical Orderlies,total,70
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,12 Medical Orderlies,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,12 Medical Orderlies,non_omani_female,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,12 Medical Orderlies,non_omani_male,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,12 Medical Orderlies,omani_total,70
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,12 Medical Orderlies,omani_female,15
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,12 Medical Orderlies,omani_male,55
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,13 All Other Para-Medical Staff,pct_omani,84
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,13 All Other Para-Medical Staff,total,215
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,13 All Other Para-Medical Staff,non_omani_total,35
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,13 All Other Para-Medical Staff,non_omani_female,13
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,13 All Other Para-Medical Staff,non_omani_male,22
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,13 All Other Para-Medical Staff,omani_total,180
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,13 All Other Para-Medical Staff,omani_female,131
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,13 All Other Para-Medical Staff,omani_male,49
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,13 All Other Para-Medical Staff,pct_omani,72
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,13 All Other Para-Medical Staff,total,116
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,13 All Other Para-Medical Staff,non_omani_total,33
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,13 All Other Para-Medical Staff,non_omani_female,17
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,13 All Other Para-Medical Staff,non_omani_male,16
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,13 All Other Para-Medical Staff,omani_total,83
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,13 All Other Para-Medical Staff,omani_female,69
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,13 All Other Para-Medical Staff,omani_male,14
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,14 Other Technical Staff,pct_omani,100
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,14 Other Technical Staff,total,110
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,14 Other Technical Staff,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,14 Other Technical Staff,non_omani_female,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,14 Other Technical Staff,non_omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,14 Other Technical Staff,omani_total,110
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,14 Other Technical Staff,omani_female,28
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,14 Other Technical Staff,omani_male,82
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,14 Other Technical Staff,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,14 Other Technical Staff,total,46
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,14 Other Technical Staff,non_omani_total,19
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,14 Other Technical Staff,non_omani_female,9
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,14 Other Technical Staff,non_omani_male,10
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,14 Other Technical Staff,omani_total,27
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,14 Other Technical Staff,omani_female,16
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,14 Other Technical Staff,omani_male,11
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,15 Other Support Staff,pct_omani,100
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,15 Other Support Staff,total,434
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,15 Other Support Staff,non_omani_total,1
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,15 Other Support Staff,non_omani_female,1
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,15 Other Support Staff,non_omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,15 Other Support Staff,omani_total,433
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,15 Other Support Staff,omani_female,138
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,15 Other Support Staff,omani_male,295
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,15 Other Support Staff,pct_omani,98
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,15 Other Support Staff,total,189
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,15 Other Support Staff,non_omani_total,4
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,15 Other Support Staff,non_omani_female,4
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,15 Other Support Staff,non_omani_male,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,15 Other Support Staff,omani_total,185
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,15 Other Support Staff,omani_female,81
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,15 Other Support Staff,omani_male,104
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,16 Teachers/Tutors,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,16 Teachers/Tutors,total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,16 Teachers/Tutors,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,16 Teachers/Tutors,non_omani_female,
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,16 Teachers/Tutors,non_omani_male,
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,16 Teachers/Tutors,omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,16 Teachers/Tutors,omani_female,
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,16 Teachers/Tutors,omani_male,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,16 Teachers/Tutors,pct_omani,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,16 Teachers/Tutors,total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,16 Teachers/Tutors,non_omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,16 Teachers/Tutors,non_omani_female,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,16 Teachers/Tutors,non_omani_male,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,16 Teachers/Tutors,omani_total,0
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,16 Teachers/Tutors,omani_female,
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,16 Teachers/Tutors,omani_male,
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,Grand Total,pct_omani,65
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,Grand Total,total,3411
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,Grand Total,non_omani_total,1189
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,Grand Total,non_omani_female,891
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,Grand Total,non_omani_male,298
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,Grand Total,omani_total,2222
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,Grand Total,omani_female,1288
+10-2,508,10-3,2025,Sultan Qaboos University Hospital,Grand Total,omani_male,934
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,Grand Total,pct_omani,65
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,Grand Total,total,1125
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,Grand Total,non_omani_total,394
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,Grand Total,non_omani_female,220
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,Grand Total,non_omani_male,174
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,Grand Total,omani_total,731
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,Grand Total,omani_female,452
+10-2,508,10-3,2025,Sultan Qaboos Comprehensive Cancer Care and Research Centre,Grand Total,omani_male,279
+10-2,509,10-4,2025,Oman Medical Speciality Board,1 Health Administrators,pct_omani,100
+10-2,509,10-4,2025,Oman Medical Speciality Board,1 Health Administrators,total,10
+10-2,509,10-4,2025,Oman Medical Speciality Board,1 Health Administrators,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,1 Health Administrators,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,1 Health Administrators,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,1 Health Administrators,omani_total,10
+10-2,509,10-4,2025,Oman Medical Speciality Board,1 Health Administrators,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,1 Health Administrators,omani_male,10
+10-2,509,10-4,2025,Oman Medical Speciality Board,2 Doctors,pct_omani,100
+10-2,509,10-4,2025,Oman Medical Speciality Board,2 Doctors,total,4
+10-2,509,10-4,2025,Oman Medical Speciality Board,2 Doctors,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2 Doctors,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2 Doctors,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2 Doctors,omani_total,4
+10-2,509,10-4,2025,Oman Medical Speciality Board,2 Doctors,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2 Doctors,omani_male,4
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.1 Consultants,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.1 Consultants,total,2
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.1 Consultants,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.1 Consultants,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.1 Consultants,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.1 Consultants,omani_total,2
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.1 Consultants,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.1 Consultants,omani_male,2
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.2 Specialists,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.2 Specialists,total,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.2 Specialists,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.2 Specialists,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.2 Specialists,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.2 Specialists,omani_total,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.2 Specialists,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.2 Specialists,omani_male,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.3 Medical Officers,pct_omani,100
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.3 Medical Officers,total,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.3 Medical Officers,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.3 Medical Officers,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.3 Medical Officers,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.3 Medical Officers,omani_total,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.3 Medical Officers,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,2.3 Medical Officers,omani_male,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,3 Dentists,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,3 Dentists,total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,3 Dentists,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,3 Dentists,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,3 Dentists,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,3 Dentists,omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,3 Dentists,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,3 Dentists,omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,4 Pharmacists,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,4 Pharmacists,total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,4 Pharmacists,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,4 Pharmacists,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,4 Pharmacists,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,4 Pharmacists,omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,4 Pharmacists,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,4 Pharmacists,omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,5 Staff Nurses,pct_omani,100
+10-2,509,10-4,2025,Oman Medical Speciality Board,5 Staff Nurses,total,4
+10-2,509,10-4,2025,Oman Medical Speciality Board,5 Staff Nurses,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,5 Staff Nurses,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,5 Staff Nurses,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,5 Staff Nurses,omani_total,4
+10-2,509,10-4,2025,Oman Medical Speciality Board,5 Staff Nurses,omani_female,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,5 Staff Nurses,omani_male,3
+10-2,509,10-4,2025,Oman Medical Speciality Board,6 Medical / Health Assistants,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,6 Medical / Health Assistants,total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,6 Medical / Health Assistants,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,6 Medical / Health Assistants,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,6 Medical / Health Assistants,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,6 Medical / Health Assistants,omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,6 Medical / Health Assistants,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,6 Medical / Health Assistants,omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,7 Physiotherapists,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,7 Physiotherapists,total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,7 Physiotherapists,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,7 Physiotherapists,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,7 Physiotherapists,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,7 Physiotherapists,omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,7 Physiotherapists,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,7 Physiotherapists,omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,8 Sanitary Inspectors / Supervisors,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,8 Sanitary Inspectors / Supervisors,total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,8 Sanitary Inspectors / Supervisors,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,8 Sanitary Inspectors / Supervisors,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,8 Sanitary Inspectors / Supervisors,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,8 Sanitary Inspectors / Supervisors,omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,8 Sanitary Inspectors / Supervisors,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,8 Sanitary Inspectors / Supervisors,omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,9 Radiographers / X-Ray Technicians,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,9 Radiographers / X-Ray Technicians,total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,9 Radiographers / X-Ray Technicians,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,9 Radiographers / X-Ray Technicians,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,9 Radiographers / X-Ray Technicians,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,9 Radiographers / X-Ray Technicians,omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,9 Radiographers / X-Ray Technicians,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,9 Radiographers / X-Ray Technicians,omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,10 Laboratory Technicians,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,10 Laboratory Technicians,total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,10 Laboratory Technicians,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,10 Laboratory Technicians,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,10 Laboratory Technicians,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,10 Laboratory Technicians,omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,10 Laboratory Technicians,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,10 Laboratory Technicians,omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,11 Asst. Pharmacists,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,11 Asst. Pharmacists,total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,11 Asst. Pharmacists,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,11 Asst. Pharmacists,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,11 Asst. Pharmacists,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,11 Asst. Pharmacists,omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,11 Asst. Pharmacists,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,11 Asst. Pharmacists,omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,12 Medical Orderlies,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,12 Medical Orderlies,total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,12 Medical Orderlies,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,12 Medical Orderlies,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,12 Medical Orderlies,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,12 Medical Orderlies,omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,12 Medical Orderlies,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,12 Medical Orderlies,omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,13 All Other Para-Medical Staff,pct_omani,100
+10-2,509,10-4,2025,Oman Medical Speciality Board,13 All Other Para-Medical Staff,total,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,13 All Other Para-Medical Staff,non_omani_total,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,13 All Other Para-Medical Staff,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,13 All Other Para-Medical Staff,non_omani_male,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,13 All Other Para-Medical Staff,omani_total,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,13 All Other Para-Medical Staff,omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,13 All Other Para-Medical Staff,omani_male,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,14 Other Technical Staff,pct_omani,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,14 Other Technical Staff,total,23
+10-2,509,10-4,2025,Oman Medical Speciality Board,14 Other Technical Staff,non_omani_total,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,14 Other Technical Staff,non_omani_female,0
+10-2,509,10-4,2025,Oman Medical Speciality Board,14 Other Technical Staff,non_omani_male,1
+10-2,509,10-4,2025,Oman Medical Speciality Board,14 Other Technical Staff,omani_total,22
+10-2,509,10-4,2025,Oman Medical Speciality Board,14 Other Technical Staff,omani_female,11
+10-2,509,10-4,2025,Oman Medical Speciality Board,14 Other Technical Staff,omani_male,11
+10-2,509,10-4,2025,Oman Medical Speciality Board,15 Other Support Staff,pct_omani,85
+10-2,509,10-4,2025,Oman Medical Speciality Board,15 Other Support Staff,total,220
+10-2,509,10-4,2025,Oman Medical Speciality Board,15 Other Support Staff,non_omani_total,32
+10-2,509,10-4,2025,Oman Medical Speciality Board,15 Other Support Staff,non_omani_female,23
+10-2,509,10-4,2025,Oman Medical Speciality Board,15 Other Support Staff,non_omani_male,9
+10-2,509,10-4,2025,Oman Medical Speciality Board,15 Other Support Staff,omani_total,188
+10-2,509,10-4,2025,Oman Medical Speciality Board,15 Other Support Staff,omani_female,124
+10-2,509,10-4,2025,Oman Medical Speciality Board,15 Other Support Staff,omani_male,64
+10-2,509,10-4,2025,Oman Medical Speciality Board,Grand Total,pct_omani,87
+10-2,509,10-4,2025,Oman Medical Speciality Board,Grand Total,total,262
+10-2,509,10-4,2025,Oman Medical Speciality Board,Grand Total,non_omani_total,33
+10-2,509,10-4,2025,Oman Medical Speciality Board,Grand Total,non_omani_female,23
+10-2,509,10-4,2025,Oman Medical Speciality Board,Grand Total,non_omani_male,10
+10-2,509,10-4,2025,Oman Medical Speciality Board,Grand Total,omani_total,229
+10-2,509,10-4,2025,Oman Medical Speciality Board,Grand Total,omani_female,136
+10-2,509,10-4,2025,Oman Medical Speciality Board,Grand Total,omani_male,93
+10-2,510,10-5,2025,Higher Institute for Health Specialties,1 Health Administrators,pct_omani,100
+10-2,510,10-5,2025,Higher Institute for Health Specialties,1 Health Administrators,total,1
+10-2,510,10-5,2025,Higher Institute for Health Specialties,1 Health Administrators,non_omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,1 Health Administrators,non_omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,1 Health Administrators,non_omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,1 Health Administrators,omani_total,1
+10-2,510,10-5,2025,Higher Institute for Health Specialties,1 Health Administrators,omani_female,1
+10-2,510,10-5,2025,Higher Institute for Health Specialties,1 Health Administrators,omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,1 Health Administrators,pct_omani,100
+10-2,510,10-5,2025,Oman College of Health Sciences,1 Health Administrators,total,7
+10-2,510,10-5,2025,Oman College of Health Sciences,1 Health Administrators,non_omani_total,0
+10-2,510,10-5,2025,Oman College of Health Sciences,1 Health Administrators,non_omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,1 Health Administrators,non_omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,1 Health Administrators,omani_total,7
+10-2,510,10-5,2025,Oman College of Health Sciences,1 Health Administrators,omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,1 Health Administrators,omani_male,7
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2 Doctors,pct_omani,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2 Doctors,total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2 Doctors,non_omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2 Doctors,non_omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2 Doctors,non_omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2 Doctors,omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2 Doctors,omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2 Doctors,omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,2 Doctors,pct_omani,100
+10-2,510,10-5,2025,Oman College of Health Sciences,2 Doctors,total,1
+10-2,510,10-5,2025,Oman College of Health Sciences,2 Doctors,non_omani_total,0
+10-2,510,10-5,2025,Oman College of Health Sciences,2 Doctors,non_omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,2 Doctors,non_omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,2 Doctors,omani_total,1
+10-2,510,10-5,2025,Oman College of Health Sciences,2 Doctors,omani_female,1
+10-2,510,10-5,2025,Oman College of Health Sciences,2 Doctors,omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2.3 Medical Officers,pct_omani,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2.3 Medical Officers,total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2.3 Medical Officers,non_omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2.3 Medical Officers,non_omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2.3 Medical Officers,non_omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2.3 Medical Officers,omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2.3 Medical Officers,omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,2.3 Medical Officers,omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,2.3 Medical Officers,pct_omani,100
+10-2,510,10-5,2025,Oman College of Health Sciences,2.3 Medical Officers,total,1
+10-2,510,10-5,2025,Oman College of Health Sciences,2.3 Medical Officers,non_omani_total,0
+10-2,510,10-5,2025,Oman College of Health Sciences,2.3 Medical Officers,non_omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,2.3 Medical Officers,non_omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,2.3 Medical Officers,omani_total,1
+10-2,510,10-5,2025,Oman College of Health Sciences,2.3 Medical Officers,omani_female,1
+10-2,510,10-5,2025,Oman College of Health Sciences,2.3 Medical Officers,omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,4 Pharmacists,pct_omani,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,4 Pharmacists,total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,4 Pharmacists,non_omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,4 Pharmacists,non_omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,4 Pharmacists,non_omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,4 Pharmacists,omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,4 Pharmacists,omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,4 Pharmacists,omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,4 Pharmacists,pct_omani,100
+10-2,510,10-5,2025,Oman College of Health Sciences,4 Pharmacists,total,1
+10-2,510,10-5,2025,Oman College of Health Sciences,4 Pharmacists,non_omani_total,0
+10-2,510,10-5,2025,Oman College of Health Sciences,4 Pharmacists,non_omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,4 Pharmacists,non_omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,4 Pharmacists,omani_total,1
+10-2,510,10-5,2025,Oman College of Health Sciences,4 Pharmacists,omani_female,1
+10-2,510,10-5,2025,Oman College of Health Sciences,4 Pharmacists,omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,5 Staff Nurses,pct_omani,100
+10-2,510,10-5,2025,Higher Institute for Health Specialties,5 Staff Nurses,total,18
+10-2,510,10-5,2025,Higher Institute for Health Specialties,5 Staff Nurses,non_omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,5 Staff Nurses,non_omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,5 Staff Nurses,non_omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,5 Staff Nurses,omani_total,18
+10-2,510,10-5,2025,Higher Institute for Health Specialties,5 Staff Nurses,omani_female,16
+10-2,510,10-5,2025,Higher Institute for Health Specialties,5 Staff Nurses,omani_male,2
+10-2,510,10-5,2025,Oman College of Health Sciences,5 Staff Nurses,pct_omani,100
+10-2,510,10-5,2025,Oman College of Health Sciences,5 Staff Nurses,total,9
+10-2,510,10-5,2025,Oman College of Health Sciences,5 Staff Nurses,non_omani_total,0
+10-2,510,10-5,2025,Oman College of Health Sciences,5 Staff Nurses,non_omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,5 Staff Nurses,non_omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,5 Staff Nurses,omani_total,9
+10-2,510,10-5,2025,Oman College of Health Sciences,5 Staff Nurses,omani_female,8
+10-2,510,10-5,2025,Oman College of Health Sciences,5 Staff Nurses,omani_male,1
+10-2,510,10-5,2025,Higher Institute for Health Specialties,10 Laboratory Technicians,pct_omani,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,10 Laboratory Technicians,total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,10 Laboratory Technicians,non_omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,10 Laboratory Technicians,non_omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,10 Laboratory Technicians,non_omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,10 Laboratory Technicians,omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,10 Laboratory Technicians,omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,10 Laboratory Technicians,omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,10 Laboratory Technicians,pct_omani,88
+10-2,510,10-5,2025,Oman College of Health Sciences,10 Laboratory Technicians,total,8
+10-2,510,10-5,2025,Oman College of Health Sciences,10 Laboratory Technicians,non_omani_total,1
+10-2,510,10-5,2025,Oman College of Health Sciences,10 Laboratory Technicians,non_omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,10 Laboratory Technicians,non_omani_male,1
+10-2,510,10-5,2025,Oman College of Health Sciences,10 Laboratory Technicians,omani_total,7
+10-2,510,10-5,2025,Oman College of Health Sciences,10 Laboratory Technicians,omani_female,4
+10-2,510,10-5,2025,Oman College of Health Sciences,10 Laboratory Technicians,omani_male,3
+10-2,510,10-5,2025,Higher Institute for Health Specialties,12 Medical Orderlies,pct_omani,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,12 Medical Orderlies,total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,12 Medical Orderlies,non_omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,12 Medical Orderlies,non_omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,12 Medical Orderlies,non_omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,12 Medical Orderlies,omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,12 Medical Orderlies,omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,12 Medical Orderlies,omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,12 Medical Orderlies,pct_omani,100
+10-2,510,10-5,2025,Oman College of Health Sciences,12 Medical Orderlies,total,1
+10-2,510,10-5,2025,Oman College of Health Sciences,12 Medical Orderlies,non_omani_total,0
+10-2,510,10-5,2025,Oman College of Health Sciences,12 Medical Orderlies,non_omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,12 Medical Orderlies,non_omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,12 Medical Orderlies,omani_total,1
+10-2,510,10-5,2025,Oman College of Health Sciences,12 Medical Orderlies,omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,12 Medical Orderlies,omani_male,1
+10-2,510,10-5,2025,Higher Institute for Health Specialties,13 All Other Para-Medical Staff,pct_omani,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,13 All Other Para-Medical Staff,total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,13 All Other Para-Medical Staff,non_omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,13 All Other Para-Medical Staff,non_omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,13 All Other Para-Medical Staff,non_omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,13 All Other Para-Medical Staff,omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,13 All Other Para-Medical Staff,omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,13 All Other Para-Medical Staff,omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,13 All Other Para-Medical Staff,pct_omani,100
+10-2,510,10-5,2025,Oman College of Health Sciences,13 All Other Para-Medical Staff,total,3
+10-2,510,10-5,2025,Oman College of Health Sciences,13 All Other Para-Medical Staff,non_omani_total,0
+10-2,510,10-5,2025,Oman College of Health Sciences,13 All Other Para-Medical Staff,non_omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,13 All Other Para-Medical Staff,non_omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,13 All Other Para-Medical Staff,omani_total,3
+10-2,510,10-5,2025,Oman College of Health Sciences,13 All Other Para-Medical Staff,omani_female,3
+10-2,510,10-5,2025,Oman College of Health Sciences,13 All Other Para-Medical Staff,omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,14 Other Technical Staff,pct_omani,100
+10-2,510,10-5,2025,Higher Institute for Health Specialties,14 Other Technical Staff,total,4
+10-2,510,10-5,2025,Higher Institute for Health Specialties,14 Other Technical Staff,non_omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,14 Other Technical Staff,non_omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,14 Other Technical Staff,non_omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,14 Other Technical Staff,omani_total,4
+10-2,510,10-5,2025,Higher Institute for Health Specialties,14 Other Technical Staff,omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,14 Other Technical Staff,omani_male,4
+10-2,510,10-5,2025,Oman College of Health Sciences,14 Other Technical Staff,pct_omani,0
+10-2,510,10-5,2025,Oman College of Health Sciences,14 Other Technical Staff,total,25
+10-2,510,10-5,2025,Oman College of Health Sciences,14 Other Technical Staff,non_omani_total,0
+10-2,510,10-5,2025,Oman College of Health Sciences,14 Other Technical Staff,non_omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,14 Other Technical Staff,non_omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,14 Other Technical Staff,omani_total,25
+10-2,510,10-5,2025,Oman College of Health Sciences,14 Other Technical Staff,omani_female,18
+10-2,510,10-5,2025,Oman College of Health Sciences,14 Other Technical Staff,omani_male,7
+10-2,510,10-5,2025,Higher Institute for Health Specialties,15 Other Support Staff,pct_omani,100
+10-2,510,10-5,2025,Higher Institute for Health Specialties,15 Other Support Staff,total,31
+10-2,510,10-5,2025,Higher Institute for Health Specialties,15 Other Support Staff,non_omani_total,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,15 Other Support Staff,non_omani_female,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,15 Other Support Staff,non_omani_male,0
+10-2,510,10-5,2025,Higher Institute for Health Specialties,15 Other Support Staff,omani_total,31
+10-2,510,10-5,2025,Higher Institute for Health Specialties,15 Other Support Staff,omani_female,21
+10-2,510,10-5,2025,Higher Institute for Health Specialties,15 Other Support Staff,omani_male,10
+10-2,510,10-5,2025,Oman College of Health Sciences,15 Other Support Staff,pct_omani,100
+10-2,510,10-5,2025,Oman College of Health Sciences,15 Other Support Staff,total,172
+10-2,510,10-5,2025,Oman College of Health Sciences,15 Other Support Staff,non_omani_total,0
+10-2,510,10-5,2025,Oman College of Health Sciences,15 Other Support Staff,non_omani_female,0
+10-2,510,10-5,2025,Oman College of Health Sciences,15 Other Support Staff,non_omani_male,0
+10-2,510,10-5,2025,Oman College of Health Sciences,15 Other Support Staff,omani_total,172
+10-2,510,10-5,2025,Oman College of Health Sciences,15 Other Support Staff,omani_female,95
+10-2,510,10-5,2025,Oman College of Health Sciences,15 Other Support Staff,omani_male,77
+10-2,510,10-5,2025,Higher Institute for Health Specialties,16 Teachers/Tutors,pct_omani,51
+10-2,510,10-5,2025,Higher Institute for Health Specialties,16 Teachers/Tutors,total,35
+10-2,510,10-5,2025,Higher Institute for Health Specialties,16 Teachers/Tutors,non_omani_total,17
+10-2,510,10-5,2025,Higher Institute for Health Specialties,16 Teachers/Tutors,non_omani_female,10
+10-2,510,10-5,2025,Higher Institute for Health Specialties,16 Teachers/Tutors,non_omani_male,7
+10-2,510,10-5,2025,Higher Institute for Health Specialties,16 Teachers/Tutors,omani_total,18
+10-2,510,10-5,2025,Higher Institute for Health Specialties,16 Teachers/Tutors,omani_female,14
+10-2,510,10-5,2025,Higher Institute for Health Specialties,16 Teachers/Tutors,omani_male,4
+10-2,510,10-5,2025,Oman College of Health Sciences,16 Teachers/Tutors,pct_omani,67
+10-2,510,10-5,2025,Oman College of Health Sciences,16 Teachers/Tutors,total,354
+10-2,510,10-5,2025,Oman College of Health Sciences,16 Teachers/Tutors,non_omani_total,116
+10-2,510,10-5,2025,Oman College of Health Sciences,16 Teachers/Tutors,non_omani_female,72
+10-2,510,10-5,2025,Oman College of Health Sciences,16 Teachers/Tutors,non_omani_male,44
+10-2,510,10-5,2025,Oman College of Health Sciences,16 Teachers/Tutors,omani_total,238
+10-2,510,10-5,2025,Oman College of Health Sciences,16 Teachers/Tutors,omani_female,197
+10-2,510,10-5,2025,Oman College of Health Sciences,16 Teachers/Tutors,omani_male,41
+10-2,510,10-5,2025,Higher Institute for Health Specialties,Grand Total,pct_omani,81
+10-2,510,10-5,2025,Higher Institute for Health Specialties,Grand Total,total,89
+10-2,510,10-5,2025,Higher Institute for Health Specialties,Grand Total,non_omani_total,17
+10-2,510,10-5,2025,Higher Institute for Health Specialties,Grand Total,non_omani_female,10
+10-2,510,10-5,2025,Higher Institute for Health Specialties,Grand Total,non_omani_male,7
+10-2,510,10-5,2025,Higher Institute for Health Specialties,Grand Total,omani_total,72
+10-2,510,10-5,2025,Higher Institute for Health Specialties,Grand Total,omani_female,52
+10-2,510,10-5,2025,Higher Institute for Health Specialties,Grand Total,omani_male,20
+10-2,510,10-5,2025,Oman College of Health Sciences,Grand Total,pct_omani,80
+10-2,510,10-5,2025,Oman College of Health Sciences,Grand Total,total,581
+10-2,510,10-5,2025,Oman College of Health Sciences,Grand Total,non_omani_total,117
+10-2,510,10-5,2025,Oman College of Health Sciences,Grand Total,non_omani_female,72
+10-2,510,10-5,2025,Oman College of Health Sciences,Grand Total,non_omani_male,45
+10-2,510,10-5,2025,Oman College of Health Sciences,Grand Total,omani_total,464
+10-2,510,10-5,2025,Oman College of Health Sciences,Grand Total,omani_female,327
+10-2,510,10-5,2025,Oman College of Health Sciences,Grand Total,omani_male,137
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),1 Health Administrators,pct_omani,91
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),1 Health Administrators,total,35
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),1 Health Administrators,non_omani_total,3
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),1 Health Administrators,non_omani_female,2
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),1 Health Administrators,non_omani_male,1
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),1 Health Administrators,omani_total,32
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),1 Health Administrators,omani_female,10
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),1 Health Administrators,omani_male,22
+10-2,511,10-6,2025,Petroleum Development Oman,1 Health Administrators,pct_omani,100
+10-2,511,10-6,2025,Petroleum Development Oman,1 Health Administrators,total,8
+10-2,511,10-6,2025,Petroleum Development Oman,1 Health Administrators,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,1 Health Administrators,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,1 Health Administrators,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,1 Health Administrators,omani_total,8
+10-2,511,10-6,2025,Petroleum Development Oman,1 Health Administrators,omani_female,3
+10-2,511,10-6,2025,Petroleum Development Oman,1 Health Administrators,omani_male,5
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2 Doctors,pct_omani,49
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2 Doctors,total,636
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2 Doctors,non_omani_total,326
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2 Doctors,non_omani_female,119
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2 Doctors,non_omani_male,207
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2 Doctors,omani_total,310
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2 Doctors,omani_female,162
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2 Doctors,omani_male,148
+10-2,511,10-6,2025,Petroleum Development Oman,2 Doctors,pct_omani,92
+10-2,511,10-6,2025,Petroleum Development Oman,2 Doctors,total,13
+10-2,511,10-6,2025,Petroleum Development Oman,2 Doctors,non_omani_total,1
+10-2,511,10-6,2025,Petroleum Development Oman,2 Doctors,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,2 Doctors,non_omani_male,1
+10-2,511,10-6,2025,Petroleum Development Oman,2 Doctors,omani_total,12
+10-2,511,10-6,2025,Petroleum Development Oman,2 Doctors,omani_female,2
+10-2,511,10-6,2025,Petroleum Development Oman,2 Doctors,omani_male,10
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.1 Consultants,pct_omani,74
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.1 Consultants,total,272
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.1 Consultants,non_omani_total,71
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.1 Consultants,non_omani_female,15
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.1 Consultants,non_omani_male,56
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.1 Consultants,omani_total,201
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.1 Consultants,omani_female,95
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.1 Consultants,omani_male,106
+10-2,511,10-6,2025,Petroleum Development Oman,2.1 Consultants,pct_omani,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.1 Consultants,total,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.1 Consultants,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.1 Consultants,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.1 Consultants,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.1 Consultants,omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.1 Consultants,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.1 Consultants,omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.2 Specialists,pct_omani,26
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.2 Specialists,total,257
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.2 Specialists,non_omani_total,190
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.2 Specialists,non_omani_female,69
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.2 Specialists,non_omani_male,121
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.2 Specialists,omani_total,67
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.2 Specialists,omani_female,48
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.2 Specialists,omani_male,19
+10-2,511,10-6,2025,Petroleum Development Oman,2.2 Specialists,pct_omani,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.2 Specialists,total,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.2 Specialists,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.2 Specialists,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.2 Specialists,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.2 Specialists,omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.2 Specialists,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.2 Specialists,omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.3 Medical Officers,pct_omani,39
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.3 Medical Officers,total,107
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.3 Medical Officers,non_omani_total,65
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.3 Medical Officers,non_omani_female,35
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.3 Medical Officers,non_omani_male,30
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.3 Medical Officers,omani_total,42
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.3 Medical Officers,omani_female,19
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),2.3 Medical Officers,omani_male,23
+10-2,511,10-6,2025,Petroleum Development Oman,2.3 Medical Officers,pct_omani,92
+10-2,511,10-6,2025,Petroleum Development Oman,2.3 Medical Officers,total,13
+10-2,511,10-6,2025,Petroleum Development Oman,2.3 Medical Officers,non_omani_total,1
+10-2,511,10-6,2025,Petroleum Development Oman,2.3 Medical Officers,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,2.3 Medical Officers,non_omani_male,1
+10-2,511,10-6,2025,Petroleum Development Oman,2.3 Medical Officers,omani_total,12
+10-2,511,10-6,2025,Petroleum Development Oman,2.3 Medical Officers,omani_female,2
+10-2,511,10-6,2025,Petroleum Development Oman,2.3 Medical Officers,omani_male,10
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),3 Dentists,pct_omani,79
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),3 Dentists,total,19
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),3 Dentists,non_omani_total,4
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),3 Dentists,non_omani_female,1
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),3 Dentists,non_omani_male,3
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),3 Dentists,omani_total,15
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),3 Dentists,omani_female,8
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),3 Dentists,omani_male,7
+10-2,511,10-6,2025,Petroleum Development Oman,3 Dentists,pct_omani,0
+10-2,511,10-6,2025,Petroleum Development Oman,3 Dentists,total,0
+10-2,511,10-6,2025,Petroleum Development Oman,3 Dentists,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,3 Dentists,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,3 Dentists,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,3 Dentists,omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,3 Dentists,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,3 Dentists,omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),4 Pharmacists,pct_omani,82
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),4 Pharmacists,total,184
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),4 Pharmacists,non_omani_total,34
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),4 Pharmacists,non_omani_female,22
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),4 Pharmacists,non_omani_male,12
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),4 Pharmacists,omani_total,150
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),4 Pharmacists,omani_female,110
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),4 Pharmacists,omani_male,40
+10-2,511,10-6,2025,Petroleum Development Oman,4 Pharmacists,pct_omani,100
+10-2,511,10-6,2025,Petroleum Development Oman,4 Pharmacists,total,3
+10-2,511,10-6,2025,Petroleum Development Oman,4 Pharmacists,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,4 Pharmacists,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,4 Pharmacists,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,4 Pharmacists,omani_total,3
+10-2,511,10-6,2025,Petroleum Development Oman,4 Pharmacists,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,4 Pharmacists,omani_male,3
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),5 Staff Nurses,pct_omani,47
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),5 Staff Nurses,total,2007
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),5 Staff Nurses,non_omani_total,1063
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),5 Staff Nurses,non_omani_female,897
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),5 Staff Nurses,non_omani_male,166
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),5 Staff Nurses,omani_total,944
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),5 Staff Nurses,omani_female,701
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),5 Staff Nurses,omani_male,243
+10-2,511,10-6,2025,Petroleum Development Oman,5 Staff Nurses,pct_omani,98
+10-2,511,10-6,2025,Petroleum Development Oman,5 Staff Nurses,total,40
+10-2,511,10-6,2025,Petroleum Development Oman,5 Staff Nurses,non_omani_total,1
+10-2,511,10-6,2025,Petroleum Development Oman,5 Staff Nurses,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,5 Staff Nurses,non_omani_male,1
+10-2,511,10-6,2025,Petroleum Development Oman,5 Staff Nurses,omani_total,39
+10-2,511,10-6,2025,Petroleum Development Oman,5 Staff Nurses,omani_female,6
+10-2,511,10-6,2025,Petroleum Development Oman,5 Staff Nurses,omani_male,33
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),6 Medical / Health Assistants,pct_omani,100
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),6 Medical / Health Assistants,total,14
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),6 Medical / Health Assistants,non_omani_total,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),6 Medical / Health Assistants,non_omani_female,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),6 Medical / Health Assistants,non_omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),6 Medical / Health Assistants,omani_total,14
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),6 Medical / Health Assistants,omani_female,10
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),6 Medical / Health Assistants,omani_male,4
+10-2,511,10-6,2025,Petroleum Development Oman,6 Medical / Health Assistants,pct_omani,0
+10-2,511,10-6,2025,Petroleum Development Oman,6 Medical / Health Assistants,total,0
+10-2,511,10-6,2025,Petroleum Development Oman,6 Medical / Health Assistants,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,6 Medical / Health Assistants,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,6 Medical / Health Assistants,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,6 Medical / Health Assistants,omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,6 Medical / Health Assistants,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,6 Medical / Health Assistants,omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),7 Physiotherapists,pct_omani,98
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),7 Physiotherapists,total,41
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),7 Physiotherapists,non_omani_total,1
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),7 Physiotherapists,non_omani_female,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),7 Physiotherapists,non_omani_male,1
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),7 Physiotherapists,omani_total,40
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),7 Physiotherapists,omani_female,29
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),7 Physiotherapists,omani_male,11
+10-2,511,10-6,2025,Petroleum Development Oman,7 Physiotherapists,pct_omani,0
+10-2,511,10-6,2025,Petroleum Development Oman,7 Physiotherapists,total,0
+10-2,511,10-6,2025,Petroleum Development Oman,7 Physiotherapists,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,7 Physiotherapists,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,7 Physiotherapists,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,7 Physiotherapists,omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,7 Physiotherapists,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,7 Physiotherapists,omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),8 Sanitary Inspectors / Supervisors,pct_omani,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),8 Sanitary Inspectors / Supervisors,total,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),8 Sanitary Inspectors / Supervisors,non_omani_total,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),8 Sanitary Inspectors / Supervisors,non_omani_female,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),8 Sanitary Inspectors / Supervisors,non_omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),8 Sanitary Inspectors / Supervisors,omani_total,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),8 Sanitary Inspectors / Supervisors,omani_female,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),8 Sanitary Inspectors / Supervisors,omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,8 Sanitary Inspectors / Supervisors,pct_omani,0
+10-2,511,10-6,2025,Petroleum Development Oman,8 Sanitary Inspectors / Supervisors,total,0
+10-2,511,10-6,2025,Petroleum Development Oman,8 Sanitary Inspectors / Supervisors,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,8 Sanitary Inspectors / Supervisors,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,8 Sanitary Inspectors / Supervisors,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,8 Sanitary Inspectors / Supervisors,omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,8 Sanitary Inspectors / Supervisors,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,8 Sanitary Inspectors / Supervisors,omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),9 Radiographers / X-Ray Technicians,pct_omani,62
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),9 Radiographers / X-Ray Technicians,total,97
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),9 Radiographers / X-Ray Technicians,non_omani_total,37
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),9 Radiographers / X-Ray Technicians,non_omani_female,18
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),9 Radiographers / X-Ray Technicians,non_omani_male,19
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),9 Radiographers / X-Ray Technicians,omani_total,60
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),9 Radiographers / X-Ray Technicians,omani_female,38
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),9 Radiographers / X-Ray Technicians,omani_male,22
+10-2,511,10-6,2025,Petroleum Development Oman,9 Radiographers / X-Ray Technicians,pct_omani,0
+10-2,511,10-6,2025,Petroleum Development Oman,9 Radiographers / X-Ray Technicians,total,0
+10-2,511,10-6,2025,Petroleum Development Oman,9 Radiographers / X-Ray Technicians,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,9 Radiographers / X-Ray Technicians,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,9 Radiographers / X-Ray Technicians,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,9 Radiographers / X-Ray Technicians,omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,9 Radiographers / X-Ray Technicians,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,9 Radiographers / X-Ray Technicians,omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),10 Laboratory Technicians,pct_omani,89
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),10 Laboratory Technicians,total,228
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),10 Laboratory Technicians,non_omani_total,26
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),10 Laboratory Technicians,non_omani_female,8
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),10 Laboratory Technicians,non_omani_male,18
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),10 Laboratory Technicians,omani_total,202
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),10 Laboratory Technicians,omani_female,142
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),10 Laboratory Technicians,omani_male,60
+10-2,511,10-6,2025,Petroleum Development Oman,10 Laboratory Technicians,pct_omani,100
+10-2,511,10-6,2025,Petroleum Development Oman,10 Laboratory Technicians,total,4
+10-2,511,10-6,2025,Petroleum Development Oman,10 Laboratory Technicians,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,10 Laboratory Technicians,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,10 Laboratory Technicians,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,10 Laboratory Technicians,omani_total,4
+10-2,511,10-6,2025,Petroleum Development Oman,10 Laboratory Technicians,omani_female,1
+10-2,511,10-6,2025,Petroleum Development Oman,10 Laboratory Technicians,omani_male,3
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),11 Asst. Pharmacists,pct_omani,100
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),11 Asst. Pharmacists,total,22
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),11 Asst. Pharmacists,non_omani_total,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),11 Asst. Pharmacists,non_omani_female,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),11 Asst. Pharmacists,non_omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),11 Asst. Pharmacists,omani_total,22
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),11 Asst. Pharmacists,omani_female,12
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),11 Asst. Pharmacists,omani_male,10
+10-2,511,10-6,2025,Petroleum Development Oman,11 Asst. Pharmacists,pct_omani,0
+10-2,511,10-6,2025,Petroleum Development Oman,11 Asst. Pharmacists,total,0
+10-2,511,10-6,2025,Petroleum Development Oman,11 Asst. Pharmacists,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,11 Asst. Pharmacists,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,11 Asst. Pharmacists,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,11 Asst. Pharmacists,omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,11 Asst. Pharmacists,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,11 Asst. Pharmacists,omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),12 Medical Orderlies,pct_omani,100
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),12 Medical Orderlies,total,277
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),12 Medical Orderlies,non_omani_total,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),12 Medical Orderlies,non_omani_female,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),12 Medical Orderlies,non_omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),12 Medical Orderlies,omani_total,277
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),12 Medical Orderlies,omani_female,99
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),12 Medical Orderlies,omani_male,178
+10-2,511,10-6,2025,Petroleum Development Oman,12 Medical Orderlies,pct_omani,100
+10-2,511,10-6,2025,Petroleum Development Oman,12 Medical Orderlies,total,2
+10-2,511,10-6,2025,Petroleum Development Oman,12 Medical Orderlies,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,12 Medical Orderlies,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,12 Medical Orderlies,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,12 Medical Orderlies,omani_total,2
+10-2,511,10-6,2025,Petroleum Development Oman,12 Medical Orderlies,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,12 Medical Orderlies,omani_male,2
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),13 All Other Para-Medical Staff,pct_omani,80
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),13 All Other Para-Medical Staff,total,342
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),13 All Other Para-Medical Staff,non_omani_total,69
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),13 All Other Para-Medical Staff,non_omani_female,30
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),13 All Other Para-Medical Staff,non_omani_male,39
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),13 All Other Para-Medical Staff,omani_total,273
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),13 All Other Para-Medical Staff,omani_female,204
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),13 All Other Para-Medical Staff,omani_male,69
+10-2,511,10-6,2025,Petroleum Development Oman,13 All Other Para-Medical Staff,pct_omani,86
+10-2,511,10-6,2025,Petroleum Development Oman,13 All Other Para-Medical Staff,total,7
+10-2,511,10-6,2025,Petroleum Development Oman,13 All Other Para-Medical Staff,non_omani_total,1
+10-2,511,10-6,2025,Petroleum Development Oman,13 All Other Para-Medical Staff,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,13 All Other Para-Medical Staff,non_omani_male,1
+10-2,511,10-6,2025,Petroleum Development Oman,13 All Other Para-Medical Staff,omani_total,6
+10-2,511,10-6,2025,Petroleum Development Oman,13 All Other Para-Medical Staff,omani_female,1
+10-2,511,10-6,2025,Petroleum Development Oman,13 All Other Para-Medical Staff,omani_male,5
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),14 Other Technical Staff,pct_omani,90
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),14 Other Technical Staff,total,208
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),14 Other Technical Staff,non_omani_total,20
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),14 Other Technical Staff,non_omani_female,9
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),14 Other Technical Staff,non_omani_male,11
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),14 Other Technical Staff,omani_total,188
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),14 Other Technical Staff,omani_female,73
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),14 Other Technical Staff,omani_male,115
+10-2,511,10-6,2025,Petroleum Development Oman,14 Other Technical Staff,pct_omani,0
+10-2,511,10-6,2025,Petroleum Development Oman,14 Other Technical Staff,total,0
+10-2,511,10-6,2025,Petroleum Development Oman,14 Other Technical Staff,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,14 Other Technical Staff,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,14 Other Technical Staff,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,14 Other Technical Staff,omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,14 Other Technical Staff,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,14 Other Technical Staff,omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),15 Other Support Staff,pct_omani,96
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),15 Other Support Staff,total,1051
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),15 Other Support Staff,non_omani_total,37
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),15 Other Support Staff,non_omani_female,28
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),15 Other Support Staff,non_omani_male,9
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),15 Other Support Staff,omani_total,1014
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),15 Other Support Staff,omani_female,459
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),15 Other Support Staff,omani_male,555
+10-2,511,10-6,2025,Petroleum Development Oman,15 Other Support Staff,pct_omani,100
+10-2,511,10-6,2025,Petroleum Development Oman,15 Other Support Staff,total,5
+10-2,511,10-6,2025,Petroleum Development Oman,15 Other Support Staff,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,15 Other Support Staff,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,15 Other Support Staff,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,15 Other Support Staff,omani_total,5
+10-2,511,10-6,2025,Petroleum Development Oman,15 Other Support Staff,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,15 Other Support Staff,omani_male,5
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),16 Teachers/Tutors,pct_omani,66
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),16 Teachers/Tutors,total,389
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),16 Teachers/Tutors,non_omani_total,133
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),16 Teachers/Tutors,non_omani_female,82
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),16 Teachers/Tutors,non_omani_male,51
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),16 Teachers/Tutors,omani_total,256
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),16 Teachers/Tutors,omani_female,211
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),16 Teachers/Tutors,omani_male,45
+10-2,511,10-6,2025,Petroleum Development Oman,16 Teachers/Tutors,pct_omani,0
+10-2,511,10-6,2025,Petroleum Development Oman,16 Teachers/Tutors,total,0
+10-2,511,10-6,2025,Petroleum Development Oman,16 Teachers/Tutors,non_omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,16 Teachers/Tutors,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,16 Teachers/Tutors,non_omani_male,0
+10-2,511,10-6,2025,Petroleum Development Oman,16 Teachers/Tutors,omani_total,0
+10-2,511,10-6,2025,Petroleum Development Oman,16 Teachers/Tutors,omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,16 Teachers/Tutors,omani_male,0
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),Grand Total,pct_omani,68
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),Grand Total,total,5550
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),Grand Total,non_omani_total,1753
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),Grand Total,non_omani_female,1216
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),Grand Total,non_omani_male,537
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),Grand Total,omani_total,3797
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),Grand Total,omani_female,2268
+10-2,511,10-6,2025,Grand Total (all non-MOH government listed),Grand Total,omani_male,1529
+10-2,511,10-6,2025,Petroleum Development Oman,Grand Total,pct_omani,96
+10-2,511,10-6,2025,Petroleum Development Oman,Grand Total,total,82
+10-2,511,10-6,2025,Petroleum Development Oman,Grand Total,non_omani_total,3
+10-2,511,10-6,2025,Petroleum Development Oman,Grand Total,non_omani_female,0
+10-2,511,10-6,2025,Petroleum Development Oman,Grand Total,non_omani_male,3
+10-2,511,10-6,2025,Petroleum Development Oman,Grand Total,omani_total,79
+10-2,511,10-6,2025,Petroleum Development Oman,Grand Total,omani_female,13
+10-2,511,10-6,2025,Petroleum Development Oman,Grand Total,omani_male,66

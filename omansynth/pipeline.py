@@ -39,6 +39,9 @@ class RunConfig:
     dashboard: bool = True
     module_source: str = "synthea"
     care_repeat_scale: float | None = None
+    # Population the clinician posts are scaled to (the whole cohort when it is generated
+    # in batches).  None = this run's population.
+    staffing_population: int | None = None
     factors_file: str | None = None
 
     @classmethod
@@ -81,11 +84,17 @@ def build(cfg: RunConfig, workdir: Path) -> tuple[Path, Path]:
     ensure_jar()
     overlay = build_overlay(workdir / "overlay", cfg.scope)
     factors = load_factors(Path(cfg.factors_file) if cfg.factors_file else None)
-    manifest = build_modules(workdir / "modules", factors, cfg.module_source)
+    # A fit in progress keeps the rates measured for it next to its factors file.
+    staged = Path(cfg.factors_file).with_name("outpatient_existing.csv") if cfg.factors_file else None
+    manifest = build_modules(workdir / "modules", factors, cfg.module_source,
+                             staged if staged and staged.exists() else None)
     (workdir / "applied_factors.json").write_text(json.dumps(factors, sort_keys=True, indent=2))
     (workdir / "population_profile.json").write_text(json.dumps(population_profile(cfg.scope)))
     if cfg.care_teams:
+        from .build.network import write_network
         shutil.copy(CONFIG / "care_pathways.json", workdir / "care_pathways.json")
+        write_network(workdir / "care_network.json", cfg.staffing_population or cfg.population,
+                      factors)
         if cfg.care_repeat_scale is not None:
             scenario = workdir / "care_pathways.json"
             settings = json.loads(scenario.read_text())
@@ -94,6 +103,10 @@ def build(cfg: RunConfig, workdir: Path) -> tuple[Path, Path]:
         manifest["Oman multidisciplinary care"] = {
             "action": "native", "source": "config/care_pathways.json",
             "why": "Diagnosis-triggered specialist referrals and follow-up"}
+        manifest["Oman care network"] = {
+            "action": "native", "source": "MOH Annual Health Report 2025; config/care_delivery.yaml; "
+                                          "config/care_routing",
+            "why": "Every encounter is attributed to the MOH clinic and clinician that owns it"}
     with open(workdir / "module_manifest.json", "w") as f:
         json.dump(manifest, f, indent=1, sort_keys=True)
     return overlay, workdir / "modules"
@@ -131,6 +144,7 @@ def run(cfg: RunConfig) -> dict:
                      properties=props.resolve(), population=cfg.population, seed=cfg.seed,
                      clinician_seed=cfg.clinician_seed, reference_date=cfg.reference_date,
                      care_pathways=workdir / "care_pathways.json" if cfg.care_teams else None,
+                     care_network=workdir / "care_network.json" if cfg.care_teams else None,
                      heap=cfg.java_heap, log_file=out / "synthea_run.log")
     if rc != 0:
         raise RuntimeError(f"Synthea exited with code {rc}; see {out / 'synthea_run.log'}")
@@ -146,12 +160,18 @@ def run(cfg: RunConfig) -> dict:
     summary["exported_patients"] = care.check_exports(out, cfg)
     if cfg.care_teams:
         shutil.copy(workdir / "care_pathways.json", out / "care_pathways.json")
+        shutil.copy(workdir / "care_network.json", out / "care_network.json")
         summary["care"] = care.export_care(out, cfg.formats)
         summary["care"]["roster"] = json.loads((out / "care_roster.json").read_text())
         if summary["care"].get("patients", 0) != summary["exported_patients"]:
             raise RuntimeError("Missing patient care records. Inspect synthea_run.log.")
     if csv_dir.exists() and (csv_dir / "patients.csv").is_file():
         postprocess.finalize_csv(csv_dir, cfg)
+        if cfg.care_teams:
+            summary["care"]["network"] = postprocess.provider_tables(
+                csv_dir, out / "care_network.json")
+            summary["care"]["referred_first_visits"] = postprocess.module_referrals(
+                csv_dir, out / "care_network.json")
         if cfg.reference_date:
             from .analysis.localization import summarize
             manifest = json.loads((workdir / "module_manifest.json").read_text())
@@ -161,6 +181,13 @@ def run(cfg: RunConfig) -> dict:
             from .analysis.validate import write_report
             summary["validation"] = write_report(csv_dir, cfg.reference_date, out / "validation",
                                                  cfg.scope)
+        if cfg.validate and cfg.reference_date and cfg.care_teams:
+            from .analysis.care_delivery import write_report as care_report
+            summary["care_delivery"] = care_report(out, cfg.reference_date,
+                                                   summary["exported_patients"])
+            if cfg.scope == "omani" and not cfg.years_of_history:
+                from .analysis.utilisation import write_report as use_report
+                summary["utilisation"] = use_report(out, cfg.reference_date)
         if cfg.dashboard:
             from .analysis.dashboard import write_dashboard
             summary["dashboard"] = str(write_dashboard(

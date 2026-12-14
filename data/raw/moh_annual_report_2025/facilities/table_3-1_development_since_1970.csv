@@ -1,0 +1,241 @@
+table_no,pdf_page,report_page,year,scope,indicator,value
+3-1,73,3-4,2025,MOH institutions only,Number of Hospitals,54
+3-1,73,3-4,2024,MOH institutions only,Number of Hospitals,52
+3-1,73,3-4,2023,MOH institutions only,Number of Hospitals,50
+3-1,73,3-4,2022,MOH institutions only,Number of Hospitals,50
+3-1,73,3-4,2021,MOH institutions only,Number of Hospitals,51
+3-1,73,3-4,2020,MOH institutions only,Number of Hospitals,51
+3-1,73,3-4,2019,MOH institutions only,Number of Hospitals,50
+3-1,73,3-4,2018,MOH institutions only,Number of Hospitals,50
+3-1,73,3-4,2017,MOH institutions only,Number of Hospitals,49
+3-1,73,3-4,2016,MOH institutions only,Number of Hospitals,49
+3-1,73,3-4,2015,MOH institutions only,Number of Hospitals,49
+3-1,73,3-4,2010,MOH institutions only,Number of Hospitals,49
+3-1,73,3-4,2005,MOH institutions only,Number of Hospitals,49
+3-1,73,3-4,2000,MOH institutions only,Number of Hospitals,49
+3-1,73,3-4,1995,MOH institutions only,Number of Hospitals,49
+3-1,73,3-4,1990,MOH institutions only,Number of Hospitals,49
+3-1,73,3-4,1985,MOH institutions only,Number of Hospitals,49
+3-1,73,3-4,1980,MOH institutions only,Number of Hospitals,
+3-1,73,3-4,1975,MOH institutions only,Number of Hospitals,
+3-1,73,3-4,1970,MOH institutions only,Number of Hospitals,
+3-1,73,3-4,2025,MOH institutions only,Number of Hospital Beds,5289
+3-1,73,3-4,2024,MOH institutions only,Number of Hospital Beds,5123
+3-1,73,3-4,2023,MOH institutions only,Number of Hospital Beds,5024
+3-1,73,3-4,2022,MOH institutions only,Number of Hospital Beds,4954
+3-1,73,3-4,2021,MOH institutions only,Number of Hospital Beds,5166
+3-1,73,3-4,2020,MOH institutions only,Number of Hospital Beds,5262
+3-1,73,3-4,2019,MOH institutions only,Number of Hospital Beds,5049
+3-1,73,3-4,2018,MOH institutions only,Number of Hospital Beds,5027
+3-1,73,3-4,2017,MOH institutions only,Number of Hospital Beds,5039
+3-1,73,3-4,2016,MOH institutions only,Number of Hospital Beds,5034
+3-1,73,3-4,2015,MOH institutions only,Number of Hospital Beds,4998
+3-1,73,3-4,2010,MOH institutions only,Number of Hospital Beds,4692
+3-1,73,3-4,2005,MOH institutions only,Number of Hospital Beds,4542
+3-1,73,3-4,2000,MOH institutions only,Number of Hospital Beds,4534
+3-1,73,3-4,1995,MOH institutions only,Number of Hospital Beds,3958
+3-1,73,3-4,1990,MOH institutions only,Number of Hospital Beds,3419
+3-1,73,3-4,1985,MOH institutions only,Number of Hospital Beds,2861
+3-1,73,3-4,1980,MOH institutions only,Number of Hospital Beds,1784
+3-1,73,3-4,1975,MOH institutions only,Number of Hospital Beds,1000
+3-1,73,3-4,1970,MOH institutions only,Number of Hospital Beds,12
+3-1,73,3-4,2025,MOH institutions only,Population per Hospital Bed,1013
+3-1,73,3-4,2024,MOH institutions only,Population per Hospital Bed,1028
+3-1,73,3-4,2023,MOH institutions only,Population per Hospital Bed,1028
+3-1,73,3-4,2022,MOH institutions only,Population per Hospital Bed,996
+3-1,73,3-4,2021,MOH institutions only,Population per Hospital Bed,876
+3-1,73,3-4,2020,MOH institutions only,Population per Hospital Bed,875
+3-1,73,3-4,2019,MOH institutions only,Population per Hospital Bed,915
+3-1,73,3-4,2018,MOH institutions only,Population per Hospital Bed,915
+3-1,73,3-4,2017,MOH institutions only,Population per Hospital Bed,905
+3-1,73,3-4,2016,MOH institutions only,Population per Hospital Bed,877
+3-1,73,3-4,2015,MOH institutions only,Population per Hospital Bed,832
+3-1,73,3-4,2010,MOH institutions only,Population per Hospital Bed,586
+3-1,73,3-4,2005,MOH institutions only,Population per Hospital Bed,552
+3-1,73,3-4,2000,MOH institutions only,Population per Hospital Bed,530
+3-1,73,3-4,1995,MOH institutions only,Population per Hospital Bed,528
+3-1,73,3-4,1990,MOH institutions only,Population per Hospital Bed,466
+3-1,73,3-4,1985,MOH institutions only,Population per Hospital Bed,482
+3-1,73,3-4,1980,MOH institutions only,Population per Hospital Bed,569
+3-1,73,3-4,1975,MOH institutions only,Population per Hospital Bed,797
+3-1,73,3-4,1970,MOH institutions only,Population per Hospital Bed,54811
+3-1,73,3-4,2025,MOH institutions only,Hospital Beds per 1000 Population,0.99
+3-1,73,3-4,2024,MOH institutions only,Hospital Beds per 1000 Population,0.97
+3-1,73,3-4,2023,MOH institutions only,Hospital Beds per 1000 Population,0.97
+3-1,73,3-4,2022,MOH institutions only,Hospital Beds per 1000 Population,1
+3-1,73,3-4,2021,MOH institutions only,Hospital Beds per 1000 Population,1.14
+3-1,73,3-4,2020,MOH institutions only,Hospital Beds per 1000 Population,1.14
+3-1,73,3-4,2019,MOH institutions only,Hospital Beds per 1000 Population,1.09
+3-1,73,3-4,2018,MOH institutions only,Hospital Beds per 1000 Population,1.09
+3-1,73,3-4,2017,MOH institutions only,Hospital Beds per 1000 Population,1.11
+3-1,73,3-4,2016,MOH institutions only,Hospital Beds per 1000 Population,1.14
+3-1,73,3-4,2015,MOH institutions only,Hospital Beds per 1000 Population,1.2
+3-1,73,3-4,2010,MOH institutions only,Hospital Beds per 1000 Population,1.5
+3-1,73,3-4,2005,MOH institutions only,Hospital Beds per 1000 Population,1.8
+3-1,73,3-4,2000,MOH institutions only,Hospital Beds per 1000 Population,1.9
+3-1,73,3-4,1995,MOH institutions only,Hospital Beds per 1000 Population,1.9
+3-1,73,3-4,1990,MOH institutions only,Hospital Beds per 1000 Population,2.1
+3-1,73,3-4,1985,MOH institutions only,Hospital Beds per 1000 Population,2.1
+3-1,73,3-4,1980,MOH institutions only,Hospital Beds per 1000 Population,1.8
+3-1,73,3-4,1975,MOH institutions only,Hospital Beds per 1000 Population,1.3
+3-1,73,3-4,1970,MOH institutions only,Hospital Beds per 1000 Population,0.02
+3-1,73,3-4,2025,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),100.5
+3-1,73,3-4,2024,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),97.4
+3-1,73,3-4,2023,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),95.5
+3-1,73,3-4,2022,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),94.1
+3-1,73,3-4,2021,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),98.2
+3-1,73,3-4,2020,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),105.3
+3-1,73,3-4,2019,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),101.1
+3-1,73,3-4,2018,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),100.6
+3-1,73,3-4,2017,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),100.9
+3-1,73,3-4,2016,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),100.8
+3-1,73,3-4,2015,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),106.5
+3-1,73,3-4,2010,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),103.3
+3-1,73,3-4,2005,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),100
+3-1,73,3-4,2000,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),115
+3-1,73,3-4,1995,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),116
+3-1,73,3-4,1990,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),120
+3-1,73,3-4,1985,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),160
+3-1,73,3-4,1980,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),178
+3-1,73,3-4,1975,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),-
+3-1,73,3-4,1970,MOH institutions only,Index of Bed Growth (base year = beginning of 5 year plan),-
+3-1,73,3-4,2025,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),3.2
+3-1,73,3-4,2024,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),2.0
+3-1,73,3-4,2023,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),1.4
+3-1,73,3-4,2022,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),-4.1
+3-1,73,3-4,2021,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),-1.8
+3-1,73,3-4,2020,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),4.2
+3-1,73,3-4,2019,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),0.44
+3-1,73,3-4,2018,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),-0.5
+3-1,73,3-4,2017,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),0.1
+3-1,73,3-4,2016,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),0.72
+3-1,73,3-4,2015,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),2.2
+3-1,73,3-4,2010,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),0.8
+3-1,73,3-4,2005,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),0.04
+3-1,73,3-4,2000,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),2.8
+3-1,73,3-4,1995,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),3
+3-1,73,3-4,1990,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),3.6
+3-1,73,3-4,1985,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),9.9
+3-1,73,3-4,1980,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),12.3
+3-1,73,3-4,1975,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),142.2
+3-1,73,3-4,1970,MOH institutions only,Average Annual Growth Rate for Hospital Beds (%) (relative previous cell),-
+3-1,73,3-4,2025,MOH institutions only,Extended Health Centers,25
+3-1,73,3-4,2024,MOH institutions only,Extended Health Centers,22
+3-1,73,3-4,2023,MOH institutions only,Extended Health Centers,21
+3-1,73,3-4,2022,MOH institutions only,Extended Health Centers,21
+3-1,73,3-4,2021,MOH institutions only,Extended Health Centers,21
+3-1,73,3-4,2020,MOH institutions only,Extended Health Centers,21
+3-1,73,3-4,2019,MOH institutions only,Extended Health Centers,22
+3-1,73,3-4,2018,MOH institutions only,Extended Health Centers,22
+3-1,73,3-4,2017,MOH institutions only,Extended Health Centers,23
+3-1,73,3-4,2016,MOH institutions only,Extended Health Centers,23
+3-1,73,3-4,2015,MOH institutions only,Extended Health Centers,23
+3-1,73,3-4,2010,MOH institutions only,Extended Health Centers,22
+3-1,73,3-4,2005,MOH institutions only,Extended Health Centers,15
+3-1,73,3-4,2000,MOH institutions only,Extended Health Centers,9
+3-1,73,3-4,1995,MOH institutions only,Extended Health Centers,5
+3-1,73,3-4,1990,MOH institutions only,Extended Health Centers,0
+3-1,73,3-4,1985,MOH institutions only,Extended Health Centers,0
+3-1,73,3-4,1980,MOH institutions only,Extended Health Centers,0
+3-1,73,3-4,1975,MOH institutions only,Extended Health Centers,0
+3-1,73,3-4,1970,MOH institutions only,Extended Health Centers,0
+3-1,73,3-4,2025,MOH institutions only,Health Centers with Beds,45
+3-1,73,3-4,2024,MOH institutions only,Health Centers with Beds,51
+3-1,73,3-4,2023,MOH institutions only,Health Centers with Beds,53
+3-1,73,3-4,2022,MOH institutions only,Health Centers with Beds,52
+3-1,73,3-4,2021,MOH institutions only,Health Centers with Beds,52
+3-1,73,3-4,2020,MOH institutions only,Health Centers with Beds,54
+3-1,73,3-4,2019,MOH institutions only,Health Centers with Beds,54
+3-1,73,3-4,2018,MOH institutions only,Health Centers with Beds,55
+3-1,73,3-4,2017,MOH institutions only,Health Centers with Beds,60
+3-1,73,3-4,2016,MOH institutions only,Health Centers with Beds,65
+3-1,73,3-4,2015,MOH institutions only,Health Centers with Beds,65
+3-1,73,3-4,2010,MOH institutions only,Health Centers with Beds,70
+3-1,73,3-4,2005,MOH institutions only,Health Centers with Beds,67
+3-1,73,3-4,2000,MOH institutions only,Health Centers with Beds,57
+3-1,73,3-4,1995,MOH institutions only,Health Centers with Beds,49
+3-1,73,3-4,1990,MOH institutions only,Health Centers with Beds,3
+3-1,73,3-4,1985,MOH institutions only,Health Centers with Beds,4
+3-1,73,3-4,1980,MOH institutions only,Health Centers with Beds,5
+3-1,73,3-4,1975,MOH institutions only,Health Centers with Beds,0
+3-1,73,3-4,1970,MOH institutions only,Health Centers with Beds,0
+3-1,73,3-4,2025,MOH institutions only,Health Centers without Beds,149
+3-1,73,3-4,2024,MOH institutions only,Health Centers without Beds,141
+3-1,73,3-4,2023,MOH institutions only,Health Centers without Beds,141
+3-1,73,3-4,2022,MOH institutions only,Health Centers without Beds,140
+3-1,73,3-4,2021,MOH institutions only,Health Centers without Beds,139
+3-1,73,3-4,2020,MOH institutions only,Health Centers without Beds,136
+3-1,73,3-4,2019,MOH institutions only,Health Centers without Beds,135
+3-1,73,3-4,2018,MOH institutions only,Health Centers without Beds,130
+3-1,73,3-4,2017,MOH institutions only,Health Centers without Beds,124
+3-1,73,3-4,2016,MOH institutions only,Health Centers without Beds,118
+3-1,73,3-4,2015,MOH institutions only,Health Centers without Beds,117
+3-1,73,3-4,2010,MOH institutions only,Health Centers without Beds,84
+3-1,73,3-4,2005,MOH institutions only,Health Centers without Beds,62
+3-1,73,3-4,2000,MOH institutions only,Health Centers without Beds,52
+3-1,73,3-4,1995,MOH institutions only,Health Centers without Beds,66
+3-1,73,3-4,1990,MOH institutions only,Health Centers without Beds,91
+3-1,73,3-4,1985,MOH institutions only,Health Centers without Beds,75
+3-1,73,3-4,1980,MOH institutions only,Health Centers without Beds,50
+3-1,73,3-4,1975,MOH institutions only,Health Centers without Beds,40
+3-1,73,3-4,1970,MOH institutions only,Health Centers without Beds,19
+3-1,73,3-4,2025,MOH institutions only,Total Extended / Health Centers,219
+3-1,73,3-4,2024,MOH institutions only,Total Extended / Health Centers,214
+3-1,73,3-4,2023,MOH institutions only,Total Extended / Health Centers,215
+3-1,73,3-4,2022,MOH institutions only,Total Extended / Health Centers,213
+3-1,73,3-4,2021,MOH institutions only,Total Extended / Health Centers,212
+3-1,73,3-4,2020,MOH institutions only,Total Extended / Health Centers,211
+3-1,73,3-4,2019,MOH institutions only,Total Extended / Health Centers,211
+3-1,73,3-4,2018,MOH institutions only,Total Extended / Health Centers,207
+3-1,73,3-4,2017,MOH institutions only,Total Extended / Health Centers,207
+3-1,73,3-4,2016,MOH institutions only,Total Extended / Health Centers,206
+3-1,73,3-4,2015,MOH institutions only,Total Extended / Health Centers,205
+3-1,73,3-4,2010,MOH institutions only,Total Extended / Health Centers,176
+3-1,73,3-4,2005,MOH institutions only,Total Extended / Health Centers,144
+3-1,73,3-4,2000,MOH institutions only,Total Extended / Health Centers,118
+3-1,73,3-4,1995,MOH institutions only,Total Extended / Health Centers,120
+3-1,73,3-4,1990,MOH institutions only,Total Extended / Health Centers,94
+3-1,73,3-4,1985,MOH institutions only,Total Extended / Health Centers,79
+3-1,73,3-4,1980,MOH institutions only,Total Extended / Health Centers,55
+3-1,73,3-4,1975,MOH institutions only,Total Extended / Health Centers,40
+3-1,73,3-4,1970,MOH institutions only,Total Extended / Health Centers,19
+3-1,73,3-4,2025,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),103.7
+3-1,73,3-4,2024,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),101.4
+3-1,73,3-4,2023,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),101.9
+3-1,73,3-4,2022,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),101
+3-1,73,3-4,2021,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),100.5
+3-1,73,3-4,2020,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),103
+3-1,73,3-4,2019,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),103
+3-1,73,3-4,2018,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),101
+3-1,73,3-4,2017,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),101
+3-1,73,3-4,2016,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),100
+3-1,73,3-4,2015,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),116
+3-1,73,3-4,2010,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),122.2
+3-1,73,3-4,2005,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),122
+3-1,73,3-4,2000,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),98
+3-1,73,3-4,1995,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),128
+3-1,73,3-4,1990,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),119
+3-1,73,3-4,1985,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),144
+3-1,73,3-4,1980,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),138
+3-1,73,3-4,1975,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),210
+3-1,73,3-4,1970,MOH institutions only,Index Of Extended / Health Center Growth (base year = beginning of 5 year plan),-
+3-1,73,3-4,2025,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),2.3
+3-1,73,3-4,2024,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),-0.5
+3-1,73,3-4,2023,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),0.5
+3-1,73,3-4,2022,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),0.5
+3-1,73,3-4,2021,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),0.5
+3-1,73,3-4,2020,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),0
+3-1,73,3-4,2019,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),1.9
+3-1,73,3-4,2018,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),0
+3-1,73,3-4,2017,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),0.49
+3-1,73,3-4,2016,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),0.49
+3-1,73,3-4,2015,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),1
+3-1,73,3-4,2010,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),2.33
+3-1,73,3-4,2005,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),4.1
+3-1,73,3-4,2000,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),-0.3
+3-1,73,3-4,1995,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),5
+3-1,73,3-4,1990,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),3.5
+3-1,73,3-4,1985,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),7.5
+3-1,73,3-4,1980,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),6.6
+3-1,73,3-4,1975,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),16
+3-1,73,3-4,1970,MOH institutions only,Average Annual Growth Rate For Extended / Health Centers (%) (Relative previous cell),-

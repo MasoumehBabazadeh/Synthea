@@ -1,5 +1,14 @@
 # Oman care calibration
 
+> **Superseded for staffing and visit volumes (care network, Annual Health Report 2025).**
+> The two roster rows below and the 2024 workforce ratios described under the sources no
+> longer drive the simulation. Institutions, clinics and clinician posts now come from the
+> 2025 report and are placed per clinic; see [the care network](CARE_NETWORK.md). Because
+> every encounter is now attributed to a different institution and clinician, the visit
+> rates in this document were measured on the previous network and have not been re-run.
+> Attendance settings are unchanged.
+
+
 This historical experiment used nine pathways. See [the current 40-pathway evaluation](OMAN_LOCALIZATION.md) for the expanded generator.
 
 ## Results

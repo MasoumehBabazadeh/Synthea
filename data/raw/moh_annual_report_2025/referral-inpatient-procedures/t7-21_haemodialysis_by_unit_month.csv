@@ -1,0 +1,2146 @@
+table_no,pdf_page,report_page,year,coverage,institution,indicator,period,value
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,status_31_12,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Dec,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Nov,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Oct,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Sep,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Aug,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Jul,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Jun,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,May,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Apr,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Mar,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Feb,14
+7-21,245,7-38,2025,MOH,Royal Hosp,devices,Jan,14
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,status_31_12,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Dec,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Nov,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Oct,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Sep,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Aug,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Jul,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Jun,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,May,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Apr,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Mar,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Feb,6
+7-21,245,7-38,2025,MOH,Royal Hosp,beds,Jan,6
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,status_31_12,55
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Dec,55
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Nov,73
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Oct,64
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Sep,59
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Aug,53
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Jul,66
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Jun,61
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,May,57
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Apr,71
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Mar,62
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Feb,58
+7-21,245,7-38,2025,MOH,Royal Hosp,patients_treated,Jan,48
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,status_31_12,11681
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Dec,904
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Nov,961
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Oct,1016
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Sep,960
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Aug,1019
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Jul,1090
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Jun,919
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,May,988
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Apr,1012
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Mar,926
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Feb,884
+7-21,245,7-38,2025,MOH,Royal Hosp,sessions,Jan,1002
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,status_31_12,16.3
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Dec,16.4
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Nov,13.2
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Oct,15.9
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Sep,16.3
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Aug,19.2
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Jul,16.5
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Jun,15.1
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,May,17.3
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Apr,14.3
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Mar,14.9
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Feb,15.2
+7-21,245,7-38,2025,MOH,Royal Hosp,mean_sessions_per_patient,Jan,20.9
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,status_31_12,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Dec,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Nov,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Oct,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Sep,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Aug,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Jul,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Jun,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,May,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Apr,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Mar,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Feb,59
+7-21,245,7-38,2025,MOH,RDU Bausher,devices,Jan,59
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,status_31_12,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Dec,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Nov,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Oct,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Sep,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Aug,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Jul,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Jun,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,May,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Apr,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Mar,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Feb,52
+7-21,245,7-38,2025,MOH,RDU Bausher,beds,Jan,52
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,status_31_12,289
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Dec,289
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Nov,294
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Oct,279
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Sep,281
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Aug,281
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Jul,279
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Jun,286
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,May,286
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Apr,290
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Mar,282
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Feb,293
+7-21,245,7-38,2025,MOH,RDU Bausher,patients_treated,Jan,295
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,status_31_12,41298
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Dec,3695
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Nov,3522
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Oct,3376
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Sep,3351
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Aug,3292
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Jul,3501
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Jun,3355
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,May,3581
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Apr,3478
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Mar,3600
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Feb,3271
+7-21,245,7-38,2025,MOH,RDU Bausher,sessions,Jan,3276
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,status_31_12,12.0
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Dec,12.8
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Nov,12.0
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Oct,12.1
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Sep,11.9
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Aug,11.7
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Jul,12.5
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Jun,11.7
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,May,12.5
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Apr,12.0
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Mar,12.8
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Feb,11.2
+7-21,245,7-38,2025,MOH,RDU Bausher,mean_sessions_per_patient,Jan,11.1
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,status_31_12,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Dec,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Nov,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Oct,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Sep,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Aug,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Jul,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Jun,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,May,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Apr,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Mar,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Feb,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,devices,Jan,10
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,status_31_12,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Dec,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Nov,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Oct,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Sep,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Aug,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Jul,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Jun,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,May,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Apr,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Mar,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Feb,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,beds,Jan,7
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,status_31_12,38
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Dec,38
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Nov,38
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Oct,37
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Sep,39
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Aug,38
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Jul,38
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Jun,38
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,May,40
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Apr,39
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Mar,39
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Feb,38
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,patients_treated,Jan,37
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,status_31_12,5113
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Dec,439
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Nov,398
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Oct,442
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Sep,436
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Aug,409
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Jul,433
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Jun,424
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,May,448
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Apr,428
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Mar,439
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Feb,393
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,sessions,Jan,424
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,status_31_12,11.1
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Dec,11.6
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Nov,10.5
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Oct,11.9
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Sep,11.2
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Aug,10.8
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Jul,11.4
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Jun,11.2
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,May,11.2
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Apr,11.0
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Mar,11.3
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Feb,10.3
+7-21,245,7-38,2025,MOH,Quriyaat Hosp.,mean_sessions_per_patient,Jan,11.5
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,status_31_12,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Dec,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Nov,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Oct,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Sep,62
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Aug,50
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Jul,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Jun,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,May,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Apr,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Mar,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Feb,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,devices,Jan,46
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,status_31_12,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Dec,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Nov,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Oct,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Sep,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Aug,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Jul,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Jun,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,May,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Apr,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Mar,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Feb,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,beds,Jan,37
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,status_31_12,271
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Dec,271
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Nov,271
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Oct,273
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Sep,274
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Aug,271
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Jul,272
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Jun,273
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,May,273
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Apr,273
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Mar,275
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Feb,270
+7-21,245,7-38,2025,MOH,Seeb Renal Center,patients_treated,Jan,287
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,status_31_12,38963
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Dec,3308
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Nov,3234
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Oct,3249
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Sep,3193
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Aug,3115
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Jul,3316
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Jun,3235
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,May,3173
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Apr,3408
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Mar,3437
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Feb,3055
+7-21,245,7-38,2025,MOH,Seeb Renal Center,sessions,Jan,3240
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,status_31_12,11.9
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Dec,12.2
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Nov,11.9
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Oct,11.9
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Sep,11.7
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Aug,11.5
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Jul,12.2
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Jun,11.8
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,May,11.6
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Apr,12.5
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Mar,12.5
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Feb,11.3
+7-21,245,7-38,2025,MOH,Seeb Renal Center,mean_sessions_per_patient,Jan,11.3
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,status_31_12,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Dec,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Nov,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Oct,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Sep,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Aug,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Jul,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Jun,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,May,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Apr,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Mar,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Feb,42
+7-21,245,7-38,2025,MOH,ALAmerat center,devices,Jan,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,status_31_12,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Dec,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Nov,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Oct,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Sep,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Aug,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Jul,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Jun,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,May,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Apr,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Mar,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Feb,42
+7-21,245,7-38,2025,MOH,ALAmerat center,beds,Jan,42
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,status_31_12,212
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Dec,212
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Nov,207
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Oct,207
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Sep,203
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Aug,201
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Jul,201
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Jun,190
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,May,191
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Apr,190
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Mar,185
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Feb,183
+7-21,245,7-38,2025,MOH,ALAmerat center,patients_treated,Jan,184
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,status_31_12,26529
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Dec,2585
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Nov,2515
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Oct,2156
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Sep,2188
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Aug,2116
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Jul,2059
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Jun,2352
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,May,2210
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Apr,2180
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Mar,1999
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Feb,1900
+7-21,245,7-38,2025,MOH,ALAmerat center,sessions,Jan,2269
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,status_31_12,11.3
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Dec,12.2
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Nov,12.1
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Oct,10.4
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Sep,10.8
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Aug,10.5
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Jul,10.2
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Jun,12.4
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,May,11.6
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Apr,11.5
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Mar,10.8
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Feb,10.4
+7-21,245,7-38,2025,MOH,ALAmerat center,mean_sessions_per_patient,Jan,12.3
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,status_31_12,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Dec,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Nov,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Oct,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Sep,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Aug,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Jul,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Jun,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,May,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Apr,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Mar,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Feb,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,devices,Jan,51
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,status_31_12,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Dec,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Nov,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Oct,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Sep,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Aug,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Jul,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Jun,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,May,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Apr,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Mar,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Feb,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,beds,Jan,31
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,status_31_12,224
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Dec,224
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Nov,217
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Oct,222
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Sep,234
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Aug,316
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Jul,254
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Jun,216
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,May,224
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Apr,223
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Mar,220
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Feb,216
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,patients_treated,Jan,219
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,status_31_12,30175
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Dec,2404
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Nov,2494
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Oct,2535
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Sep,2638
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Aug,2667
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Jul,2688
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Jun,2494
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,May,2521
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Apr,2517
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Mar,2624
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Feb,2229
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,sessions,Jan,2364
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,status_31_12,10.9
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Dec,10.7
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Nov,11.5
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Oct,11.4
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Sep,11.3
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Aug,8.4
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Jul,10.6
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Jun,11.5
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,May,11.3
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Apr,11.3
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Mar,11.9
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Feb,10.3
+7-21,245,7-38,2025,MOH,Sultan Qaboos Hosp.,mean_sessions_per_patient,Jan,10.8
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,status_31_12,19
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Dec,19
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Nov,19
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Oct,19
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Sep,19
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Aug,19
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Jul,19
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Jun,14
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,May,14
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Apr,14
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Mar,14
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Feb,14
+7-21,245,7-38,2025,MOH,Taqh hospital,devices,Jan,14
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,status_31_12,16
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Dec,16
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Nov,16
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Oct,16
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Sep,16
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Aug,16
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Jul,16
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Jun,11
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,May,11
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Apr,11
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Mar,11
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Feb,11
+7-21,245,7-38,2025,MOH,Taqh hospital,beds,Jan,11
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,status_31_12,26
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Dec,26
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Nov,25
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Oct,25
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Sep,27
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Aug,164
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Jul,74
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Jun,21
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,May,19
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Apr,19
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Mar,19
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Feb,19
+7-21,245,7-38,2025,MOH,Taqh hospital,patients_treated,Jan,20
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,status_31_12,3489
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Dec,302
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Nov,271
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Oct,272
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Sep,288
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Aug,647
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Jul,374
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Jun,226
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,May,220
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Apr,230
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Mar,231
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Feb,206
+7-21,245,7-38,2025,MOH,Taqh hospital,sessions,Jan,222
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,status_31_12,10.1
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Dec,11.6
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Nov,10.8
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Oct,10.9
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Sep,10.7
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Aug,3.9
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Jul,5.1
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Jun,10.8
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,May,11.6
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Apr,12.1
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Mar,12.2
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Feb,10.8
+7-21,245,7-38,2025,MOH,Taqh hospital,mean_sessions_per_patient,Jan,11.1
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,status_31_12,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Dec,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Nov,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Oct,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Sep,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Aug,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Jul,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Jun,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,May,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Apr,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Mar,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Feb,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,devices,Jan,6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,status_31_12,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Dec,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Nov,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Oct,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Sep,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Aug,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Jul,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Jun,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,May,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Apr,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Mar,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Feb,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,beds,Jan,4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,status_31_12,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Dec,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Nov,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Oct,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Sep,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Aug,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Jul,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Jun,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,May,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Apr,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Mar,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Feb,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,patients_treated,Jan,5
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,status_31_12,591
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Dec,46
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Nov,52
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Oct,41
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Sep,53
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Aug,49
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Jul,58
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Jun,50
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,May,52
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Apr,52
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Mar,46
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Feb,47
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,sessions,Jan,45
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,status_31_12,9.9
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Dec,9.2
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Nov,10.4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Oct,8.2
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Sep,10.6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Aug,9.8
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Jul,11.6
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Jun,10.0
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,May,10.4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Apr,10.4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Mar,9.2
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Feb,9.4
+7-21,245,7-38,2025,MOH,Al Mazyouna hospital,mean_sessions_per_patient,Jan,9.0
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,status_31_12,11
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Dec,11
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Nov,11
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Oct,11
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Sep,11
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Aug,9
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Jul,9
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Jun,9
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,May,9
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Apr,9
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Mar,9
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Feb,9
+7-21,246,7-39,2025,MOH,Khasab Hosp.,devices,Jan,9
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,status_31_12,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Dec,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Nov,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Oct,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Sep,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Aug,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Jul,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Jun,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,May,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Apr,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Mar,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Feb,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,beds,Jan,7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,status_31_12,19
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Dec,19
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Nov,19
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Oct,19
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Sep,19
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Aug,19
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Jul,19
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Jun,19
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,May,18
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Apr,18
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Mar,17
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Feb,17
+7-21,246,7-39,2025,MOH,Khasab Hosp.,patients_treated,Jan,17
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,status_31_12,2803
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Dec,241
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Nov,245
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Oct,250
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Sep,256
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Aug,244
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Jul,207
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Jun,248
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,May,236
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Apr,226
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Mar,228
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Feb,206
+7-21,246,7-39,2025,MOH,Khasab Hosp.,sessions,Jan,216
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,status_31_12,12.7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Dec,12.7
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Nov,12.9
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Oct,13.2
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Sep,13.5
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Aug,12.8
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Jul,10.9
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Jun,13.1
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,May,13.1
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Apr,12.6
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Mar,13.4
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Feb,12.1
+7-21,246,7-39,2025,MOH,Khasab Hosp.,mean_sessions_per_patient,Jan,12.7
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,status_31_12,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Dec,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Nov,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Oct,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Sep,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Aug,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Jul,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Jun,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,May,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Apr,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Mar,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Feb,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,devices,Jan,4
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,status_31_12,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Dec,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Nov,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Oct,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Sep,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Aug,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Jul,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Jun,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,May,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Apr,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Mar,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Feb,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,beds,Jan,2
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,status_31_12,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Dec,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Nov,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Oct,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Sep,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Aug,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Jul,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Jun,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,May,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Apr,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Mar,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Feb,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,patients_treated,Jan,1
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,status_31_12,156
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Dec,13
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Nov,13
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Oct,13
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Sep,13
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Aug,13
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Jul,14
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Jun,13
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,May,13
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Apr,13
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Mar,13
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Feb,12
+7-21,246,7-39,2025,MOH,Dibba Hosp.,sessions,Jan,13
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,status_31_12,13.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Dec,13.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Nov,13.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Oct,13.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Sep,13.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Aug,13.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Jul,14.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Jun,13.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,May,13.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Apr,13.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Mar,13.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Feb,12.0
+7-21,246,7-39,2025,MOH,Dibba Hosp.,mean_sessions_per_patient,Jan,13.0
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,status_31_12,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Dec,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Nov,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Oct,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Sep,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Aug,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Jul,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Jun,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,May,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Apr,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Mar,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Feb,20
+7-21,246,7-39,2025,MOH,Al Buraymi,devices,Jan,20
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,status_31_12,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Dec,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Nov,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Oct,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Sep,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Aug,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Jul,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Jun,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,May,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Apr,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Mar,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Feb,12
+7-21,246,7-39,2025,MOH,Al Buraymi,beds,Jan,12
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,status_31_12,59
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Dec,59
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Nov,57
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Oct,63
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Sep,64
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Aug,67
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Jul,68
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Jun,67
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,May,65
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Apr,66
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Mar,66
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Feb,70
+7-21,246,7-39,2025,MOH,Al Buraymi,patients_treated,Jan,71
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,status_31_12,8985
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Dec,732
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Nov,693
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Oct,724
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Sep,758
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Aug,728
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Jul,815
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Jun,796
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,May,737
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Apr,784
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Mar,772
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Feb,649
+7-21,246,7-39,2025,MOH,Al Buraymi,sessions,Jan,797
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,status_31_12,11.5
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Dec,12.4
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Nov,12.2
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Oct,11.5
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Sep,11.8
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Aug,10.9
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Jul,12.0
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Jun,11.9
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,May,11.3
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Apr,11.9
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Mar,11.7
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Feb,9.3
+7-21,246,7-39,2025,MOH,Al Buraymi,mean_sessions_per_patient,Jan,11.2
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,status_31_12,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Dec,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Nov,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Oct,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Sep,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Aug,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Jul,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Jun,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,May,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Apr,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Mar,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Feb,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,devices,Jan,30
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,status_31_12,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Dec,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Nov,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Oct,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Sep,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Aug,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Jul,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Jun,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,May,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Apr,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Mar,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Feb,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,beds,Jan,19
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,status_31_12,106
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Dec,106
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Nov,106
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Oct,103
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Sep,102
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Aug,105
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Jul,107
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Jun,106
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,May,102
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Apr,105
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Mar,105
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Feb,104
+7-21,246,7-39,2025,MOH,Nizwa Hosp,patients_treated,Jan,105
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,status_31_12,16291
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Dec,1328
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Nov,1363
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Oct,1323
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Sep,1382
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Aug,1370
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Jul,1382
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Jun,1360
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,May,1376
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Apr,1378
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Mar,1392
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Feb,1273
+7-21,246,7-39,2025,MOH,Nizwa Hosp,sessions,Jan,1364
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,status_31_12,13.0
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Dec,12.5
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Nov,12.9
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Oct,12.8
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Sep,13.5
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Aug,13.0
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Jul,12.9
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Jun,12.8
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,May,13.5
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Apr,13.1
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Mar,13.3
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Feb,12.2
+7-21,246,7-39,2025,MOH,Nizwa Hosp,mean_sessions_per_patient,Jan,13.0
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,status_31_12,24
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Dec,24
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Nov,24
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Oct,24
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Sep,20
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Aug,20
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Jul,20
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Jun,20
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,May,20
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Apr,20
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Mar,20
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Feb,20
+7-21,246,7-39,2025,MOH,Sumail Hosp,devices,Jan,20
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,status_31_12,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Dec,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Nov,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Oct,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Sep,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Aug,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Jul,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Jun,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,May,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Apr,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Mar,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Feb,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,beds,Jan,15
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,status_31_12,83
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Dec,83
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Nov,85
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Oct,85
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Sep,84
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Aug,81
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Jul,82
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Jun,83
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,May,83
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Apr,84
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Mar,84
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Feb,85
+7-21,246,7-39,2025,MOH,Sumail Hosp,patients_treated,Jan,82
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,status_31_12,12005
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Dec,1042
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Nov,1003
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Oct,1024
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Sep,995
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Aug,979
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Jul,1025
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Jun,1009
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,May,997
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Apr,989
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Mar,1026
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Feb,931
+7-21,246,7-39,2025,MOH,Sumail Hosp,sessions,Jan,985
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,status_31_12,12.0
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Dec,12.6
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Nov,11.8
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Oct,12.0
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Sep,11.8
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Aug,12.1
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Jul,12.5
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Jun,12.2
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,May,12.0
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Apr,11.8
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Mar,12.2
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Feb,11.0
+7-21,246,7-39,2025,MOH,Sumail Hosp,mean_sessions_per_patient,Jan,12.0
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,status_31_12,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Dec,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Nov,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Oct,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Sep,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Aug,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Jul,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Jun,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,May,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Apr,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Mar,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Feb,22
+7-21,246,7-39,2025,MOH,Bahla EHC,devices,Jan,22
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,status_31_12,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Dec,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Nov,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Oct,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Sep,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Aug,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Jul,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Jun,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,May,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Apr,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Mar,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Feb,20
+7-21,246,7-39,2025,MOH,Bahla EHC,beds,Jan,20
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,status_31_12,68
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Dec,68
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Nov,66
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Oct,66
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Sep,62
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Aug,62
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Jul,61
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Jun,62
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,May,61
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Apr,61
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Mar,60
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Feb,60
+7-21,246,7-39,2025,MOH,Bahla EHC,patients_treated,Jan,59
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,status_31_12,9457
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Dec,866
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Nov,823
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Oct,839
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Sep,769
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Aug,776
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Jul,795
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Jun,770
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,May,757
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Apr,778
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Mar,813
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Feb,710
+7-21,246,7-39,2025,MOH,Bahla EHC,sessions,Jan,761
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,status_31_12,12.6
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Dec,12.7
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Nov,12.5
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Oct,12.7
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Sep,12.4
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Aug,12.5
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Jul,13.0
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Jun,12.4
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,May,12.4
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Apr,12.8
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Mar,13.6
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Feb,11.8
+7-21,246,7-39,2025,MOH,Bahla EHC,mean_sessions_per_patient,Jan,12.9
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,status_31_12,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Dec,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Nov,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Oct,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Sep,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Aug,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Jul,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Jun,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,May,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Apr,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Mar,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Feb,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,devices,Jan,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,status_31_12,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Dec,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Nov,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Oct,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Sep,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Aug,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Jul,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Jun,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,May,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Apr,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Mar,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Feb,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,beds,Jan,26
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,status_31_12,194
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Dec,194
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Nov,193
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Oct,191
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Sep,190
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Aug,186
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Jul,189
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Jun,190
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,May,184
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Apr,195
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Mar,198
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Feb,203
+7-21,246,7-39,2025,MOH,Sohar Hospital,patients_treated,Jan,203
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,status_31_12,26220
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Dec,2270
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Nov,2160
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Oct,2164
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Sep,2126
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Aug,2049
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Jul,2215
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Jun,2148
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,May,2100
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Apr,2179
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Mar,2407
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Feb,2104
+7-21,246,7-39,2025,MOH,Sohar Hospital,sessions,Jan,2298
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,status_31_12,11.3
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Dec,11.7
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Nov,11.2
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Oct,11.3
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Sep,11.2
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Aug,11.0
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Jul,11.7
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Jun,11.3
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,May,11.4
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Apr,11.2
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Mar,12.2
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Feb,10.4
+7-21,246,7-39,2025,MOH,Sohar Hospital,mean_sessions_per_patient,Jan,11.3
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,status_31_12,20
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Dec,20
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Nov,20
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Oct,20
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Sep,20
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Aug,20
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Jul,20
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Jun,20
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,May,18
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Apr,18
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Mar,18
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Feb,18
+7-21,246,7-39,2025,MOH,Sohar EHC,devices,Jan,18
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,status_31_12,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Dec,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Nov,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Oct,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Sep,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Aug,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Jul,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Jun,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,May,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Apr,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Mar,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Feb,13
+7-21,246,7-39,2025,MOH,Sohar EHC,beds,Jan,13
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,status_31_12,81
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Dec,81
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Nov,84
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Oct,84
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Sep,84
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Aug,84
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Jul,85
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Jun,86
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,May,86
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Apr,86
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Mar,114
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Feb,114
+7-21,246,7-39,2025,MOH,Sohar EHC,patients_treated,Jan,114
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,status_31_12,13007
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Dec,1036
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Nov,1007
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Oct,1027
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Sep,1009
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Aug,981
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Jul,1051
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Jun,1033
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,May,1060
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Apr,1041
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Mar,1311
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Feb,1179
+7-21,246,7-39,2025,MOH,Sohar EHC,sessions,Jan,1272
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,status_31_12,11.9
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Dec,12.8
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Nov,12.0
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Oct,12.2
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Sep,12.0
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Aug,11.7
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Jul,12.4
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Jun,12.0
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,May,12.3
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Apr,12.1
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Mar,11.5
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Feb,10.3
+7-21,246,7-39,2025,MOH,Sohar EHC,mean_sessions_per_patient,Jan,11.2
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,status_31_12,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Dec,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Nov,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Oct,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Sep,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Aug,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Jul,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Jun,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,May,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Apr,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Mar,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Feb,20
+7-21,247,7-40,2025,MOH,Shinas EHC,devices,Jan,20
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,status_31_12,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Dec,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Nov,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Oct,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Sep,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Aug,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Jul,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Jun,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,May,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Apr,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Mar,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Feb,16
+7-21,247,7-40,2025,MOH,Shinas EHC,beds,Jan,16
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,status_31_12,72
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Dec,72
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Nov,74
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Oct,74
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Sep,74
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Aug,77
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Jul,74
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Jun,79
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,May,80
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Apr,84
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Mar,75
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Feb,75
+7-21,247,7-40,2025,MOH,Shinas EHC,patients_treated,Jan,75
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,status_31_12,9575
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Dec,772
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Nov,776
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Oct,793
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Sep,790
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Aug,814
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Jul,806
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Jun,739
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,May,847
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Apr,836
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Mar,889
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Feb,743
+7-21,247,7-40,2025,MOH,Shinas EHC,sessions,Jan,770
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,status_31_12,10.5
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Dec,10.7
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Nov,10.5
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Oct,10.7
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Sep,10.7
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Aug,10.6
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Jul,10.9
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Jun,9.4
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,May,10.6
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Apr,10.0
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Mar,11.9
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Feb,9.9
+7-21,247,7-40,2025,MOH,Shinas EHC,mean_sessions_per_patient,Jan,10.3
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,status_31_12,24
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Dec,24
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Nov,24
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Oct,34
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Sep,34
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Aug,34
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Jul,24
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Jun,24
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,May,24
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Apr,24
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Mar,24
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Feb,24
+7-21,247,7-40,2025,MOH,Suwaiq EHC,devices,Jan,24
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,status_31_12,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Dec,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Nov,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Oct,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Sep,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Aug,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Jul,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Jun,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,May,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Apr,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Mar,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Feb,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,beds,Jan,18
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,status_31_12,107
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Dec,107
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Nov,107
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Oct,134
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Sep,132
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Aug,134
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Jul,133
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Jun,134
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,May,133
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Apr,132
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Mar,133
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Feb,136
+7-21,247,7-40,2025,MOH,Suwaiq EHC,patients_treated,Jan,136
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,status_31_12,19133
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Dec,1399
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Nov,1559
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Oct,1646
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Sep,1609
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Aug,1594
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Jul,1645
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Jun,1599
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,May,1613
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Apr,1634
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Mar,1682
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Feb,1513
+7-21,247,7-40,2025,MOH,Suwaiq EHC,sessions,Jan,1640
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,status_31_12,12.4
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Dec,13.1
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Nov,14.6
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Oct,12.3
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Sep,12.2
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Aug,11.9
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Jul,12.4
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Jun,11.9
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,May,12.1
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Apr,12.4
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Mar,12.6
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Feb,11.1
+7-21,247,7-40,2025,MOH,Suwaiq EHC,mean_sessions_per_patient,Jan,12.1
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,status_31_12,22
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Dec,22
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Nov,22
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Oct,22
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Sep,22
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Aug,22
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Jul,22
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Jun,21
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,May,21
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Apr,21
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Mar,21
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Feb,
+7-21,247,7-40,2025,MOH,Saham Hospital,devices,Jan,
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,status_31_12,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Dec,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Nov,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Oct,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Sep,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Aug,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Jul,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Jun,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,May,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Apr,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Mar,18
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Feb,
+7-21,247,7-40,2025,MOH,Saham Hospital,beds,Jan,
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,status_31_12,57
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Dec,57
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Nov,57
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Oct,57
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Sep,57
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Aug,57
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Jul,57
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Jun,56
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,May,56
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Apr,56
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Mar,16
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Feb,
+7-21,247,7-40,2025,MOH,Saham Hospital,patients_treated,Jan,
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,status_31_12,6336
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Dec,740
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Nov,712
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Oct,716
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Sep,708
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Aug,703
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Jul,738
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Jun,683
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,May,681
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Apr,601
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Mar,54
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Feb,
+7-21,247,7-40,2025,MOH,Saham Hospital,sessions,Jan,
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,status_31_12,11.4
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Dec,13.0
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Nov,12.5
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Oct,12.6
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Sep,12.4
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Aug,12.3
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Jul,12.9
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Jun,12.2
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,May,12.2
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Apr,10.7
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Mar,3.4
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Feb,
+7-21,247,7-40,2025,MOH,Saham Hospital,mean_sessions_per_patient,Jan,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,status_31_12,19
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Dec,19
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Nov,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Oct,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Sep,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Aug,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Jul,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Jun,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,May,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Apr,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Mar,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Feb,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,devices,Jan,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,status_31_12,16
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Dec,16
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Nov,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Oct,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Sep,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Aug,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Jul,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Jun,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,May,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Apr,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Mar,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Feb,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,beds,Jan,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,status_31_12,28
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Dec,28
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Nov,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Oct,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Sep,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Aug,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Jul,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Jun,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,May,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Apr,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Mar,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Feb,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,patients_treated,Jan,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,status_31_12,345
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Dec,345
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Nov,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Oct,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Sep,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Aug,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Jul,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Jun,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,May,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Apr,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Mar,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Feb,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,sessions,Jan,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,status_31_12,12.3
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Dec,12.3
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Nov,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Oct,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Sep,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Aug,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Jul,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Jun,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,May,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Apr,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Mar,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Feb,
+7-21,247,7-40,2025,MOH,ALKhaboura Renal Medicine Unit,mean_sessions_per_patient,Jan,
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,status_31_12,49
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Dec,49
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Nov,49
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Oct,49
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Sep,49
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Aug,49
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Jul,35
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Jun,35
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,May,35
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Apr,35
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Mar,35
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Feb,35
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,devices,Jan,35
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,status_31_12,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Dec,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Nov,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Oct,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Sep,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Aug,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Jul,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Jun,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,May,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Apr,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Mar,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Feb,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,beds,Jan,23
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,status_31_12,187
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Dec,187
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Nov,184
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Oct,174
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Sep,166
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Aug,179
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Jul,186
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Jun,185
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,May,185
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Apr,183
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Mar,180
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Feb,180
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,patients_treated,Jan,180
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,status_31_12,24800
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Dec,2325
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Nov,2172
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Oct,2073
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Sep,1891
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Aug,1828
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Jul,2058
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Jun,2280
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,May,2245
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Apr,2095
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Mar,1999
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Feb,1838
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,sessions,Jan,1996
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,status_31_12,11.4
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Dec,12.4
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Nov,11.8
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Oct,11.9
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Sep,11.4
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Aug,10.2
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Jul,11.1
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Jun,12.3
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,May,12.1
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Apr,11.4
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Mar,11.1
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Feb,10.2
+7-21,247,7-40,2025,MOH,Rustaq Hosp.,mean_sessions_per_patient,Jan,11.1
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,status_31_12,30
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Dec,30
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Nov,30
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Oct,30
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Sep,30
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Aug,30
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Jul,31
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Jun,31
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,May,31
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Apr,31
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Mar,31
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Feb,31
+7-21,247,7-40,2025,MOH,Musanah EHC,devices,Jan,31
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,status_31_12,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Dec,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Nov,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Oct,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Sep,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Aug,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Jul,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Jun,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,May,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Apr,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Mar,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Feb,20
+7-21,247,7-40,2025,MOH,Musanah EHC,beds,Jan,20
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,status_31_12,154
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Dec,154
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Nov,154
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Oct,154
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Sep,154
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Aug,154
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Jul,147
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Jun,147
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,May,147
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Apr,147
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Mar,145
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Feb,148
+7-21,247,7-40,2025,MOH,Musanah EHC,patients_treated,Jan,150
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,status_31_12,22739
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Dec,1957
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Nov,1955
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Oct,1947
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Sep,1921
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Aug,1921
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Jul,1867
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Jun,1867
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,May,1867
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Apr,1864
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Mar,1961
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Feb,1770
+7-21,247,7-40,2025,MOH,Musanah EHC,sessions,Jan,1842
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,status_31_12,12.6
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Dec,12.7
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Nov,12.7
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Oct,12.6
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Sep,12.5
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Aug,12.5
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Jul,12.7
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Jun,12.7
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,May,12.7
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Apr,12.7
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Mar,13.5
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Feb,12.0
+7-21,247,7-40,2025,MOH,Musanah EHC,mean_sessions_per_patient,Jan,12.3
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,status_31_12,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Dec,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Nov,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Oct,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Sep,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Aug,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Jul,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Jun,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,May,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Apr,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Mar,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Feb,28
+7-21,247,7-40,2025,MOH,Sur Hosp,devices,Jan,28
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,status_31_12,16
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Dec,16
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Nov,16
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Oct,16
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Sep,16
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Aug,14
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Jul,14
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Jun,14
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,May,14
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Apr,14
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Mar,14
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Feb,14
+7-21,247,7-40,2025,MOH,Sur Hosp,beds,Jan,14
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,status_31_12,67
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Dec,67
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Nov,69
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Oct,68
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Sep,69
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Aug,68
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Jul,66
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Jun,67
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,May,67
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Apr,67
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Mar,69
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Feb,71
+7-21,247,7-40,2025,MOH,Sur Hosp,patients_treated,Jan,69
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,status_31_12,10418
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Dec,883
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Nov,861
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Oct,872
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Sep,889
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Aug,846
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Jul,841
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Jun,867
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,May,873
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Apr,900
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Mar,869
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Feb,829
+7-21,247,7-40,2025,MOH,Sur Hosp,sessions,Jan,888
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,status_31_12,12.8
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Dec,13.2
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Nov,12.5
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Oct,12.8
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Sep,12.9
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Aug,12.4
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Jul,12.7
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Jun,12.9
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,May,13.0
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Apr,13.4
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Mar,12.6
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Feb,11.7
+7-21,247,7-40,2025,MOH,Sur Hosp,mean_sessions_per_patient,Jan,12.9
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,status_31_12,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Dec,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Nov,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Oct,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Sep,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Aug,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Jul,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Jun,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,May,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Apr,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Mar,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Feb,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,devices,Jan,27
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,status_31_12,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Dec,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Nov,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Oct,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Sep,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Aug,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Jul,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Jun,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,May,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Apr,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Mar,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Feb,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,beds,Jan,17
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,status_31_12,115
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Dec,115
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Nov,112
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Oct,115
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Sep,115
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Aug,114
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Jul,112
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Jun,112
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,May,111
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Apr,110
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Mar,111
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Feb,106
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,patients_treated,Jan,104
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,status_31_12,15303
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Dec,1304
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Nov,1293
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Oct,1312
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Sep,1235
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Aug,1295
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Jul,1316
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Jun,1347
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,May,1266
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Apr,1239
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Mar,1302
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Feb,1151
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,sessions,Jan,1243
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,status_31_12,11.4
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Dec,11.3
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Nov,11.5
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Oct,11.4
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Sep,10.7
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Aug,11.4
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Jul,11.8
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Jun,12.0
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,May,11.4
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Apr,11.3
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Mar,11.7
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Feb,10.9
+7-21,247,7-40,2025,MOH,Jaalan B Bu Ali EHC,mean_sessions_per_patient,Jan,12.0
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,status_31_12,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Dec,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Nov,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Oct,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Sep,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Aug,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Jul,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Jun,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,May,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Apr,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Mar,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Feb,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,devices,Jan,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,status_31_12,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Dec,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Nov,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Oct,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Sep,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Aug,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Jul,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Jun,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,May,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Apr,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Mar,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Feb,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,beds,Jan,4
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,status_31_12,11
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Dec,11
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Nov,10
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Oct,8
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Sep,8
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Aug,7
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Jul,7
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Jun,6
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,May,8
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Apr,7
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Mar,7
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Feb,7
+7-21,248,7-41,2025,MOH,Masirah Hospital,patients_treated,Jan,7
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,status_31_12,935
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Dec,109
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Nov,98
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Oct,105
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Sep,82
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Aug,69
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Jul,54
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Jun,61
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,May,73
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Apr,62
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Mar,73
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Feb,72
+7-21,248,7-41,2025,MOH,Masirah Hospital,sessions,Jan,77
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,status_31_12,10.0
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Dec,9.9
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Nov,9.8
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Oct,13.1
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Sep,10.3
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Aug,9.9
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Jul,7.7
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Jun,10.2
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,May,9.1
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Apr,8.9
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Mar,10.4
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Feb,10.3
+7-21,248,7-41,2025,MOH,Masirah Hospital,mean_sessions_per_patient,Jan,11.0
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,status_31_12,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Dec,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Nov,24
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Oct,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Sep,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Aug,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Jul,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Jun,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,May,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Apr,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Mar,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Feb,24
+7-21,248,7-41,2025,MOH,Ibra Hosp,devices,Jan,24
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,status_31_12,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Dec,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Nov,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Oct,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Sep,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Aug,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Jul,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Jun,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,May,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Apr,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Mar,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Feb,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,beds,Jan,25
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,status_31_12,97
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Dec,97
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Nov,104
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Oct,94
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Sep,93
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Aug,95
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Jul,94
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Jun,94
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,May,92
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Apr,91
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Mar,93
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Feb,92
+7-21,248,7-41,2025,MOH,Ibra Hosp,patients_treated,Jan,89
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,status_31_12,14005
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Dec,1298
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Nov,1210
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Oct,1184
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Sep,1146
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Aug,1144
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Jul,1218
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Jun,1148
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,May,1147
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Apr,1132
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Mar,1152
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Feb,1026
+7-21,248,7-41,2025,MOH,Ibra Hosp,sessions,Jan,1200
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,status_31_12,12.4
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Dec,13.4
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Nov,11.6
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Oct,12.6
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Sep,12.3
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Aug,12.0
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Jul,13.0
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Jun,12.2
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,May,12.5
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Apr,12.4
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Mar,12.4
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Feb,11.2
+7-21,248,7-41,2025,MOH,Ibra Hosp,mean_sessions_per_patient,Jan,13.5
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,status_31_12,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Dec,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Nov,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Oct,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Sep,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Aug,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Jul,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Jun,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,May,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Apr,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Mar,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Feb,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,devices,Jan,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,status_31_12,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Dec,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Nov,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Oct,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Sep,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Aug,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Jul,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Jun,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,May,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Apr,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Mar,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Feb,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,beds,Jan,13
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,status_31_12,67
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Dec,67
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Nov,68
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Oct,70
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Sep,70
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Aug,69
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Jul,69
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Jun,71
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,May,74
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Apr,72
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Mar,72
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Feb,70
+7-21,248,7-41,2025,MOH,Sinaw Hosp,patients_treated,Jan,68
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,status_31_12,10368
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Dec,830
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Nov,850
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Oct,860
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Sep,865
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Aug,857
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Jul,899
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Jun,895
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,May,913
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Apr,884
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Mar,891
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Feb,796
+7-21,248,7-41,2025,MOH,Sinaw Hosp,sessions,Jan,828
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,status_31_12,12.3
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Dec,12.4
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Nov,12.5
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Oct,12.3
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Sep,12.4
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Aug,12.4
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Jul,13.0
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Jun,12.6
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,May,12.3
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Apr,12.3
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Mar,12.4
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Feb,11.4
+7-21,248,7-41,2025,MOH,Sinaw Hosp,mean_sessions_per_patient,Jan,12.2
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,status_31_12,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Dec,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Nov,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Oct,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Sep,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Aug,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Jul,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Jun,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,May,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Apr,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Mar,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Feb,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,devices,Jan,27
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,status_31_12,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Dec,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Nov,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Oct,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Sep,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Aug,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Jul,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Jun,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,May,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Apr,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Mar,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Feb,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,beds,Jan,18
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,status_31_12,105
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Dec,105
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Nov,104
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Oct,104
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Sep,101
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Aug,99
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Jul,101
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Jun,100
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,May,100
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Apr,103
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Mar,105
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Feb,107
+7-21,248,7-41,2025,MOH,Ibri Hosp.,patients_treated,Jan,105
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,status_31_12,15006
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Dec,1253
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Nov,1242
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Oct,1253
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Sep,1200
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Aug,1229
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Jul,1392
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Jun,1218
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,May,1326
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Apr,1178
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Mar,1181
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Feb,1271
+7-21,248,7-41,2025,MOH,Ibri Hosp.,sessions,Jan,1263
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,status_31_12,12.2
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Dec,11.9
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Nov,11.9
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Oct,12.0
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Sep,11.9
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Aug,12.4
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Jul,13.8
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Jun,12.2
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,May,13.3
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Apr,11.4
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Mar,11.2
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Feb,11.9
+7-21,248,7-41,2025,MOH,Ibri Hosp.,mean_sessions_per_patient,Jan,12.0
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,status_31_12,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Dec,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Nov,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Oct,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Sep,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Aug,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Jul,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Jun,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,May,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Apr,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Mar,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Feb,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,devices,Jan,12
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,status_31_12,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Dec,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Nov,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Oct,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Sep,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Aug,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Jul,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Jun,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,May,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Apr,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Mar,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Feb,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,beds,Jan,10
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,status_31_12,31
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Dec,31
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Nov,31
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Oct,31
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Sep,31
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Aug,31
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Jul,31
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Jun,30
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,May,30
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Apr,30
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Mar,30
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Feb,30
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,patients_treated,Jan,30
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,status_31_12,4287
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Dec,409
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Nov,379
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Oct,379
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Sep,368
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Aug,382
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Jul,382
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Jun,356
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,May,342
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Apr,342
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Mar,328
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Feb,304
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,sessions,Jan,316
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,status_31_12,11.7
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Dec,13.2
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Nov,12.2
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Oct,12.2
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Sep,11.9
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Aug,12.3
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Jul,12.3
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Jun,11.9
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,May,11.4
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Apr,11.4
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Mar,10.9
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Feb,10.1
+7-21,248,7-41,2025,MOH,Yanqul Hosp.,mean_sessions_per_patient,Jan,10.5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,status_31_12,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Dec,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Nov,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Oct,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Sep,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Aug,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Jul,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Jun,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,May,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Apr,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Mar,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Feb,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,devices,Jan,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,status_31_12,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Dec,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Nov,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Oct,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Sep,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Aug,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Jul,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Jun,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,May,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Apr,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Mar,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Feb,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,beds,Jan,3
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,status_31_12,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Dec,5
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Nov,4
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Oct,6
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Sep,8
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Aug,4
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Jul,4
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Jun,4
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,May,4
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Apr,4
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Mar,6
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Feb,4
+7-21,248,7-41,2025,MOH,Haima Hosp.,patients_treated,Jan,6
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,status_31_12,547
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Dec,51
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Nov,48
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Oct,45
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Sep,54
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Aug,36
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Jul,48
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Jun,48
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,May,44
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Apr,44
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Mar,43
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Feb,39
+7-21,248,7-41,2025,MOH,Haima Hosp.,sessions,Jan,47
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,status_31_12,9.7
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Dec,10.2
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Nov,12.0
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Oct,7.5
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Sep,6.8
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Aug,9.0
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Jul,12.0
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Jun,12.0
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,May,11.0
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Apr,11.0
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Mar,7.2
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Feb,9.8
+7-21,248,7-41,2025,MOH,Haima Hosp.,mean_sessions_per_patient,Jan,7.8
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,status_31_12,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Dec,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Nov,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Oct,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Sep,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Aug,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Jul,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Jun,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,May,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Apr,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Mar,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Feb,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,devices,Jan,4
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,status_31_12,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Dec,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Nov,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Oct,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Sep,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Aug,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Jul,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Jun,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,May,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Apr,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Mar,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Feb,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,beds,Jan,3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,status_31_12,6
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Dec,6
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Nov,6
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Oct,6
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Sep,7
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Aug,7
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Jul,6
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Jun,6
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,May,7
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Apr,7
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Mar,7
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Feb,6
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,patients_treated,Jan,6
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,status_31_12,804
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Dec,75
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Nov,68
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Oct,64
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Sep,68
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Aug,51
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Jul,56
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Jun,69
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,May,71
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Apr,69
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Mar,77
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Feb,68
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,sessions,Jan,68
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,status_31_12,10.5
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Dec,12.5
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Nov,11.3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Oct,10.7
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Sep,9.7
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Aug,7.3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Jul,9.3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Jun,11.5
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,May,10.1
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Apr,9.9
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Mar,11.0
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Feb,11.3
+7-21,248,7-41,2025,MOH,Al Jazer Hosp.,mean_sessions_per_patient,Jan,11.3
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,status_31_12,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Dec,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Nov,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Oct,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Sep,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Aug,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Jul,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Jun,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,May,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Apr,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Mar,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Feb,5
+7-21,248,7-41,2025,MOH,Mahaut HC,devices,Jan,5
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,status_31_12,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Dec,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Nov,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Oct,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Sep,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Aug,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Jul,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Jun,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,May,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Apr,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Mar,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Feb,3
+7-21,248,7-41,2025,MOH,Mahaut HC,beds,Jan,3
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,status_31_12,2
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Dec,2
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Nov,3
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Oct,3
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Sep,1
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Aug,
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Jul,
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Jun,2
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,May,2
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Apr,4
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Mar,3
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Feb,4
+7-21,248,7-41,2025,MOH,Mahaut HC,patients_treated,Jan,4
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,status_31_12,196
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Dec,8
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Nov,29
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Oct,29
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Sep,4
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Aug,
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Jul,
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Jun,4
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,May,16
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Apr,18
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Mar,28
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Feb,29
+7-21,248,7-41,2025,MOH,Mahaut HC,sessions,Jan,31
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,status_31_12,6.6
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Dec,4.0
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Nov,9.7
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Oct,9.7
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Sep,4.0
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Aug,
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Jul,
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Jun,2.0
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,May,8.0
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Apr,4.5
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Mar,9.3
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Feb,7.3
+7-21,248,7-41,2025,MOH,Mahaut HC,mean_sessions_per_patient,Jan,7.8
+7-21,248,7-41,2025,MOH,National,devices,status_31_12,718
+7-21,248,7-41,2025,MOH,National,devices,Dec,718
+7-21,248,7-41,2025,MOH,National,devices,Nov,698
+7-21,248,7-41,2025,MOH,National,devices,Oct,709
+7-21,248,7-41,2025,MOH,National,devices,Sep,721
+7-21,248,7-41,2025,MOH,National,devices,Aug,707
+7-21,248,7-41,2025,MOH,National,devices,Jul,680
+7-21,248,7-41,2025,MOH,National,devices,Jun,674
+7-21,248,7-41,2025,MOH,National,devices,May,672
+7-21,248,7-41,2025,MOH,National,devices,Apr,672
+7-21,248,7-41,2025,MOH,National,devices,Mar,672
+7-21,248,7-41,2025,MOH,National,devices,Feb,650
+7-21,248,7-41,2025,MOH,National,devices,Jan,650
+7-21,248,7-41,2025,MOH,National,beds,status_31_12,532
+7-21,248,7-41,2025,MOH,National,beds,Dec,532
+7-21,248,7-41,2025,MOH,National,beds,Nov,516
+7-21,248,7-41,2025,MOH,National,beds,Oct,516
+7-21,248,7-41,2025,MOH,National,beds,Sep,516
+7-21,248,7-41,2025,MOH,National,beds,Aug,514
+7-21,248,7-41,2025,MOH,National,beds,Jul,514
+7-21,248,7-41,2025,MOH,National,beds,Jun,509
+7-21,248,7-41,2025,MOH,National,beds,May,509
+7-21,248,7-41,2025,MOH,National,beds,Apr,509
+7-21,248,7-41,2025,MOH,National,beds,Mar,509
+7-21,248,7-41,2025,MOH,National,beds,Feb,491
+7-21,248,7-41,2025,MOH,National,beds,Jan,491
+7-21,248,7-41,2025,MOH,National,patients_treated,status_31_12,2842
+7-21,248,7-41,2025,MOH,National,patients_treated,Dec,2842
+7-21,248,7-41,2025,MOH,National,patients_treated,Nov,2828
+7-21,248,7-41,2025,MOH,National,patients_treated,Oct,2822
+7-21,248,7-41,2025,MOH,National,patients_treated,Sep,2814
+7-21,248,7-41,2025,MOH,National,patients_treated,Aug,3029
+7-21,248,7-41,2025,MOH,National,patients_treated,Jul,2888
+7-21,248,7-41,2025,MOH,National,patients_treated,Jun,2797
+7-21,248,7-41,2025,MOH,National,patients_treated,May,2791
+7-21,248,7-41,2025,MOH,National,patients_treated,Apr,2823
+7-21,248,7-41,2025,MOH,National,patients_treated,Mar,2784
+7-21,248,7-41,2025,MOH,National,patients_treated,Feb,2772
+7-21,248,7-41,2025,MOH,National,patients_treated,Jan,2776
+7-21,248,7-41,2025,MOH,National,sessions,status_31_12,401560
+7-21,248,7-41,2025,MOH,National,sessions,Dec,34969
+7-21,248,7-41,2025,MOH,National,sessions,Nov,34006
+7-21,248,7-41,2025,MOH,National,sessions,Oct,33729
+7-21,248,7-41,2025,MOH,National,sessions,Sep,33245
+7-21,248,7-41,2025,MOH,National,sessions,Aug,33223
+7-21,248,7-41,2025,MOH,National,sessions,Jul,34343
+7-21,248,7-41,2025,MOH,National,sessions,Jun,33613
+7-21,248,7-41,2025,MOH,National,sessions,May,33793
+7-21,248,7-41,2025,MOH,National,sessions,Apr,33591
+7-21,248,7-41,2025,MOH,National,sessions,Mar,33793
+7-21,248,7-41,2025,MOH,National,sessions,Feb,30498
+7-21,248,7-41,2025,MOH,National,sessions,Jan,32757
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,status_31_12,11.8
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Dec,12.3
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Nov,12.0
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Oct,12.0
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Sep,11.8
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Aug,11.0
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Jul,11.9
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Jun,12.0
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,May,12.1
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Apr,11.9
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Mar,12.1
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Feb,11.0
+7-21,248,7-41,2025,MOH,National,mean_sessions_per_patient,Jan,11.8

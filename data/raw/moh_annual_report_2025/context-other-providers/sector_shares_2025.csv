@@ -1,0 +1,110 @@
+year,metric,sector,value,value_type,source_tables,caveat
+2025,Hospitals,MOH,54,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1 (PDF 507); private: T10-5 (PDF 517); national: T2-1 (PDF 64),Other government = 6 Medical City Hospital for Military and Security + SQUH + SQCCCRC
+2025,Hospitals,MOH,55.1,DERIVED share % of the sectors listed,MOH: T3-1 (PDF 73); other gov: T10-1 (PDF 507); private: T10-5 (PDF 517); national: T2-1 (PDF 64),Other government = 6 Medical City Hospital for Military and Security + SQUH + SQCCCRC
+2025,Hospitals,Other government (non-MOH),8,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1 (PDF 507); private: T10-5 (PDF 517); national: T2-1 (PDF 64),Other government = 6 Medical City Hospital for Military and Security + SQUH + SQCCCRC
+2025,Hospitals,Other government (non-MOH),8.2,DERIVED share % of the sectors listed,MOH: T3-1 (PDF 73); other gov: T10-1 (PDF 507); private: T10-5 (PDF 517); national: T2-1 (PDF 64),Other government = 6 Medical City Hospital for Military and Security + SQUH + SQCCCRC
+2025,Hospitals,Private,36,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1 (PDF 507); private: T10-5 (PDF 517); national: T2-1 (PDF 64),Other government = 6 Medical City Hospital for Military and Security + SQUH + SQCCCRC
+2025,Hospitals,Private,36.7,DERIVED share % of the sectors listed,MOH: T3-1 (PDF 73); other gov: T10-1 (PDF 507); private: T10-5 (PDF 517); national: T2-1 (PDF 64),Other government = 6 Medical City Hospital for Military and Security + SQUH + SQCCCRC
+2025,Hospitals,Sum of sectors listed,98,DERIVED sum,MOH: T3-1 (PDF 73); other gov: T10-1 (PDF 507); private: T10-5 (PDF 517); national: T2-1 (PDF 64),Other government = 6 Medical City Hospital for Military and Security + SQUH + SQCCCRC
+2025,Hospitals,National total as printed,98,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1 (PDF 507); private: T10-5 (PDF 517); national: T2-1 (PDF 64),Other government = 6 Medical City Hospital for Military and Security + SQUH + SQCCCRC
+2025,Hospital beds,MOH,5289,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1; private: T10-5; national: T2-1 (PDF 64),"Components sum to 8,794, printed national total is 8,786 (difference 8)"
+2025,Hospital beds,MOH,60.1,DERIVED share % of the sectors listed,MOH: T3-1 (PDF 73); other gov: T10-1; private: T10-5; national: T2-1 (PDF 64),"Components sum to 8,794, printed national total is 8,786 (difference 8)"
+2025,Hospital beds,Other government (non-MOH),1651,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1; private: T10-5; national: T2-1 (PDF 64),"Components sum to 8,794, printed national total is 8,786 (difference 8)"
+2025,Hospital beds,Other government (non-MOH),18.8,DERIVED share % of the sectors listed,MOH: T3-1 (PDF 73); other gov: T10-1; private: T10-5; national: T2-1 (PDF 64),"Components sum to 8,794, printed national total is 8,786 (difference 8)"
+2025,Hospital beds,Private,1854,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1; private: T10-5; national: T2-1 (PDF 64),"Components sum to 8,794, printed national total is 8,786 (difference 8)"
+2025,Hospital beds,Private,21.1,DERIVED share % of the sectors listed,MOH: T3-1 (PDF 73); other gov: T10-1; private: T10-5; national: T2-1 (PDF 64),"Components sum to 8,794, printed national total is 8,786 (difference 8)"
+2025,Hospital beds,Sum of sectors listed,8794,DERIVED sum,MOH: T3-1 (PDF 73); other gov: T10-1; private: T10-5; national: T2-1 (PDF 64),"Components sum to 8,794, printed national total is 8,786 (difference 8)"
+2025,Hospital beds,National total as printed,8786,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1; private: T10-5; national: T2-1 (PDF 64),"Components sum to 8,794, printed national total is 8,786 (difference 8)"
+2025,Health centres / dispensaries / PHC centres (government),MOH,219,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1; national governmental: T2-1 (PDF 64),"Private clinics counted separately: 2,061 clinics & diagnostic clinics (T10-5)"
+2025,Health centres / dispensaries / PHC centres (government),MOH,71.8,DERIVED share % of the sectors listed,MOH: T3-1 (PDF 73); other gov: T10-1; national governmental: T2-1 (PDF 64),"Private clinics counted separately: 2,061 clinics & diagnostic clinics (T10-5)"
+2025,Health centres / dispensaries / PHC centres (government),Other government (non-MOH),86,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1; national governmental: T2-1 (PDF 64),"Private clinics counted separately: 2,061 clinics & diagnostic clinics (T10-5)"
+2025,Health centres / dispensaries / PHC centres (government),Other government (non-MOH),28.2,DERIVED share % of the sectors listed,MOH: T3-1 (PDF 73); other gov: T10-1; national governmental: T2-1 (PDF 64),"Private clinics counted separately: 2,061 clinics & diagnostic clinics (T10-5)"
+2025,Health centres / dispensaries / PHC centres (government),Private,,not reported / not transcribed,MOH: T3-1 (PDF 73); other gov: T10-1; national governmental: T2-1 (PDF 64),"Private clinics counted separately: 2,061 clinics & diagnostic clinics (T10-5)"
+2025,Health centres / dispensaries / PHC centres (government),Sum of sectors listed,305,DERIVED sum,MOH: T3-1 (PDF 73); other gov: T10-1; national governmental: T2-1 (PDF 64),"Private clinics counted separately: 2,061 clinics & diagnostic clinics (T10-5)"
+2025,Health centres / dispensaries / PHC centres (government),National total as printed,305,transcribed,MOH: T3-1 (PDF 73); other gov: T10-1; national governmental: T2-1 (PDF 64),"Private clinics counted separately: 2,061 clinics & diagnostic clinics (T10-5)"
+2025,Doctors (all),MOH,7910,transcribed,T4-3 (PDF 128); other gov = T10-2 grand total; private = T10-9,Excludes Armed Forces Medical Services / Medical City Hospital for Military and Security (not reported). MOH figure includes 963 doctors under training in OMSB (Ch4 narrative)
+2025,Doctors (all),MOH,65.8,DERIVED share % of the sectors listed,T4-3 (PDF 128); other gov = T10-2 grand total; private = T10-9,Excludes Armed Forces Medical Services / Medical City Hospital for Military and Security (not reported). MOH figure includes 963 doctors under training in OMSB (Ch4 narrative)
+2025,Doctors (all),Other government (non-MOH),636,transcribed,T4-3 (PDF 128); other gov = T10-2 grand total; private = T10-9,Excludes Armed Forces Medical Services / Medical City Hospital for Military and Security (not reported). MOH figure includes 963 doctors under training in OMSB (Ch4 narrative)
+2025,Doctors (all),Other government (non-MOH),5.3,DERIVED share % of the sectors listed,T4-3 (PDF 128); other gov = T10-2 grand total; private = T10-9,Excludes Armed Forces Medical Services / Medical City Hospital for Military and Security (not reported). MOH figure includes 963 doctors under training in OMSB (Ch4 narrative)
+2025,Doctors (all),Private,3475,transcribed,T4-3 (PDF 128); other gov = T10-2 grand total; private = T10-9,Excludes Armed Forces Medical Services / Medical City Hospital for Military and Security (not reported). MOH figure includes 963 doctors under training in OMSB (Ch4 narrative)
+2025,Doctors (all),Private,28.9,DERIVED share % of the sectors listed,T4-3 (PDF 128); other gov = T10-2 grand total; private = T10-9,Excludes Armed Forces Medical Services / Medical City Hospital for Military and Security (not reported). MOH figure includes 963 doctors under training in OMSB (Ch4 narrative)
+2025,Doctors (all),Sum of sectors listed,12021,DERIVED sum,T4-3 (PDF 128); other gov = T10-2 grand total; private = T10-9,Excludes Armed Forces Medical Services / Medical City Hospital for Military and Security (not reported). MOH figure includes 963 doctors under training in OMSB (Ch4 narrative)
+2025,Doctors (all),National total as printed,12021,transcribed,T4-3 (PDF 128); other gov = T10-2 grand total; private = T10-9,Excludes Armed Forces Medical Services / Medical City Hospital for Military and Security (not reported). MOH figure includes 963 doctors under training in OMSB (Ch4 narrative)
+2025,Doctors - consultants,MOH,772,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - consultants,MOH,54.2,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - consultants,Other government (non-MOH),272,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - consultants,Other government (non-MOH),19.1,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - consultants,Private,380,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - consultants,Private,26.7,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - consultants,Sum of sectors listed,1424,DERIVED sum,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - consultants,National total as printed,1424,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - specialists,MOH,2495,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - specialists,MOH,55.5,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - specialists,Other government (non-MOH),257,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - specialists,Other government (non-MOH),5.7,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - specialists,Private,1747,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - specialists,Private,38.8,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - specialists,Sum of sectors listed,4499,DERIVED sum,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - specialists,National total as printed,4499,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - general practitioners / medical officers,MOH,4643,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - general practitioners / medical officers,MOH,76.1,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - general practitioners / medical officers,Other government (non-MOH),107,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - general practitioners / medical officers,Other government (non-MOH),1.8,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - general practitioners / medical officers,Private,1348,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - general practitioners / medical officers,Private,22.1,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - general practitioners / medical officers,Sum of sectors listed,6098,DERIVED sum,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Doctors - general practitioners / medical officers,National total as printed,6098,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Dentists,MOH,349,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Dentists,MOH,19.0,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Dentists,Other government (non-MOH),19,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Dentists,Other government (non-MOH),1.0,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Dentists,Private,1473,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Dentists,Private,80.0,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Dentists,Sum of sectors listed,1841,DERIVED sum,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Dentists,National total as printed,1841,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Pharmacists,MOH,1134,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Pharmacists,MOH,27.1,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Pharmacists,Other government (non-MOH),184,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Pharmacists,Other government (non-MOH),4.4,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Pharmacists,Private,2873,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Pharmacists,Private,68.6,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Pharmacists,Sum of sectors listed,4191,DERIVED sum,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Pharmacists,National total as printed,4191,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Nurses,MOH,17416,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Nurses,MOH,71.3,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Nurses,Other government (non-MOH),2007,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Nurses,Other government (non-MOH),8.2,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Nurses,Private,5014,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Nurses,Private,20.5,DERIVED share % of the sectors listed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Nurses,Sum of sectors listed,24437,DERIVED sum,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Nurses,National total as printed,24437,transcribed,T4-3 (PDF 128); T10-2; T10-9,as above
+2025,Outpatient visits,MOH,16123944,transcribed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 516); private: T10-10/10-11 (PDF 523-524),"No national total printed. Private figure is INCOMPLETE: Table 10-11 prints ""Coverage percentage of private clinics data"" = 18% nationally (Muscat 3%, Dhofar 23%). Other-government figure includes A/E visits and Medical City Hospital for Military and Security (1,251,211). T2-1 ""mean OPD visits per person"" (3) uses MOH visits only."
+2025,Outpatient visits,MOH,71.3,DERIVED share % of the sectors listed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 516); private: T10-10/10-11 (PDF 523-524),"No national total printed. Private figure is INCOMPLETE: Table 10-11 prints ""Coverage percentage of private clinics data"" = 18% nationally (Muscat 3%, Dhofar 23%). Other-government figure includes A/E visits and Medical City Hospital for Military and Security (1,251,211). T2-1 ""mean OPD visits per person"" (3) uses MOH visits only."
+2025,Outpatient visits,Other government (non-MOH),1584899,transcribed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 516); private: T10-10/10-11 (PDF 523-524),"No national total printed. Private figure is INCOMPLETE: Table 10-11 prints ""Coverage percentage of private clinics data"" = 18% nationally (Muscat 3%, Dhofar 23%). Other-government figure includes A/E visits and Medical City Hospital for Military and Security (1,251,211). T2-1 ""mean OPD visits per person"" (3) uses MOH visits only."
+2025,Outpatient visits,Other government (non-MOH),7.0,DERIVED share % of the sectors listed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 516); private: T10-10/10-11 (PDF 523-524),"No national total printed. Private figure is INCOMPLETE: Table 10-11 prints ""Coverage percentage of private clinics data"" = 18% nationally (Muscat 3%, Dhofar 23%). Other-government figure includes A/E visits and Medical City Hospital for Military and Security (1,251,211). T2-1 ""mean OPD visits per person"" (3) uses MOH visits only."
+2025,Outpatient visits,Private,4911820,transcribed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 516); private: T10-10/10-11 (PDF 523-524),"No national total printed. Private figure is INCOMPLETE: Table 10-11 prints ""Coverage percentage of private clinics data"" = 18% nationally (Muscat 3%, Dhofar 23%). Other-government figure includes A/E visits and Medical City Hospital for Military and Security (1,251,211). T2-1 ""mean OPD visits per person"" (3) uses MOH visits only."
+2025,Outpatient visits,Private,21.7,DERIVED share % of the sectors listed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 516); private: T10-10/10-11 (PDF 523-524),"No national total printed. Private figure is INCOMPLETE: Table 10-11 prints ""Coverage percentage of private clinics data"" = 18% nationally (Muscat 3%, Dhofar 23%). Other-government figure includes A/E visits and Medical City Hospital for Military and Security (1,251,211). T2-1 ""mean OPD visits per person"" (3) uses MOH visits only."
+2025,Outpatient visits,Sum of sectors listed,22620663,DERIVED sum,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 516); private: T10-10/10-11 (PDF 523-524),"No national total printed. Private figure is INCOMPLETE: Table 10-11 prints ""Coverage percentage of private clinics data"" = 18% nationally (Muscat 3%, Dhofar 23%). Other-government figure includes A/E visits and Medical City Hospital for Military and Security (1,251,211). T2-1 ""mean OPD visits per person"" (3) uses MOH visits only."
+2025,Inpatient discharges,MOH,312555,transcribed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 515),"Other government = SQUH 25,958 + SQCCCRC 3,912 only; Medical City Hospital for Military and Security discharges blank; private hospital admissions/discharges NOT REPORTED anywhere in Chapter Ten"
+2025,Inpatient discharges,Other government (non-MOH),29870,transcribed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 515),"Other government = SQUH 25,958 + SQCCCRC 3,912 only; Medical City Hospital for Military and Security discharges blank; private hospital admissions/discharges NOT REPORTED anywhere in Chapter Ten"
+2025,Inpatient discharges,Private,,not reported / not transcribed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 515),"Other government = SQUH 25,958 + SQCCCRC 3,912 only; Medical City Hospital for Military and Security discharges blank; private hospital admissions/discharges NOT REPORTED anywhere in Chapter Ten"
+2025,Inpatient discharges,Sum of sectors listed,342425,DERIVED sum,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 515),"Other government = SQUH 25,958 + SQCCCRC 3,912 only; Medical City Hospital for Military and Security discharges blank; private hospital admissions/discharges NOT REPORTED anywhere in Chapter Ten"
+2025,Deliveries,MOH,51670,transcribed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 515),"Other government = Medical City Hospital for Military and Security 2,968 + SQUH 2,699; private deliveries not reported in Chapter Ten"
+2025,Deliveries,Other government (non-MOH),5667,transcribed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 515),"Other government = Medical City Hospital for Military and Security 2,968 + SQUH 2,699; private deliveries not reported in Chapter Ten"
+2025,Deliveries,Private,,not reported / not transcribed,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 515),"Other government = Medical City Hospital for Military and Security 2,968 + SQUH 2,699; private deliveries not reported in Chapter Ten"
+2025,Deliveries,Sum of sectors listed,57337,DERIVED sum,MOH: T7-1 (PDF 210); other gov: T10-4 (PDF 515),"Other government = Medical City Hospital for Military and Security 2,968 + SQUH 2,699; private deliveries not reported in Chapter Ten"
+2025,Laboratory tests,MOH,,not reported / not transcribed,other gov: T10-4; private: T10-12,MOH figure is in Chapter Seven (not transcribed here)
+2025,Laboratory tests,Other government (non-MOH),7995127,transcribed,other gov: T10-4; private: T10-12,MOH figure is in Chapter Seven (not transcribed here)
+2025,Laboratory tests,Private,9517908,transcribed,other gov: T10-4; private: T10-12,MOH figure is in Chapter Seven (not transcribed here)
+2025,Laboratory tests,Sum of sectors listed,17513035,DERIVED sum,other gov: T10-4; private: T10-12,MOH figure is in Chapter Seven (not transcribed here)
+2025,Radiological procedures,MOH,2145348,transcribed,MOH: T7-1 (PDF 211); other gov: T10-4; private: T10-12,
+2025,Radiological procedures,MOH,57.8,DERIVED share % of the sectors listed,MOH: T7-1 (PDF 211); other gov: T10-4; private: T10-12,
+2025,Radiological procedures,Other government (non-MOH),231296,transcribed,MOH: T7-1 (PDF 211); other gov: T10-4; private: T10-12,
+2025,Radiological procedures,Other government (non-MOH),6.2,DERIVED share % of the sectors listed,MOH: T7-1 (PDF 211); other gov: T10-4; private: T10-12,
+2025,Radiological procedures,Private,1337277,transcribed,MOH: T7-1 (PDF 211); other gov: T10-4; private: T10-12,
+2025,Radiological procedures,Private,36.0,DERIVED share % of the sectors listed,MOH: T7-1 (PDF 211); other gov: T10-4; private: T10-12,
+2025,Radiological procedures,Sum of sectors listed,3713921,DERIVED sum,MOH: T7-1 (PDF 211); other gov: T10-4; private: T10-12,
+2025,Surgical procedures,MOH,101682,transcribed,"MOH: T7-1 (PDF 210; inside operating theatre only, from 2020); other gov: T10-4",Private not reported
+2025,Surgical procedures,Other government (non-MOH),26613,transcribed,"MOH: T7-1 (PDF 210; inside operating theatre only, from 2020); other gov: T10-4",Private not reported
+2025,Surgical procedures,Private,,not reported / not transcribed,"MOH: T7-1 (PDF 210; inside operating theatre only, from 2020); other gov: T10-4",Private not reported
+2025,Surgical procedures,Sum of sectors listed,128295,DERIVED sum,"MOH: T7-1 (PDF 210; inside operating theatre only, from 2020); other gov: T10-4",Private not reported

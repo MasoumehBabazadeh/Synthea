@@ -1,0 +1,106 @@
+table_no,pdf_page,report_page,coverage,year,category_code,category,total,omani,pct_omani_printed
+4-7,136,4-13,MOH only,2025,1,Health Administrators,123,123,100%
+4-7,136,4-13,MOH only,2024,1,Health Administrators,135,135,100%
+4-7,136,4-13,MOH only,2023,1,Health Administrators,99,99,100%
+4-7,136,4-13,MOH only,2020,1,Health Administrators,97,95,98%
+4-7,136,4-13,MOH only,2015,1,Health Administrators,128,121,95%
+4-7,136,4-13,MOH only,2025,2,Doctors,7910,3674,46%
+4-7,136,4-13,MOH only,2024,2,Doctors,7225,3188,44%
+4-7,136,4-13,MOH only,2023,2,Doctors,6137,2351,38%
+4-7,136,4-13,MOH only,2020,2,Doctors,5960,2299,39%
+4-7,136,4-13,MOH only,2015,2,Doctors,6393,2255,35%
+4-7,136,4-13,MOH only,2025,2.1,Consultants,772,616,80%
+4-7,136,4-13,MOH only,2024,2.1,Consultants,704,558,79%
+4-7,136,4-13,MOH only,2023,2.1,Consultants,624,478,77%
+4-7,136,4-13,MOH only,2020,2.1,Consultants,468,333,71%
+4-7,136,4-13,MOH only,2015,2.1,Consultants,395,214,54%
+4-7,136,4-13,MOH only,2025,2.2,Specialists,2495,878,35%
+4-7,136,4-13,MOH only,2024,2.2,Specialists,2364,822,35%
+4-7,136,4-13,MOH only,2023,2.2,Specialists,2197,773,35%
+4-7,136,4-13,MOH only,2020,2.2,Specialists,2013,626,31%
+4-7,136,4-13,MOH only,2015,2.2,Specialists,2113,449,21%
+4-7,136,4-13,MOH only,2025,2.3,General Practitioners (GP),4643,2180,47%
+4-7,136,4-13,MOH only,2024,2.3,General Practitioners (GP),4157,1808,43%
+4-7,136,4-13,MOH only,2023,2.3,General Practitioners (GP),3316,1100,33%
+4-7,136,4-13,MOH only,2020,2.3,General Practitioners (GP),3479,1340,39%
+4-7,136,4-13,MOH only,2015,2.3,General Practitioners (GP),3885,1592,41%
+4-7,136,4-13,MOH only,2025,2.x,"Medical Administrators [may be consultants, specialists or GPs]",318,285,90%
+4-7,136,4-13,MOH only,2024,2.x,"Medical Administrators [may be consultants, specialists or GPs]",284,253,89%
+4-7,136,4-13,MOH only,2023,2.x,"Medical Administrators [may be consultants, specialists or GPs]",285,255,89%
+4-7,136,4-13,MOH only,2020,2.x,"Medical Administrators [may be consultants, specialists or GPs]",,,
+4-7,136,4-13,MOH only,2015,2.x,"Medical Administrators [may be consultants, specialists or GPs]",,,
+4-7,136,4-13,MOH only,2025,3,Dentists,349,336,96%
+4-7,136,4-13,MOH only,2024,3,Dentists,312,300,96%
+4-7,136,4-13,MOH only,2023,3,Dentists,297,290,98%
+4-7,136,4-13,MOH only,2020,3,Dentists,327,311,95%
+4-7,136,4-13,MOH only,2015,3,Dentists,358,208,58%
+4-7,136,4-13,MOH only,2025,4,Pharmacists,1134,1104,97%
+4-7,136,4-13,MOH only,2024,4,Pharmacists,1083,1049,97%
+4-7,136,4-13,MOH only,2023,4,Pharmacists,877,837,95%
+4-7,136,4-13,MOH only,2020,4,Pharmacists,763,725,95%
+4-7,136,4-13,MOH only,2015,4,Pharmacists,554,468,84%
+4-7,136,4-13,MOH only,2025,5,Nurses,17416,10235,59%
+4-7,136,4-13,MOH only,2024,5,Nurses,16837,9921,59%
+4-7,136,4-13,MOH only,2023,5,Nurses,15961,9629,60%
+4-7,136,4-13,MOH only,2020,5,Nurses,14460,9482,66%
+4-7,136,4-13,MOH only,2015,5,Nurses,14675,8562,58%
+4-7,136,4-13,MOH only,2025,6,Medical/Health Assistants,1308,1307,100%
+4-7,136,4-13,MOH only,2024,6,Medical/Health Assistants,1186,1183,100%
+4-7,136,4-13,MOH only,2023,6,Medical/Health Assistants,1119,1119,100%
+4-7,136,4-13,MOH only,2020,6,Medical/Health Assistants,0,0,0%
+4-7,136,4-13,MOH only,2015,6,Medical/Health Assistants,0,0,0%
+4-7,136,4-13,MOH only,2025,7,Physiotherapists,412,268,65%
+4-7,136,4-13,MOH only,2024,7,Physiotherapists,400,271,68%
+4-7,136,4-13,MOH only,2023,7,Physiotherapists,368,237,64%
+4-7,136,4-13,MOH only,2020,7,Physiotherapists,385,241,63%
+4-7,136,4-13,MOH only,2015,7,Physiotherapists,364,177,49%
+4-7,136,4-13,MOH only,2025,8,Sanitary Inspectors,148,116,78%
+4-7,136,4-13,MOH only,2024,8,Sanitary Inspectors,138,108,78%
+4-7,136,4-13,MOH only,2023,8,Sanitary Inspectors,178,147,83%
+4-7,136,4-13,MOH only,2020,8,Sanitary Inspectors,193,162,84%
+4-7,136,4-13,MOH only,2015,8,Sanitary Inspectors,215,181,84%
+4-7,136,4-13,MOH only,2025,9,Radiographers,884,550,62%
+4-7,136,4-13,MOH only,2024,9,Radiographers,825,540,65%
+4-7,136,4-13,MOH only,2023,9,Radiographers,785,517,66%
+4-7,136,4-13,MOH only,2020,9,Radiographers,764,502,66%
+4-7,136,4-13,MOH only,2015,9,Radiographers,770,438,57%
+4-7,136,4-13,MOH only,2025,10,Laboratory Technicians,1898,1296,68%
+4-7,136,4-13,MOH only,2024,10,Laboratory Technicians,1809,1257,69%
+4-7,136,4-13,MOH only,2023,10,Laboratory Technicians,1663,1214,73%
+4-7,136,4-13,MOH only,2020,10,Laboratory Technicians,1705,1173,69%
+4-7,136,4-13,MOH only,2015,10,Laboratory Technicians,1711,968,57%
+4-7,136,4-13,MOH only,2025,11,Asst. Pharmacists,1155,1047,91%
+4-7,136,4-13,MOH only,2024,11,Asst. Pharmacists,1154,1046,91%
+4-7,136,4-13,MOH only,2023,11,Asst. Pharmacists,1167,1053,90%
+4-7,136,4-13,MOH only,2020,11,Asst. Pharmacists,1223,1067,87%
+4-7,136,4-13,MOH only,2015,11,Asst. Pharmacists,1434,999,70%
+4-7,136,4-13,MOH only,2025,12,Medical Orderlies,1879,1879,100.0%
+4-7,136,4-13,MOH only,2024,12,Medical Orderlies,1927,1924,99.8%
+4-7,136,4-13,MOH only,2023,12,Medical Orderlies,1888,1888,100%
+4-7,136,4-13,MOH only,2020,12,Medical Orderlies,2982,2982,100%
+4-7,136,4-13,MOH only,2015,12,Medical Orderlies,3454,3452,100%
+4-7,136,4-13,MOH only,2025,13,Other Para-Medical Staff,2294,1908,83%
+4-7,136,4-13,MOH only,2024,13,Other Para-Medical Staff,2179,1776,82%
+4-7,136,4-13,MOH only,2023,13,Other Para-Medical Staff,1997,1603,80%
+4-7,136,4-13,MOH only,2020,13,Other Para-Medical Staff,1665,1467,88%
+4-7,136,4-13,MOH only,2015,13,Other Para-Medical Staff,1740,1451,83%
+4-7,136,4-13,MOH only,2025,14,Other Technical Staff,695,667,96%
+4-7,136,4-13,MOH only,2024,14,Other Technical Staff,748,705,94%
+4-7,136,4-13,MOH only,2023,14,Other Technical Staff,763,709,93%
+4-7,136,4-13,MOH only,2020,14,Other Technical Staff,589,562,95%
+4-7,136,4-13,MOH only,2015,14,Other Technical Staff,684,610,89%
+4-7,136,4-13,MOH only,2025,15,Other Support Staff,6724,6720,99.9%
+4-7,136,4-13,MOH only,2024,15,Other Support Staff,6664,6653,99.8%
+4-7,136,4-13,MOH only,2023,15,Other Support Staff,6234,6225,99.9%
+4-7,136,4-13,MOH only,2020,15,Other Support Staff,6989,6961,100%
+4-7,136,4-13,MOH only,2015,15,Other Support Staff,7524,7469,99%
+4-7,136,4-13,MOH only,2025,16,Teachers/Tutors,11,9,82%
+4-7,136,4-13,MOH only,2024,16,Teachers/Tutors,9,8,89%
+4-7,136,4-13,MOH only,2023,16,Teachers/Tutors,9,8,89%
+4-7,136,4-13,MOH only,2020,16,Teachers/Tutors,464,213,46%
+4-7,136,4-13,MOH only,2015,16,Teachers/Tutors,260,123,47%
+4-7,136,4-13,MOH only,2025,,Grand Total,44340,31239,70%
+4-7,136,4-13,MOH only,2024,,Grand Total,42631,30064,71%
+4-7,136,4-13,MOH only,2023,,Grand Total,39542,27926,71%
+4-7,136,4-13,MOH only,2020,,Grand Total,38566,28242,73%
+4-7,136,4-13,MOH only,2015,,Grand Total,40264,27482,68%

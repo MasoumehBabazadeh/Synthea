@@ -1,0 +1,267 @@
+table_no,pdf_page,report_page,year,sex,disease_category,row_type,governorate_or_hospital,measure,value
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,National Total,deaths_count,667
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Al Wusta,deaths_count,1
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Adh Dhahirah,deaths_count,64
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Ash Sharqiyah North,deaths_count,39
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Ash Sharqiyah South,deaths_count,32
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Al Batinah South,deaths_count,51
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Al Batinah North,deaths_count,189
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Ad Dakhliyah,deaths_count,102
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Al Buraymi,deaths_count,6
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Musandam,deaths_count,8
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Dhofar,deaths_count,67
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,19
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Khoula Hospital,deaths_count,10
+9-25,474,9-49,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Royal Hospital,deaths_count,79
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,National Total,deaths_count,303
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Adh Dhahirah,deaths_count,6
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Ash Sharqiyah North,deaths_count,11
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Ash Sharqiyah South,deaths_count,25
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Al Batinah South,deaths_count,7
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Al Batinah North,deaths_count,22
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Ad Dakhliyah,deaths_count,17
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Al Buraymi,deaths_count,5
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Musandam,deaths_count,4
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Dhofar,deaths_count,33
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,4
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Khoula Hospital,deaths_count,8
+9-25,474,9-49,2025,Both,Neoplasms,icd_chapter,Royal Hospital,deaths_count,161
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,National Total,deaths_count,47
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Adh Dhahirah,deaths_count,4
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Ash Sharqiyah North,deaths_count,4
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Ash Sharqiyah South,deaths_count,1
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Al Batinah South,deaths_count,2
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Al Batinah North,deaths_count,2
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Ad Dakhliyah,deaths_count,9
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Al Buraymi,deaths_count,0
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Musandam,deaths_count,1
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Dhofar,deaths_count,4
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Khoula Hospital,deaths_count,0
+9-25,474,9-49,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Royal Hospital,deaths_count,18
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,National Total,deaths_count,124
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Al Wusta,deaths_count,1
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Adh Dhahirah,deaths_count,7
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Ash Sharqiyah North,deaths_count,4
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Ash Sharqiyah South,deaths_count,5
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Al Batinah South,deaths_count,6
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Al Batinah North,deaths_count,11
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Ad Dakhliyah,deaths_count,9
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Al Buraymi,deaths_count,1
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Musandam,deaths_count,2
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Dhofar,deaths_count,18
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,5
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Khoula Hospital,deaths_count,4
+9-25,474,9-49,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Royal Hospital,deaths_count,51
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,National Total,deaths_count,7
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Adh Dhahirah,deaths_count,1
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Ash Sharqiyah North,deaths_count,0
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Ash Sharqiyah South,deaths_count,1
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Al Batinah South,deaths_count,0
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Al Batinah North,deaths_count,0
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Ad Dakhliyah,deaths_count,1
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Al Buraymi,deaths_count,1
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Musandam,deaths_count,0
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Dhofar,deaths_count,2
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Khoula Hospital,deaths_count,0
+9-25,474,9-49,2025,Both,Mental and Behavioural Disorders,icd_chapter,Royal Hospital,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,National Total,deaths_count,68
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Adh Dhahirah,deaths_count,2
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Ash Sharqiyah North,deaths_count,7
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Ash Sharqiyah South,deaths_count,6
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Al Batinah South,deaths_count,10
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Al Batinah North,deaths_count,14
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Ad Dakhliyah,deaths_count,5
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Al Buraymi,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Musandam,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Dhofar,deaths_count,5
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Khoula Hospital,deaths_count,10
+9-25,474,9-49,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Royal Hospital,deaths_count,9
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,National Total,deaths_count,885
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Adh Dhahirah,deaths_count,44
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Ash Sharqiyah North,deaths_count,51
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Ash Sharqiyah South,deaths_count,50
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Al Batinah South,deaths_count,65
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Al Batinah North,deaths_count,131
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Ad Dakhliyah,deaths_count,116
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Al Buraymi,deaths_count,15
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Musandam,deaths_count,10
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Dhofar,deaths_count,109
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,19
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Khoula Hospital,deaths_count,94
+9-25,474,9-49,2025,Both,Diseases of the Circulatory System,icd_chapter,Royal Hospital,deaths_count,181
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,National Total,deaths_count,666
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Al Wusta,deaths_count,1
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Adh Dhahirah,deaths_count,21
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Ash Sharqiyah North,deaths_count,87
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Ash Sharqiyah South,deaths_count,84
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Al Batinah South,deaths_count,80
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Al Batinah North,deaths_count,109
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Ad Dakhliyah,deaths_count,72
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Al Buraymi,deaths_count,10
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Musandam,deaths_count,7
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Dhofar,deaths_count,55
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,42
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Khoula Hospital,deaths_count,3
+9-25,474,9-49,2025,Both,Diseases of the Respiratory System,icd_chapter,Royal Hospital,deaths_count,95
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,National Total,deaths_count,177
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Adh Dhahirah,deaths_count,2
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Ash Sharqiyah North,deaths_count,9
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Ash Sharqiyah South,deaths_count,8
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Al Batinah South,deaths_count,14
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Al Batinah North,deaths_count,23
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Ad Dakhliyah,deaths_count,15
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Al Buraymi,deaths_count,1
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Musandam,deaths_count,1
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Dhofar,deaths_count,22
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,8
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Khoula Hospital,deaths_count,8
+9-25,474,9-49,2025,Both,Diseases of the Digestive System,icd_chapter,Royal Hospital,deaths_count,66
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,National Total,deaths_count,25
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Adh Dhahirah,deaths_count,3
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Ash Sharqiyah North,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Ash Sharqiyah South,deaths_count,1
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Al Batinah South,deaths_count,2
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Al Batinah North,deaths_count,4
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Ad Dakhliyah,deaths_count,5
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Al Buraymi,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Musandam,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Dhofar,deaths_count,3
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,2
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Khoula Hospital,deaths_count,2
+9-25,474,9-49,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Royal Hospital,deaths_count,3
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,National Total,deaths_count,18
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Adh Dhahirah,deaths_count,1
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Ash Sharqiyah North,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Ash Sharqiyah South,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Al Batinah South,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Al Batinah North,deaths_count,2
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Ad Dakhliyah,deaths_count,1
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Al Buraymi,deaths_count,1
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Musandam,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Dhofar,deaths_count,1
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Khoula Hospital,deaths_count,3
+9-25,474,9-49,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Royal Hospital,deaths_count,8
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,National Total,deaths_count,179
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Adh Dhahirah,deaths_count,6
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Ash Sharqiyah North,deaths_count,11
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Ash Sharqiyah South,deaths_count,16
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Al Batinah South,deaths_count,11
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Al Batinah North,deaths_count,30
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Ad Dakhliyah,deaths_count,18
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Al Buraymi,deaths_count,2
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Musandam,deaths_count,3
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Dhofar,deaths_count,31
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,12
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Khoula Hospital,deaths_count,3
+9-25,474,9-49,2025,Both,Diseases of the Genitourinary System,icd_chapter,Royal Hospital,deaths_count,36
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,National Total,deaths_count,4
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Adh Dhahirah,deaths_count,1
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Ash Sharqiyah North,deaths_count,1
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Ash Sharqiyah South,deaths_count,0
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Al Batinah South,deaths_count,0
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Al Batinah North,deaths_count,0
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Ad Dakhliyah,deaths_count,1
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Al Buraymi,deaths_count,0
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Musandam,deaths_count,0
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Dhofar,deaths_count,1
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Khoula Hospital,deaths_count,0
+9-25,474,9-49,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Royal Hospital,deaths_count,0
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,National Total,deaths_count,215
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Adh Dhahirah,deaths_count,12
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Ash Sharqiyah North,deaths_count,23
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Ash Sharqiyah South,deaths_count,18
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Al Batinah South,deaths_count,15
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Al Batinah North,deaths_count,36
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Ad Dakhliyah,deaths_count,21
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Al Buraymi,deaths_count,4
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Musandam,deaths_count,1
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Dhofar,deaths_count,33
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Khoula Hospital,deaths_count,24
+9-25,474,9-49,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Royal Hospital,deaths_count,27
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,National Total,deaths_count,150
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Adh Dhahirah,deaths_count,11
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Ash Sharqiyah North,deaths_count,17
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Ash Sharqiyah South,deaths_count,14
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Al Batinah South,deaths_count,9
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Al Batinah North,deaths_count,22
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Ad Dakhliyah,deaths_count,11
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Al Buraymi,deaths_count,2
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Musandam,deaths_count,0
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Dhofar,deaths_count,18
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Khoula Hospital,deaths_count,12
+9-25,474,9-49,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Royal Hospital,deaths_count,34
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,National Total,deaths_count,216
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Al Wusta,deaths_count,1
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Adh Dhahirah,deaths_count,9
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Ash Sharqiyah North,deaths_count,7
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Ash Sharqiyah South,deaths_count,6
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Al Batinah South,deaths_count,24
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Al Batinah North,deaths_count,33
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Ad Dakhliyah,deaths_count,19
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Al Buraymi,deaths_count,5
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Musandam,deaths_count,4
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Dhofar,deaths_count,54
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,10
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Khoula Hospital,deaths_count,5
+9-25,474,9-49,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Royal Hospital,deaths_count,39
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,National Total,deaths_count,123
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Adh Dhahirah,deaths_count,2
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Ash Sharqiyah North,deaths_count,1
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Ash Sharqiyah South,deaths_count,9
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Al Batinah South,deaths_count,5
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Al Batinah North,deaths_count,23
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Ad Dakhliyah,deaths_count,24
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Al Buraymi,deaths_count,1
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Musandam,deaths_count,3
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Dhofar,deaths_count,19
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,0
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Khoula Hospital,deaths_count,27
+9-25,474,9-49,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Royal Hospital,deaths_count,9
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,National Total,deaths_count,118
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Al Wusta,deaths_count,0
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Adh Dhahirah,deaths_count,5
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Ash Sharqiyah North,deaths_count,2
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Ash Sharqiyah South,deaths_count,3
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Al Batinah South,deaths_count,15
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Al Batinah North,deaths_count,22
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Ad Dakhliyah,deaths_count,20
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Al Buraymi,deaths_count,2
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Musandam,deaths_count,0
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Dhofar,deaths_count,21
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Muscat (excl. Royal & Khoula hospitals),deaths_count,1
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Khoula Hospital,deaths_count,2
+9-25,474,9-49,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Royal Hospital,deaths_count,25
+9-25,474,9-49,2025,Both,Total,total,National Total,deaths_count,3992
+9-25,474,9-49,2025,Both,Total,total,Al Wusta,deaths_count,4
+9-25,474,9-49,2025,Both,Total,total,Adh Dhahirah,deaths_count,201
+9-25,474,9-49,2025,Both,Total,total,Ash Sharqiyah North,deaths_count,274
+9-25,474,9-49,2025,Both,Total,total,Ash Sharqiyah South,deaths_count,279
+9-25,474,9-49,2025,Both,Total,total,Al Batinah South,deaths_count,316
+9-25,474,9-49,2025,Both,Total,total,Al Batinah North,deaths_count,673
+9-25,474,9-49,2025,Both,Total,total,Ad Dakhliyah,deaths_count,466
+9-25,474,9-49,2025,Both,Total,total,Al Buraymi,deaths_count,56
+9-25,474,9-49,2025,Both,Total,total,Musandam,deaths_count,44
+9-25,474,9-49,2025,Both,Total,total,Dhofar,deaths_count,496
+9-25,474,9-49,2025,Both,Total,total,Muscat (excl. Royal & Khoula hospitals),deaths_count,127
+9-25,474,9-49,2025,Both,Total,total,Khoula Hospital,deaths_count,215
+9-25,474,9-49,2025,Both,Total,total,Royal Hospital,deaths_count,841

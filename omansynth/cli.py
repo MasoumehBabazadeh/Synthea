@@ -24,7 +24,8 @@ def _common(p: argparse.ArgumentParser) -> None:
     g = p.add_argument_group("population & simulation")
     g.add_argument("-p", "--population", type=int, help="number of LIVING patients [1000]")
     g.add_argument("-s", "--seed", type=int, help="random seed, reproducible [2025]")
-    g.add_argument("--clinician-seed", type=int, help="provider-assignment seed [= --seed]")
+    g.add_argument("--clinician-seed", type=int, help="seed of the clinician directory; keep it "
+                   "fixed so separate runs share the same clinicians [2025]")
     g.add_argument("--scope", choices=["omani", "non_omani", "total"],
                    help="Omani nationals, expatriates or whole resident population [omani]")
     g.add_argument("--reference-date", help="YYYYMMDD: ages anchored and simulation stopped "
@@ -65,8 +66,8 @@ def _cfg(a) -> RunConfig:
                 years_of_history=a.years_of_history, java_heap=a.java_heap,
                 factors_file=a.factors_file)
     cfg = RunConfig.from_yaml(a.config, **over)
-    if a.clinician_seed is None and a.seed is not None:
-        cfg.clinician_seed = a.seed
+    if cfg.csv_files == ["all"]:
+        cfg.csv_files = "all"
     if a.no_care_teams:
         cfg.care_teams = False
     if a.no_ground_truth:
@@ -103,6 +104,17 @@ def main(argv=None) -> int:
     c.add_argument("--iterations", type=int, default=3)
     c.add_argument("--seeds", type=int, nargs="+", default=[101])
     c.add_argument("--damping", type=float, default=0.8)
+    u = sub.add_parser("calibrate-utilisation", help="refit births, visits and outpatient "
+                       "episodes to the MOH Annual Health Report (docs/UTILISATION.md)")
+    _common(u)
+    u.add_argument("--iterations", type=int, default=3)
+    u.add_argument("--seeds", type=int, nargs="+", default=[401, 402])
+    u.add_argument("--damping", type=float, default=0.8)
+    u.add_argument("--workers", type=int, default=1, help="cohorts simulated at the same time")
+    u.add_argument("--first-iterations", type=int, default=3,
+                   help="rounds of the first step (births, dental, birth spacing, injuries)")
+    u.add_argument("--skip-first-step", action="store_true",
+                   help="keep births, dental, birth-spacing and injury factors; refit visits only")
     sub.add_parser("prepare-data", help="re-derive data/derived from data/raw "
                    "(only after editing data/raw)")
     a = ap.parse_args(argv)
@@ -125,6 +137,11 @@ def main(argv=None) -> int:
     elif a.cmd == "calibrate":
         from .analysis.calibrate import calibrate
         calibrate(_cfg(a), iterations=a.iterations, seeds=a.seeds, damping=a.damping)
+    elif a.cmd == "calibrate-utilisation":
+        from .analysis.calibrate_utilisation import calibrate
+        calibrate(_cfg(a), iterations=a.iterations, seeds=a.seeds, damping=a.damping,
+                  first_step=not a.skip_first_step, workers=a.workers,
+                  first_iterations=a.first_iterations)
     elif a.cmd == "prepare-data":
         from .data_prep.population import write_population_csv
         print(write_population_csv())

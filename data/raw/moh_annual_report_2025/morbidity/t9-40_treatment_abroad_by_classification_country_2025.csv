@@ -1,0 +1,131 @@
+table_no,pdf_page,report_page,year,treatment_classification,row_type,country,measure,value
+9-40,499,9-74,2025,Bariatric surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Bariatric surgery,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,BMT,treatment_classification,Grand Total,approved_referrals_abroad_count,52
+9-40,499,9-74,2025,BMT,treatment_classification,India,approved_referrals_abroad_count,32
+9-40,499,9-74,2025,BMT,treatment_classification,KSA,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,BMT,treatment_classification,Turkey,approved_referrals_abroad_count,19
+9-40,499,9-74,2025,CAR T-cell Therapy,treatment_classification,Grand Total,approved_referrals_abroad_count,5
+9-40,499,9-74,2025,CAR T-cell Therapy,treatment_classification,India,approved_referrals_abroad_count,5
+9-40,499,9-74,2025,Cardiac Cath,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Cardiac Cath,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Cardio surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,7
+9-40,499,9-74,2025,Cardio surgery,treatment_classification,India,approved_referrals_abroad_count,5
+9-40,499,9-74,2025,Cardio surgery,treatment_classification,Turkey,approved_referrals_abroad_count,2
+9-40,499,9-74,2025,Colorectal Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,3
+9-40,499,9-74,2025,Colorectal Surgery,treatment_classification,India,approved_referrals_abroad_count,3
+9-40,499,9-74,2025,DBS,treatment_classification,Grand Total,approved_referrals_abroad_count,24
+9-40,499,9-74,2025,DBS,treatment_classification,Germany,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,DBS,treatment_classification,India,approved_referrals_abroad_count,8
+9-40,499,9-74,2025,DBS,treatment_classification,Turkey,approved_referrals_abroad_count,15
+9-40,499,9-74,2025,Detailed Evaluation,treatment_classification,Grand Total,approved_referrals_abroad_count,7
+9-40,499,9-74,2025,Detailed Evaluation,treatment_classification,India,approved_referrals_abroad_count,3
+9-40,499,9-74,2025,Detailed Evaluation,treatment_classification,Thailand,approved_referrals_abroad_count,3
+9-40,499,9-74,2025,Detailed Evaluation,treatment_classification,Turkey,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,DRG Neurostimulation,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,DRG Neurostimulation,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Embolization,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Embolization,treatment_classification,Germany,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,ENT Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,7
+9-40,499,9-74,2025,ENT Surgery,treatment_classification,India,approved_referrals_abroad_count,7
+9-40,499,9-74,2025,Epilepsy Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,58
+9-40,499,9-74,2025,Epilepsy Surgery,treatment_classification,India,approved_referrals_abroad_count,57
+9-40,499,9-74,2025,Epilepsy Surgery,treatment_classification,KSA,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,General surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,3
+9-40,499,9-74,2025,General surgery,treatment_classification,India,approved_referrals_abroad_count,3
+9-40,499,9-74,2025,GI Manometry & Biofeedback,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,GI Manometry & Biofeedback,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Hand Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Hand Surgery,treatment_classification,Spain,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Hepatology,treatment_classification,Grand Total,approved_referrals_abroad_count,6
+9-40,499,9-74,2025,Hepatology,treatment_classification,India,approved_referrals_abroad_count,3
+9-40,499,9-74,2025,Hepatology,treatment_classification,Turkey,approved_referrals_abroad_count,3
+9-40,499,9-74,2025,IVF,treatment_classification,Grand Total,approved_referrals_abroad_count,2
+9-40,499,9-74,2025,IVF,treatment_classification,India,approved_referrals_abroad_count,2
+9-40,499,9-74,2025,Laser Treatment,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Laser Treatment,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Mind-Body Technique,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Mind-Body Technique,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Morphine/baclofen Pump,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Morphine/baclofen Pump,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Nephrology,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Nephrology,treatment_classification,UK,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Neuromodulation Therapy,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,499,9-74,2025,Neuromodulation Therapy,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Neurosurgery,treatment_classification,Grand Total,approved_referrals_abroad_count,7
+9-40,500,9-75,2025,Neurosurgery,treatment_classification,India,approved_referrals_abroad_count,7
+9-40,500,9-75,2025,OMFS Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,6
+9-40,500,9-75,2025,OMFS Surgery,treatment_classification,India,approved_referrals_abroad_count,4
+9-40,500,9-75,2025,OMFS Surgery,treatment_classification,Turkey,approved_referrals_abroad_count,2
+9-40,500,9-75,2025,Oncosurgery,treatment_classification,Grand Total,approved_referrals_abroad_count,12
+9-40,500,9-75,2025,Oncosurgery,treatment_classification,India,approved_referrals_abroad_count,9
+9-40,500,9-75,2025,Oncosurgery,treatment_classification,Turkey,approved_referrals_abroad_count,3
+9-40,500,9-75,2025,Ophthalmology,treatment_classification,Grand Total,approved_referrals_abroad_count,78
+9-40,500,9-75,2025,Ophthalmology,treatment_classification,India,approved_referrals_abroad_count,78
+9-40,500,9-75,2025,Organ Transplant,treatment_classification,Grand Total,approved_referrals_abroad_count,6
+9-40,500,9-75,2025,Organ Transplant,treatment_classification,India,approved_referrals_abroad_count,6
+9-40,500,9-75,2025,Orthopedics,treatment_classification,Grand Total,approved_referrals_abroad_count,13
+9-40,500,9-75,2025,Orthopedics,treatment_classification,Germany,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Orthopedics,treatment_classification,India,approved_referrals_abroad_count,6
+9-40,500,9-75,2025,Orthopedics,treatment_classification,Thailand,approved_referrals_abroad_count,3
+9-40,500,9-75,2025,Orthopedics,treatment_classification,Turkey,approved_referrals_abroad_count,2
+9-40,500,9-75,2025,Orthopedics,treatment_classification,USA,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Pain Management,treatment_classification,Grand Total,approved_referrals_abroad_count,2
+9-40,500,9-75,2025,Pain Management,treatment_classification,India,approved_referrals_abroad_count,2
+9-40,500,9-75,2025,Plastic Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,4
+9-40,500,9-75,2025,Plastic Surgery,treatment_classification,India,approved_referrals_abroad_count,4
+9-40,500,9-75,2025,Porto Caval Shunt,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Porto Caval Shunt,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Post Transplant F/U,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Post Transplant F/U,treatment_classification,KSA,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Proton Therapy,treatment_classification,Grand Total,approved_referrals_abroad_count,12
+9-40,500,9-75,2025,Proton Therapy,treatment_classification,India,approved_referrals_abroad_count,12
+9-40,500,9-75,2025,PSMA Therapy,treatment_classification,Grand Total,approved_referrals_abroad_count,11
+9-40,500,9-75,2025,PSMA Therapy,treatment_classification,India,approved_referrals_abroad_count,11
+9-40,500,9-75,2025,Pulmonary Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,3
+9-40,500,9-75,2025,Pulmonary Surgery,treatment_classification,India,approved_referrals_abroad_count,3
+9-40,500,9-75,2025,Radiation Therapy,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Radiation Therapy,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Radiology Test,treatment_classification,Grand Total,approved_referrals_abroad_count,5
+9-40,500,9-75,2025,Radiology Test,treatment_classification,India,approved_referrals_abroad_count,4
+9-40,500,9-75,2025,Radiology Test,treatment_classification,Turkey,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Radiosurgery,treatment_classification,Grand Total,approved_referrals_abroad_count,8
+9-40,500,9-75,2025,Radiosurgery,treatment_classification,India,approved_referrals_abroad_count,8
+9-40,500,9-75,2025,Rehabilitation,treatment_classification,Grand Total,approved_referrals_abroad_count,3
+9-40,500,9-75,2025,Rehabilitation,treatment_classification,Thailand,approved_referrals_abroad_count,3
+9-40,500,9-75,2025,Repair Tracheoesophageal fistula,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Repair Tracheoesophageal fistula,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Sacral Nerve Stimulation,treatment_classification,Grand Total,approved_referrals_abroad_count,7
+9-40,500,9-75,2025,Sacral Nerve Stimulation,treatment_classification,India,approved_referrals_abroad_count,6
+9-40,500,9-75,2025,Sacral Nerve Stimulation,treatment_classification,Turkey,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Spinal Cord Stimulation,treatment_classification,Grand Total,approved_referrals_abroad_count,6
+9-40,500,9-75,2025,Spinal Cord Stimulation,treatment_classification,Thailand,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Spinal Cord Stimulation,treatment_classification,Turkey,approved_referrals_abroad_count,5
+9-40,500,9-75,2025,Spine Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,7
+9-40,500,9-75,2025,Spine Surgery,treatment_classification,India,approved_referrals_abroad_count,4
+9-40,500,9-75,2025,Spine Surgery,treatment_classification,Thailand,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Spine Surgery,treatment_classification,Turkey,approved_referrals_abroad_count,2
+9-40,500,9-75,2025,Thoracic Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,4
+9-40,500,9-75,2025,Thoracic Surgery,treatment_classification,India,approved_referrals_abroad_count,4
+9-40,500,9-75,2025,TMJ,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,TMJ,treatment_classification,UK,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Tracheal Stent Removal,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Tracheal Stent Removal,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Ureteral Graft,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Ureteral Graft,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Urethroplasty Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Urethroplasty Surgery,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Urology Surgery,treatment_classification,Grand Total,approved_referrals_abroad_count,10
+9-40,500,9-75,2025,Urology Surgery,treatment_classification,India,approved_referrals_abroad_count,9
+9-40,500,9-75,2025,Urology Surgery,treatment_classification,Turkey,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,VNS,treatment_classification,Grand Total,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,VNS,treatment_classification,India,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Grand Total,total,Grand Total,approved_referrals_abroad_count,398
+9-40,500,9-75,2025,Grand Total,total,Germany,approved_referrals_abroad_count,3
+9-40,500,9-75,2025,Grand Total,total,India,approved_referrals_abroad_count,320
+9-40,500,9-75,2025,Grand Total,total,KSA,approved_referrals_abroad_count,3
+9-40,500,9-75,2025,Grand Total,total,Spain,approved_referrals_abroad_count,1
+9-40,500,9-75,2025,Grand Total,total,Thailand,approved_referrals_abroad_count,11
+9-40,500,9-75,2025,Grand Total,total,Turkey,approved_referrals_abroad_count,57
+9-40,500,9-75,2025,Grand Total,total,UK,approved_referrals_abroad_count,2
+9-40,500,9-75,2025,Grand Total,total,USA,approved_referrals_abroad_count,1

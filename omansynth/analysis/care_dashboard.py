@@ -9,8 +9,15 @@ import pandas as pd
 
 OPD = {"ambulatory", "wellness", "outpatient"}
 LAB = {"4548-4": "HbA1c", "39156-5": "BMI", "8480-6": "SBP", "8462-4": "DBP"}
-BENCHMARKS = {"visits": 5.0, "gp_per_specialist": 4157 / 3068,
-              "nurses_per_doctor": 16837 / 7225, "attendance": 77.7}
+BENCHMARKS = {"visits": 5.0, "attendance": 77.7}
+
+
+def staff_benchmarks() -> dict:
+    """Staffing ratios of the full MOH care network (Annual Health Report 2025 posts)."""
+    from ..build.network import build_network, roster
+    r = roster(build_network())
+    return {"gp_per_specialist": r["gp"] / r["specialists"],
+            "nurses_per_doctor": r["nurses"] / (r["gp"] + r["specialists"])}
 
 
 def rows(folder: Path, name: str):
@@ -44,6 +51,8 @@ def care_stats(folder, living, reference):
     staff = {r["Id"]: r["NAME"] for r in rows(folder, "providers")}
     orders = {}
     for r in eligible("referrals", "ORDERED"):
+        if not r["TEAM"]:      # referral for a single problem: no care team, not a pathway
+            continue
         team = teams.get(r["TEAM"])
         if not team or team["PATIENT"] != r["PATIENT"]:
             raise ValueError("Care team and referral disagree")
@@ -64,7 +73,7 @@ def care_stats(folder, living, reference):
         order = orders[r["REFERRAL"]]
         eid = r["ENCOUNTER"]
         if (eid in index or order["patient"] != r["PATIENT"] or order["team"] != r["TEAM"]
-                or order["provider"] != r["PROVIDER"]):
+                ):  # the clinician may differ from the order: posts change hands
             raise ValueError("Duplicate or inconsistent specialist encounter")
         order.update(name=r["NAME"], facility=r["FACILITY"])
         event = dict(date=r["START"][:10], id=eid, cost=None, claims=0 if claims else None, labs=[])
@@ -94,4 +103,5 @@ def care_stats(folder, living, reference):
     return dict(orders=list(orders.values()), diagnosed=len(diagnosed),
                 dietitian=len(diagnosed & reached), hidden=hidden, start=start, opd=opd,
                 n=len(people), roster=read_metadata(folder, "care_roster"),
-                engine=read_metadata(folder, "engine"), targets=BENCHMARKS)
+                engine=read_metadata(folder, "engine"),
+                targets={**BENCHMARKS, **staff_benchmarks()})

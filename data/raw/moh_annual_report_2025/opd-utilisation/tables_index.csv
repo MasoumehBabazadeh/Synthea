@@ -1,0 +1,21 @@
+table_no,title,report_page,pdf_page,year,provider_coverage,nationality_coverage,csv_file
+7-1,Indicators for Utilization of MOH Health Services over the Past Years,"7-3, 7-4",210-211,2000-2025 (10 selected years),MOH only,All nationalities (Omani / non-Omani split for visits per person),t7-01_utilisation_indicators.csv
+7-2,"Outpatient Visits to MOH institutions by Type of Institution, Nationality Status, Sex and Age Group during 2025","7-5, 7-6",212-213,2025,MOH only,"Omani, Non-Omani, Total",t7-02_04_opd_visits_by_institution_type_nationality_sex_age.csv
+7-3,"Same as 7-2, Workdays","7-7, 7-8",214-215,2025,MOH only,"Omani, Non-Omani, Total",t7-02_04_opd_visits_by_institution_type_nationality_sex_age.csv
+7-4,"Same as 7-2, Official Holidays","7-9, 7-10",216-217,2025,MOH only,"Omani, Non-Omani, Total",t7-02_04_opd_visits_by_institution_type_nationality_sex_age.csv
+7-5,"Outpatient Visits to MOH institutions by Health Governorate, Nationality Status, Sex and Age Group during 2025","7-11, 7-12",218-219,2025,MOH only,"Omani, Non-Omani, Total",t7-05_07_opd_visits_by_governorate_nationality_sex_age.csv
+7-6,"Same as 7-5, Workdays","7-13, 7-14",220-221,2025,MOH only,"Omani, Non-Omani, Total",t7-05_07_opd_visits_by_governorate_nationality_sex_age.csv
+7-7,"Same as 7-5, Official Holidays","7-15, 7-16",222-223,2025,MOH only,"Omani, Non-Omani, Total",t7-05_07_opd_visits_by_governorate_nationality_sex_age.csv
+7-8,Visits to Outpatient Clinics in MOH Institutions according to Type of Institution and Health Governorate during 2025,7-17,224,2025,MOH only,All nationalities (mean visits/person split Omani / non-Omani),t7-08_opd_visits_by_governorate_institution_type.csv
+7-9,Visits to Outpatient Clinics in MOH Institutions according to Speciality and Health Governorate in 2025,7-19,226,2025,MOH only,All nationalities,t7-09_opd_visits_by_clinic_type_governorate.csv
+7-10,Visits to Outpatient Clinics in MOH Institutions at Primary Health Care Level According to Wilayats during 2025,"7-21, 7-22",228-229,2025,MOH only,All nationalities,t7-10_12_phc_opd_visits_by_wilayat.csv
+7-11,"Same as 7-10, Omani","7-23, 7-24",230-231,2025,MOH only,Omani only,t7-10_12_phc_opd_visits_by_wilayat.csv
+7-12,"Same as 7-10, Non Omani","7-25, 7-26",232-233,2025,MOH only,Non-Omani only,t7-10_12_phc_opd_visits_by_wilayat.csv
+7-13,Visits to Outpatient Clinics in MOH Institutions at Secondary and tertiary Health care level according to Governorate during 2025,7-27,234,2025,MOH only,All nationalities,t7-13_15_secondary_tertiary_opd_visits_by_governorate.csv
+7-14,"Same as 7-13, Omani",7-28,235,2025,MOH only,Omani only,t7-13_15_secondary_tertiary_opd_visits_by_governorate.csv
+7-15,"Same as 7-13, Expatriates (title says 'Secondary Health care level')",7-29,236,2025,MOH only,Non-Omani only,t7-13_15_secondary_tertiary_opd_visits_by_governorate.csv
+7-16,Visits to Outpatient Clinics in MOH Extended Health Centres according to Speciality in 2025,"7-30, 7-31",237-238,2025,MOH only,All nationalities,t7-16_extended_health_centre_visits_by_specialty.csv
+7-17,Outpatient Visits according to Specialty in MOH Governorate Hospitals during 2025,"7-32, 7-33",239-240,2025,MOH only,All nationalities,t7-17_governorate_hospital_opd_visits_by_specialty.csv
+7-18,Outpatient Visits according to Specialty in MOH Wilayat Hospitals during 2025,7-34,241,2025,MOH only,All nationalities,t7-18_wilayat_hospital_opd_visits_by_specialty.csv
+7-19,Outpatient Visits according to Specialty in MOH Local Hospitals in 2025,7-36,243,2025,MOH only,All nationalities,t7-19_local_hospital_opd_visits_by_specialty.csv
+7-20,Outpatient Visits according to Specialty in MOH Health Centers in 2025 (English caption misprinted 'Table 7 - 19'; Arabic caption 20-7),7-37,244,2025,MOH only,All nationalities,t7-20_health_centre_opd_visits_by_clinic_type_governorate.csv

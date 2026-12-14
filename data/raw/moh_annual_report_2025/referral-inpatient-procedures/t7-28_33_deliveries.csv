@@ -1,0 +1,916 @@
+table_no,pdf_page,report_page,year,coverage,dimension_or_governorate,category,measure,value
+7-28,262,7-55,2025,MOH,governorate,Muscat,pct_multiple_of_total,2.19
+7-28,262,7-55,2025,MOH,governorate,Muscat,n_multiple_deliveries,258
+7-28,262,7-55,2025,MOH,governorate,Muscat,total_deliveries,11759
+7-28,262,7-55,2025,MOH,governorate,Muscat,pct_caesarean_of_total,28.42
+7-28,262,7-55,2025,MOH,governorate,Muscat,n_caesarean,3342
+7-28,262,7-55,2025,MOH,governorate,Muscat,pct_assisted_of_total,3.95
+7-28,262,7-55,2025,MOH,governorate,Muscat,pct_assisted_of_vaginal,5.51
+7-28,262,7-55,2025,MOH,governorate,Muscat,n_assisted_vaginal,464
+7-28,262,7-55,2025,MOH,governorate,Muscat,n_spontaneous_vaginal,7953
+7-28,262,7-55,2025,MOH,governorate,Dhofar,pct_multiple_of_total,1.84
+7-28,262,7-55,2025,MOH,governorate,Dhofar,n_multiple_deliveries,95
+7-28,262,7-55,2025,MOH,governorate,Dhofar,total_deliveries,5158
+7-28,262,7-55,2025,MOH,governorate,Dhofar,pct_caesarean_of_total,27.86
+7-28,262,7-55,2025,MOH,governorate,Dhofar,n_caesarean,1437
+7-28,262,7-55,2025,MOH,governorate,Dhofar,pct_assisted_of_total,0.78
+7-28,262,7-55,2025,MOH,governorate,Dhofar,pct_assisted_of_vaginal,1.07
+7-28,262,7-55,2025,MOH,governorate,Dhofar,n_assisted_vaginal,40
+7-28,262,7-55,2025,MOH,governorate,Dhofar,n_spontaneous_vaginal,3681
+7-28,262,7-55,2025,MOH,governorate,Musandam,pct_multiple_of_total,1.1
+7-28,262,7-55,2025,MOH,governorate,Musandam,n_multiple_deliveries,3
+7-28,262,7-55,2025,MOH,governorate,Musandam,total_deliveries,273
+7-28,262,7-55,2025,MOH,governorate,Musandam,pct_caesarean_of_total,24.18
+7-28,262,7-55,2025,MOH,governorate,Musandam,n_caesarean,66
+7-28,262,7-55,2025,MOH,governorate,Musandam,pct_assisted_of_total,6.59
+7-28,262,7-55,2025,MOH,governorate,Musandam,pct_assisted_of_vaginal,8.7
+7-28,262,7-55,2025,MOH,governorate,Musandam,n_assisted_vaginal,18
+7-28,262,7-55,2025,MOH,governorate,Musandam,n_spontaneous_vaginal,189
+7-28,262,7-55,2025,MOH,governorate,Al Buraymi,pct_multiple_of_total,1.57
+7-28,262,7-55,2025,MOH,governorate,Al Buraymi,n_multiple_deliveries,17
+7-28,262,7-55,2025,MOH,governorate,Al Buraymi,total_deliveries,1082
+7-28,262,7-55,2025,MOH,governorate,Al Buraymi,pct_caesarean_of_total,35.86
+7-28,262,7-55,2025,MOH,governorate,Al Buraymi,n_caesarean,388
+7-28,262,7-55,2025,MOH,governorate,Al Buraymi,pct_assisted_of_total,0.74
+7-28,262,7-55,2025,MOH,governorate,Al Buraymi,pct_assisted_of_vaginal,1.15
+7-28,262,7-55,2025,MOH,governorate,Al Buraymi,n_assisted_vaginal,8
+7-28,262,7-55,2025,MOH,governorate,Al Buraymi,n_spontaneous_vaginal,686
+7-28,262,7-55,2025,MOH,governorate,Ad Dakhilya,pct_multiple_of_total,1.4
+7-28,262,7-55,2025,MOH,governorate,Ad Dakhilya,n_multiple_deliveries,97
+7-28,262,7-55,2025,MOH,governorate,Ad Dakhilya,total_deliveries,6929
+7-28,262,7-55,2025,MOH,governorate,Ad Dakhilya,pct_caesarean_of_total,28.24
+7-28,262,7-55,2025,MOH,governorate,Ad Dakhilya,n_caesarean,1957
+7-28,262,7-55,2025,MOH,governorate,Ad Dakhilya,pct_assisted_of_total,2.22
+7-28,262,7-55,2025,MOH,governorate,Ad Dakhilya,pct_assisted_of_vaginal,3.1
+7-28,262,7-55,2025,MOH,governorate,Ad Dakhilya,n_assisted_vaginal,154
+7-28,262,7-55,2025,MOH,governorate,Ad Dakhilya,n_spontaneous_vaginal,4818
+7-28,262,7-55,2025,MOH,governorate,North Al Batinah,pct_multiple_of_total,1.51
+7-28,262,7-55,2025,MOH,governorate,North Al Batinah,n_multiple_deliveries,126
+7-28,262,7-55,2025,MOH,governorate,North Al Batinah,total_deliveries,8355
+7-28,262,7-55,2025,MOH,governorate,North Al Batinah,pct_caesarean_of_total,30.54
+7-28,262,7-55,2025,MOH,governorate,North Al Batinah,n_caesarean,2552
+7-28,262,7-55,2025,MOH,governorate,North Al Batinah,pct_assisted_of_total,2.54
+7-28,262,7-55,2025,MOH,governorate,North Al Batinah,pct_assisted_of_vaginal,3.65
+7-28,262,7-55,2025,MOH,governorate,North Al Batinah,n_assisted_vaginal,212
+7-28,262,7-55,2025,MOH,governorate,North Al Batinah,n_spontaneous_vaginal,5591
+7-28,262,7-55,2025,MOH,governorate,South Al Batinah,pct_multiple_of_total,1.21
+7-28,262,7-55,2025,MOH,governorate,South Al Batinah,n_multiple_deliveries,59
+7-28,262,7-55,2025,MOH,governorate,South Al Batinah,total_deliveries,4877
+7-28,262,7-55,2025,MOH,governorate,South Al Batinah,pct_caesarean_of_total,24.09
+7-28,262,7-55,2025,MOH,governorate,South Al Batinah,n_caesarean,1175
+7-28,262,7-55,2025,MOH,governorate,South Al Batinah,pct_assisted_of_total,2.32
+7-28,262,7-55,2025,MOH,governorate,South Al Batinah,pct_assisted_of_vaginal,3.05
+7-28,262,7-55,2025,MOH,governorate,South Al Batinah,n_assisted_vaginal,113
+7-28,262,7-55,2025,MOH,governorate,South Al Batinah,n_spontaneous_vaginal,3589
+7-28,262,7-55,2025,MOH,governorate,South Ash Sharqiyah,pct_multiple_of_total,1.47
+7-28,262,7-55,2025,MOH,governorate,South Ash Sharqiyah,n_multiple_deliveries,82
+7-28,262,7-55,2025,MOH,governorate,South Ash Sharqiyah,total_deliveries,5574
+7-28,262,7-55,2025,MOH,governorate,South Ash Sharqiyah,pct_caesarean_of_total,29.15
+7-28,262,7-55,2025,MOH,governorate,South Ash Sharqiyah,n_caesarean,1625
+7-28,262,7-55,2025,MOH,governorate,South Ash Sharqiyah,pct_assisted_of_total,1.85
+7-28,262,7-55,2025,MOH,governorate,South Ash Sharqiyah,pct_assisted_of_vaginal,2.61
+7-28,262,7-55,2025,MOH,governorate,South Ash Sharqiyah,n_assisted_vaginal,103
+7-28,262,7-55,2025,MOH,governorate,South Ash Sharqiyah,n_spontaneous_vaginal,3846
+7-28,262,7-55,2025,MOH,governorate,North Ash Sharqiyah,pct_multiple_of_total,1.0
+7-28,262,7-55,2025,MOH,governorate,North Ash Sharqiyah,n_multiple_deliveries,45
+7-28,262,7-55,2025,MOH,governorate,North Ash Sharqiyah,total_deliveries,4506
+7-28,262,7-55,2025,MOH,governorate,North Ash Sharqiyah,pct_caesarean_of_total,21.75
+7-28,262,7-55,2025,MOH,governorate,North Ash Sharqiyah,n_caesarean,980
+7-28,262,7-55,2025,MOH,governorate,North Ash Sharqiyah,pct_assisted_of_total,2.77
+7-28,262,7-55,2025,MOH,governorate,North Ash Sharqiyah,pct_assisted_of_vaginal,3.55
+7-28,262,7-55,2025,MOH,governorate,North Ash Sharqiyah,n_assisted_vaginal,125
+7-28,262,7-55,2025,MOH,governorate,North Ash Sharqiyah,n_spontaneous_vaginal,3401
+7-28,262,7-55,2025,MOH,governorate,Adh Dhahirah,pct_multiple_of_total,1.31
+7-28,262,7-55,2025,MOH,governorate,Adh Dhahirah,n_multiple_deliveries,41
+7-28,262,7-55,2025,MOH,governorate,Adh Dhahirah,total_deliveries,3122
+7-28,262,7-55,2025,MOH,governorate,Adh Dhahirah,pct_caesarean_of_total,25.56
+7-28,262,7-55,2025,MOH,governorate,Adh Dhahirah,n_caesarean,798
+7-28,262,7-55,2025,MOH,governorate,Adh Dhahirah,pct_assisted_of_total,2.15
+7-28,262,7-55,2025,MOH,governorate,Adh Dhahirah,pct_assisted_of_vaginal,2.88
+7-28,262,7-55,2025,MOH,governorate,Adh Dhahirah,n_assisted_vaginal,67
+7-28,262,7-55,2025,MOH,governorate,Adh Dhahirah,n_spontaneous_vaginal,2257
+7-28,262,7-55,2025,MOH,governorate,Al Wusta,pct_multiple_of_total,0.0
+7-28,262,7-55,2025,MOH,governorate,Al Wusta,n_multiple_deliveries,0
+7-28,262,7-55,2025,MOH,governorate,Al Wusta,total_deliveries,35
+7-28,262,7-55,2025,MOH,governorate,Al Wusta,pct_caesarean_of_total,0.0
+7-28,262,7-55,2025,MOH,governorate,Al Wusta,n_caesarean,0
+7-28,262,7-55,2025,MOH,governorate,Al Wusta,pct_assisted_of_total,0.0
+7-28,262,7-55,2025,MOH,governorate,Al Wusta,pct_assisted_of_vaginal,0.0
+7-28,262,7-55,2025,MOH,governorate,Al Wusta,n_assisted_vaginal,0
+7-28,262,7-55,2025,MOH,governorate,Al Wusta,n_spontaneous_vaginal,35
+7-28,262,7-55,2025,MOH,governorate,National Total,pct_multiple_of_total,1.59
+7-28,262,7-55,2025,MOH,governorate,National Total,n_multiple_deliveries,823
+7-28,262,7-55,2025,MOH,governorate,National Total,total_deliveries,51670
+7-28,262,7-55,2025,MOH,governorate,National Total,pct_caesarean_of_total,27.71
+7-28,262,7-55,2025,MOH,governorate,National Total,n_caesarean,14320
+7-28,262,7-55,2025,MOH,governorate,National Total,pct_assisted_of_total,2.52
+7-28,262,7-55,2025,MOH,governorate,National Total,pct_assisted_of_vaginal,3.49
+7-28,262,7-55,2025,MOH,governorate,National Total,n_assisted_vaginal,1304
+7-28,262,7-55,2025,MOH,governorate,National Total,n_spontaneous_vaginal,36046
+7-29,264,7-57,2025,MOH,month,January,pct_multiple_of_total,1.53
+7-29,264,7-57,2025,MOH,month,January,n_multiple_deliveries,68
+7-29,264,7-57,2025,MOH,month,January,total_deliveries,4430
+7-29,264,7-57,2025,MOH,month,January,pct_caesarean_of_total,27.22
+7-29,264,7-57,2025,MOH,month,January,n_caesarean,1206
+7-29,264,7-57,2025,MOH,month,January,pct_assisted_of_total,2.51
+7-29,264,7-57,2025,MOH,month,January,pct_assisted_of_vaginal,3.44
+7-29,264,7-57,2025,MOH,month,January,n_assisted_vaginal,111
+7-29,264,7-57,2025,MOH,month,January,n_spontaneous_vaginal,3113
+7-29,264,7-57,2025,MOH,month,February,pct_multiple_of_total,1.21
+7-29,264,7-57,2025,MOH,month,February,n_multiple_deliveries,44
+7-29,264,7-57,2025,MOH,month,February,total_deliveries,3624
+7-29,264,7-57,2025,MOH,month,February,pct_caesarean_of_total,27.87
+7-29,264,7-57,2025,MOH,month,February,n_caesarean,1010
+7-29,264,7-57,2025,MOH,month,February,pct_assisted_of_total,2.65
+7-29,264,7-57,2025,MOH,month,February,pct_assisted_of_vaginal,3.67
+7-29,264,7-57,2025,MOH,month,February,n_assisted_vaginal,96
+7-29,264,7-57,2025,MOH,month,February,n_spontaneous_vaginal,2518
+7-29,264,7-57,2025,MOH,month,March,pct_multiple_of_total,1.46
+7-29,264,7-57,2025,MOH,month,March,n_multiple_deliveries,58
+7-29,264,7-57,2025,MOH,month,March,total_deliveries,3981
+7-29,264,7-57,2025,MOH,month,March,pct_caesarean_of_total,28.81
+7-29,264,7-57,2025,MOH,month,March,n_caesarean,1147
+7-29,264,7-57,2025,MOH,month,March,pct_assisted_of_total,2.44
+7-29,264,7-57,2025,MOH,month,March,pct_assisted_of_vaginal,3.42
+7-29,264,7-57,2025,MOH,month,March,n_assisted_vaginal,97
+7-29,264,7-57,2025,MOH,month,March,n_spontaneous_vaginal,2737
+7-29,264,7-57,2025,MOH,month,April,pct_multiple_of_total,1.82
+7-29,264,7-57,2025,MOH,month,April,n_multiple_deliveries,74
+7-29,264,7-57,2025,MOH,month,April,total_deliveries,4071
+7-29,264,7-57,2025,MOH,month,April,pct_caesarean_of_total,27.63
+7-29,264,7-57,2025,MOH,month,April,n_caesarean,1125
+7-29,264,7-57,2025,MOH,month,April,pct_assisted_of_total,2.43
+7-29,264,7-57,2025,MOH,month,April,pct_assisted_of_vaginal,3.36
+7-29,264,7-57,2025,MOH,month,April,n_assisted_vaginal,99
+7-29,264,7-57,2025,MOH,month,April,n_spontaneous_vaginal,2847
+7-29,264,7-57,2025,MOH,month,May,pct_multiple_of_total,1.29
+7-29,264,7-57,2025,MOH,month,May,n_multiple_deliveries,56
+7-29,264,7-57,2025,MOH,month,May,total_deliveries,4349
+7-29,264,7-57,2025,MOH,month,May,pct_caesarean_of_total,28.01
+7-29,264,7-57,2025,MOH,month,May,n_caesarean,1218
+7-29,264,7-57,2025,MOH,month,May,pct_assisted_of_total,2.62
+7-29,264,7-57,2025,MOH,month,May,pct_assisted_of_vaginal,3.64
+7-29,264,7-57,2025,MOH,month,May,n_assisted_vaginal,114
+7-29,264,7-57,2025,MOH,month,May,n_spontaneous_vaginal,3017
+7-29,264,7-57,2025,MOH,month,June,pct_multiple_of_total,1.34
+7-29,264,7-57,2025,MOH,month,June,n_multiple_deliveries,57
+7-29,264,7-57,2025,MOH,month,June,total_deliveries,4240
+7-29,264,7-57,2025,MOH,month,June,pct_caesarean_of_total,27.92
+7-29,264,7-57,2025,MOH,month,June,n_caesarean,1184
+7-29,264,7-57,2025,MOH,month,June,pct_assisted_of_total,2.22
+7-29,264,7-57,2025,MOH,month,June,pct_assisted_of_vaginal,3.08
+7-29,264,7-57,2025,MOH,month,June,n_assisted_vaginal,94
+7-29,264,7-57,2025,MOH,month,June,n_spontaneous_vaginal,2962
+7-29,264,7-57,2025,MOH,month,July,pct_multiple_of_total,1.92
+7-29,264,7-57,2025,MOH,month,July,n_multiple_deliveries,88
+7-29,264,7-57,2025,MOH,month,July,total_deliveries,4572
+7-29,264,7-57,2025,MOH,month,July,pct_caesarean_of_total,28.19
+7-29,264,7-57,2025,MOH,month,July,n_caesarean,1289
+7-29,264,7-57,2025,MOH,month,July,pct_assisted_of_total,2.65
+7-29,264,7-57,2025,MOH,month,July,pct_assisted_of_vaginal,3.69
+7-29,264,7-57,2025,MOH,month,July,n_assisted_vaginal,121
+7-29,264,7-57,2025,MOH,month,July,n_spontaneous_vaginal,3162
+7-29,264,7-57,2025,MOH,month,August,pct_multiple_of_total,1.91
+7-29,264,7-57,2025,MOH,month,August,n_multiple_deliveries,86
+7-29,264,7-57,2025,MOH,month,August,total_deliveries,4505
+7-29,264,7-57,2025,MOH,month,August,pct_caesarean_of_total,29.26
+7-29,264,7-57,2025,MOH,month,August,n_caesarean,1318
+7-29,264,7-57,2025,MOH,month,August,pct_assisted_of_total,2.24
+7-29,264,7-57,2025,MOH,month,August,pct_assisted_of_vaginal,3.17
+7-29,264,7-57,2025,MOH,month,August,n_assisted_vaginal,101
+7-29,264,7-57,2025,MOH,month,August,n_spontaneous_vaginal,3086
+7-29,264,7-57,2025,MOH,month,September,pct_multiple_of_total,1.52
+7-29,264,7-57,2025,MOH,month,September,n_multiple_deliveries,68
+7-29,264,7-57,2025,MOH,month,September,total_deliveries,4462
+7-29,264,7-57,2025,MOH,month,September,pct_caesarean_of_total,27.88
+7-29,264,7-57,2025,MOH,month,September,n_caesarean,1244
+7-29,264,7-57,2025,MOH,month,September,pct_assisted_of_total,2.49
+7-29,264,7-57,2025,MOH,month,September,pct_assisted_of_vaginal,3.45
+7-29,264,7-57,2025,MOH,month,September,n_assisted_vaginal,111
+7-29,264,7-57,2025,MOH,month,September,n_spontaneous_vaginal,3107
+7-29,264,7-57,2025,MOH,month,October,pct_multiple_of_total,1.87
+7-29,264,7-57,2025,MOH,month,October,n_multiple_deliveries,88
+7-29,264,7-57,2025,MOH,month,October,total_deliveries,4709
+7-29,264,7-57,2025,MOH,month,October,pct_caesarean_of_total,27.71
+7-29,264,7-57,2025,MOH,month,October,n_caesarean,1305
+7-29,264,7-57,2025,MOH,month,October,pct_assisted_of_total,2.55
+7-29,264,7-57,2025,MOH,month,October,pct_assisted_of_vaginal,3.53
+7-29,264,7-57,2025,MOH,month,October,n_assisted_vaginal,120
+7-29,264,7-57,2025,MOH,month,October,n_spontaneous_vaginal,3284
+7-29,264,7-57,2025,MOH,month,November,pct_multiple_of_total,1.3
+7-29,264,7-57,2025,MOH,month,November,n_multiple_deliveries,56
+7-29,264,7-57,2025,MOH,month,November,total_deliveries,4301
+7-29,264,7-57,2025,MOH,month,November,pct_caesarean_of_total,24.92
+7-29,264,7-57,2025,MOH,month,November,n_caesarean,1072
+7-29,264,7-57,2025,MOH,month,November,pct_assisted_of_total,2.7
+7-29,264,7-57,2025,MOH,month,November,pct_assisted_of_vaginal,3.59
+7-29,264,7-57,2025,MOH,month,November,n_assisted_vaginal,116
+7-29,264,7-57,2025,MOH,month,November,n_spontaneous_vaginal,3113
+7-29,264,7-57,2025,MOH,month,December,pct_multiple_of_total,1.81
+7-29,264,7-57,2025,MOH,month,December,n_multiple_deliveries,80
+7-29,264,7-57,2025,MOH,month,December,total_deliveries,4426
+7-29,264,7-57,2025,MOH,month,December,pct_caesarean_of_total,27.16
+7-29,264,7-57,2025,MOH,month,December,n_caesarean,1202
+7-29,264,7-57,2025,MOH,month,December,pct_assisted_of_total,2.8
+7-29,264,7-57,2025,MOH,month,December,pct_assisted_of_vaginal,3.85
+7-29,264,7-57,2025,MOH,month,December,n_assisted_vaginal,124
+7-29,264,7-57,2025,MOH,month,December,n_spontaneous_vaginal,3100
+7-30,265,7-58,2025,MOH,institution_type,Governorate Hospitals,pct_multiple_of_total,1.75
+7-30,265,7-58,2025,MOH,institution_type,Governorate Hospitals,n_multiple_deliveries,772
+7-30,265,7-58,2025,MOH,institution_type,Governorate Hospitals,total_deliveries,44051
+7-30,265,7-58,2025,MOH,institution_type,Governorate Hospitals,pct_caesarean_of_total,29.75
+7-30,265,7-58,2025,MOH,institution_type,Governorate Hospitals,n_caesarean,13104
+7-30,265,7-58,2025,MOH,institution_type,Governorate Hospitals,pct_assisted_of_total,2.82
+7-30,265,7-58,2025,MOH,institution_type,Governorate Hospitals,pct_assisted_of_vaginal,4.01
+7-30,265,7-58,2025,MOH,institution_type,Governorate Hospitals,n_assisted_vaginal,1242
+7-30,265,7-58,2025,MOH,institution_type,Governorate Hospitals,n_spontaneous_vaginal,29705
+7-30,265,7-58,2025,MOH,institution_type,Governorate Hospitals,pct_of_overall_deliveries,85.25
+7-30,265,7-58,2025,MOH,institution_type,Wilayat Hospitals,pct_multiple_of_total,0.77
+7-30,265,7-58,2025,MOH,institution_type,Wilayat Hospitals,n_multiple_deliveries,48
+7-30,265,7-58,2025,MOH,institution_type,Wilayat Hospitals,total_deliveries,6235
+7-30,265,7-58,2025,MOH,institution_type,Wilayat Hospitals,pct_caesarean_of_total,18.59
+7-30,265,7-58,2025,MOH,institution_type,Wilayat Hospitals,n_caesarean,1159
+7-30,265,7-58,2025,MOH,institution_type,Wilayat Hospitals,pct_assisted_of_total,0.95
+7-30,265,7-58,2025,MOH,institution_type,Wilayat Hospitals,pct_assisted_of_vaginal,1.16
+7-30,265,7-58,2025,MOH,institution_type,Wilayat Hospitals,n_assisted_vaginal,59
+7-30,265,7-58,2025,MOH,institution_type,Wilayat Hospitals,n_spontaneous_vaginal,5017
+7-30,265,7-58,2025,MOH,institution_type,Wilayat Hospitals,pct_of_overall_deliveries,12.07
+7-30,265,7-58,2025,MOH,institution_type,Local Hospitals,pct_multiple_of_total,0.26
+7-30,265,7-58,2025,MOH,institution_type,Local Hospitals,n_multiple_deliveries,3
+7-30,265,7-58,2025,MOH,institution_type,Local Hospitals,total_deliveries,1165
+7-30,265,7-58,2025,MOH,institution_type,Local Hospitals,pct_caesarean_of_total,4.89
+7-30,265,7-58,2025,MOH,institution_type,Local Hospitals,n_caesarean,57
+7-30,265,7-58,2025,MOH,institution_type,Local Hospitals,pct_assisted_of_total,0.26
+7-30,265,7-58,2025,MOH,institution_type,Local Hospitals,pct_assisted_of_vaginal,0.27
+7-30,265,7-58,2025,MOH,institution_type,Local Hospitals,n_assisted_vaginal,3
+7-30,265,7-58,2025,MOH,institution_type,Local Hospitals,n_spontaneous_vaginal,1105
+7-30,265,7-58,2025,MOH,institution_type,Local Hospitals,pct_of_overall_deliveries,2.25
+7-30,265,7-58,2025,MOH,institution_type,Extended Health Centres,pct_multiple_of_total,0.0
+7-30,265,7-58,2025,MOH,institution_type,Extended Health Centres,n_multiple_deliveries,0
+7-30,265,7-58,2025,MOH,institution_type,Extended Health Centres,total_deliveries,160
+7-30,265,7-58,2025,MOH,institution_type,Extended Health Centres,pct_caesarean_of_total,0.0
+7-30,265,7-58,2025,MOH,institution_type,Extended Health Centres,n_caesarean,0
+7-30,265,7-58,2025,MOH,institution_type,Extended Health Centres,pct_assisted_of_total,0.0
+7-30,265,7-58,2025,MOH,institution_type,Extended Health Centres,pct_assisted_of_vaginal,0.0
+7-30,265,7-58,2025,MOH,institution_type,Extended Health Centres,n_assisted_vaginal,0
+7-30,265,7-58,2025,MOH,institution_type,Extended Health Centres,n_spontaneous_vaginal,160
+7-30,265,7-58,2025,MOH,institution_type,Extended Health Centres,pct_of_overall_deliveries,0.31
+7-30,265,7-58,2025,MOH,institution_type,Health Centres,pct_multiple_of_total,0.0
+7-30,265,7-58,2025,MOH,institution_type,Health Centres,n_multiple_deliveries,0
+7-30,265,7-58,2025,MOH,institution_type,Health Centres,total_deliveries,59
+7-30,265,7-58,2025,MOH,institution_type,Health Centres,pct_caesarean_of_total,0.0
+7-30,265,7-58,2025,MOH,institution_type,Health Centres,n_caesarean,0
+7-30,265,7-58,2025,MOH,institution_type,Health Centres,pct_assisted_of_total,0.0
+7-30,265,7-58,2025,MOH,institution_type,Health Centres,pct_assisted_of_vaginal,0.0
+7-30,265,7-58,2025,MOH,institution_type,Health Centres,n_assisted_vaginal,0
+7-30,265,7-58,2025,MOH,institution_type,Health Centres,n_spontaneous_vaginal,59
+7-30,265,7-58,2025,MOH,institution_type,Health Centres,pct_of_overall_deliveries,0.11
+7-30,265,7-58,2025,MOH,institution_type,Overall Total,pct_multiple_of_total,1.59
+7-30,265,7-58,2025,MOH,institution_type,Overall Total,n_multiple_deliveries,823
+7-30,265,7-58,2025,MOH,institution_type,Overall Total,total_deliveries,51670
+7-30,265,7-58,2025,MOH,institution_type,Overall Total,pct_caesarean_of_total,27.71
+7-30,265,7-58,2025,MOH,institution_type,Overall Total,n_caesarean,14320
+7-30,265,7-58,2025,MOH,institution_type,Overall Total,pct_assisted_of_total,2.52
+7-30,265,7-58,2025,MOH,institution_type,Overall Total,pct_assisted_of_vaginal,3.49
+7-30,265,7-58,2025,MOH,institution_type,Overall Total,n_assisted_vaginal,1304
+7-30,265,7-58,2025,MOH,institution_type,Overall Total,n_spontaneous_vaginal,36046
+7-30,265,7-58,2025,MOH,institution_type,Overall Total,pct_of_overall_deliveries,100
+7-31,266,7-59,2025,MOH,governorate_hospital,Royal,pct_multiple_of_total,2.33
+7-31,266,7-59,2025,MOH,governorate_hospital,Royal,n_multiple_deliveries,176
+7-31,266,7-59,2025,MOH,governorate_hospital,Royal,total_deliveries,7560
+7-31,266,7-59,2025,MOH,governorate_hospital,Royal,pct_caesarean_of_total,28.0
+7-31,266,7-59,2025,MOH,governorate_hospital,Royal,n_caesarean,2117
+7-31,266,7-59,2025,MOH,governorate_hospital,Royal,pct_assisted_of_total,3.78
+7-31,266,7-59,2025,MOH,governorate_hospital,Royal,pct_assisted_of_vaginal,5.25
+7-31,266,7-59,2025,MOH,governorate_hospital,Royal,n_assisted_vaginal,286
+7-31,266,7-59,2025,MOH,governorate_hospital,Royal,n_spontaneous_vaginal,5157
+7-31,266,7-59,2025,MOH,governorate_hospital,Khawlah,pct_multiple_of_total,1.98
+7-31,266,7-59,2025,MOH,governorate_hospital,Khawlah,n_multiple_deliveries,82
+7-31,266,7-59,2025,MOH,governorate_hospital,Khawlah,total_deliveries,4146
+7-31,266,7-59,2025,MOH,governorate_hospital,Khawlah,pct_caesarean_of_total,29.55
+7-31,266,7-59,2025,MOH,governorate_hospital,Khawlah,n_caesarean,1225
+7-31,266,7-59,2025,MOH,governorate_hospital,Khawlah,pct_assisted_of_total,4.29
+7-31,266,7-59,2025,MOH,governorate_hospital,Khawlah,pct_assisted_of_vaginal,6.09
+7-31,266,7-59,2025,MOH,governorate_hospital,Khawlah,n_assisted_vaginal,178
+7-31,266,7-59,2025,MOH,governorate_hospital,Khawlah,n_spontaneous_vaginal,2743
+7-31,266,7-59,2025,MOH,governorate_hospital,As Sultan Qaboos,pct_multiple_of_total,1.9
+7-31,266,7-59,2025,MOH,governorate_hospital,As Sultan Qaboos,n_multiple_deliveries,94
+7-31,266,7-59,2025,MOH,governorate_hospital,As Sultan Qaboos,total_deliveries,4947
+7-31,266,7-59,2025,MOH,governorate_hospital,As Sultan Qaboos,pct_caesarean_of_total,29.05
+7-31,266,7-59,2025,MOH,governorate_hospital,As Sultan Qaboos,n_caesarean,1437
+7-31,266,7-59,2025,MOH,governorate_hospital,As Sultan Qaboos,pct_assisted_of_total,0.81
+7-31,266,7-59,2025,MOH,governorate_hospital,As Sultan Qaboos,pct_assisted_of_vaginal,1.14
+7-31,266,7-59,2025,MOH,governorate_hospital,As Sultan Qaboos,n_assisted_vaginal,40
+7-31,266,7-59,2025,MOH,governorate_hospital,As Sultan Qaboos,n_spontaneous_vaginal,3470
+7-31,266,7-59,2025,MOH,governorate_hospital,Khasab,pct_multiple_of_total,1.24
+7-31,266,7-59,2025,MOH,governorate_hospital,Khasab,n_multiple_deliveries,3
+7-31,266,7-59,2025,MOH,governorate_hospital,Khasab,total_deliveries,241
+7-31,266,7-59,2025,MOH,governorate_hospital,Khasab,pct_caesarean_of_total,26.14
+7-31,266,7-59,2025,MOH,governorate_hospital,Khasab,n_caesarean,63
+7-31,266,7-59,2025,MOH,governorate_hospital,Khasab,pct_assisted_of_total,6.64
+7-31,266,7-59,2025,MOH,governorate_hospital,Khasab,pct_assisted_of_vaginal,8.99
+7-31,266,7-59,2025,MOH,governorate_hospital,Khasab,n_assisted_vaginal,16
+7-31,266,7-59,2025,MOH,governorate_hospital,Khasab,n_spontaneous_vaginal,162
+7-31,266,7-59,2025,MOH,governorate_hospital,Al-Buraymi,pct_multiple_of_total,1.57
+7-31,266,7-59,2025,MOH,governorate_hospital,Al-Buraymi,n_multiple_deliveries,17
+7-31,266,7-59,2025,MOH,governorate_hospital,Al-Buraymi,total_deliveries,1081
+7-31,266,7-59,2025,MOH,governorate_hospital,Al-Buraymi,pct_caesarean_of_total,35.89
+7-31,266,7-59,2025,MOH,governorate_hospital,Al-Buraymi,n_caesarean,388
+7-31,266,7-59,2025,MOH,governorate_hospital,Al-Buraymi,pct_assisted_of_total,0.74
+7-31,266,7-59,2025,MOH,governorate_hospital,Al-Buraymi,pct_assisted_of_vaginal,1.15
+7-31,266,7-59,2025,MOH,governorate_hospital,Al-Buraymi,n_assisted_vaginal,8
+7-31,266,7-59,2025,MOH,governorate_hospital,Al-Buraymi,n_spontaneous_vaginal,685
+7-31,266,7-59,2025,MOH,governorate_hospital,Nizwa,pct_multiple_of_total,1.68
+7-31,266,7-59,2025,MOH,governorate_hospital,Nizwa,n_multiple_deliveries,87
+7-31,266,7-59,2025,MOH,governorate_hospital,Nizwa,total_deliveries,5183
+7-31,266,7-59,2025,MOH,governorate_hospital,Nizwa,pct_caesarean_of_total,34.3
+7-31,266,7-59,2025,MOH,governorate_hospital,Nizwa,n_caesarean,1778
+7-31,266,7-59,2025,MOH,governorate_hospital,Nizwa,pct_assisted_of_total,2.84
+7-31,266,7-59,2025,MOH,governorate_hospital,Nizwa,pct_assisted_of_vaginal,4.32
+7-31,266,7-59,2025,MOH,governorate_hospital,Nizwa,n_assisted_vaginal,147
+7-31,266,7-59,2025,MOH,governorate_hospital,Nizwa,n_spontaneous_vaginal,3258
+7-31,266,7-59,2025,MOH,governorate_hospital,Sohar,pct_multiple_of_total,1.66
+7-31,266,7-59,2025,MOH,governorate_hospital,Sohar,n_multiple_deliveries,125
+7-31,266,7-59,2025,MOH,governorate_hospital,Sohar,total_deliveries,7532
+7-31,266,7-59,2025,MOH,governorate_hospital,Sohar,pct_caesarean_of_total,33.87
+7-31,266,7-59,2025,MOH,governorate_hospital,Sohar,n_caesarean,2551
+7-31,266,7-59,2025,MOH,governorate_hospital,Sohar,pct_assisted_of_total,2.79
+7-31,266,7-59,2025,MOH,governorate_hospital,Sohar,pct_assisted_of_vaginal,4.22
+7-31,266,7-59,2025,MOH,governorate_hospital,Sohar,n_assisted_vaginal,210
+7-31,266,7-59,2025,MOH,governorate_hospital,Sohar,n_spontaneous_vaginal,4771
+7-31,266,7-59,2025,MOH,governorate_hospital,Al Rustaq,pct_multiple_of_total,1.22
+7-31,266,7-59,2025,MOH,governorate_hospital,Al Rustaq,n_multiple_deliveries,59
+7-31,266,7-59,2025,MOH,governorate_hospital,Al Rustaq,total_deliveries,4840
+7-31,266,7-59,2025,MOH,governorate_hospital,Al Rustaq,pct_caesarean_of_total,24.28
+7-31,266,7-59,2025,MOH,governorate_hospital,Al Rustaq,n_caesarean,1175
+7-31,266,7-59,2025,MOH,governorate_hospital,Al Rustaq,pct_assisted_of_total,2.33
+7-31,266,7-59,2025,MOH,governorate_hospital,Al Rustaq,pct_assisted_of_vaginal,3.08
+7-31,266,7-59,2025,MOH,governorate_hospital,Al Rustaq,n_assisted_vaginal,113
+7-31,266,7-59,2025,MOH,governorate_hospital,Al Rustaq,n_spontaneous_vaginal,3552
+7-31,266,7-59,2025,MOH,governorate_hospital,Sur,pct_multiple_of_total,1.92
+7-31,266,7-59,2025,MOH,governorate_hospital,Sur,n_multiple_deliveries,50
+7-31,266,7-59,2025,MOH,governorate_hospital,Sur,total_deliveries,2605
+7-31,266,7-59,2025,MOH,governorate_hospital,Sur,pct_caesarean_of_total,32.4
+7-31,266,7-59,2025,MOH,governorate_hospital,Sur,n_caesarean,844
+7-31,266,7-59,2025,MOH,governorate_hospital,Sur,pct_assisted_of_total,2.57
+7-31,266,7-59,2025,MOH,governorate_hospital,Sur,pct_assisted_of_vaginal,3.8
+7-31,266,7-59,2025,MOH,governorate_hospital,Sur,n_assisted_vaginal,67
+7-31,266,7-59,2025,MOH,governorate_hospital,Sur,n_spontaneous_vaginal,1694
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibra,pct_multiple_of_total,1.31
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibra,n_multiple_deliveries,38
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibra,total_deliveries,2898
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibra,pct_caesarean_of_total,25.12
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibra,n_caesarean,728
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibra,pct_assisted_of_total,3.8
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibra,pct_assisted_of_vaginal,5.07
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibra,n_assisted_vaginal,110
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibra,n_spontaneous_vaginal,2060
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibri,pct_multiple_of_total,1.36
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibri,n_multiple_deliveries,41
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibri,total_deliveries,3005
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibri,pct_caesarean_of_total,26.56
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibri,n_caesarean,798
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibri,pct_assisted_of_total,2.23
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibri,pct_assisted_of_vaginal,3.04
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibri,n_assisted_vaginal,67
+7-31,266,7-59,2025,MOH,governorate_hospital,Ibri,n_spontaneous_vaginal,2140
+7-31,266,7-59,2025,MOH,governorate_hospital,Hayma,pct_multiple_of_total,0.0
+7-31,266,7-59,2025,MOH,governorate_hospital,Hayma,n_multiple_deliveries,0
+7-31,266,7-59,2025,MOH,governorate_hospital,Hayma,total_deliveries,13
+7-31,266,7-59,2025,MOH,governorate_hospital,Hayma,pct_caesarean_of_total,0.0
+7-31,266,7-59,2025,MOH,governorate_hospital,Hayma,n_caesarean,0
+7-31,266,7-59,2025,MOH,governorate_hospital,Hayma,pct_assisted_of_total,0.0
+7-31,266,7-59,2025,MOH,governorate_hospital,Hayma,pct_assisted_of_vaginal,0.0
+7-31,266,7-59,2025,MOH,governorate_hospital,Hayma,n_assisted_vaginal,0
+7-31,266,7-59,2025,MOH,governorate_hospital,Hayma,n_spontaneous_vaginal,13
+7-31,266,7-59,2025,MOH,governorate_hospital,Total,pct_multiple_of_total,1.75
+7-31,266,7-59,2025,MOH,governorate_hospital,Total,n_multiple_deliveries,772
+7-31,266,7-59,2025,MOH,governorate_hospital,Total,total_deliveries,44051
+7-31,266,7-59,2025,MOH,governorate_hospital,Total,pct_caesarean_of_total,29.75
+7-31,266,7-59,2025,MOH,governorate_hospital,Total,n_caesarean,13104
+7-31,266,7-59,2025,MOH,governorate_hospital,Total,pct_assisted_of_total,2.82
+7-31,266,7-59,2025,MOH,governorate_hospital,Total,pct_assisted_of_vaginal,4.01
+7-31,266,7-59,2025,MOH,governorate_hospital,Total,n_assisted_vaginal,1242
+7-31,266,7-59,2025,MOH,governorate_hospital,Total,n_spontaneous_vaginal,29705
+7-32,267,7-60,2025,MOH,wilayat_hospital,Samail,pct_multiple_of_total,0.92
+7-32,267,7-60,2025,MOH,wilayat_hospital,Samail,n_multiple_deliveries,10
+7-32,267,7-60,2025,MOH,wilayat_hospital,Samail,total_deliveries,1087
+7-32,267,7-60,2025,MOH,wilayat_hospital,Samail,pct_caesarean_of_total,16.47
+7-32,267,7-60,2025,MOH,wilayat_hospital,Samail,n_caesarean,179
+7-32,267,7-60,2025,MOH,wilayat_hospital,Samail,pct_assisted_of_total,0.64
+7-32,267,7-60,2025,MOH,wilayat_hospital,Samail,pct_assisted_of_vaginal,0.77
+7-32,267,7-60,2025,MOH,wilayat_hospital,Samail,n_assisted_vaginal,7
+7-32,267,7-60,2025,MOH,wilayat_hospital,Samail,n_spontaneous_vaginal,901
+7-32,267,7-60,2025,MOH,wilayat_hospital,Bahla,pct_multiple_of_total,0.0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Bahla,n_multiple_deliveries,0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Bahla,total_deliveries,337
+7-32,267,7-60,2025,MOH,wilayat_hospital,Bahla,pct_caesarean_of_total,0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Bahla,n_caesarean,0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Bahla,pct_assisted_of_total,0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Bahla,pct_assisted_of_vaginal,0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Bahla,n_assisted_vaginal,0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Bahla,n_spontaneous_vaginal,337
+7-32,267,7-60,2025,MOH,wilayat_hospital,J.B.Bu Ali,pct_multiple_of_total,1.13
+7-32,267,7-60,2025,MOH,wilayat_hospital,J.B.Bu Ali,n_multiple_deliveries,29
+7-32,267,7-60,2025,MOH,wilayat_hospital,J.B.Bu Ali,total_deliveries,2563
+7-32,267,7-60,2025,MOH,wilayat_hospital,J.B.Bu Ali,pct_caesarean_of_total,28.37
+7-32,267,7-60,2025,MOH,wilayat_hospital,J.B.Bu Ali,n_caesarean,727
+7-32,267,7-60,2025,MOH,wilayat_hospital,J.B.Bu Ali,pct_assisted_of_total,1.4
+7-32,267,7-60,2025,MOH,wilayat_hospital,J.B.Bu Ali,pct_assisted_of_vaginal,1.96
+7-32,267,7-60,2025,MOH,wilayat_hospital,J.B.Bu Ali,n_assisted_vaginal,36
+7-32,267,7-60,2025,MOH,wilayat_hospital,J.B.Bu Ali,n_spontaneous_vaginal,1800
+7-32,267,7-60,2025,MOH,wilayat_hospital,Sinaw,pct_multiple_of_total,0.48
+7-32,267,7-60,2025,MOH,wilayat_hospital,Sinaw,n_multiple_deliveries,7
+7-32,267,7-60,2025,MOH,wilayat_hospital,Sinaw,total_deliveries,1444
+7-32,267,7-60,2025,MOH,wilayat_hospital,Sinaw,pct_caesarean_of_total,17.45
+7-32,267,7-60,2025,MOH,wilayat_hospital,Sinaw,n_caesarean,252
+7-32,267,7-60,2025,MOH,wilayat_hospital,Sinaw,pct_assisted_of_total,0.97
+7-32,267,7-60,2025,MOH,wilayat_hospital,Sinaw,pct_assisted_of_vaginal,1.17
+7-32,267,7-60,2025,MOH,wilayat_hospital,Sinaw,n_assisted_vaginal,14
+7-32,267,7-60,2025,MOH,wilayat_hospital,Sinaw,n_spontaneous_vaginal,1178
+7-32,267,7-60,2025,MOH,wilayat_hospital,Saham,pct_multiple_of_total,0.15
+7-32,267,7-60,2025,MOH,wilayat_hospital,Saham,n_multiple_deliveries,1
+7-32,267,7-60,2025,MOH,wilayat_hospital,Saham,total_deliveries,667
+7-32,267,7-60,2025,MOH,wilayat_hospital,Saham,pct_caesarean_of_total,0.15
+7-32,267,7-60,2025,MOH,wilayat_hospital,Saham,n_caesarean,1
+7-32,267,7-60,2025,MOH,wilayat_hospital,Saham,pct_assisted_of_total,0.3
+7-32,267,7-60,2025,MOH,wilayat_hospital,Saham,pct_assisted_of_vaginal,0.3
+7-32,267,7-60,2025,MOH,wilayat_hospital,Saham,n_assisted_vaginal,2
+7-32,267,7-60,2025,MOH,wilayat_hospital,Saham,n_spontaneous_vaginal,664
+7-32,267,7-60,2025,MOH,wilayat_hospital,Al Mazyounah,pct_multiple_of_total,0.73
+7-32,267,7-60,2025,MOH,wilayat_hospital,Al Mazyounah,n_multiple_deliveries,1
+7-32,267,7-60,2025,MOH,wilayat_hospital,Al Mazyounah,total_deliveries,137
+7-32,267,7-60,2025,MOH,wilayat_hospital,Al Mazyounah,pct_caesarean_of_total,0.0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Al Mazyounah,n_caesarean,0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Al Mazyounah,pct_assisted_of_total,0.0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Al Mazyounah,pct_assisted_of_vaginal,0.0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Al Mazyounah,n_assisted_vaginal,0
+7-32,267,7-60,2025,MOH,wilayat_hospital,Al Mazyounah,n_spontaneous_vaginal,137
+7-32,267,7-60,2025,MOH,wilayat_hospital,Total,pct_multiple_of_total,0.77
+7-32,267,7-60,2025,MOH,wilayat_hospital,Total,n_multiple_deliveries,48
+7-32,267,7-60,2025,MOH,wilayat_hospital,Total,total_deliveries,6235
+7-32,267,7-60,2025,MOH,wilayat_hospital,Total,pct_caesarean_of_total,18.59
+7-32,267,7-60,2025,MOH,wilayat_hospital,Total,n_caesarean,1159
+7-32,267,7-60,2025,MOH,wilayat_hospital,Total,pct_assisted_of_total,0.95
+7-32,267,7-60,2025,MOH,wilayat_hospital,Total,pct_assisted_of_vaginal,1.16
+7-32,267,7-60,2025,MOH,wilayat_hospital,Total,n_assisted_vaginal,59
+7-32,267,7-60,2025,MOH,wilayat_hospital,Total,n_spontaneous_vaginal,5017
+7-33,268,7-61,2025,MOH,Muscat,Governorate Hospitals,pct_multiple_of_total,2.2
+7-33,268,7-61,2025,MOH,Muscat,Governorate Hospitals,n_multiple_deliveries,258
+7-33,268,7-61,2025,MOH,Muscat,Governorate Hospitals,total_deliveries,11706
+7-33,268,7-61,2025,MOH,Muscat,Governorate Hospitals,pct_caesarean_of_total,28.55
+7-33,268,7-61,2025,MOH,Muscat,Governorate Hospitals,n_caesarean,3342
+7-33,268,7-61,2025,MOH,Muscat,Governorate Hospitals,pct_assisted_of_total,3.96
+7-33,268,7-61,2025,MOH,Muscat,Governorate Hospitals,pct_assisted_of_vaginal,5.55
+7-33,268,7-61,2025,MOH,Muscat,Governorate Hospitals,n_assisted_vaginal,464
+7-33,268,7-61,2025,MOH,Muscat,Governorate Hospitals,n_spontaneous_vaginal,7900
+7-33,268,7-61,2025,MOH,Muscat,Local Hospitals,pct_multiple_of_total,0.0
+7-33,268,7-61,2025,MOH,Muscat,Local Hospitals,n_multiple_deliveries,0
+7-33,268,7-61,2025,MOH,Muscat,Local Hospitals,total_deliveries,52
+7-33,268,7-61,2025,MOH,Muscat,Local Hospitals,pct_caesarean_of_total,0.0
+7-33,268,7-61,2025,MOH,Muscat,Local Hospitals,n_caesarean,0
+7-33,268,7-61,2025,MOH,Muscat,Local Hospitals,pct_assisted_of_total,0.0
+7-33,268,7-61,2025,MOH,Muscat,Local Hospitals,pct_assisted_of_vaginal,0.0
+7-33,268,7-61,2025,MOH,Muscat,Local Hospitals,n_assisted_vaginal,0
+7-33,268,7-61,2025,MOH,Muscat,Local Hospitals,n_spontaneous_vaginal,52
+7-33,268,7-61,2025,MOH,Muscat,Extended Health Centres,pct_multiple_of_total,0.0
+7-33,268,7-61,2025,MOH,Muscat,Extended Health Centres,n_multiple_deliveries,0
+7-33,268,7-61,2025,MOH,Muscat,Extended Health Centres,total_deliveries,1
+7-33,268,7-61,2025,MOH,Muscat,Extended Health Centres,pct_caesarean_of_total,0.0
+7-33,268,7-61,2025,MOH,Muscat,Extended Health Centres,n_caesarean,0
+7-33,268,7-61,2025,MOH,Muscat,Extended Health Centres,pct_assisted_of_total,0.0
+7-33,268,7-61,2025,MOH,Muscat,Extended Health Centres,pct_assisted_of_vaginal,0.0
+7-33,268,7-61,2025,MOH,Muscat,Extended Health Centres,n_assisted_vaginal,0
+7-33,268,7-61,2025,MOH,Muscat,Extended Health Centres,n_spontaneous_vaginal,1
+7-33,268,7-61,2025,MOH,Muscat,Overall Total,pct_multiple_of_total,2.19
+7-33,268,7-61,2025,MOH,Muscat,Overall Total,n_multiple_deliveries,258
+7-33,268,7-61,2025,MOH,Muscat,Overall Total,total_deliveries,11759
+7-33,268,7-61,2025,MOH,Muscat,Overall Total,pct_caesarean_of_total,28.42
+7-33,268,7-61,2025,MOH,Muscat,Overall Total,n_caesarean,3342
+7-33,268,7-61,2025,MOH,Muscat,Overall Total,pct_assisted_of_total,3.95
+7-33,268,7-61,2025,MOH,Muscat,Overall Total,pct_assisted_of_vaginal,5.51
+7-33,268,7-61,2025,MOH,Muscat,Overall Total,n_assisted_vaginal,464
+7-33,268,7-61,2025,MOH,Muscat,Overall Total,n_spontaneous_vaginal,7953
+7-33,268,7-61,2025,MOH,Dhofar,Governorate Hospitals,pct_multiple_of_total,1.9
+7-33,268,7-61,2025,MOH,Dhofar,Governorate Hospitals,n_multiple_deliveries,94
+7-33,268,7-61,2025,MOH,Dhofar,Governorate Hospitals,total_deliveries,4947
+7-33,268,7-61,2025,MOH,Dhofar,Governorate Hospitals,pct_caesarean_of_total,29.05
+7-33,268,7-61,2025,MOH,Dhofar,Governorate Hospitals,n_caesarean,1437
+7-33,268,7-61,2025,MOH,Dhofar,Governorate Hospitals,pct_assisted_of_total,0.81
+7-33,268,7-61,2025,MOH,Dhofar,Governorate Hospitals,pct_assisted_of_vaginal,1.14
+7-33,268,7-61,2025,MOH,Dhofar,Governorate Hospitals,n_assisted_vaginal,40
+7-33,268,7-61,2025,MOH,Dhofar,Governorate Hospitals,n_spontaneous_vaginal,3470
+7-33,268,7-61,2025,MOH,Dhofar,Wilayat Hospitals,pct_multiple_of_total,0.73
+7-33,268,7-61,2025,MOH,Dhofar,Wilayat Hospitals,n_multiple_deliveries,1
+7-33,268,7-61,2025,MOH,Dhofar,Wilayat Hospitals,total_deliveries,137
+7-33,268,7-61,2025,MOH,Dhofar,Wilayat Hospitals,pct_caesarean_of_total,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Wilayat Hospitals,n_caesarean,0
+7-33,268,7-61,2025,MOH,Dhofar,Wilayat Hospitals,pct_assisted_of_total,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Wilayat Hospitals,pct_assisted_of_vaginal,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Wilayat Hospitals,n_assisted_vaginal,0
+7-33,268,7-61,2025,MOH,Dhofar,Wilayat Hospitals,n_spontaneous_vaginal,137
+7-33,268,7-61,2025,MOH,Dhofar,Local Hospitals,pct_multiple_of_total,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Local Hospitals,n_multiple_deliveries,0
+7-33,268,7-61,2025,MOH,Dhofar,Local Hospitals,total_deliveries,59
+7-33,268,7-61,2025,MOH,Dhofar,Local Hospitals,pct_caesarean_of_total,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Local Hospitals,n_caesarean,0
+7-33,268,7-61,2025,MOH,Dhofar,Local Hospitals,pct_assisted_of_total,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Local Hospitals,pct_assisted_of_vaginal,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Local Hospitals,n_assisted_vaginal,0
+7-33,268,7-61,2025,MOH,Dhofar,Local Hospitals,n_spontaneous_vaginal,59
+7-33,268,7-61,2025,MOH,Dhofar,Health Centres,pct_multiple_of_total,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Health Centres,n_multiple_deliveries,0
+7-33,268,7-61,2025,MOH,Dhofar,Health Centres,total_deliveries,15
+7-33,268,7-61,2025,MOH,Dhofar,Health Centres,pct_caesarean_of_total,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Health Centres,n_caesarean,0
+7-33,268,7-61,2025,MOH,Dhofar,Health Centres,pct_assisted_of_total,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Health Centres,pct_assisted_of_vaginal,0.0
+7-33,268,7-61,2025,MOH,Dhofar,Health Centres,n_assisted_vaginal,0
+7-33,268,7-61,2025,MOH,Dhofar,Health Centres,n_spontaneous_vaginal,15
+7-33,268,7-61,2025,MOH,Dhofar,Overall Total,pct_multiple_of_total,1.84
+7-33,268,7-61,2025,MOH,Dhofar,Overall Total,n_multiple_deliveries,95
+7-33,268,7-61,2025,MOH,Dhofar,Overall Total,total_deliveries,5158
+7-33,268,7-61,2025,MOH,Dhofar,Overall Total,pct_caesarean_of_total,27.86
+7-33,268,7-61,2025,MOH,Dhofar,Overall Total,n_caesarean,1437
+7-33,268,7-61,2025,MOH,Dhofar,Overall Total,pct_assisted_of_total,0.78
+7-33,268,7-61,2025,MOH,Dhofar,Overall Total,pct_assisted_of_vaginal,1.07
+7-33,268,7-61,2025,MOH,Dhofar,Overall Total,n_assisted_vaginal,40
+7-33,268,7-61,2025,MOH,Dhofar,Overall Total,n_spontaneous_vaginal,3681
+7-33,268,7-61,2025,MOH,Musandam,Governorate Hospitals,pct_multiple_of_total,1.24
+7-33,268,7-61,2025,MOH,Musandam,Governorate Hospitals,n_multiple_deliveries,3
+7-33,268,7-61,2025,MOH,Musandam,Governorate Hospitals,total_deliveries,241
+7-33,268,7-61,2025,MOH,Musandam,Governorate Hospitals,pct_caesarean_of_total,26.14
+7-33,268,7-61,2025,MOH,Musandam,Governorate Hospitals,n_caesarean,63
+7-33,268,7-61,2025,MOH,Musandam,Governorate Hospitals,pct_assisted_of_total,6.64
+7-33,268,7-61,2025,MOH,Musandam,Governorate Hospitals,pct_assisted_of_vaginal,8.99
+7-33,268,7-61,2025,MOH,Musandam,Governorate Hospitals,n_assisted_vaginal,16
+7-33,268,7-61,2025,MOH,Musandam,Governorate Hospitals,n_spontaneous_vaginal,162
+7-33,268,7-61,2025,MOH,Musandam,Local Hospitals,pct_multiple_of_total,0.0
+7-33,268,7-61,2025,MOH,Musandam,Local Hospitals,n_multiple_deliveries,0
+7-33,268,7-61,2025,MOH,Musandam,Local Hospitals,total_deliveries,29
+7-33,268,7-61,2025,MOH,Musandam,Local Hospitals,pct_caesarean_of_total,10.34
+7-33,268,7-61,2025,MOH,Musandam,Local Hospitals,n_caesarean,3
+7-33,268,7-61,2025,MOH,Musandam,Local Hospitals,pct_assisted_of_total,6.9
+7-33,268,7-61,2025,MOH,Musandam,Local Hospitals,pct_assisted_of_vaginal,7.69
+7-33,268,7-61,2025,MOH,Musandam,Local Hospitals,n_assisted_vaginal,2
+7-33,268,7-61,2025,MOH,Musandam,Local Hospitals,n_spontaneous_vaginal,24
+7-33,268,7-61,2025,MOH,Musandam,Health Centres,pct_multiple_of_total,0.0
+7-33,268,7-61,2025,MOH,Musandam,Health Centres,n_multiple_deliveries,0
+7-33,268,7-61,2025,MOH,Musandam,Health Centres,total_deliveries,3
+7-33,268,7-61,2025,MOH,Musandam,Health Centres,pct_caesarean_of_total,0.0
+7-33,268,7-61,2025,MOH,Musandam,Health Centres,n_caesarean,0
+7-33,268,7-61,2025,MOH,Musandam,Health Centres,pct_assisted_of_total,0.0
+7-33,268,7-61,2025,MOH,Musandam,Health Centres,pct_assisted_of_vaginal,0.0
+7-33,268,7-61,2025,MOH,Musandam,Health Centres,n_assisted_vaginal,0
+7-33,268,7-61,2025,MOH,Musandam,Health Centres,n_spontaneous_vaginal,3
+7-33,268,7-61,2025,MOH,Musandam,Overall Total,pct_multiple_of_total,1.1
+7-33,268,7-61,2025,MOH,Musandam,Overall Total,n_multiple_deliveries,3
+7-33,268,7-61,2025,MOH,Musandam,Overall Total,total_deliveries,273
+7-33,268,7-61,2025,MOH,Musandam,Overall Total,pct_caesarean_of_total,24.18
+7-33,268,7-61,2025,MOH,Musandam,Overall Total,n_caesarean,66
+7-33,268,7-61,2025,MOH,Musandam,Overall Total,pct_assisted_of_total,6.59
+7-33,268,7-61,2025,MOH,Musandam,Overall Total,pct_assisted_of_vaginal,8.7
+7-33,268,7-61,2025,MOH,Musandam,Overall Total,n_assisted_vaginal,18
+7-33,268,7-61,2025,MOH,Musandam,Overall Total,n_spontaneous_vaginal,189
+7-33,268,7-61,2025,MOH,Al Buraymi,Governorate Hospitals,pct_multiple_of_total,1.57
+7-33,268,7-61,2025,MOH,Al Buraymi,Governorate Hospitals,n_multiple_deliveries,17
+7-33,268,7-61,2025,MOH,Al Buraymi,Governorate Hospitals,total_deliveries,1081
+7-33,268,7-61,2025,MOH,Al Buraymi,Governorate Hospitals,pct_caesarean_of_total,35.89
+7-33,268,7-61,2025,MOH,Al Buraymi,Governorate Hospitals,n_caesarean,388
+7-33,268,7-61,2025,MOH,Al Buraymi,Governorate Hospitals,pct_assisted_of_total,0.74
+7-33,268,7-61,2025,MOH,Al Buraymi,Governorate Hospitals,pct_assisted_of_vaginal,1.15
+7-33,268,7-61,2025,MOH,Al Buraymi,Governorate Hospitals,n_assisted_vaginal,8
+7-33,268,7-61,2025,MOH,Al Buraymi,Governorate Hospitals,n_spontaneous_vaginal,685
+7-33,268,7-61,2025,MOH,Al Buraymi,Local Hospitals,pct_multiple_of_total,0.0
+7-33,268,7-61,2025,MOH,Al Buraymi,Local Hospitals,n_multiple_deliveries,0
+7-33,268,7-61,2025,MOH,Al Buraymi,Local Hospitals,total_deliveries,1
+7-33,268,7-61,2025,MOH,Al Buraymi,Local Hospitals,pct_caesarean_of_total,0.0
+7-33,268,7-61,2025,MOH,Al Buraymi,Local Hospitals,n_caesarean,0
+7-33,268,7-61,2025,MOH,Al Buraymi,Local Hospitals,pct_assisted_of_total,0.0
+7-33,268,7-61,2025,MOH,Al Buraymi,Local Hospitals,pct_assisted_of_vaginal,0.0
+7-33,268,7-61,2025,MOH,Al Buraymi,Local Hospitals,n_assisted_vaginal,0
+7-33,268,7-61,2025,MOH,Al Buraymi,Local Hospitals,n_spontaneous_vaginal,1
+7-33,268,7-61,2025,MOH,Al Buraymi,Overall Total,pct_multiple_of_total,1.57
+7-33,268,7-61,2025,MOH,Al Buraymi,Overall Total,n_multiple_deliveries,17
+7-33,268,7-61,2025,MOH,Al Buraymi,Overall Total,total_deliveries,1082
+7-33,268,7-61,2025,MOH,Al Buraymi,Overall Total,pct_caesarean_of_total,35.86
+7-33,268,7-61,2025,MOH,Al Buraymi,Overall Total,n_caesarean,388
+7-33,268,7-61,2025,MOH,Al Buraymi,Overall Total,pct_assisted_of_total,0.74
+7-33,268,7-61,2025,MOH,Al Buraymi,Overall Total,pct_assisted_of_vaginal,1.15
+7-33,268,7-61,2025,MOH,Al Buraymi,Overall Total,n_assisted_vaginal,8
+7-33,268,7-61,2025,MOH,Al Buraymi,Overall Total,n_spontaneous_vaginal,686
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Governorate Hospitals,pct_multiple_of_total,1.68
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Governorate Hospitals,n_multiple_deliveries,87
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Governorate Hospitals,total_deliveries,5183
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Governorate Hospitals,pct_caesarean_of_total,34.3
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Governorate Hospitals,n_caesarean,1778
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Governorate Hospitals,pct_assisted_of_total,2.84
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Governorate Hospitals,pct_assisted_of_vaginal,4.32
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Governorate Hospitals,n_assisted_vaginal,147
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Governorate Hospitals,n_spontaneous_vaginal,3258
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Wilayat Hospitals,pct_multiple_of_total,0.7
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Wilayat Hospitals,n_multiple_deliveries,10
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Wilayat Hospitals,total_deliveries,1424
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Wilayat Hospitals,pct_caesarean_of_total,12.57
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Wilayat Hospitals,n_caesarean,179
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Wilayat Hospitals,pct_assisted_of_total,0.49
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Wilayat Hospitals,pct_assisted_of_vaginal,0.56
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Wilayat Hospitals,n_assisted_vaginal,7
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Wilayat Hospitals,n_spontaneous_vaginal,1238
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Local Hospitals,pct_multiple_of_total,0.0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Local Hospitals,n_multiple_deliveries,0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Local Hospitals,total_deliveries,322
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Local Hospitals,pct_caesarean_of_total,0.0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Local Hospitals,n_caesarean,0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Local Hospitals,pct_assisted_of_total,0.0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Local Hospitals,pct_assisted_of_vaginal,0.0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Local Hospitals,n_assisted_vaginal,0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Local Hospitals,n_spontaneous_vaginal,322
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Health Centres,pct_multiple_of_total,0.0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Health Centres,n_multiple_deliveries,0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Health Centres,total_deliveries,0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Health Centres,pct_caesarean_of_total,0.0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Health Centres,n_caesarean,0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Health Centres,pct_assisted_of_total,0.0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Health Centres,pct_assisted_of_vaginal,0.0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Health Centres,n_assisted_vaginal,0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Health Centres,n_spontaneous_vaginal,0
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Overall Total,pct_multiple_of_total,1.4
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Overall Total,n_multiple_deliveries,97
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Overall Total,total_deliveries,6929
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Overall Total,pct_caesarean_of_total,28.24
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Overall Total,n_caesarean,1957
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Overall Total,pct_assisted_of_total,2.22
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Overall Total,pct_assisted_of_vaginal,3.1
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Overall Total,n_assisted_vaginal,154
+7-33,269,7-62,2025,MOH,Ad Dakhilya,Overall Total,n_spontaneous_vaginal,4818
+7-33,269,7-62,2025,MOH,North Al Batinah,Governorate Hospitals,pct_multiple_of_total,1.66
+7-33,269,7-62,2025,MOH,North Al Batinah,Governorate Hospitals,n_multiple_deliveries,125
+7-33,269,7-62,2025,MOH,North Al Batinah,Governorate Hospitals,total_deliveries,7532
+7-33,269,7-62,2025,MOH,North Al Batinah,Governorate Hospitals,pct_caesarean_of_total,33.87
+7-33,269,7-62,2025,MOH,North Al Batinah,Governorate Hospitals,n_caesarean,2551
+7-33,269,7-62,2025,MOH,North Al Batinah,Governorate Hospitals,pct_assisted_of_total,2.79
+7-33,269,7-62,2025,MOH,North Al Batinah,Governorate Hospitals,pct_assisted_of_vaginal,4.22
+7-33,269,7-62,2025,MOH,North Al Batinah,Governorate Hospitals,n_assisted_vaginal,210
+7-33,269,7-62,2025,MOH,North Al Batinah,Governorate Hospitals,n_spontaneous_vaginal,4771
+7-33,269,7-62,2025,MOH,North Al Batinah,Wilayat Hospitals,pct_multiple_of_total,0.15
+7-33,269,7-62,2025,MOH,North Al Batinah,Wilayat Hospitals,n_multiple_deliveries,1
+7-33,269,7-62,2025,MOH,North Al Batinah,Wilayat Hospitals,total_deliveries,667
+7-33,269,7-62,2025,MOH,North Al Batinah,Wilayat Hospitals,pct_caesarean_of_total,0.15
+7-33,269,7-62,2025,MOH,North Al Batinah,Wilayat Hospitals,n_caesarean,1
+7-33,269,7-62,2025,MOH,North Al Batinah,Wilayat Hospitals,pct_assisted_of_total,0.3
+7-33,269,7-62,2025,MOH,North Al Batinah,Wilayat Hospitals,pct_assisted_of_vaginal,0.3
+7-33,269,7-62,2025,MOH,North Al Batinah,Wilayat Hospitals,n_assisted_vaginal,2
+7-33,269,7-62,2025,MOH,North Al Batinah,Wilayat Hospitals,n_spontaneous_vaginal,664
+7-33,269,7-62,2025,MOH,North Al Batinah,Local Hospitals,pct_multiple_of_total,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Local Hospitals,n_multiple_deliveries,0
+7-33,269,7-62,2025,MOH,North Al Batinah,Local Hospitals,total_deliveries,27
+7-33,269,7-62,2025,MOH,North Al Batinah,Local Hospitals,pct_caesarean_of_total,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Local Hospitals,n_caesarean,0
+7-33,269,7-62,2025,MOH,North Al Batinah,Local Hospitals,pct_assisted_of_total,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Local Hospitals,pct_assisted_of_vaginal,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Local Hospitals,n_assisted_vaginal,0
+7-33,269,7-62,2025,MOH,North Al Batinah,Local Hospitals,n_spontaneous_vaginal,27
+7-33,269,7-62,2025,MOH,North Al Batinah,Extended Health Centres,pct_multiple_of_total,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Extended Health Centres,n_multiple_deliveries,0
+7-33,269,7-62,2025,MOH,North Al Batinah,Extended Health Centres,total_deliveries,128
+7-33,269,7-62,2025,MOH,North Al Batinah,Extended Health Centres,pct_caesarean_of_total,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Extended Health Centres,n_caesarean,0
+7-33,269,7-62,2025,MOH,North Al Batinah,Extended Health Centres,pct_assisted_of_total,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Extended Health Centres,pct_assisted_of_vaginal,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Extended Health Centres,n_assisted_vaginal,0
+7-33,269,7-62,2025,MOH,North Al Batinah,Extended Health Centres,n_spontaneous_vaginal,128
+7-33,269,7-62,2025,MOH,North Al Batinah,Health Centres,pct_multiple_of_total,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Health Centres,n_multiple_deliveries,0
+7-33,269,7-62,2025,MOH,North Al Batinah,Health Centres,total_deliveries,1
+7-33,269,7-62,2025,MOH,North Al Batinah,Health Centres,pct_caesarean_of_total,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Health Centres,n_caesarean,0
+7-33,269,7-62,2025,MOH,North Al Batinah,Health Centres,pct_assisted_of_total,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Health Centres,pct_assisted_of_vaginal,0.0
+7-33,269,7-62,2025,MOH,North Al Batinah,Health Centres,n_assisted_vaginal,0
+7-33,269,7-62,2025,MOH,North Al Batinah,Health Centres,n_spontaneous_vaginal,1
+7-33,269,7-62,2025,MOH,North Al Batinah,Overall Total,pct_multiple_of_total,1.51
+7-33,269,7-62,2025,MOH,North Al Batinah,Overall Total,n_multiple_deliveries,126
+7-33,269,7-62,2025,MOH,North Al Batinah,Overall Total,total_deliveries,8355
+7-33,269,7-62,2025,MOH,North Al Batinah,Overall Total,pct_caesarean_of_total,30.54
+7-33,269,7-62,2025,MOH,North Al Batinah,Overall Total,n_caesarean,2552
+7-33,269,7-62,2025,MOH,North Al Batinah,Overall Total,pct_assisted_of_total,2.54
+7-33,269,7-62,2025,MOH,North Al Batinah,Overall Total,pct_assisted_of_vaginal,3.65
+7-33,269,7-62,2025,MOH,North Al Batinah,Overall Total,n_assisted_vaginal,212
+7-33,269,7-62,2025,MOH,North Al Batinah,Overall Total,n_spontaneous_vaginal,5591
+7-33,269,7-62,2025,MOH,South Al Batinah,Governorate Hospitals,pct_multiple_of_total,1.22
+7-33,269,7-62,2025,MOH,South Al Batinah,Governorate Hospitals,n_multiple_deliveries,59
+7-33,269,7-62,2025,MOH,South Al Batinah,Governorate Hospitals,total_deliveries,4840
+7-33,269,7-62,2025,MOH,South Al Batinah,Governorate Hospitals,pct_caesarean_of_total,24.28
+7-33,269,7-62,2025,MOH,South Al Batinah,Governorate Hospitals,n_caesarean,1175
+7-33,269,7-62,2025,MOH,South Al Batinah,Governorate Hospitals,pct_assisted_of_total,2.33
+7-33,269,7-62,2025,MOH,South Al Batinah,Governorate Hospitals,pct_assisted_of_vaginal,3.08
+7-33,269,7-62,2025,MOH,South Al Batinah,Governorate Hospitals,n_assisted_vaginal,113
+7-33,269,7-62,2025,MOH,South Al Batinah,Governorate Hospitals,n_spontaneous_vaginal,3552
+7-33,269,7-62,2025,MOH,South Al Batinah,Local Hospitals,pct_multiple_of_total,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Local Hospitals,n_multiple_deliveries,0
+7-33,269,7-62,2025,MOH,South Al Batinah,Local Hospitals,total_deliveries,1
+7-33,269,7-62,2025,MOH,South Al Batinah,Local Hospitals,pct_caesarean_of_total,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Local Hospitals,n_caesarean,0
+7-33,269,7-62,2025,MOH,South Al Batinah,Local Hospitals,pct_assisted_of_total,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Local Hospitals,pct_assisted_of_vaginal,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Local Hospitals,n_assisted_vaginal,0
+7-33,269,7-62,2025,MOH,South Al Batinah,Local Hospitals,n_spontaneous_vaginal,1
+7-33,269,7-62,2025,MOH,South Al Batinah,Extended Health Centres,pct_multiple_of_total,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Extended Health Centres,n_multiple_deliveries,0
+7-33,269,7-62,2025,MOH,South Al Batinah,Extended Health Centres,total_deliveries,32
+7-33,269,7-62,2025,MOH,South Al Batinah,Extended Health Centres,pct_caesarean_of_total,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Extended Health Centres,n_caesarean,0
+7-33,269,7-62,2025,MOH,South Al Batinah,Extended Health Centres,pct_assisted_of_total,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Extended Health Centres,pct_assisted_of_vaginal,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Extended Health Centres,n_assisted_vaginal,0
+7-33,269,7-62,2025,MOH,South Al Batinah,Extended Health Centres,n_spontaneous_vaginal,32
+7-33,269,7-62,2025,MOH,South Al Batinah,Health Centres,pct_multiple_of_total,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Health Centres,n_multiple_deliveries,0
+7-33,269,7-62,2025,MOH,South Al Batinah,Health Centres,total_deliveries,4
+7-33,269,7-62,2025,MOH,South Al Batinah,Health Centres,pct_caesarean_of_total,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Health Centres,n_caesarean,0
+7-33,269,7-62,2025,MOH,South Al Batinah,Health Centres,pct_assisted_of_total,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Health Centres,pct_assisted_of_vaginal,0.0
+7-33,269,7-62,2025,MOH,South Al Batinah,Health Centres,n_assisted_vaginal,0
+7-33,269,7-62,2025,MOH,South Al Batinah,Health Centres,n_spontaneous_vaginal,4
+7-33,269,7-62,2025,MOH,South Al Batinah,Overall Total,pct_multiple_of_total,1.21
+7-33,269,7-62,2025,MOH,South Al Batinah,Overall Total,n_multiple_deliveries,59
+7-33,269,7-62,2025,MOH,South Al Batinah,Overall Total,total_deliveries,4877
+7-33,269,7-62,2025,MOH,South Al Batinah,Overall Total,pct_caesarean_of_total,24.09
+7-33,269,7-62,2025,MOH,South Al Batinah,Overall Total,n_caesarean,1175
+7-33,269,7-62,2025,MOH,South Al Batinah,Overall Total,pct_assisted_of_total,2.32
+7-33,269,7-62,2025,MOH,South Al Batinah,Overall Total,pct_assisted_of_vaginal,3.05
+7-33,269,7-62,2025,MOH,South Al Batinah,Overall Total,n_assisted_vaginal,113
+7-33,269,7-62,2025,MOH,South Al Batinah,Overall Total,n_spontaneous_vaginal,3589
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Governorate Hospitals,pct_multiple_of_total,1.92
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Governorate Hospitals,n_multiple_deliveries,50
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Governorate Hospitals,total_deliveries,2605
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Governorate Hospitals,pct_caesarean_of_total,32.4
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Governorate Hospitals,n_caesarean,844
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Governorate Hospitals,pct_assisted_of_total,2.57
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Governorate Hospitals,pct_assisted_of_vaginal,3.8
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Governorate Hospitals,n_assisted_vaginal,67
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Governorate Hospitals,n_spontaneous_vaginal,1694
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Wilayat Hospitals,pct_multiple_of_total,1.13
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Wilayat Hospitals,n_multiple_deliveries,29
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Wilayat Hospitals,total_deliveries,2563
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Wilayat Hospitals,pct_caesarean_of_total,28.37
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Wilayat Hospitals,n_caesarean,727
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Wilayat Hospitals,pct_assisted_of_total,1.4
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Wilayat Hospitals,pct_assisted_of_vaginal,1.96
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Wilayat Hospitals,n_assisted_vaginal,36
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Wilayat Hospitals,n_spontaneous_vaginal,1800
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Local Hospitals,pct_multiple_of_total,0.75
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Local Hospitals,n_multiple_deliveries,3
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Local Hospitals,total_deliveries,400
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Local Hospitals,pct_caesarean_of_total,13.5
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Local Hospitals,n_caesarean,54
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Local Hospitals,pct_assisted_of_total,0.0
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Local Hospitals,pct_assisted_of_vaginal,0.0
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Local Hospitals,n_assisted_vaginal,0
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Local Hospitals,n_spontaneous_vaginal,346
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Health Centres,pct_multiple_of_total,0.0
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Health Centres,n_multiple_deliveries,0
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Health Centres,total_deliveries,6
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Health Centres,pct_caesarean_of_total,0.0
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Health Centres,n_caesarean,0
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Health Centres,pct_assisted_of_total,0.0
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Health Centres,pct_assisted_of_vaginal,0.0
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Health Centres,n_assisted_vaginal,0
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Health Centres,n_spontaneous_vaginal,6
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Overall Total,pct_multiple_of_total,1.47
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Overall Total,n_multiple_deliveries,82
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Overall Total,total_deliveries,5574
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Overall Total,pct_caesarean_of_total,29.15
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Overall Total,n_caesarean,1625
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Overall Total,pct_assisted_of_total,1.85
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Overall Total,pct_assisted_of_vaginal,2.61
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Overall Total,n_assisted_vaginal,103
+7-33,269,7-62,2025,MOH,South Ash Sharqiyah,Overall Total,n_spontaneous_vaginal,3846
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Governorate Hospitals,pct_multiple_of_total,1.31
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Governorate Hospitals,n_multiple_deliveries,38
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Governorate Hospitals,total_deliveries,2898
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Governorate Hospitals,pct_caesarean_of_total,25.12
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Governorate Hospitals,n_caesarean,728
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Governorate Hospitals,pct_assisted_of_total,3.8
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Governorate Hospitals,pct_assisted_of_vaginal,5.07
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Governorate Hospitals,n_assisted_vaginal,110
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Governorate Hospitals,n_spontaneous_vaginal,2060
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Wilayat Hospitals,pct_multiple_of_total,0.48
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Wilayat Hospitals,n_multiple_deliveries,7
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Wilayat Hospitals,total_deliveries,1444
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Wilayat Hospitals,pct_caesarean_of_total,17.45
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Wilayat Hospitals,n_caesarean,252
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Wilayat Hospitals,pct_assisted_of_total,0.97
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Wilayat Hospitals,pct_assisted_of_vaginal,1.17
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Wilayat Hospitals,n_assisted_vaginal,14
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Wilayat Hospitals,n_spontaneous_vaginal,1178
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Local Hospitals,pct_multiple_of_total,0.0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Local Hospitals,n_multiple_deliveries,0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Local Hospitals,total_deliveries,143
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Local Hospitals,pct_caesarean_of_total,0.0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Local Hospitals,n_caesarean,0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Local Hospitals,pct_assisted_of_total,0.7
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Local Hospitals,pct_assisted_of_vaginal,0.7
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Local Hospitals,n_assisted_vaginal,1
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Local Hospitals,n_spontaneous_vaginal,142
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Health Centres,pct_multiple_of_total,0.0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Health Centres,n_multiple_deliveries,0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Health Centres,total_deliveries,21
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Health Centres,pct_caesarean_of_total,0.0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Health Centres,n_caesarean,0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Health Centres,pct_assisted_of_total,0.0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Health Centres,pct_assisted_of_vaginal,0.0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Health Centres,n_assisted_vaginal,0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Health Centres,n_spontaneous_vaginal,21
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Overall Total,pct_multiple_of_total,1.0
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Overall Total,n_multiple_deliveries,45
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Overall Total,total_deliveries,4506
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Overall Total,pct_caesarean_of_total,21.75
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Overall Total,n_caesarean,980
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Overall Total,pct_assisted_of_total,2.77
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Overall Total,pct_assisted_of_vaginal,3.55
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Overall Total,n_assisted_vaginal,125
+7-33,270,7-63,2025,MOH,North Ash Sharqiyah,Overall Total,n_spontaneous_vaginal,3401
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Governorate Hospitals,pct_multiple_of_total,1.36
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Governorate Hospitals,n_multiple_deliveries,41
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Governorate Hospitals,total_deliveries,3005
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Governorate Hospitals,pct_caesarean_of_total,26.56
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Governorate Hospitals,n_caesarean,798
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Governorate Hospitals,pct_assisted_of_total,2.23
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Governorate Hospitals,pct_assisted_of_vaginal,3.04
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Governorate Hospitals,n_assisted_vaginal,67
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Governorate Hospitals,n_spontaneous_vaginal,2140
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Local Hospitals,pct_multiple_of_total,0.0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Local Hospitals,n_multiple_deliveries,0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Local Hospitals,total_deliveries,112
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Local Hospitals,pct_caesarean_of_total,0.0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Local Hospitals,n_caesarean,0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Local Hospitals,pct_assisted_of_total,0.0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Local Hospitals,pct_assisted_of_vaginal,0.0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Local Hospitals,n_assisted_vaginal,0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Local Hospitals,n_spontaneous_vaginal,112
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Health Centres,pct_multiple_of_total,0.0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Health Centres,n_multiple_deliveries,0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Health Centres,total_deliveries,5
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Health Centres,pct_caesarean_of_total,0.0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Health Centres,n_caesarean,0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Health Centres,pct_assisted_of_total,0.0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Health Centres,pct_assisted_of_vaginal,0.0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Health Centres,n_assisted_vaginal,0
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Health Centres,n_spontaneous_vaginal,5
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Overall Total,pct_multiple_of_total,1.31
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Overall Total,n_multiple_deliveries,41
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Overall Total,total_deliveries,3122
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Overall Total,pct_caesarean_of_total,25.56
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Overall Total,n_caesarean,798
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Overall Total,pct_assisted_of_total,2.15
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Overall Total,pct_assisted_of_vaginal,2.88
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Overall Total,n_assisted_vaginal,67
+7-33,270,7-63,2025,MOH,Adh Dhahirah,Overall Total,n_spontaneous_vaginal,2257
+7-33,270,7-63,2025,MOH,Al Wusta,Governorate Hospitals,pct_multiple_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Governorate Hospitals,n_multiple_deliveries,0
+7-33,270,7-63,2025,MOH,Al Wusta,Governorate Hospitals,total_deliveries,13
+7-33,270,7-63,2025,MOH,Al Wusta,Governorate Hospitals,pct_caesarean_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Governorate Hospitals,n_caesarean,0
+7-33,270,7-63,2025,MOH,Al Wusta,Governorate Hospitals,pct_assisted_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Governorate Hospitals,pct_assisted_of_vaginal,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Governorate Hospitals,n_assisted_vaginal,0
+7-33,270,7-63,2025,MOH,Al Wusta,Governorate Hospitals,n_spontaneous_vaginal,13
+7-33,270,7-63,2025,MOH,Al Wusta,Local Hospitals,pct_multiple_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Local Hospitals,n_multiple_deliveries,0
+7-33,270,7-63,2025,MOH,Al Wusta,Local Hospitals,total_deliveries,19
+7-33,270,7-63,2025,MOH,Al Wusta,Local Hospitals,pct_caesarean_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Local Hospitals,n_caesarean,0
+7-33,270,7-63,2025,MOH,Al Wusta,Local Hospitals,pct_assisted_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Local Hospitals,pct_assisted_of_vaginal,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Local Hospitals,n_assisted_vaginal,0
+7-33,270,7-63,2025,MOH,Al Wusta,Local Hospitals,n_spontaneous_vaginal,19
+7-33,270,7-63,2025,MOH,Al Wusta,Health Centres,pct_multiple_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Health Centres,n_multiple_deliveries,0
+7-33,270,7-63,2025,MOH,Al Wusta,Health Centres,total_deliveries,3
+7-33,270,7-63,2025,MOH,Al Wusta,Health Centres,pct_caesarean_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Health Centres,n_caesarean,0
+7-33,270,7-63,2025,MOH,Al Wusta,Health Centres,pct_assisted_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Health Centres,pct_assisted_of_vaginal,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Health Centres,n_assisted_vaginal,0
+7-33,270,7-63,2025,MOH,Al Wusta,Health Centres,n_spontaneous_vaginal,3
+7-33,270,7-63,2025,MOH,Al Wusta,Overall Total,pct_multiple_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Overall Total,n_multiple_deliveries,0
+7-33,270,7-63,2025,MOH,Al Wusta,Overall Total,total_deliveries,35
+7-33,270,7-63,2025,MOH,Al Wusta,Overall Total,pct_caesarean_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Overall Total,n_caesarean,0
+7-33,270,7-63,2025,MOH,Al Wusta,Overall Total,pct_assisted_of_total,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Overall Total,pct_assisted_of_vaginal,0.0
+7-33,270,7-63,2025,MOH,Al Wusta,Overall Total,n_assisted_vaginal,0
+7-33,270,7-63,2025,MOH,Al Wusta,Overall Total,n_spontaneous_vaginal,35
+7-33,270,7-63,2025,MOH,Grand Total,Grand Total,pct_multiple_of_total,1.59
+7-33,270,7-63,2025,MOH,Grand Total,Grand Total,n_multiple_deliveries,823
+7-33,270,7-63,2025,MOH,Grand Total,Grand Total,total_deliveries,51670
+7-33,270,7-63,2025,MOH,Grand Total,Grand Total,pct_caesarean_of_total,27.71
+7-33,270,7-63,2025,MOH,Grand Total,Grand Total,n_caesarean,14320
+7-33,270,7-63,2025,MOH,Grand Total,Grand Total,pct_assisted_of_total,2.52
+7-33,270,7-63,2025,MOH,Grand Total,Grand Total,pct_assisted_of_vaginal,3.49
+7-33,270,7-63,2025,MOH,Grand Total,Grand Total,n_assisted_vaginal,1304
+7-33,270,7-63,2025,MOH,Grand Total,Grand Total,n_spontaneous_vaginal,36046

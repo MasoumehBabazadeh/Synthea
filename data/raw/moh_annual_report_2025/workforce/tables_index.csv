@@ -1,0 +1,18 @@
+table_no,title,report_page,pdf_page,year,coverage,nationality,file
+4-1,Health Manpower in The Sultanate of Oman over The Past Years,4-3,126,1970-2025,"All providers excl. Medical City Hospital for Military and Security Services (1970, 1975 MOH only)",All nationalities,t4-01_national_manpower_trend_1970_2025.csv
+4-2,Manpower Indicators for Sultanate of Oman by Health Governorate as on 31/12/2025,4-4,127,2025,All providers excl. Medical City Hospital for Military and Security Services,All nationalities,t4-02_t4-09_manpower_indicators_by_governorate.csv
+4-3,Health Manpower in the Sultanate of Oman by Category as on 31-12-2025,4-5,128,2025,"MOH / Governmental non-MOH / Private, and total",All nationalities,t4-03_manpower_by_category_and_sector.csv
+4-4,Health Manpower by Category and Omanization ratio in the Sultanate of Oman as on 31-12-2025,4-7,130,2025,"MOH / Governmental non-MOH / Private, and total",Omani vs total,t4-04_manpower_omanization_by_category_and_sector.csv
+4-5,"Health Manpower by Category, Sex and Nationality in the Sultanate of Oman as on 31-12-2025",4-9,132,2025,"MOH / Governmental non-MOH / Private, and total",Omani / Non-Omani by sex,t4-05_manpower_by_category_sector_sex_nationality.csv
+4-6,"Manpower in Ministry of Health over the past years (A. Category, B. Indicators)","4-11, 4-12",134-135,1985-2025,MOH only,All nationalities,t4-06_moh_manpower_trend_1985_2025.csv
+4-7,Omanization Rate Of Manpower in Ministry Of Health over the Past years,4-13,136,"2015, 2020, 2023-2025",MOH only,Omani vs total,t4-07_moh_omanization_trend.csv
+4-8,Ministry of Health Manpower by Category as on 31 December 2025,4-16 to 4-20,139-143,2025,MOH only,Omani / Non-Omani by sex,t4-08_moh_manpower_detailed_category_sex_nationality.csv
+4-9,MOH Health Manpower Indicators by Health Governorate as on 31/12/2025,4-21,144,2025,MOH only,All nationalities,t4-02_t4-09_manpower_indicators_by_governorate.csv
+4-10,"Ministry of Health Manpower by Governorates, National Hospitals according to categories as on 31 December 2025",4-22 to 4-24,145-147,2025,MOH only,Omani vs total,t4-10_moh_manpower_by_governorate_and_national_hospital.csv
+4-11,Manpower in MOH Governorate Hospitals by Categories as on 31 December 2025,4-25,148,2025,MOH only (10 governorate hospitals),All nationalities,t4-11_t4-12_moh_manpower_by_hospital.csv
+4-12,Manpower in MOH Wilayat Hospitals by Categories as on 31 December 2025,4-26,149,2025,MOH only (6 wilayat hospitals),All nationalities,t4-11_t4-12_moh_manpower_by_hospital.csv
+4-13,MOH Medical Doctors (Consultant & Specialists) by Specialty as on 31 December 2025,"4-27, 4-28",150-151,2025,MOH only,Omani vs total,t4-13_moh_consultants_specialists_by_specialty_and_unit.csv
+4-14,Wilayat-wise Distribution of MOH Medical and Other Para-Medical at Primary Health Care Level as of 31 December 2025,4-29 to 4-33,152-156,2025,"MOH only, primary health care level",All nationalities,t4-14_moh_primary_care_staff_by_wilayat.csv
+4-15,New Recruited in MOH by category in 2025,4-34,157,2025,MOH only,Omani / Non-Omani by sex,t4-15_t4-16_moh_recruits_and_leavers_2025.csv
+4-16,Employees who left the service from MOH in 2025,4-35,158,2025,MOH only,Omani / Non-Omani by sex,t4-15_t4-16_moh_recruits_and_leavers_2025.csv
+Figure 4-6,Staff Reasons for Left the Service in MOH in 2025,4-36,159,2025,MOH only,All nationalities,fig4-06_reasons_for_leaving_moh_2025.csv

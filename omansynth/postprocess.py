@@ -1,6 +1,7 @@
 """Post-processing of Synthea CSV output for the Oman dataset."""
 from __future__ import annotations
 
+import csv
 import json
 from pathlib import Path
 
@@ -115,8 +116,119 @@ def finalize_csv(csv_dir: Path, cfg) -> None:
     ground_truth_long(csv_dir)
 
 
+def provider_tables(csv_dir: Path, network_file: Path) -> dict:
+    """Make providers.csv and organizations.csv describe the care that was exported.
+
+    The engine counts an encounter for the clinician it first picked; the care network then
+    moves the encounter to the clinic that owns it.  Counts are therefore taken from the
+    encounter and procedure tables, and placeholder organisations and clinicians that no
+    exported record refers to are dropped.
+    """
+    network = json.loads(network_file.read_text(encoding="utf8"))
+    enc = pd.read_csv(csv_dir / "encounters.csv", dtype=str, keep_default_na=False,
+                      usecols=["Id", "ORGANIZATION", "PROVIDER", "TOTAL_CLAIM_COST"])
+    seen = enc["PROVIDER"].value_counts()
+    visits = enc["ORGANIZATION"].value_counts()
+    revenue = pd.to_numeric(enc["TOTAL_CLAIM_COST"], errors="coerce").groupby(enc["ORGANIZATION"]).sum()
+    acts = pd.read_csv(csv_dir / "procedures.csv", dtype=str, usecols=["ENCOUNTER"])
+    done = acts["ENCOUNTER"].map(enc.set_index("Id")["PROVIDER"]).value_counts()
+    used = set(seen.index)
+    for name in ("referrals", "care_team_members"):
+        if (csv_dir / f"{name}.csv").exists():
+            used.update(pd.read_csv(csv_dir / f"{name}.csv", dtype=str, keep_default_na=False,
+                                    usecols=["PROVIDER"])["PROVIDER"])
+    prov = pd.read_csv(csv_dir / "providers.csv", dtype=str, keep_default_na=False)
+    prov = prov[prov["Id"].isin(used)].copy()
+    prov["ENCOUNTERS"] = prov["Id"].map(seen).fillna(0).astype(int)
+    prov["PROCEDURES"] = prov["Id"].map(done).fillna(0).astype(int)
+    prov["ROLE"] = prov["SPECIALITY"].map(network["titles"]).fillna(prov["SPECIALITY"])
+    prov.sort_values(["ORGANIZATION", "SPECIALITY", "Id"]).to_csv(csv_dir / "providers.csv", index=False)
+    facility = {f["name"]: f for f in network["facilities"]}
+    org = pd.read_csv(csv_dir / "organizations.csv", dtype=str, keep_default_na=False)
+    org = org[org["Id"].isin(set(prov["ORGANIZATION"]) | set(visits.index))].copy()
+    org["UTILIZATION"] = org["Id"].map(visits).fillna(0).astype(int)
+    org["REVENUE"] = org["Id"].map(revenue).fillna(0).round(2)
+    for column, key in (("FACILITY_LEVEL", "level"), ("GOVERNORATE", "governorate"),
+                        ("WILAYAT", "wilayat"), ("BEDS", "beds"), ("YEAR_OPENED", "opened")):
+        org[column] = org["NAME"].map(lambda n: facility.get(n, {}).get(key, "")).fillna("")
+    org["YEAR_OPENED"] = org["YEAR_OPENED"].map(lambda v: "" if v == "" else int(v))
+    org.sort_values("NAME").to_csv(csv_dir / "organizations.csv", index=False)
+    ids = dict(zip(org["NAME"], org["Id"]))
+    with open(csv_dir / "facility_clinics.csv", "w", newline="", encoding="utf8") as f:
+        w = csv.writer(f)
+        w.writerow("ORGANIZATION FACILITY FACILITY_LEVEL GOVERNORATE SERVICE SERVICE_NAME "
+                   "REPORTED_VISITS_2025 REPORTED_ROW_SHARED ROUTING_WEIGHT WEIGHT_BASIS BEDS "
+                   "CLINICIAN_POSTS STAFFED_BY".split())
+        for fac in network["facilities"]:
+            for sid, s in sorted(fac["services"].items()):
+                # Visits are shown only where the report prints them for this institution.
+                printed = s["basis"] == "visits"
+                w.writerow([ids.get(fac["name"], ""), fac["name"], fac["level"], fac["governorate"],
+                            sid, network["services"][sid]["label"],
+                            s["visits"] if printed else "",
+                            str(bool(s.get("shared_row"))).lower() if printed else "",
+                            s["weight"], s["basis"], s["beds"],
+                            sum(s.get("posts", {}).values()), s.get("staff_of", "")])
+    foreign = sorted(set(org["NAME"]) - set(facility))
+    if foreign:
+        raise RuntimeError(f"Encounters left at organisations outside the MOH network: {foreign[:5]}")
+    return {"organizations": len(org), "clinicians": len(prov),
+            "clinicians_by_role": prov["ROLE"].value_counts().sort_index().to_dict(),
+            "staffing_scale": network["staffing_scale"]}
+
+
+def module_referrals(csv_dir: Path, network_path: Path) -> int:
+    """Referral records for the patients the outpatient morbidity module referred.
+
+    The module creates the visits (a first visit in general practice, then a new-patient visit
+    at the specialist clinic); the referral itself is written here: ordered at the referring
+    visit by its clinician, to the clinician of the new-patient visit.  A referral whose first
+    specialist visit lies after the end of the simulation has no record.
+    """
+    import uuid
+    from .build.morbidity import load_spec
+    cfg = load_spec()["settings"]
+    path = csv_dir / "referrals.csv"
+    if not path.exists():
+        return 0
+    enc = pd.read_csv(csv_dir / "encounters.csv", dtype=str, keep_default_na=False,
+                      usecols=["Id", "START", "PATIENT", "ORGANIZATION", "PROVIDER", "ENCOUNTERCLASS",
+                               "CODE", "REASONCODE"])
+    new = cfg["referral"]["new_visit"]
+    first = enc[(enc["CODE"] == new["code"]) & (enc["ENCOUNTERCLASS"] == new["class"])
+                & (enc["REASONCODE"] != "")].sort_values(["START", "Id"])
+    if first.empty:
+        return 0
+    gp = enc[(enc["CODE"] == cfg["encounter"]["code"]) & (enc["ENCOUNTERCLASS"] == "ambulatory")
+             & enc["REASONCODE"].isin(set(first["REASONCODE"]))].sort_values(["START", "Id"])
+    pair = pd.merge_asof(
+        first.assign(when=pd.to_datetime(first["START"])).sort_values("when"),
+        gp.assign(when=pd.to_datetime(gp["START"])).sort_values("when")[
+            ["when", "PATIENT", "REASONCODE", "START", "PROVIDER"]].rename(
+            columns={"START": "ORDERED", "PROVIDER": "REFERRER"}),
+        on="when", by=["PATIENT", "REASONCODE"], direction="backward", allow_exact_matches=False)
+    pair = pair[pair["ORDERED"].notna()]
+    network = json.loads(Path(network_path).read_text(encoding="utf8"))
+    svc = pd.read_csv(csv_dir / "encounter_services.csv", dtype=str, keep_default_na=False,
+                      usecols=["ENCOUNTER", "SERVICE"]).set_index("ENCOUNTER")["SERVICE"]
+    label = {k: v["label"] for k, v in network["services"].items()}
+    role = pd.read_csv(csv_dir / "providers.csv", dtype=str, keep_default_na=False,
+                       usecols=["Id", "ROLE"]).set_index("Id")["ROLE"]
+    old = pd.read_csv(path, dtype=str, keep_default_na=False)
+    rows = pd.DataFrame({
+        "Id": [str(uuid.uuid5(uuid.NAMESPACE_OID, "referral:" + e)) for e in pair["Id"]],
+        "TEAM": "", "PATIENT": pair["PATIENT"].values, "ORDERED": pair["ORDERED"].values,
+        "REFERRER": pair["REFERRER"].values, "PROVIDER": pair["PROVIDER"].values,
+        "ROLE": pair["PROVIDER"].map(role).fillna("").values,
+        "ORGANIZATION": pair["ORGANIZATION"].values, "REASONCODE": pair["REASONCODE"].values,
+        "SERVICE": pair["Id"].map(svc).map(label).fillna("").values,
+        "FIRST_VISIT": pair["Id"].values, "STATUS": "seen", "MISSED_COUNT": "0"})
+    pd.concat([old, rows[old.columns]], ignore_index=True).to_csv(path, index=False)
+    return len(rows)
+
+
 def filter_csv(csv_dir: Path, csv_files) -> None:
-    if csv_files == "all":
+    if csv_files == "all" or list(csv_files) == ["all"]:
         return
     keep = {f"{c}.csv" for c in csv_files} | {"ground_truth_attributes.csv",
                                               "ground_truth_conditions.csv"}

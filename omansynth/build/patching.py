@@ -165,6 +165,41 @@ def op_set(module: Json, *, state: str, to: str, value: float, when: Json | None
     return n
 
 
+def op_transfer(module: Json, *, give: str, to: str, factor: float,
+                states: list[str] | None = None) -> int:
+    """Keep ``factor`` of the probability of ``give`` and give the rest to ``to``; every other
+    transition keeps its probability (a change of mix, not of the total)."""
+    if not 0 <= factor <= 1:
+        raise ValueError("transfer factor must be within [0, 1]")
+    n = 0
+    for name, st in module["states"].items():
+        if states and name not in states:
+            continue
+        lists = [st["distributed_transition"]] if "distributed_transition" in st else []
+        lists += [b["distributions"] for b in st.get("complex_transition", []) if "distributions" in b]
+        for dist in lists:
+            out = [d for d in dist if d["transition"] == give and _is_number(d["distribution"])]
+            take = [d for d in dist if d["transition"] == to and _is_number(d["distribution"])]
+            if out and take:
+                moved = out[0]["distribution"] * (1 - factor)
+                out[0]["distribution"] = round(out[0]["distribution"] - moved, 10)
+                take[0]["distribution"] = round(take[0]["distribution"] + moved, 10)
+                n += 1
+    if n == 0:
+        raise ValueError(f"transfer: no state has transitions into both {give!r} and {to!r}")
+    return n
+
+
+def op_scale_field(module: Json, *, state: str, field: str, factor: float) -> int:
+    """Multiply a whole-number field of a state (dot-separated path), e.g. the length of a delay."""
+    node = module["states"][state]
+    keys = field.split(".")
+    for k in keys[:-1]:
+        node = node[k]
+    node[keys[-1]] = max(1, round(node[keys[-1]] * factor))
+    return 1
+
+
 def op_set_state(module: Json, *, state: str, definition: Json) -> int:
     module["states"][state] = copy.deepcopy(definition)
     return 1
@@ -215,7 +250,7 @@ def disabled_module(name: str, reason: str) -> Json:
             "gmf_version": 2}
 
 
-OPS = {"scale": op_scale, "thin": op_thin, "set": op_set, "set_state": op_set_state,
+OPS = {"scale_field": op_scale_field, "transfer": op_transfer, "scale": op_scale, "thin": op_thin, "set": op_set, "set_state": op_set_state,
        "set_field": op_set_field, "redirect": op_redirect}
 
 

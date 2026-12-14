@@ -1,0 +1,109 @@
+table_no,pdf_page,report_page,year,coverage,nationality,referred_to_governorate,sex,urgency,n_referrals
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),National,Both,All,1316415
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),National,Male,All,553090
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),National,Male,Emergency,55918
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),National,Male,Routine,360011
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),National,Male,Urgent,137161
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),National,Female,All,763325
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),National,Female,Emergency,60018
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),National,Female,Routine,541497
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),National,Female,Urgent,161810
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Muscat,Both,All,389423
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Muscat,Male,All,153398
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Muscat,Male,Emergency,16512
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Muscat,Male,Routine,109640
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Muscat,Male,Urgent,27246
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Muscat,Female,All,236025
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Muscat,Female,Emergency,17982
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Muscat,Female,Routine,180604
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Muscat,Female,Urgent,37439
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Dhofar,Both,All,78685
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Dhofar,Male,All,33273
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Dhofar,Male,Emergency,4989
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Dhofar,Male,Routine,17413
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Dhofar,Male,Urgent,10871
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Dhofar,Female,All,45412
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Dhofar,Female,Emergency,5925
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Dhofar,Female,Routine,26537
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Dhofar,Female,Urgent,12950
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Musandam,Both,All,2175
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Musandam,Male,All,1229
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Musandam,Male,Emergency,60
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Musandam,Male,Routine,891
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Musandam,Male,Urgent,278
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Musandam,Female,All,946
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Musandam,Female,Emergency,30
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Musandam,Female,Routine,746
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Musandam,Female,Urgent,170
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-Buraymi,Both,All,29643
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-Buraymi,Male,All,13637
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-Buraymi,Male,Emergency,1079
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-Buraymi,Male,Routine,9166
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-Buraymi,Male,Urgent,3392
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-Buraymi,Female,All,16006
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-Buraymi,Female,Emergency,1047
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-Buraymi,Female,Routine,11825
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-Buraymi,Female,Urgent,3134
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ad Dakhliyah,Both,All,147481
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ad Dakhliyah,Male,All,64051
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ad Dakhliyah,Male,Emergency,5078
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ad Dakhliyah,Male,Routine,43922
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ad Dakhliyah,Male,Urgent,15051
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ad Dakhliyah,Female,All,83430
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ad Dakhliyah,Female,Emergency,6007
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ad Dakhliyah,Female,Routine,59607
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ad Dakhliyah,Female,Urgent,17816
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah North,Both,All,254341
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah North,Male,All,111809
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah North,Male,Emergency,13141
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah North,Male,Routine,62983
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah North,Male,Urgent,35685
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah North,Female,All,142532
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah North,Female,Emergency,14089
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah North,Female,Routine,84547
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah North,Female,Urgent,43896
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah South,Both,All,128182
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah South,Male,All,53921
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah South,Male,Emergency,3799
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah South,Male,Routine,34573
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah South,Male,Urgent,15549
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah South,Female,All,74261
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah South,Female,Emergency,3660
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah South,Female,Routine,54035
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al Batinah South,Female,Urgent,16566
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah South,Both,All,105238
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah South,Male,All,47306
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah South,Male,Emergency,1969
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah South,Male,Routine,31506
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah South,Male,Urgent,13831
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah South,Female,All,57932
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah South,Female,Emergency,1723
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah South,Female,Routine,42256
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah South,Female,Urgent,13953
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah North,Both,All,98022
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah North,Male,All,39490
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah North,Male,Emergency,3460
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah North,Male,Routine,25966
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah North,Male,Urgent,10064
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah North,Female,All,58532
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah North,Female,Emergency,3293
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah North,Female,Routine,45256
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Ash Sharqiyah North,Female,Urgent,9983
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Adh Dhahirah,Both,All,81796
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Adh Dhahirah,Male,All,34298
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Adh Dhahirah,Male,Emergency,5796
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Adh Dhahirah,Male,Routine,23606
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Adh Dhahirah,Male,Urgent,4896
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Adh Dhahirah,Female,All,47498
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Adh Dhahirah,Female,Emergency,6232
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Adh Dhahirah,Female,Routine,35550
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Adh Dhahirah,Female,Urgent,5716
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-WUSTA,Both,All,1429
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-WUSTA,Male,All,678
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-WUSTA,Male,Emergency,35
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-WUSTA,Male,Routine,345
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-WUSTA,Male,Urgent,298
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-WUSTA,Female,All,751
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-WUSTA,Female,Emergency,30
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-WUSTA,Female,Routine,534
+7-48,293,7-86,2025,MOH,all nationalities (not broken down),Al-WUSTA,Female,Urgent,187

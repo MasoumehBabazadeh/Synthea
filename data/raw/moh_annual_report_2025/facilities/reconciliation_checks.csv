@@ -1,0 +1,437 @@
+check,result,detail
+T3-2 column sum total_health_institutions,OK,sum=273 printed=273
+T3-2 column sum total_extended_health_and_health_centres,OK,sum=219 printed=219
+T3-2 column sum health_centres_without_beds,OK,sum=149 printed=149
+T3-2 column sum health_centres_with_beds_no_of_beds,OK,sum=52 printed=52
+T3-2 column sum health_centres_with_beds_no_of_hc,OK,sum=45 printed=45
+T3-2 column sum extended_health_centres,OK,sum=25 printed=25
+T3-2 column sum hospital_beds,OK,sum=5289 printed=5289
+T3-2 column sum total_hospitals,OK,sum=54 printed=54
+T3-2 column sum local_hospitals,OK,sum=33 printed=33
+T3-2 column sum wilayat_hospitals,OK,sum=6 printed=6
+T3-2 column sum governorate_hospitals,OK,sum=15 printed=15
+T3-2 row Muscat: hospitals=gov+wil+local,OK,
+T3-2 row Muscat: HC total=without+with+EHC,OK,
+T3-2 row Muscat: institutions=hosp+HC,OK,
+T3-2 row Dhofar: hospitals=gov+wil+local,OK,
+T3-2 row Dhofar: HC total=without+with+EHC,OK,
+T3-2 row Dhofar: institutions=hosp+HC,OK,
+T3-2 row Musandam: hospitals=gov+wil+local,OK,
+T3-2 row Musandam: HC total=without+with+EHC,OK,
+T3-2 row Musandam: institutions=hosp+HC,OK,
+T3-2 row Al Buraymi: hospitals=gov+wil+local,OK,
+T3-2 row Al Buraymi: HC total=without+with+EHC,OK,
+T3-2 row Al Buraymi: institutions=hosp+HC,OK,
+T3-2 row Ad Dakhliyah: hospitals=gov+wil+local,OK,
+T3-2 row Ad Dakhliyah: HC total=without+with+EHC,OK,
+T3-2 row Ad Dakhliyah: institutions=hosp+HC,OK,
+T3-2 row Al Batinah North: hospitals=gov+wil+local,OK,
+T3-2 row Al Batinah North: HC total=without+with+EHC,OK,
+T3-2 row Al Batinah North: institutions=hosp+HC,OK,
+T3-2 row Al Batinah South: hospitals=gov+wil+local,OK,
+T3-2 row Al Batinah South: HC total=without+with+EHC,OK,
+T3-2 row Al Batinah South: institutions=hosp+HC,OK,
+T3-2 row Ash Sharqiyah South: hospitals=gov+wil+local,OK,
+T3-2 row Ash Sharqiyah South: HC total=without+with+EHC,OK,
+T3-2 row Ash Sharqiyah South: institutions=hosp+HC,OK,
+T3-2 row Ash Sharqiyah North: hospitals=gov+wil+local,OK,
+T3-2 row Ash Sharqiyah North: HC total=without+with+EHC,OK,
+T3-2 row Ash Sharqiyah North: institutions=hosp+HC,OK,
+T3-2 row Adh Dhahirah: hospitals=gov+wil+local,OK,
+T3-2 row Adh Dhahirah: HC total=without+with+EHC,OK,
+T3-2 row Adh Dhahirah: institutions=hosp+HC,OK,
+T3-2 row Al Wusta: hospitals=gov+wil+local,OK,
+T3-2 row Al Wusta: HC total=without+with+EHC,OK,
+T3-2 row Al Wusta: institutions=hosp+HC,OK,
+T3-2 row Total: hospitals=gov+wil+local,OK,
+T3-2 row Total: HC total=without+with+EHC,OK,
+T3-2 row Total: institutions=hosp+HC,OK,
+List T3-3..13 vs T3-2: Muscat total_health_institutions,OK,list=45 table3-2=45
+List T3-3..13 vs T3-2: Muscat total_extended_health_and_health_centres,OK,list=38 table3-2=38
+List T3-3..13 vs T3-2: Muscat health_centres_without_beds,OK,list=31 table3-2=31
+List T3-3..13 vs T3-2: Muscat health_centres_with_beds_no_of_beds,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Muscat health_centres_with_beds_no_of_hc,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Muscat extended_health_centres,OK,list=7 table3-2=7
+List T3-3..13 vs T3-2: Muscat hospital_beds,OK,list=1816 table3-2=1816
+List T3-3..13 vs T3-2: Muscat total_hospitals,OK,list=7 table3-2=7
+List T3-3..13 vs T3-2: Muscat local_hospitals,OK,list=2 table3-2=2
+List T3-3..13 vs T3-2: Muscat wilayat_hospitals,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Muscat governorate_hospitals,OK,list=5 table3-2=5
+List T3-3..13 vs T3-2: Dhofar total_health_institutions,OK,list=45 table3-2=45
+List T3-3..13 vs T3-2: Dhofar total_extended_health_and_health_centres,OK,list=34 table3-2=34
+List T3-3..13 vs T3-2: Dhofar health_centres_without_beds,OK,list=17 table3-2=17
+List T3-3..13 vs T3-2: Dhofar health_centres_with_beds_no_of_beds,OK,list=18 table3-2=18
+List T3-3..13 vs T3-2: Dhofar health_centres_with_beds_no_of_hc,OK,list=17 table3-2=17
+List T3-3..13 vs T3-2: Dhofar extended_health_centres,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Dhofar hospital_beds,OK,list=685 table3-2=685
+List T3-3..13 vs T3-2: Dhofar total_hospitals,OK,list=11 table3-2=11
+List T3-3..13 vs T3-2: Dhofar local_hospitals,OK,list=9 table3-2=9
+List T3-3..13 vs T3-2: Dhofar wilayat_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Dhofar governorate_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Musandam total_health_institutions,OK,list=7 table3-2=7
+List T3-3..13 vs T3-2: Musandam total_extended_health_and_health_centres,OK,list=4 table3-2=4
+List T3-3..13 vs T3-2: Musandam health_centres_without_beds,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Musandam health_centres_with_beds_no_of_beds,OK,list=6 table3-2=6
+List T3-3..13 vs T3-2: Musandam health_centres_with_beds_no_of_hc,OK,list=3 table3-2=3
+List T3-3..13 vs T3-2: Musandam extended_health_centres,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Musandam hospital_beds,OK,list=158 table3-2=158
+List T3-3..13 vs T3-2: Musandam total_hospitals,OK,list=3 table3-2=3
+List T3-3..13 vs T3-2: Musandam local_hospitals,OK,list=2 table3-2=2
+List T3-3..13 vs T3-2: Musandam wilayat_hospitals,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Musandam governorate_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Al Buraymi total_health_institutions,OK,list=10 table3-2=10
+List T3-3..13 vs T3-2: Al Buraymi total_extended_health_and_health_centres,OK,list=8 table3-2=8
+List T3-3..13 vs T3-2: Al Buraymi health_centres_without_beds,OK,list=6 table3-2=6
+List T3-3..13 vs T3-2: Al Buraymi health_centres_with_beds_no_of_beds,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Al Buraymi health_centres_with_beds_no_of_hc,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Al Buraymi extended_health_centres,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Al Buraymi hospital_beds,OK,list=150 table3-2=150
+List T3-3..13 vs T3-2: Al Buraymi total_hospitals,OK,list=2 table3-2=2
+List T3-3..13 vs T3-2: Al Buraymi local_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Al Buraymi wilayat_hospitals,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Al Buraymi governorate_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Ad Dakhliyah total_health_institutions,OK,list=34 table3-2=34
+List T3-3..13 vs T3-2: Ad Dakhliyah total_extended_health_and_health_centres,OK,list=28 table3-2=28
+List T3-3..13 vs T3-2: Ad Dakhliyah health_centres_without_beds,MISMATCH,list=22 table3-2=24
+List T3-3..13 vs T3-2: Ad Dakhliyah health_centres_with_beds_no_of_beds,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Ad Dakhliyah health_centres_with_beds_no_of_hc,MISMATCH,list=2 table3-2=0
+List T3-3..13 vs T3-2: Ad Dakhliyah extended_health_centres,OK,list=4 table3-2=4
+List T3-3..13 vs T3-2: Ad Dakhliyah hospital_beds,OK,list=599 table3-2=599
+List T3-3..13 vs T3-2: Ad Dakhliyah total_hospitals,OK,list=6 table3-2=6
+List T3-3..13 vs T3-2: Ad Dakhliyah local_hospitals,OK,list=3 table3-2=3
+List T3-3..13 vs T3-2: Ad Dakhliyah wilayat_hospitals,OK,list=2 table3-2=2
+List T3-3..13 vs T3-2: Ad Dakhliyah governorate_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Al Batinah North total_health_institutions,OK,list=30 table3-2=30
+List T3-3..13 vs T3-2: Al Batinah North total_extended_health_and_health_centres,OK,list=25 table3-2=25
+List T3-3..13 vs T3-2: Al Batinah North health_centres_without_beds,OK,list=19 table3-2=19
+List T3-3..13 vs T3-2: Al Batinah North health_centres_with_beds_no_of_beds,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Al Batinah North health_centres_with_beds_no_of_hc,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Al Batinah North extended_health_centres,OK,list=6 table3-2=6
+List T3-3..13 vs T3-2: Al Batinah North hospital_beds,OK,list=560 table3-2=560
+List T3-3..13 vs T3-2: Al Batinah North total_hospitals,OK,list=5 table3-2=5
+List T3-3..13 vs T3-2: Al Batinah North local_hospitals,OK,list=3 table3-2=3
+List T3-3..13 vs T3-2: Al Batinah North wilayat_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Al Batinah North governorate_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Al Batinah South total_health_institutions,OK,list=23 table3-2=23
+List T3-3..13 vs T3-2: Al Batinah South total_extended_health_and_health_centres,OK,list=18 table3-2=18
+List T3-3..13 vs T3-2: Al Batinah South health_centres_without_beds,OK,list=11 table3-2=11
+List T3-3..13 vs T3-2: Al Batinah South health_centres_with_beds_no_of_beds,OK,list=5 table3-2=5
+List T3-3..13 vs T3-2: Al Batinah South health_centres_with_beds_no_of_hc,OK,list=4 table3-2=4
+List T3-3..13 vs T3-2: Al Batinah South extended_health_centres,OK,list=3 table3-2=3
+List T3-3..13 vs T3-2: Al Batinah South hospital_beds,OK,list=256 table3-2=256
+List T3-3..13 vs T3-2: Al Batinah South total_hospitals,OK,list=5 table3-2=5
+List T3-3..13 vs T3-2: Al Batinah South local_hospitals,OK,list=4 table3-2=4
+List T3-3..13 vs T3-2: Al Batinah South wilayat_hospitals,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Al Batinah South governorate_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Ash Sharqiyah South total_health_institutions,OK,list=23 table3-2=23
+List T3-3..13 vs T3-2: Ash Sharqiyah South total_extended_health_and_health_centres,OK,list=19 table3-2=19
+List T3-3..13 vs T3-2: Ash Sharqiyah South health_centres_without_beds,OK,list=12 table3-2=12
+List T3-3..13 vs T3-2: Ash Sharqiyah South health_centres_with_beds_no_of_beds,OK,list=5 table3-2=5
+List T3-3..13 vs T3-2: Ash Sharqiyah South health_centres_with_beds_no_of_hc,OK,list=5 table3-2=5
+List T3-3..13 vs T3-2: Ash Sharqiyah South extended_health_centres,OK,list=2 table3-2=2
+List T3-3..13 vs T3-2: Ash Sharqiyah South hospital_beds,OK,list=354 table3-2=354
+List T3-3..13 vs T3-2: Ash Sharqiyah South total_hospitals,OK,list=4 table3-2=4
+List T3-3..13 vs T3-2: Ash Sharqiyah South local_hospitals,OK,list=2 table3-2=2
+List T3-3..13 vs T3-2: Ash Sharqiyah South wilayat_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Ash Sharqiyah South governorate_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Ash Sharqiyah North total_health_institutions,OK,list=22 table3-2=22
+List T3-3..13 vs T3-2: Ash Sharqiyah North total_extended_health_and_health_centres,OK,list=16 table3-2=16
+List T3-3..13 vs T3-2: Ash Sharqiyah North health_centres_without_beds,OK,list=15 table3-2=15
+List T3-3..13 vs T3-2: Ash Sharqiyah North health_centres_with_beds_no_of_beds,OK,list=2 table3-2=2
+List T3-3..13 vs T3-2: Ash Sharqiyah North health_centres_with_beds_no_of_hc,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Ash Sharqiyah North extended_health_centres,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Ash Sharqiyah North hospital_beds,OK,list=370 table3-2=370
+List T3-3..13 vs T3-2: Ash Sharqiyah North total_hospitals,OK,list=6 table3-2=6
+List T3-3..13 vs T3-2: Ash Sharqiyah North local_hospitals,OK,list=4 table3-2=4
+List T3-3..13 vs T3-2: Ash Sharqiyah North wilayat_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Ash Sharqiyah North governorate_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Adh Dhahirah total_health_institutions,OK,list=19 table3-2=19
+List T3-3..13 vs T3-2: Adh Dhahirah total_extended_health_and_health_centres,OK,list=17 table3-2=17
+List T3-3..13 vs T3-2: Adh Dhahirah health_centres_without_beds,OK,list=10 table3-2=10
+List T3-3..13 vs T3-2: Adh Dhahirah health_centres_with_beds_no_of_beds,OK,list=6 table3-2=6
+List T3-3..13 vs T3-2: Adh Dhahirah health_centres_with_beds_no_of_hc,OK,list=6 table3-2=6
+List T3-3..13 vs T3-2: Adh Dhahirah extended_health_centres,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Adh Dhahirah hospital_beds,OK,list=261 table3-2=261
+List T3-3..13 vs T3-2: Adh Dhahirah total_hospitals,OK,list=2 table3-2=2
+List T3-3..13 vs T3-2: Adh Dhahirah local_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Adh Dhahirah wilayat_hospitals,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Adh Dhahirah governorate_hospitals,OK,list=1 table3-2=1
+List T3-3..13 vs T3-2: Al Wusta total_health_institutions,OK,list=15 table3-2=15
+List T3-3..13 vs T3-2: Al Wusta total_extended_health_and_health_centres,OK,list=12 table3-2=12
+List T3-3..13 vs T3-2: Al Wusta health_centres_without_beds,OK,list=4 table3-2=4
+List T3-3..13 vs T3-2: Al Wusta health_centres_with_beds_no_of_beds,OK,list=9 table3-2=9
+List T3-3..13 vs T3-2: Al Wusta health_centres_with_beds_no_of_hc,OK,list=8 table3-2=8
+List T3-3..13 vs T3-2: Al Wusta extended_health_centres,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Al Wusta hospital_beds,OK,list=80 table3-2=80
+List T3-3..13 vs T3-2: Al Wusta total_hospitals,OK,list=3 table3-2=3
+List T3-3..13 vs T3-2: Al Wusta local_hospitals,OK,list=2 table3-2=2
+List T3-3..13 vs T3-2: Al Wusta wilayat_hospitals,OK,list=0 table3-2=0
+List T3-3..13 vs T3-2: Al Wusta governorate_hospitals,OK,list=1 table3-2=1
+"T3-1 EHC+HC with beds+HC without beds = Total, every year",OK,years not reconciling: []
+T3-14 column sum total_beds,OK,sum=5289 printed=5289
+T3-14 column sum general_beds,OK,sum=208 printed=208
+T3-14 column sum gynecological_obstetric_beds,OK,sum=936 printed=936
+T3-14 column sum pediatric_beds,OK,sum=1006 printed=1006
+T3-14 column sum surgical_beds,OK,sum=1180 printed=1180
+T3-14 column sum medical_beds,OK,sum=1959 printed=1959
+T3-14 row Muscat: sum of 5 broad specialties = total,OK,sum=1816 printed=1816
+T3-14 vs T3-2 hospital beds Muscat,OK,
+T3-14 row Dhofar: sum of 5 broad specialties = total,OK,sum=685 printed=685
+T3-14 vs T3-2 hospital beds Dhofar,OK,
+T3-14 row Musandam: sum of 5 broad specialties = total,OK,sum=158 printed=158
+T3-14 vs T3-2 hospital beds Musandam,OK,
+T3-14 row Al Buraymi: sum of 5 broad specialties = total,OK,sum=150 printed=150
+T3-14 vs T3-2 hospital beds Al Buraymi,OK,
+T3-14 row Ad Dakhliyah: sum of 5 broad specialties = total,OK,sum=599 printed=599
+T3-14 vs T3-2 hospital beds Ad Dakhliyah,OK,
+T3-14 row Al Batinah North: sum of 5 broad specialties = total,OK,sum=560 printed=560
+T3-14 vs T3-2 hospital beds Al Batinah North,OK,
+T3-14 row Al Batinah South: sum of 5 broad specialties = total,OK,sum=256 printed=256
+T3-14 vs T3-2 hospital beds Al Batinah South,OK,
+T3-14 row Ash Sharqiyah South: sum of 5 broad specialties = total,OK,sum=354 printed=354
+T3-14 vs T3-2 hospital beds Ash Sharqiyah South,OK,
+T3-14 row Ash Sharqiyah North: sum of 5 broad specialties = total,OK,sum=370 printed=370
+T3-14 vs T3-2 hospital beds Ash Sharqiyah North,OK,
+T3-14 row Adh Dhahirah: sum of 5 broad specialties = total,OK,sum=261 printed=261
+T3-14 vs T3-2 hospital beds Adh Dhahirah,OK,
+T3-14 row Al Wusta: sum of 5 broad specialties = total,OK,sum=80 printed=80
+T3-14 vs T3-2 hospital beds Al Wusta,OK,
+T3-14 row Total: sum of 5 broad specialties = total,OK,sum=5289 printed=5289
+T3-15 row total Medicine: General,MISMATCH,sum of hospital cells=588 printed=586
+T3-15 row total Medicine: Cardiology,OK,sum of hospital cells=161 printed=161
+T3-15 row total Medicine: Nephrology,OK,sum of hospital cells=31 printed=31
+T3-15 row total Medicine: Hematology,OK,sum of hospital cells=16 printed=16
+T3-15 row total Medicine: Dermatology,OK,sum of hospital cells=6 printed=6
+T3-15 row total Medicine: Neurology,OK,sum of hospital cells=34 printed=34
+T3-15 row total Medicine: Oncology,OK,sum of hospital cells=48 printed=48
+T3-15 row total Medicine: Psychiatry,MISMATCH,sum of hospital cells=203 printed=205
+T3-15 row total Medicine: addiction recovery,OK,sum of hospital cells=170 printed=170
+T3-15 row total Surgery General+Plastic+Hand (merged total cell),MISMATCH,sum of hospital cells=386 printed=384
+T3-15 row total Surgery: Burns,OK,sum of hospital cells=14 printed=14
+T3-15 row total Surgery: Orthopedics,OK,sum of hospital cells=273 printed=273
+T3-15 row total Surgery: Urology,OK,sum of hospital cells=33 printed=33
+T3-15 row total Surgery: Neurosurgery,OK,sum of hospital cells=55 printed=55
+T3-15 row total Surgery: Ophthalmology,OK,sum of hospital cells=95 printed=95
+T3-15 row total Surgery: ENT,OK,sum of hospital cells=94 printed=94
+T3-15 row total Surgery: Cardio-Thoracic,OK,sum of hospital cells=30 printed=30
+T3-15 row total Surgery: Dental,MISMATCH,sum of hospital cells=14 printed=16
+T3-15 row total Surgery: Pediatrics (pediatric surgery),OK,sum of hospital cells=131 printed=131
+T3-15 row total Pediatrics: Pediatrics,OK,sum of hospital cells=362 printed=362
+T3-15 row total Pediatrics: SCBU/Nursery,OK,sum of hospital cells=248 printed=248
+T3-15 row total Pediatrics: Intensive Care Unit,OK,sum of hospital cells=104 printed=104
+T3-15 row total Pediatrics: Pediatrics Isolation,OK,sum of hospital cells=8 printed=8
+T3-15 row total Gynecology & Obstetrics: Gynecology & Obstetrics,OK,sum of hospital cells=749 printed=749
+T3-15 row total Special Units: Intensive Care Unit (ICU),OK,sum of hospital cells=129 printed=129
+T3-15 row total Special Units: Coronary Care Unit (CCU),OK,sum of hospital cells=55 printed=55
+T3-15 row total Miscellaneous Beds: VIP & Private,OK,sum of hospital cells=87 printed=87
+T3-15 row total Miscellaneous Beds: Isolation,OK,sum of hospital cells=64 printed=64
+T3-15 row total Miscellaneous Beds: Special Nursing Ward,OK,sum of hospital cells=51 printed=51
+T3-15 column total Hayma Hospital,OK,sum of specialty cells=40 printed=40
+T3-15 total vs institution list beds Hayma Hospital,OK,list=['40'] t3-15=40
+T3-15 column total Ibri Hospital,OK,sum of specialty cells=249 printed=249
+T3-15 total vs institution list beds Ibri Hospital,OK,list=['249'] t3-15=249
+T3-15 column total Ibra Hospital,OK,sum of specialty cells=190 printed=190
+T3-15 total vs institution list beds Ibra Hospital,OK,list=['190'] t3-15=190
+T3-15 column total Sur Hospital,OK,sum of specialty cells=184 printed=184
+T3-15 total vs institution list beds Sur Hospital,OK,list=['184'] t3-15=184
+T3-15 column total Ar Rustaq Hospital,OK,sum of specialty cells=217 printed=217
+T3-15 total vs institution list beds Ar Rustaq Hospital,OK,list=['217'] t3-15=217
+T3-15 column total Sohar Hospital,OK,sum of specialty cells=469 printed=469
+T3-15 total vs institution list beds Sohar Hospital,OK,list=['469'] t3-15=469
+T3-15 column total Nizwa Hospital,OK,sum of specialty cells=368 printed=368
+T3-15 total vs institution list beds Nizwa Hospital,OK,list=['368'] t3-15=368
+T3-15 column total Al Buraymi Hospital,OK,sum of specialty cells=144 printed=144
+T3-15 total vs institution list beds Al Buraymi Hospital,OK,list=['144'] t3-15=144
+T3-15 column total Khasab Hospital,OK,sum of specialty cells=102 printed=102
+T3-15 total vs institution list beds Khasab Hospital,OK,list=['102'] t3-15=102
+T3-15 column total As Sultan Qaboos Hospital,OK,sum of specialty cells=515 printed=515
+T3-15 total vs institution list beds As Sultan Qaboos Hospital,OK,list=['515'] t3-15=515
+T3-15 column total Muscat Taafi Center,OK,sum of specialty cells=170 printed=170
+T3-15 total vs institution list beds Muscat Taafi Center,OK,list=['170'] t3-15=170
+T3-15 column total Al Masarra Hospital,OK,sum of specialty cells=185 printed=185
+T3-15 total vs institution list beds Al Masarra Hospital,OK,list=['185'] t3-15=185
+T3-15 column total An Nahdah Hospital,OK,sum of specialty cells=157 printed=157
+T3-15 total vs institution list beds An Nahdah Hospital,OK,list=['157'] t3-15=157
+T3-15 column total Khawlah Hospital,OK,sum of specialty cells=501 printed=501
+T3-15 total vs institution list beds Khawlah Hospital,OK,list=['501'] t3-15=501
+T3-15 column total Royal Hospital,OK,sum of specialty cells=748 printed=748
+T3-15 total vs institution list beds Royal Hospital,OK,list=['748'] t3-15=748
+T3-15 grand total = sum of hospital totals,OK,sum=4239 printed=4239
+T3-15 grand total = sum of printed row totals,OK,sum of row totals=4239 printed=4239
+T3-16 row total Medicine: General,OK,sum=138 printed=138
+T3-16 row total Surgery: General,OK,sum=39 printed=39
+T3-16 row total Surgery: Other Surgeries,OK,sum=16 printed=16
+T3-16 row total Paediatrics: Paediatrics,OK,sum=121 printed=121
+T3-16 row total Paediatrics: SCBU/Nursery,OK,sum=14 printed=14
+T3-16 row total Paediatrics: Isolation,OK,sum=2 printed=2
+T3-16 row total Gynecology & Obstetrics: Gynecology & Obstetrics,OK,sum=84 printed=84
+T3-16 row total Miscellaneous Beds: VIP & Private + Isolation (merged cell for Samail),OK,sum=6 printed=6
+T3-16 column total Al Mazyunah Hospital,OK,sum=36 printed=36
+T3-16 total vs institution list beds Al Mazyunah Hospital,OK,
+T3-16 column total Sinaw Hospital,OK,sum=89 printed=89
+T3-16 total vs institution list beds Sinaw Hospital,OK,
+T3-16 column total Jaalan Bani Bu Ali Hospital,OK,sum=89 printed=89
+T3-16 total vs institution list beds Jaalan Bani Bu Ali Hospital,OK,
+T3-16 column total Saham Hospital,OK,sum=55 printed=55
+T3-16 total vs institution list beds Saham Hospital,OK,
+T3-16 column total Samail Hospital,OK,sum=93 printed=93
+T3-16 total vs institution list beds Samail Hospital,OK,
+T3-16 column total Bahla Hospital,OK,sum=58 printed=58
+T3-16 total vs institution list beds Bahla Hospital,OK,
+T3-16 grand total 420,OK,sum cols=420 sum row totals=420
+T3-17 row Ar Rahmah Hospital: G&O+Ped+General=Total,OK,0+0+24 vs 24
+T3-17 vs institution list beds Ar Rahmah Hospital,OK,list=24 t3-17=24
+T3-17 row Qurayyat Hospital: G&O+Ped+General=Total,OK,10+7+14 vs 31
+T3-17 vs institution list beds Qurayyat Hospital,OK,list=31 t3-17=31
+T3-17 row Madinat Al Haq Hospital: G&O+Ped+General=Total,OK,2+0+12 vs 14
+T3-17 vs institution list beds Madinat Al Haq Hospital,OK,list=14 t3-17=14
+T3-17 row Taqah Hospital: G&O+Ped+General=Total,OK,1+12+12 vs 25
+T3-17 vs institution list beds Taqah Hospital,OK,list=25 t3-17=25
+T3-17 row Tawi Atayr Hospital: G&O+Ped+General=Total,OK,1+1+11 vs 13
+T3-17 vs institution list beds Tawi Atayr Hospital,OK,list=13 t3-17=13
+T3-17 row Mirbat Hospital: G&O+Ped+General=Total,OK,2+1+17 vs 20
+T3-17 vs institution list beds Mirbat Hospital,OK,list=20 t3-17=20
+T3-17 row Rakhyut Hospital: G&O+Ped+General=Total,OK,1+4+13 vs 18
+T3-17 vs institution list beds Rakhyut Hospital,OK,list=18 t3-17=18
+T3-17 row Shalim Hospital: G&O+Ped+General=Total,OK,2+4+10 vs 16
+T3-17 vs institution list beds Shalim Hospital,OK,list=16 t3-17=16
+T3-17 row Sadh Hospital: G&O+Ped+General=Total,OK,1+4+13 vs 18
+T3-17 vs institution list beds Sadh Hospital,OK,list=18 t3-17=18
+T3-17 row Thumrayt Hospital: G&O+Ped+General=Total,OK,0+0+2 vs 2
+T3-17 vs institution list beds Thumrayt Hospital,OK,list=2 t3-17=2
+T3-17 row Muqshin Hospital: G&O+Ped+General=Total,OK,1+0+7 vs 8
+T3-17 vs institution list beds Muqshin Hospital,OK,list=8 t3-17=8
+T3-17 row Daba Hospital: G&O+Ped+General=Total,OK,6+10+24 vs 40
+T3-17 vs institution list beds Daba Hospital,OK,list=40 t3-17=40
+T3-17 row Bukha Hospital: G&O+Ped+General=Total,OK,3+5+8 vs 16
+T3-17 vs institution list beds Bukha Hospital,OK,list=16 t3-17=16
+T3-17 row Wadi Al Jizzi Hospital: G&O+Ped+General=Total,OK,1+0+5 vs 6
+T3-17 vs institution list beds Wadi Al Jizzi Hospital,OK,list=6 t3-17=6
+T3-17 row Al Jabal Al Akhdar Hospital: G&O+Ped+General=Total,OK,6+6+13 vs 25
+T3-17 vs institution list beds Al Jabal Al Akhdar Hospital,OK,list=25 t3-17=25
+T3-17 row Adam Hospital: G&O+Ped+General=Total,OK,6+11+13 vs 30
+T3-17 vs institution list beds Adam Hospital,OK,list=30 t3-17=30
+T3-17 row Izki Hospital: G&O+Ped+General=Total,OK,6+6+13 vs 25
+T3-17 vs institution list beds Izki Hospital,OK,list=25 t3-17=25
+T3-17 row Wadi Hibi Hospital: G&O+Ped+General=Total,OK,6+6+6 vs 18
+T3-17 vs institution list beds Wadi Hibi Hospital,OK,list=18 t3-17=18
+T3-17 row Wadi As Sarami Hospital: G&O+Ped+General=Total,OK,2+3+4 vs 9
+T3-17 vs institution list beds Wadi As Sarami Hospital,OK,list=9 t3-17=9
+T3-17 row Wadi Al Hawasinah Hospital: G&O+Ped+General=Total,OK,2+3+4 vs 9
+T3-17 vs institution list beds Wadi Al Hawasinah Hospital,OK,list=9 t3-17=9
+T3-17 row Wadi Bani Ghafir Hospital: G&O+Ped+General=Total,OK,0+0+6 vs 6
+T3-17 vs institution list beds Wadi Bani Ghafir Hospital,OK,list=6 t3-17=6
+T3-17 row Wadi Haymli Hospital: G&O+Ped+General=Total,OK,0+0+10 vs 10
+T3-17 vs institution list beds Wadi Haymli Hospital,OK,list=10 t3-17=10
+T3-17 row Wadi Bani Kharus Hospital: G&O+Ped+General=Total,OK,0+0+17 vs 17
+T3-17 vs institution list beds Wadi Bani Kharus Hospital,OK,list=17 t3-17=17
+T3-17 row Wadi Mistal Hospital: G&O+Ped+General=Total,OK,0+0+6 vs 6
+T3-17 vs institution list beds Wadi Mistal Hospital,OK,list=6 t3-17=6
+T3-17 row Jaalan Bani Bu Hasan Hospital: G&O+Ped+General=Total,OK,6+13+22 vs 41
+T3-17 vs institution list beds Jaalan Bani Bu Hasan Hospital,OK,list=41 t3-17=41
+T3-17 row Masirah Hospital: G&O+Ped+General=Total,OK,6+10+24 vs 40
+T3-17 vs institution list beds Masirah Hospital,OK,list=40 t3-17=40
+T3-17 row Samad Ash Shan Hospital: G&O+Ped+General=Total,OK,6+6+12 vs 24
+T3-17 vs institution list beds Samad Ash Shan Hospital,OK,list=24 t3-17=24
+T3-17 row Bidiyah Hospital: G&O+Ped+General=Total,OK,6+6+12 vs 24
+T3-17 vs institution list beds Bidiyah Hospital,OK,list=24 t3-17=24
+T3-17 row Wadi Bani Khalid Hospital: G&O+Ped+General=Total,OK,6+3+8 vs 17
+T3-17 vs institution list beds Wadi Bani Khalid Hospital,OK,list=17 t3-17=17
+T3-17 row Wadi Dima Wa At Taiyyin Hospital: G&O+Ped+General=Total,OK,4+8+14 vs 26
+T3-17 vs institution list beds Wadi Dima Wa At Taiyyin Hospital,OK,list=26 t3-17=26
+T3-17 row Yankul Hospital: G&O+Ped+General=Total,OK,4+4+4 vs 12
+T3-17 vs institution list beds Yankul Hospital,OK,list=12 t3-17=12
+T3-17 row Ad Duqm Hospital: G&O+Ped+General=Total,OK,2+8+7 vs 17
+T3-17 vs institution list beds Ad Duqm Hospital,OK,list=17 t3-17=17
+T3-17 row Al Jazer Hospital: G&O+Ped+General=Total,OK,4+6+13 vs 23
+T3-17 vs institution list beds Al Jazer Hospital,OK,list=23 t3-17=23
+T3-17 column totals 630/103/147/380,OK,"[630, 103, 147, 380]"
+T3-17 number of local hospitals = 33,OK,
+T3-15+T3-16+T3-17 totals = 5289 (T3-2/T3-14),OK,4239+420+630=5289
+Combined specialty file bed sum = 5289,OK,5289
+T3-18 row total OPD Department,OK,sum=3467 printed=3467
+T3-18 row total Accident and Emergency Department,OK,sum=1174 printed=1174
+T3-18 row total (Maternity ER) (Labour rooms),OK,sum=611 printed=611
+T3-18 row total Main Operation Theater,OK,sum=219 printed=219
+T3-18 row total Other Beds,OK,sum=1104 printed=1104
+T3-18 column total Al Wusta,OK,sum=181 printed=181
+T3-18 column total Adh Dhahirah,OK,sum=734 printed=734
+T3-18 column total Ash Sharqiyah North,OK,sum=524 printed=524
+T3-18 column total Ash Sharqiyah South,OK,sum=598 printed=598
+T3-18 column total Al Batinah South,OK,sum=133 printed=133
+T3-18 column total Al Batinah North,OK,sum=1099 printed=1099
+T3-18 column total Ad Dakhliyah,OK,sum=911 printed=911
+T3-18 column total Al Buraymi,OK,sum=250 printed=250
+T3-18 column total Musandam,OK,sum=199 printed=199
+T3-18 column total Dhofar,OK,sum=969 printed=969
+T3-18 column total Muscat,OK,sum=977 printed=977
+T3-18 grand total,OK,cols=6575 rows=6575 printed=6575
+T3-19 row total OPD Department,OK,sum=806 printed=806
+T3-19 row total Accident and Emergency Department,OK,sum=427 printed=427
+T3-19 row total (Maternity ER) (Labour rooms),OK,sum=203 printed=203
+T3-19 row total Main Operation Theater,OK,sum=190 printed=190
+T3-19 row total Other Beds,OK,sum=598 printed=598
+T3-19 column total Hayma,OK,sum=41 printed=41
+T3-19 column total Ibri,OK,sum=164 printed=164
+T3-19 column total Ibra,OK,sum=156 printed=156
+T3-19 column total Sur,OK,sum=149 printed=149
+T3-19 column total Al Rustaq,OK,sum=133 printed=133
+T3-19 column total Sohar,OK,sum=412 printed=412
+T3-19 column total Nizwa,OK,sum=251 printed=251
+T3-19 column total Al Buraymi,OK,sum=124 printed=124
+T3-19 column total Khasab,OK,sum=47 printed=47
+T3-19 column total Sultan Qaboos,OK,sum=367 printed=367
+T3-19 column total Al Masarra,OK,sum=32 printed=32
+T3-19 column total An Nahdah,OK,sum=79 printed=79
+T3-19 column total Khawlah,OK,sum=269 printed=269
+T3-19 column total Royal,OK,sum=0 printed=0
+T3-19 grand total,OK,cols=2224 rows=2224 printed=2224
+T3-20 row total OPD Department,OK,sum=82 printed=82
+T3-20 row total Accident and Emergency Department,OK,sum=112 printed=112
+T3-20 row total (Maternity ER) (Labour rooms),OK,sum=65 printed=65
+T3-20 row total Main Operation Theater,OK,sum=19 printed=19
+T3-20 row total Other Beds,OK,sum=67 printed=67
+T3-20 column total Saham,OK,sum=41 printed=41
+T3-20 column total Sinaw,MISMATCH,sum=78 printed=80
+T3-20 column total Jaalan Bani Bu Ali,OK,sum=89 printed=89
+T3-20 column total Bahla,OK,sum=38 printed=38
+T3-20 column total Samail,OK,sum=50 printed=50
+T3-20 column total AL Mazyonah,MISMATCH,sum=49 printed=42
+T3-20 grand total,MISMATCH,cols=340 rows=345 printed=340
+T3-21 row Ar Rahmah Hospital: components=total,OK,sum of components=4 printed total=4
+T3-21 row Qurayyat Hospital: components=total,OK,sum of components=35 printed total=35
+T3-21 row Madinat Al Haq Hospital: components=total,OK,sum of components=24 printed total=24
+T3-21 row Taqah Hospital: components=total,OK,sum of components=70 printed total=70
+T3-21 row Tawi Atayr Hospital: components=total,OK,sum of components=12 printed total=12
+T3-21 row Mirbat Hospital: components=total,OK,sum of components=46 printed total=46
+T3-21 row Rakhyut Hospital: components=total,OK,sum of components=23 printed total=23
+T3-21 row Shalim Hospital: components=total,OK,sum of components=27 printed total=27
+T3-21 row Sadh Hospital: components=total,OK,sum of components=6 printed total=6
+T3-21 row Thumrayt Hospital: components=total,OK,sum of components=28 printed total=28
+T3-21 row Muqshin Hospital: components=total,OK,sum of components=35 printed total=35
+T3-21 row Daba Hospital: components=total,OK,sum of components=52 printed total=52
+T3-21 row Bukha Hospital: components=total,OK,sum of components=21 printed total=21
+T3-21 row Wadi Al Jizzi Hospital: components=total,OK,sum of components=13 printed total=13
+T3-21 row Al Jabal Al Akhdar Hospital: components=total,OK,sum of components=20 printed total=20
+T3-21 row Adam Hospital: components=total,OK,sum of components=41 printed total=41
+T3-21 row Izki Hospital: components=total,OK,sum of components=29 printed total=29
+T3-21 row Wadi Hibi Hospital: components=total,OK,sum of components=20 printed total=20
+T3-21 row Wadi As Sarami Hospital: components=total,OK,sum of components=17 printed total=17
+T3-21 row Wadi Al Hawasinah Hospital: components=total,OK,sum of components=13 printed total=13
+T3-21 row Jaalan Bani Bu Hasan Hospital: components=total,OK,sum of components=41 printed total=41
+T3-21 row Masirah Hospital: components=total,OK,sum of components=53 printed total=53
+T3-21 row Samad Ash Shan Hospital: components=total,OK,sum of components=32 printed total=32
+T3-21 row Bidiyah Hospital: components=total,OK,sum of components=22 printed total=22
+T3-21 row Wadi Bani Khalid Hospital: components=total,MISMATCH,sum of components=38 printed total=35
+T3-21 row Wadi Dima Wa At Taiyyin Hospital: components=total,OK,sum of components=22 printed total=22
+T3-21 row Yankul Hospital: components=total,OK,sum of components=52 printed total=52
+T3-21 row Ad Duqm Hospital: components=total,OK,sum of components=26 printed total=26
+T3-21 row Al Jazer Hospital: components=total,OK,sum of components=18 printed total=18
+T3-21 column totals,OK,"sum=[837, 133, 5, 110, 254, 338] printed=[837, 133, 5, 110, 254, 338]"
+T3-21 grand total row adds up,MISMATCH,840 vs 837
+INFO T3-18 grand total 6575 vs T3-19+T3-20+T3-21 hospital totals,INFO,"2224+340+837=3401; T3-18 covers all MOH institutions, the remaining 3174 are not broken down in the report"
+T3-14 national total vs T3-15/16/17 cells: Medical = gov Medicine+ICU+CCU + wilayat Medicine + local General Beds,OK,derived=1959 printed T3-14=1959
+T3-14 national total vs T3-15/16/17 cells: Surgical = gov Surgery + wilayat Surgery,OK,derived=1180 printed T3-14=1180
+T3-14 national total vs T3-15/16/17 cells: Pediatric = gov+wilayat+local pediatric,OK,derived=1006 printed T3-14=1006
+T3-14 national total vs T3-15/16/17 cells: Gyn&Obs = gov+wilayat+local,OK,derived=936 printed T3-14=936
+T3-14 national total vs T3-15/16/17 cells: General = gov Miscellaneous + wilayat Miscellaneous,OK,derived=208 printed T3-14=208

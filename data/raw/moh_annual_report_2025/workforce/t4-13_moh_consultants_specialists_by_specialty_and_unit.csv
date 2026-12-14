@@ -1,0 +1,511 @@
+table_no,pdf_page,report_page,coverage,year,doctor_grade_scope,specialty,unit,unit_type,total,omani,non_omani_derived
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Total,total,167,57,110
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Adh Dhahirah,governorate,131,31,100
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,North Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,South Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,South Al Batinah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,North Al Batinah,governorate,6,5,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Ad Dakhliyah,governorate,3,2,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Al Buraymi,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Musandam,governorate,1,1,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Dhofar,governorate,2,2,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Muscat,governorate,24,16,8
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Al Nahdah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Khawlah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,Royal Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Practice,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Total,total,202,63,139
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Al Wusta,governorate,1,0,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Adh Dhahirah,governorate,17,5,12
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,North Ash Sharqiyah,governorate,18,1,17
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,South Ash Sharqiyah,governorate,17,1,16
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,South Al Batinah,governorate,16,1,15
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,North Al Batinah,governorate,20,4,16
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Ad Dakhliyah,governorate,31,4,27
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Al Buraymi,governorate,5,2,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Musandam,governorate,5,0,5
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Dhofar,governorate,15,8,7
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Muscat,governorate,1,1,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Al Nahdah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Khawlah Hospital,national hospital,19,13,6
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,Royal Hospital,national hospital,36,22,14
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),General Surgery,National HQ,headquarters,1,1,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Total,total,163,41,122
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Adh Dhahirah,governorate,12,4,8
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,North Ash Sharqiyah,governorate,10,1,9
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,South Ash Sharqiyah,governorate,11,0,11
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,South Al Batinah,governorate,11,1,10
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,North Al Batinah,governorate,22,3,19
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Ad Dakhliyah,governorate,14,1,13
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Al Buraymi,governorate,13,2,11
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Musandam,governorate,3,0,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Dhofar,governorate,12,1,11
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Muscat,governorate,2,1,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Al Nahdah Hospital,national hospital,53,27,26
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Khawlah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,Royal Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Ophthalmology,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Total,total,27,5,22
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Adh Dhahirah,governorate,3,0,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,North Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,South Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,South Al Batinah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,North Al Batinah,governorate,6,1,5
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Ad Dakhliyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Al Buraymi,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Musandam,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Dhofar,governorate,7,1,6
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Muscat,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Al Nahdah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Khawlah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,Royal Hospital,national hospital,11,3,8
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Urologic Surgery,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Total,total,14,7,7
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Adh Dhahirah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,North Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,South Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,South Al Batinah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,North Al Batinah,governorate,3,0,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Ad Dakhliyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Al Buraymi,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Musandam,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Dhofar,governorate,3,0,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Muscat,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Al Nahdah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Khawlah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,Royal Hospital,national hospital,8,7,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Vascular Surgery,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Total,total,14,10,4
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Adh Dhahirah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,North Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,South Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,South Al Batinah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,North Al Batinah,governorate,3,2,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Ad Dakhliyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Al Buraymi,governorate,1,0,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Musandam,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Dhofar,governorate,3,1,2
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Muscat,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Al Nahdah Hospital,national hospital,7,7,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Khawlah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,Royal Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Oral and Maxillofacial Surgery,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Total,total,22,8,14
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Adh Dhahirah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,North Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,South Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,South Al Batinah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,North Al Batinah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Ad Dakhliyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Al Buraymi,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Musandam,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Dhofar,governorate,3,0,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Muscat,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Al Nahdah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Khawlah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,Royal Hospital,national hospital,19,8,11
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Cardiac Surgery,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Total,total,25,11,14
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Adh Dhahirah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,North Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,South Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,South Al Batinah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,North Al Batinah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Ad Dakhliyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Al Buraymi,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Musandam,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Dhofar,governorate,5,2,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Muscat,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Al Nahdah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Khawlah Hospital,national hospital,15,6,9
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,Royal Hospital,national hospital,5,3,2
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurology,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Total,total,27,7,20
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Adh Dhahirah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,North Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,South Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,South Al Batinah,governorate,1,0,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,North Al Batinah,governorate,4,0,4
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Ad Dakhliyah,governorate,2,1,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Al Buraymi,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Musandam,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Dhofar,governorate,3,0,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Muscat,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Al Nahdah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Khawlah Hospital,national hospital,17,6,11
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,Royal Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Neurosurgery,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Total,total,164,51,113
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Adh Dhahirah,governorate,14,3,11
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,North Ash Sharqiyah,governorate,9,2,7
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,South Ash Sharqiyah,governorate,10,1,9
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,South Al Batinah,governorate,15,2,13
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,North Al Batinah,governorate,18,4,14
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Ad Dakhliyah,governorate,18,3,15
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Al Buraymi,governorate,6,2,4
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Musandam,governorate,4,0,4
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Dhofar,governorate,13,2,11
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Muscat,governorate,2,1,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Al Nahdah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Khawlah Hospital,national hospital,55,31,24
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,Royal Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Orthopedic Surgery,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Total,total,117,55,62
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Adh Dhahirah,governorate,11,5,6
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,North Ash Sharqiyah,governorate,11,1,10
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,South Ash Sharqiyah,governorate,10,2,8
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,South Al Batinah,governorate,10,5,5
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,North Al Batinah,governorate,14,3,11
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Ad Dakhliyah,governorate,12,5,7
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Al Buraymi,governorate,3,0,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Musandam,governorate,1,0,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Dhofar,governorate,8,3,5
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Muscat,governorate,1,1,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Al Nahdah Hospital,national hospital,36,30,6
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Khawlah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,Royal Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Otolaryngology - Head and Neck Surgery,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Total,total,21,6,15
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Adh Dhahirah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,North Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,South Ash Sharqiyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,South Al Batinah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,North Al Batinah,governorate,4,0,4
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Ad Dakhliyah,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Al Buraymi,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Musandam,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Dhofar,governorate,3,0,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Muscat,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Al Nahdah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Khawlah Hospital,national hospital,14,6,8
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,Royal Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Plastic Surgery,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Total,total,323,58,265
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Adh Dhahirah,governorate,21,4,17
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,North Ash Sharqiyah,governorate,17,2,15
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,South Ash Sharqiyah,governorate,18,0,18
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,South Al Batinah,governorate,21,6,15
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,North Al Batinah,governorate,33,6,27
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Ad Dakhliyah,governorate,33,8,25
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Al Buraymi,governorate,11,4,7
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Musandam,governorate,6,0,6
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Dhofar,governorate,29,0,29
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Muscat,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Al Masarra Hospital,national hospital,1,0,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Al Nahdah Hospital,national hospital,17,4,13
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Khawlah Hospital,national hospital,64,13,51
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,Royal Hospital,national hospital,52,11,41
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Anesthesia,National HQ,headquarters,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Total,total,574,265,309
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Al Wusta,governorate,3,0,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Adh Dhahirah,governorate,45,12,33
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,North Ash Sharqiyah,governorate,24,4,20
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,South Ash Sharqiyah,governorate,30,5,25
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,South Al Batinah,governorate,32,12,20
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,North Al Batinah,governorate,57,26,31
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Ad Dakhliyah,governorate,65,24,41
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Al Buraymi,governorate,19,6,13
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Musandam,governorate,12,2,10
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Dhofar,governorate,37,9,28
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Muscat,governorate,11,0,11
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Al Masarra Hospital,national hospital,4,0,4
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Al Nahdah Hospital,national hospital,55,41,14
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Khawlah Hospital,national hospital,16,11,5
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,Royal Hospital,national hospital,161,112,49
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Internal Medicine,National HQ,headquarters,3,1,2
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Total,total,63,45,18
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Al Wusta,governorate,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Adh Dhahirah,governorate,5,1,4
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,North Ash Sharqiyah,governorate,5,2,3
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,South Ash Sharqiyah,governorate,4,2,2
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,South Al Batinah,governorate,9,8,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,North Al Batinah,governorate,8,4,4
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Ad Dakhliyah,governorate,6,6,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Al Buraymi,governorate,3,2,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Musandam,governorate,4,2,2
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Dhofar,governorate,4,3,1
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Muscat,governorate,15,15,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Al Masarra Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Al Nahdah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Khawlah Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,Royal Hospital,national hospital,0,0,0
+4-13,150,4-27,MOH only,2025,Consultants + Specialists (as titled),Dermatology,National HQ,headquarters,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Total,total,156,85,71
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Al Wusta,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Adh Dhahirah,governorate,31,12,19
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,North Ash Sharqiyah,governorate,7,5,2
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,South Ash Sharqiyah,governorate,3,2,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,South Al Batinah,governorate,7,5,2
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,North Al Batinah,governorate,16,9,7
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Ad Dakhliyah,governorate,11,10,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Al Buraymi,governorate,3,3,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Musandam,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Dhofar,governorate,4,0,4
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Muscat,governorate,1,0,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Al Nahdah Hospital,national hospital,23,13,10
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Khawlah Hospital,national hospital,14,7,7
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,Royal Hospital,national hospital,30,13,17
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Emergency Medicine,National HQ,headquarters,4,4,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Total,total,298,273,25
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Al Wusta,governorate,4,2,2
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Adh Dhahirah,governorate,14,14,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,North Ash Sharqiyah,governorate,14,14,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,South Ash Sharqiyah,governorate,6,6,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,South Al Batinah,governorate,28,27,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,North Al Batinah,governorate,26,26,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Ad Dakhliyah,governorate,36,34,2
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Al Buraymi,governorate,2,2,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Musandam,governorate,5,5,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Dhofar,governorate,13,7,6
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Muscat,governorate,122,110,12
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Al Nahdah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Khawlah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,Royal Hospital,national hospital,8,7,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Family Medicine,National HQ,headquarters,20,19,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Total,total,88,61,27
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Al Wusta,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Adh Dhahirah,governorate,3,1,2
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,North Ash Sharqiyah,governorate,1,0,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,South Ash Sharqiyah,governorate,4,2,2
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,South Al Batinah,governorate,4,4,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,North Al Batinah,governorate,8,5,3
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Ad Dakhliyah,governorate,7,6,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Al Buraymi,governorate,3,2,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Musandam,governorate,3,2,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Dhofar,governorate,3,2,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Muscat,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Al Masarra Hospital,national hospital,48,33,15
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Al Nahdah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Khawlah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,Royal Hospital,national hospital,3,3,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Psychiatry,National HQ,headquarters,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Total,total,388,174,214
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Al Wusta,governorate,4,1,3
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Adh Dhahirah,governorate,28,10,18
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,North Ash Sharqiyah,governorate,16,3,13
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,South Ash Sharqiyah,governorate,21,4,17
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,South Al Batinah,governorate,20,7,13
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,North Al Batinah,governorate,50,24,26
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Ad Dakhliyah,governorate,54,27,27
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Al Buraymi,governorate,11,3,8
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Musandam,governorate,9,3,6
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Dhofar,governorate,31,6,25
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Muscat,governorate,3,1,2
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Al Nahdah Hospital,national hospital,33,30,3
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Khawlah Hospital,national hospital,24,8,16
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,Royal Hospital,national hospital,82,45,37
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatrics,National HQ,headquarters,2,2,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Total,total,15,0,15
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Al Wusta,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Adh Dhahirah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,North Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,South Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,South Al Batinah,governorate,1,0,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,North Al Batinah,governorate,6,0,6
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Ad Dakhliyah,governorate,5,0,5
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Al Buraymi,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Musandam,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Dhofar,governorate,3,0,3
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Muscat,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Al Nahdah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Khawlah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,Royal Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Surgery,National HQ,headquarters,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Total,total,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Al Wusta,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Adh Dhahirah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,North Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,South Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,South Al Batinah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,North Al Batinah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Ad Dakhliyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Al Buraymi,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Musandam,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Dhofar,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Muscat,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Al Nahdah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Khawlah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,Royal Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Pediatric Neurology,National HQ,headquarters,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Total,total,275,53,222
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Al Wusta,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Adh Dhahirah,governorate,27,4,23
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,North Ash Sharqiyah,governorate,13,1,12
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,South Ash Sharqiyah,governorate,22,2,20
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,South Al Batinah,governorate,27,4,23
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,North Al Batinah,governorate,45,7,38
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Ad Dakhliyah,governorate,35,3,32
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Al Buraymi,governorate,10,0,10
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Musandam,governorate,6,0,6
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Dhofar,governorate,16,1,15
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Muscat,governorate,5,1,4
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Al Nahdah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Khawlah Hospital,national hospital,35,13,22
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,Royal Hospital,national hospital,33,16,17
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Obstetrics & Gynecology,National HQ,headquarters,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Total,total,34,22,12
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Al Wusta,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Adh Dhahirah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,North Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,South Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,South Al Batinah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,North Al Batinah,governorate,14,7,7
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Ad Dakhliyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Al Buraymi,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Musandam,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Dhofar,governorate,3,1,2
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Muscat,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Al Nahdah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Khawlah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,Royal Hospital,national hospital,17,14,3
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Anatomical Pathology,National HQ,headquarters,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Total,total,6,1,5
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Al Wusta,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Adh Dhahirah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,North Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,South Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,South Al Batinah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,North Al Batinah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Ad Dakhliyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Al Buraymi,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Musandam,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Dhofar,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Muscat,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Al Nahdah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Khawlah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,Royal Hospital,national hospital,6,1,5
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiation Oncology,National HQ,headquarters,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Total,total,191,87,104
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Al Wusta,governorate,2,0,2
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Adh Dhahirah,governorate,10,4,6
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,North Ash Sharqiyah,governorate,10,1,9
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,South Ash Sharqiyah,governorate,15,4,11
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,South Al Batinah,governorate,10,5,5
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,North Al Batinah,governorate,22,10,12
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Ad Dakhliyah,governorate,15,4,11
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Al Buraymi,governorate,5,0,5
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Musandam,governorate,4,0,4
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Dhofar,governorate,15,3,12
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Muscat,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Al Nahdah Hospital,national hospital,11,10,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Khawlah Hospital,national hospital,27,12,15
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,Royal Hospital,national hospital,44,33,11
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Radiology,National HQ,headquarters,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Total,total,32,32,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Al Wusta,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Adh Dhahirah,governorate,2,2,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,North Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,South Ash Sharqiyah,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,South Al Batinah,governorate,3,3,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,North Al Batinah,governorate,3,3,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Ad Dakhliyah,governorate,5,5,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Al Buraymi,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Musandam,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Dhofar,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Muscat,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Al Masarra Hospital,national hospital,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Al Nahdah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Khawlah Hospital,national hospital,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,Royal Hospital,national hospital,6,6,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Medical Microbiology,National HQ,headquarters,9,9,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Total,total,23,18,5
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Al Wusta,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Adh Dhahirah,governorate,1,0,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,North Ash Sharqiyah,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,South Ash Sharqiyah,governorate,1,0,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,South Al Batinah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,North Al Batinah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Ad Dakhliyah,governorate,2,2,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Al Buraymi,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Musandam,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Dhofar,governorate,2,0,2
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Muscat,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Al Nahdah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Khawlah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,Royal Hospital,national hospital,5,5,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Hematopathology,National HQ,headquarters,10,9,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Total,total,21,20,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Al Wusta,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Adh Dhahirah,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,North Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,South Ash Sharqiyah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,South Al Batinah,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,North Al Batinah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Ad Dakhliyah,governorate,3,3,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Al Buraymi,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Musandam,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Dhofar,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Muscat,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Al Masarra Hospital,national hospital,1,0,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Al Nahdah Hospital,national hospital,3,3,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Khawlah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,Royal Hospital,national hospital,9,9,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Clinical Biochemistry,National HQ,headquarters,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Total,total,53,46,7
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Al Wusta,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Adh Dhahirah,governorate,2,2,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,North Ash Sharqiyah,governorate,3,2,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,South Ash Sharqiyah,governorate,3,2,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,South Al Batinah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,North Al Batinah,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Ad Dakhliyah,governorate,1,1,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Al Buraymi,governorate,3,3,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Musandam,governorate,1,0,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Dhofar,governorate,3,2,1
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Muscat,governorate,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Al Masarra Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Al Nahdah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Khawlah Hospital,national hospital,0,0,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,Royal Hospital,national hospital,6,6,0
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Other Specialities,National HQ,headquarters,31,28,3
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Total,total,3518,1561,1957
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Al Wusta,governorate,15,4,11
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Adh Dhahirah,governorate,380,115,265
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,North Ash Sharqiyah,governorate,160,40,120
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,South Ash Sharqiyah,governorate,180,34,146
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,South Al Batinah,governorate,218,91,127
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,North Al Batinah,governorate,389,149,240
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Ad Dakhliyah,governorate,360,149,211
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Al Buraymi,governorate,99,32,67
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Musandam,governorate,65,16,49
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Dhofar,governorate,243,56,187
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Muscat,governorate,188,148,40
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Al Masarra Hospital,national hospital,55,34,21
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Al Nahdah Hospital,national hospital,238,165,73
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Khawlah Hospital,national hospital,301,127,174
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,Royal Hospital,national hospital,541,324,217
+4-13,151,4-28,MOH only,2025,Consultants + Specialists (as titled),Grand Total,National HQ,headquarters,86,77,9
