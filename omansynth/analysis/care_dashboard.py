@@ -7,9 +7,17 @@ from pathlib import Path
 
 import pandas as pd
 
+from .quality import valid_hba1c
+
 OPD = {"ambulatory", "wellness", "outpatient"}
 LAB = {"4548-4": "HbA1c", "39156-5": "BMI", "8480-6": "SBP", "8462-4": "DBP"}
 BENCHMARKS = {"visits": 5.0, "attendance": 77.7}
+BENCHMARKS_2025 = {"visits": 5.1, "attendance": 77.7}
+# National headcounts, Annual Health Report 2025 Table 4-6 (config/care_pathways.json "staffing").
+# They include ward nurses, whom the care network does not simulate, so the roster of a run is
+# compared with the posts of the network and these ratios are shown next to it for reference.
+NATIONAL_STAFF_2025 = {"national_gp_per_specialist": 4643 / 3267,
+                       "national_nurses_per_doctor": 17416 / 7910}
 
 
 def staff_benchmarks() -> dict:
@@ -57,7 +65,7 @@ def care_stats(folder, living, reference):
         if not team or team["PATIENT"] != r["PATIENT"]:
             raise ValueError("Care team and referral disagree")
         orders[r["Id"]] = dict(patient=r["PATIENT"], team=r["TEAM"], path=team["PATHWAY"],
-                               role=r["ROLE"], service=r["SERVICE"], code=r["REASONCODE"],
+                               kind=r.get("ORDER_KIND", "unknown"), role=r["ROLE"], service=r["SERVICE"], code=r["REASONCODE"],
                                ordered=r["ORDERED"][:10], provider=r["PROVIDER"],
                                name=staff.get(r["PROVIDER"], ""), referrer=staff.get(r["REFERRER"], ""),
                                closed=bool(team["STOP"] and team["STOP"][:10] <= last),
@@ -90,8 +98,10 @@ def care_stats(folder, living, reference):
             index[r["APPOINTMENTID"]]["claims"] += 1
     for r in rows(folder, "observations"):
         if r["ENCOUNTER"] in index and r["CODE"] in LAB and r["DATE"][:10] <= last:
-            index[r["ENCOUNTER"]]["labs"].append(
-                f"{LAB[r['CODE']]} {r['VALUE']} {r['UNITS']}".strip())
+            value = f"{LAB[r['CODE']]} {r['VALUE']} {r['UNITS']}".strip()
+            if r["CODE"] == "4548-4" and not valid_hba1c(r["VALUE"], r["UNITS"]):
+                value = "HbA1c flagged for review"
+            index[r["ENCOUNTER"]]["labs"].append(value)
     diagnosed = {r["PATIENT"] for r in eligible("conditions", "START") if r["CODE"] == "44054006"}
     reached = {o["patient"] for o in orders.values() if o["code"] == "44054006"
                and o["role"] == "Registered dietitian" and o["visits"]}
@@ -104,4 +114,5 @@ def care_stats(folder, living, reference):
                 dietitian=len(diagnosed & reached), hidden=hidden, start=start, opd=opd,
                 n=len(people), roster=read_metadata(folder, "care_roster"),
                 engine=read_metadata(folder, "engine"),
-                targets={**BENCHMARKS, **staff_benchmarks()})
+                targets={**(BENCHMARKS_2025 if end.year >= 2025 else BENCHMARKS),
+                         **staff_benchmarks(), **NATIONAL_STAFF_2025})

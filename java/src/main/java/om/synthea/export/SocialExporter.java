@@ -31,7 +31,7 @@ public final class SocialExporter implements PatientExporter {
       return;
     }
     Path csv = Path.of(Config.get("exporter.baseDirectory"), "csv", "sdoh.csv");
-    long date = Math.min(stop, Long.parseLong(Config.get("oman.snapshot", Long.toString(stop))));
+    long date = Long.parseLong(Config.get("oman.snapshot", Long.toString(stop)));
     if (p.attributes.get(Person.DEATHDATE) instanceof Long death) {
       date = Math.min(date, death);
     }

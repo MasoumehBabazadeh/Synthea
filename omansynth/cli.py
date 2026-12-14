@@ -2,6 +2,7 @@
 
     python -m omansynth run       --population 5000 --seed 7 [--scope omani] [--formats csv|all]
     python -m omansynth build     (only write overlay + modules to build/manual/ for inspection)
+    python -m omansynth audit output/sample
     python -m omansynth validate  --csv output/csv
     python -m omansynth dashboard --csv output/csv [--out FILE.html] [--reference-date YYYYMMDD]
     python -m omansynth calibrate --population 3000 --iterations 3
@@ -37,7 +38,7 @@ def _common(p: argparse.ArgumentParser) -> None:
     g = p.add_argument_group("output")
     g.add_argument("--output-dir", help="where results go; a previous run there is replaced "
                    "[output]")
-    g.add_argument("--formats", nargs="+", help="csv | fhir | ccda | text | json | all [all]")
+    g.add_argument("--formats", nargs="+", choices=["csv", "fhir", "ccda", "text", "json", "all"])
     g.add_argument("--csv-files", nargs="+",
                    help="keep only these CSV tables, e.g. patients conditions [all]")
     g = p.add_argument_group("optional steps (all on by default; skip to save time)")
@@ -90,14 +91,18 @@ def main(argv=None) -> int:
     b = sub.add_parser("build", help="only write the Oman overlay and all modules to "
                        "build/manual/ (to inspect them; not needed before run)")
     _common(b)
+    q = sub.add_parser("audit", help="check individual CSV records and report errors and review flags")
+    q.add_argument("path", type=Path, help="CSV directory, run or complete batch")
+    q.add_argument("--reference-date", help="YYYYMMDD, defaults to run snapshot or 20251231")
+    q.add_argument("--out", type=Path, help="report directory (default validation/)")
     v = sub.add_parser("validate", help="validate an existing CSV output folder")
     v.add_argument("--csv", type=Path, required=True)
-    v.add_argument("--reference-date", default="20251231")
+    v.add_argument("--reference-date", help="YYYYMMDD. Defaults to run date or 20251231")
     v.add_argument("--out", type=Path)
     d = sub.add_parser("dashboard", help="epidemiological check dashboard computed from CSVs")
     d.add_argument("--csv", type=Path, required=True, help="folder containing patients.csv etc.")
     d.add_argument("--out", type=Path, help="HTML path (default <csv>/../dashboard/...)")
-    d.add_argument("--reference-date", help="YYYYMMDD; default = latest encounter in the data")
+    d.add_argument("--reference-date", help="YYYYMMDD. Defaults to run date or latest encounter")
     c = sub.add_parser("calibrate", help="refit config/calibration/factors.yaml "
                        "(only after changing epidemiology YAMLs)")
     _common(c)
@@ -127,9 +132,18 @@ def main(argv=None) -> int:
         cfg = _cfg(a)
         ov, mods = build(cfg, BUILD / "manual")
         print(f"overlay: {ov}\nmodules: {mods}")
+    elif a.cmd == "audit":
+        from .analysis.quality import audit
+        result = audit(a.path, a.reference_date, a.out)
+        print(json.dumps(result, indent=2))
+        return int(result["errors"] > 0)
     elif a.cmd == "validate":
         from .analysis.validate import write_report
-        print(json.dumps(write_report(a.csv, a.reference_date, a.out or a.csv.parent / "validation"),
+        from .analysis.prevalence import run_metadata
+        meta = run_metadata(a.csv)
+        ref = a.reference_date or meta.get("reference_date") or "20251231"
+        print(json.dumps(write_report(a.csv, ref, a.out or a.csv.parent / "validation",
+                                      meta.get("scope", "omani")),
                          indent=2))
     elif a.cmd == "dashboard":
         from .analysis.dashboard import write_dashboard

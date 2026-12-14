@@ -1,276 +1,109 @@
-# Oman Synthetic EHR Pipeline (`omansynth`)
+# Oman synthetic EHR pipeline
 
-Generates longitudinal synthetic electronic health records for the **Omani
-population** with [Synthea](https://github.com/synthetichealth/synthea),
-using Oman-specific surveys, population data and explicit simulation assumptions.
+OmanSynth generates longitudinal synthetic health records with [Synthea](https://github.com/synthetichealth/synthea). The default population is Omani nationals living on 31 December 2025. Records include diagnoses, encounters, medications, observations, social indicators and simulated care teams.
 
-**[Start with the Oman localization guide](docs/OMAN_LOCALIZATION.md)** for the two GMF profiles, evidence, batch commands and validation results. Both profiles cover 257 distinct upstream JSON paths and add 29 Oman modules. Some upstream definitions are disabled by policy. Many clinical parameters still require local validation.
+Every encounter is attributed to one of the 273 institutions of the Ministry of Health, a clinic and a clinician, using the clinics, beds and posts of the MOH Annual Health Report 2025. Births, clinic visits, referrals, dialysis and everyday outpatient problems are fitted to the same report per Omani national. See [the care network](docs/CARE_NETWORK.md) and [use of services](docs/UTILISATION.md) for the rules, the comparison with the report and what does not fit.
 
+Use these records to test data pipelines and model behaviour under stated assumptions. Population representativeness and clinical performance require independent validation. Review the [known limitations](docs/METHODS.md#8-known-limitations) before interpreting clinical or financial results.
 
-* **Demography** - 2025 Omani age/sex pyramid (MOH Health Facts 2025 / NCSI),
-  governorate & wilayat distribution, Omani names, MOH hospitals & health
-  centres, MOH payer, Oman EPI immunisation schedule.
-* **Cardiometabolic** - obesity/BMI, hypertension, type 2 diabetes &
-  prediabetes, dyslipidaemia, CVD, CKD, tobacco - fitted to the **Oman WHO
-  STEPS survey 2025 (Omani nationals)** by age band and sex.
-* **Undiagnosed disease** - selected chronic conditions have an explicit
-  undiagnosed phase (true onset -> detection) calibrated to Omani awareness
-  rates; a ground-truth file holds the TRUE status next to the EHR record.
-* **Genetics & consanguinity** - parental relationship drawn from STEPS 2025
-  (47% consanguineous, 64% of them first cousins); sickle-cell, beta- and
-  alpha-thalassaemia and G6PD genotypes drawn with Wright's inbreeding
-  coefficient; newborn & premarital screening pathways.
-* **Liver, blood, immune, mental, cancer** - MASLD, HBV (pre/post-1990
-  vaccination cohorts), HCV, cirrhosis, iron-deficiency anaemia, vitamin D
-  deficiency, coeliac, T1D, MS, IBD, psoriasis, RA, SLE, asthma, depression,
-  anxiety, 15 cancer sites from the **Oman National Cancer Registry**.
-* **Every upstream Synthea module** reviewed: kept, tuned, disabled (US-only:
-  veterans, homelessness, US social-needs questionnaires...) or replaced -
-  see [docs/MODULES.md](docs/MODULES.md).
+## Generate a small cohort
 
-**Care teams are enabled by default.** Every encounter is attributed to an MOH
-institution, clinic and clinician of the owning specialty, using the 273 institutions,
-clinic visits, beds and workforce of the **MOH Annual Health Report 2025**: see
-[the care network](docs/CARE_NETWORK.md) for the rules, the assumptions and the
-comparison with the report. Diagnosed patients can see named nurses,
-dietitians and specialist physicians during simulation. Start with
-[care teams and referral settings](docs/CARE_TEAMS.md) for the 40 configured
-pathways, clinical effects and joins. See [care calibration](docs/CARE_CALIBRATION.md)
-for Omani staffing and attendance data, the interval experiment and its limits.
-
-All CSV tables are produced, including `allergies`, `careplans`, `devices`,
-`imaging_studies`, `immunizations`, `procedures`, `supplies`, plus
-`ground_truth_attributes.csv` / `ground_truth_conditions.csv`.
-
----
-
-## Quick start
-
-**You need:** Java 17+ and Python 3.9+. Nothing has to be compiled.
+Use Java 17 or later and Python 3.9 or later. The commands below use a Unix shell. The repository includes the compiled Oman extension. The first run downloads the Synthea engine, about 200 MB.
 
 ```bash
-# macOS:   brew install openjdk@17 python      Ubuntu:  sudo apt install openjdk-17-jre python3-pip
-java -version                                  # must say 17 or higher
-git clone https://github.com/MasoumehBabazadeh/Synthea.git && cd Synthea
-pip install -r requirements.txt                # pyyaml, pandas, numpy
-python -m omansynth run --population 30 --seed 42 --formats all
+git clone https://github.com/MasoumehBabazadeh/Synthea.git
+cd Synthea
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+java -version
+export SYNTHEA_STRICT_SHA256=1
+python -m omansynth run -p 50 -s 42 --output-dir output/sample --reference-date 20261213
 ```
 
-That single command builds the Oman setup, runs Synthea, post-processes,
-validates and writes the dashboard. Full exports can use hundreds of MB for
-30 people. For large populations use `--formats csv` to retain all tables
-without generating thousands of individual documents.
-Run it from the repository folder; `pip install -e .` also gives you an
-`omansynth` command that works from anywhere.
+The engine URL tracks an upstream release that can change. New downloads must match the SHA-256 in [pipeline.yaml](config/pipeline.yaml). Strict mode checks existing files too. If the download changes, set `SYNTHEA_JAR` to the absolute path of a matching JAR.
 
-The first run downloads the latest Synthea release jar (~200 MB) into
-`engine/` and checks the SHA-256 before installation. The release URL can change.
-For existing jars, enable strict verification with `SYNTHEA_STRICT_SHA256=1`. To use a jar you already have, set
-`SYNTHEA_JAR=/path/to/synthea-with-dependencies.jar`.
+Open `output/sample/dashboard/epidemiology_dashboard.html` in a browser. The dashboard works offline. Use a new output directory for each run you want to keep. Reusing a completed run directory can replace its contents.
 
-Output goes to `output/` (a previous run there is replaced; a non-empty
-folder that is not an omansynth output is never deleted):
+| Output under `output/sample/` | What to inspect |
+|---|---|
+| `run_summary.json`, `engine.json` | Population, seeds, quality warnings and engine checksums |
+| `csv/` | Patient histories, care teams, referrals, claims, social indicators and simulation truth |
+| `care_pathways.json`, `care_roster.json` | Referral rules, specialty assignments and synthetic staffing |
+| `care_network.json`, `csv/encounter_services.csv`, `csv/facility_clinics.csv` | Institutions, clinics and posts used, and the clinic and routing rule of every encounter |
+| `localization/`, `module_manifest.json` | Recorded codes, co-occurrence and module provenance |
+| `validation/` | Row-level errors and review flags, plus optional comparisons with Omani targets: prevalence, `care_delivery.csv` (clinic use by type, specialty and institution) and `utilisation.csv` (visits, births, referrals and episodes per person) against the MOH report |
+| `synthea_run.log` | Engine output and errors |
 
-```
-output/
-  csv/                       native tables, care teams, referrals and ground truth
-  engine.json                actual and expected SHA-256 and extension hash
-  care_roster.json           network staffing totals including unused sites
-  care_network.json          MOH institutions, clinics, posts and routing tables used
-  care_events.ndjson         patient-level clinic, care team and referral records
-  care_pathways.json         care scenario used for this run
-  fhir/  json/  ccda/        R4 bundles, module histories and clinical documents
-  notes/  symptoms/  text/  text_encounters/
-  validation/                validation_report.md, validation_prevalence.csv,
-                             validation_population_pyramid.csv,
-                             care_delivery.csv (clinic use vs the MOH report),
-                             utilisation.csv (visits, births, episodes per person vs the report)
-  dashboard/                 epidemiology_dashboard.html (+ .json, disease_prevalence_adults.csv)
-  module_manifest.json       what was done to every module
-  run_summary.json
-  synthea_run.log
-```
+## Configure a run
 
-### What you need to run and what you can skip
+Run `python -m omansynth run --help` for options. The [default configuration](config/pipeline.yaml) requests 1,000 living patients and all export formats. Use `--formats csv` to limit storage. The full export adds FHIR R4, C-CDA, native JSON, clinical notes, symptoms and text files.
 
-| step | needed? | why / when |
-|---|---|---|
-| `python -m omansynth run` | **yes** | the only command needed to make data |
-| `java/build.sh` | no | the simulation and exporter jar is prebuilt in `java/` (needs a JDK, not just a JRE) |
-| `python -m omansynth calibrate` | no | factors are already fitted in `config/calibration/factors.yaml`; rerun only after changing epidemiology YAMLs |
-| `python -m omansynth prepare-data` | no | `data/derived/` is committed; rerun only after editing `data/raw/` |
-| `python -m omansynth build` | no | `run` builds automatically; use it only to inspect the generated modules |
-| `scripts/*.py` | no | maintainer helpers (registry extraction, docs regeneration, multi-seed validation) |
-| validation / dashboard / ground truth | optional | on by default; `--no-validate`, `--no-dashboard`, `--no-ground-truth` skip them |
+| Option | Effect |
+|---|---|
+| `-p N`, `-s SEED`, `--clinician-seed SEED` | Set living population, population seed and provider seed. An explicit population seed also sets the provider seed unless overridden. |
+| `--scope omani`, `--scope non_omani`, `--scope total` | Select citizens, expatriates or all residents. Citizen targets apply only to identifiable Omani nationals. |
+| `--reference-date YYYYMMDD`, `--include-deceased` | Set the simulation cutoff and optionally export people who died. |
+| `--module-source tietai` | Prefer TIET-AI definitions for shared modules. Both profiles use the Java engine. |
+| `--batch-size N` | Split a run into partitions. Use full CSV tables and a fresh directory. See [batch generation](docs/OMAN_LOCALIZATION.md#run). |
+| `--no-care-teams` | Disable the Oman care module. |
+| `--no-ground-truth`, `--no-validate`, `--no-dashboard` | Skip selected outputs. |
 
-### Where to look to change something
+Keep all CSV tables and the default full history for longitudinal joins. Join events by patient UUID and encounter ID within each partition. Civil numbers can collide. The [care guide](docs/CARE_TEAMS.md) explains the tables and specialty audit.
 
-| I want to change... | edit | notes |
-|---|---|---|
-| population size, seed, dates, formats, which CSVs | `config/pipeline.yaml` or CLI flags | `python -m omansynth run --help` lists every flag with its default |
-| age/sex pyramid, governorates, nationality mix | `config/epidemiology/demographics.yaml`, `data/derived/` | |
-| hypertension, diabetes, obesity, smoking, CVD | `config/epidemiology/cardiometabolic.yaml` | STEPS 2025 onset curves + detection rates |
-| dyslipidaemia, MASLD, vitamin D, anaemia, coeliac, PCOS... | `config/epidemiology/chronic_conditions.yaml` | schema explained at the top of the file |
-| consanguinity, sickle cell, thalassaemia, G6PD | `config/epidemiology/genetics.yaml` | |
-| cancer incidence | `config/epidemiology/cancers.yaml` | from the Oman National Cancer Registry |
-| what happens to each upstream Synthea module | `config/epidemiology/module_tuning.yaml` | `disable`, `tune` (patch ops), or `oman` (replaced) |
-| TIET-AI modules (HBV, HCV, depression, GERD...) | `config/epidemiology/vendor_modules.yaml` | Oman onset curve + undiagnosed model per module |
-| vaccination schedule | `config/epidemiology/immunizations.yaml` | |
-| BMI / height distribution | `config/epidemiology/anthropometry.yaml` | |
-| overall level of a calibrated condition | `config/calibration/factors.yaml` | multiplies that module's whole onset curve |
-| validation targets (the numbers outputs are compared against) | `config/targets.yaml` | used only by `validate`/`calibrate`, never by the simulation |
-| dashboard case definitions | `omansynth/analysis/disease_definitions.py` | SNOMED/LOINC/CVX code lists |
+## Inspect results and run tests
 
-Every value in the YAMLs carries its source and evidence tier (A = Oman official, B = Oman peer-reviewed,
-C = GCC/MENA, D = assumption). [docs/PARAMETERS.md](docs/PARAMETERS.md) lists them all.
+CSV generation checks individual records before any optional table filtering. A blocking error stops the run and preserves the CSVs and report for inspection. `--no-validate` skips only the prevalence comparison. Review `validation/quality_summary.json` and `validation/quality_issues.csv` even when the run succeeds.
 
-### Where are the modules?
-
-The Java [care module](java/src/main/java/om/synthea/care/CareModule.java)
-runs alongside the stock and locally generated disease modules. Edit
-[care_pathways.json](config/care_pathways.json) to change referral rules.
-
-The default profile prefers Synthea. Use `--module-source tietai` for the TIET-AI definitions at 71 differing shared paths. Both use the Java engine. Start with `--formats csv` for longitudinal records including sdoh.csv. The dashboard shows module provenance, code-level coverage, care history and available comparisons with Omani targets.
-
-Modules come from three places and are combined at build time:
-
-1. **Upstream Synthea modules** come from the engine and verified archives under `modules/vendor/gmf`. Each one is
-   kept, tuned or disabled according to `config/epidemiology/module_tuning.yaml`.
-2. **Vendored TIET-AI modules:** `modules/vendor/tietai/*.json` (15 files, unmodified,
-   Apache-2.0). Oman onset values are applied from `vendor_modules.yaml`.
-3. **Oman modules generated from the YAMLs** (`oman_*.json`: genetics, chronic
-   conditions, cancers, lifestyle, body weight) by `omansynth/build/templates.py`,
-   `genetics.py` and `cancer.py`. They exist only after a build.
-
-To see the final JSON of every module that differs from upstream (tuned,
-replaced, generated or vendored), exactly as Synthea receives it, run
-`python -m omansynth build` and open `build/manual/modules/`. Upstream modules
-that are kept unchanged are read from the jar. After a `run` the
-same files are in `build/run_<scope>_<seed>_<hash>/modules/`. Each run's
-`module_manifest.json` records what was done to each module, and
-[docs/MODULES.md](docs/MODULES.md) summarizes the default inventory.
-
-### Common options
-
-| option | meaning | default |
-|---|---|---|
-| `-p/--population N` | number of living patients | 1000 |
-| `-s/--seed N` | random seed (reproducible) | 2025 |
-| `--scope omani\|non_omani\|total` | Omani nationals, expatriates or whole resident population | omani |
-| `--formats csv` / `--formats all` / `--formats csv fhir` | export formats including notes, symptoms, JSON history, CSV, text, FHIR R4 and C-CDA | all |
-| `--no-care-teams` | disable specialist simulation | care teams enabled |
-| `--csv-files patients conditions ...` | keep only some CSV tables | all |
-| `--reference-date YYYYMMDD` | ages anchored and simulation stopped here | 20251231 |
-| `--include-deceased` | also export patients who died | off |
-| `--years-of-history N` | keep only the last N years of records (0 = whole life) | 0 |
-| `--output-dir DIR` | output folder | output |
-| `--java-heap 8g` | Java memory; raise for 20,000+ patients | 4g |
-| `--no-ground-truth`, `--no-validate`, `--no-dashboard` | skip optional steps | all on |
-
-All defaults live in [config/pipeline.yaml](config/pipeline.yaml).
-
-### Other commands
+Use `audit` to check an existing run, batch or CSV directory. It reads the saved cutoff or defaults to 31 December 2025. Use `--reference-date YYYYMMDD` for a different snapshot and `--out DIR` to keep a separate report. Exit code 1 indicates errors. Batch reports include separate issue lists for each partition. See [check definitions and limitations](docs/METHODS.md#7-calibration-and-validation).
 
 ```bash
-python -m omansynth validate  --csv output/csv          # re-run validation on any output
-python -m omansynth dashboard --csv output/csv          # epidemiological check dashboard (HTML)
-python -m omansynth build                               # only write overlay + modules to build/manual/ (inspection)
-python -m omansynth calibrate -p 4000 --iterations 2    # refit calibration factors
-python -m omansynth calibrate-utilisation -p 2000 --seeds $(seq 401 420) --workers 6   # refit births, visits, referrals, outpatient episodes (docs/UTILISATION.md)
-python -m omansynth prepare-data                        # re-derive the 2025 population pyramid
-python scripts/generate_docs.py                         # regenerate docs/PARAMETERS.md & MODULES.md
-java/build.sh                                           # rebuild the simulation and exporter jar
+python -m omansynth audit output/sample
+python -m omansynth validate --csv output/sample/csv
+python -m omansynth dashboard --csv output/sample/csv
+python scripts/specialty_coverage.py output/sample > output/sample/specialty_coverage.csv
+python scripts/plausibility_checks.py output/sample
 ```
 
-Several datasets for averaging: run with different seeds, e.g.
-`for s in 1 2 3 4 5; do python -m omansynth run --formats csv -p 5000 -s $s --output-dir output/seed_$s; done`.
-
-### Validation snapshot before specialist simulation
-
-Three independent datasets of 4,000 living Omani patients (seeds 1-3) against
-116 age-sex-specific targets (STEPS 2025 Omani, MOH, Cancer Registry,
-genetic surveys): weighted mean absolute error **2.0-2.3 percentage points**,
-mean absolute error 1.6 pp, median 1.1 pp; population pyramid within ~0.3 pp
-in every 5-year band.  Full tables: [docs/VALIDATION.md](docs/VALIDATION.md).
-The original `examples/sample_200_patients/` contains 198 exported patients.
-These historical results predate the care module. Validate new populations
-against the targets before making prevalence comparisons.
-
-### Care and population dashboard
-
-Every `run` also writes `output/dashboard/epidemiology_dashboard.html`. It is one
-self-contained file that works offline. Filter visits by pathway, period, role and patient. The dashboard shows
-referrals, missed attempts, results, costs and type 2 diabetes dietitian reach.
-Clinical measures use the exported records. The benchmark panel also uses the
-network roster, engine metadata and labeled external comparisons. Older CSV
-exports without care tables retain the epidemiology views.
-It can be run on any Synthea CSV folder:
+For the full test suite, set `SYNTHEA_JAR` to the engine used above. The following path assumes the default download location.
 
 ```bash
-python -m omansynth dashboard --csv output/seed_3/csv --out reports/seed_3.html \
-       [--reference-date 20251231]   # default: latest encounter date in the data
+python -m pip install pytest
+export SYNTHEA_JAR="$PWD/engine/synthea-with-dependencies.jar"
+python -m pytest -q -rs
 ```
 
-It contains:
-* **Demographics:** KPIs, the population pyramid, broad age groups, governorates, wilayats, nationality and marital status.
-* **Adult (18+) diagnosed prevalence:** about 70 conditions in 7 groups (cardiometabolic, liver, blood/haemoglobinopathies, immune/allergy/respiratory, mental/neurological, cancer, other chronic). Each shows Wilson 95% CIs, men vs women, four age bands and active vs ever, with a sortable, filterable table.
-* **Age-specific profile** for any indicator.
-* **Measured risk factors** from each adult's latest observation: BMI classes, raised BP, HbA1c, cholesterol and smoking, plus the BMI distribution and mean BMI/SBP by age and sex.
-* **True vs recorded prevalence (% undiagnosed)** from the ground truth.
-* **Children:** immunisation coverage and paediatric conditions; also utilisation and allergies.
-* **Case definitions:** the SNOMED/LOINC/CVX codes used, defined in `omansynth/analysis/disease_definitions.py`.
+## Documentation
 
-The same numbers are written as JSON (and the disease table as CSV) next to the
-HTML, so several seeds can be averaged.
+* [Population, social indicators and module profiles](docs/OMAN_LOCALIZATION.md)
+* [Methods, calibration and limitations](docs/METHODS.md)
+* [Care pathways, lead specialties and event attribution](docs/CARE_TEAMS.md)
+* [Care network: institutions, clinics, posts and routing](docs/CARE_NETWORK.md)
+* [Use of services: births, visits, referrals and outpatient problems fitted to the MOH report](docs/UTILISATION.md)
+* [Data sources](docs/DATA_SOURCES.md) and [English translations](docs/translations/README.md)
+* [Selected parameters](docs/PARAMETERS.md) and [module inventory](docs/MODULES.md)
 
----
+## Maintenance
 
-## How it works
+The [epidemiology settings](config/epidemiology/) define the population and disease models. [Care pathways](config/care_pathways.json) control simulated referrals and visits. [The care network](config/care_delivery.yaml) and its [routing tables](config/care_routing/) decide the clinic, institution and clinician of every encounter. [Targets](config/targets.yaml) define comparisons and calibration measures. Running `python -m omansynth calibrate` changes the [fitted factors](config/calibration/factors.yaml).
 
-```
-config/*.yaml  data/raw (official tables)
-      |                 |
-      v                 v
- omansynth.build  ------------------------------------------------------
-   overlay.py      geography, names, providers, payers, EPI, biometrics -> build/.../overlay (classpath)
-   modules.py      upstream modules  -> disable / tune (patching.py) / structural patch (stock_patches.py)
-                   + generated modules (templates.py, genetics.py, cancer.py)
-                   + vendored TIET-AI modules with Oman onset      -> build/.../modules (-d)
-   properties.py   synthea.properties (exports, ground-truth attributes)
-      |
-      v
- Synthea + java/oman-synthea-ext.jar (care module and patient exporters)
-      |
-      v
- postprocess.py (nationality labels, tidy ground truth) -> analysis/validate.py (report)
-                                                         -> analysis/dashboard.py (HTML check)
+To inspect the default build and regenerate both reference tables, run the following from the repository root.
+
+```bash
+python -m omansynth build
+python scripts/generate_docs.py build/manual/module_manifest.json
 ```
 
-The extension loads Oman resources ahead of the upstream jar on the classpath.
-The generator loads local disease modules and adds a patient-specific care
-module before the first simulation step. See [care teams](docs/CARE_TEAMS.md).
+Refit the use of services after changing the care network, the pathways or the outpatient modules. One round on 20 cohorts of 2,000 takes about 12 minutes with six workers. See [use of services](docs/UTILISATION.md) for the factors and their limits.
 
-* [docs/METHODS.md](docs/METHODS.md) - methodology, data sources, evidence tiers, limitations
-* [docs/PARAMETERS.md](docs/PARAMETERS.md) - every parameter with its source (generated)
-* [docs/MODULES.md](docs/MODULES.md) - every module and what was done to it (generated)
-* [docs/VALIDATION.md](docs/VALIDATION.md) - multi-seed validation results
-* [docs/translations/](docs/translations/) - English translations of the Arabic source documents
-
-## Repository layout
-
-```
-config/            pipeline.yaml, targets.yaml, epidemiology/*.yaml, calibration/factors.yaml
-data/raw/          numbers extracted from the official documents (STEPS 2025, MOH, NCSI, cancer registry)
-data/derived/      2025 Omani population pyramid
-data/reference/    wilayats, MOH hospitals, Omani names, expatriate age structure
-modules/vendor/    upstream GMF lock, verified variants and 15 TIET-AI additions
-omansynth/         Python package (build/, analysis/, data_prep/, pipeline, cli)
-java/              care simulation and exporters (source + prebuilt jar)
-scripts/           data extraction & documentation helpers
-tests/             unit tests (pytest)
-docs/              methods, parameters, modules, validation, translations
+```bash
+python -m omansynth calibrate-utilisation -p 2000 --seeds $(seq 401 420) --workers 6
 ```
 
-## Licence & attribution
-Pipeline code: Apache-2.0.  Synthea (MITRE) and TIET-AI PySynthea modules are
-Apache-2.0.  All patients are synthetic.
+Use `python -m omansynth prepare-data` to regenerate the population pyramid after changing its source tables. Rebuild the extension with `bash java/build.sh` after Java source changes. This step requires a JDK.
+
+The [example](examples/sample_200_patients/) contains 200 synthetic Omani nationals generated with seed 42 and CSV output. The repository compresses `claims_transactions.csv` with gzip to save space. The specialty audit reads it directly. Regenerate older cohorts to use the current simulation assumptions.
+
+## Licence
+
+The pipeline uses the [Apache 2.0 licence](LICENSE). See the [software sources](docs/DATA_SOURCES.md#software) for upstream revisions and attribution.

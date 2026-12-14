@@ -28,16 +28,25 @@ public final class CareModule extends Module {
   }
 
   static final class Pathway {
-    String name;
+    String name, lead_specialty;
     List<String> codes;
     List<String> requires_any;
     List<Visit> visits;
+    Visit adult_visit;
   }
 
   static final class Settings {
     double attendance, education_attendance_delta, transport_attendance_delta;
     double repeat_scale = 1;
     TreeMap<Integer, Double> hospital_attendance_by_wait = new TreeMap<>();
+    // National headcounts and hospital clinic visits of the report (Tables 4-6, 7-17, 7-18).
+    // The care network holds the posts and clinics of every institution and places the visits;
+    // these tables are kept for the audit and are checked against the network by the tests.
+    Map<String, Integer> staffing;
+    Map<String, Map<String, Integer>> clinic_visits_2025 = new TreeMap<>();
+    Map<String, String> specialty_clinics = new TreeMap<>();
+    Map<String, List<String>> encounter_specialties = new TreeMap<>();
+    final Map<String, String> clinicalLeads = new HashMap<>();
     transient Network network;
 
     double probability(Referral r, long time) {
@@ -68,14 +77,31 @@ public final class CareModule extends Module {
         throw new IllegalArgumentException("Invalid attendance or retry settings");
       }
       network.prepare(seed);
+      for (var entry : encounter_specialties.entrySet()) {
+        for (String code : entry.getValue()) {
+          addLead(code, entry.getKey());
+        }
+      }
       for (Pathway path : pathways) {
         for (String code : path.codes) {
           if (byCode.put(code, path) != null) {
             throw new IllegalArgumentException("Duplicate diagnosis " + code);
           }
+          if (path.lead_specialty != null) {
+            addLead(code, path.lead_specialty);
+          }
         }
         Set<String> roles = new HashSet<>();
-        for (Visit visit : path.visits) {
+        List<Visit> allVisits = new ArrayList<>(path.visits);
+        if (path.adult_visit != null) {
+          if (!"HOSPITAL".equals(path.adult_visit.site) || path.adult_visit.repeat_days != 0
+              || path.visits.stream().noneMatch(v -> v.specialty.equals(path.lead_specialty)
+                  && v.repeat_days == 0)) {
+            throw new IllegalArgumentException("Age transition requires a one-time assessment");
+          }
+          allVisits.add(path.adult_visit);
+        }
+        for (Visit visit : allVisits) {
           if ((visit.attendance != null && !(visit.attendance >= 0 && visit.attendance <= 1))
               || !(visit.referral_probability >= 0 && visit.referral_probability <= 1)
               || visit.delay_days < 1 || visit.repeat_days < 0 || !roles.add(visit.role)
@@ -85,6 +111,32 @@ public final class CareModule extends Module {
           }
         }
       }
+    }
+
+    private void addLead(String code, String specialty) {
+      if (!Arrays.asList(ClinicianSpecialty.getSpecialties()).contains(specialty)
+          || clinicalLeads.put(code, specialty) != null) {
+        throw new IllegalArgumentException("Invalid or duplicate clinical lead for " + code);
+      }
+      // The lead must be a clinic of the network, or nobody could head the team.
+      if (network.services.values().stream().noneMatch(s -> specialty.equals(s.specialty))) {
+        throw new IllegalArgumentException("No clinic of the network for " + specialty);
+      }
+    }
+
+    /** Specialty that heads the care of a diagnosis, by age. */
+    String lead(String code, Person patient, long time) {
+      Pathway path = byCode.get(code);
+      if (path != null && path.adult_visit != null && patient.ageInYears(time) >= 18) {
+        return path.adult_visit.specialty;
+      }
+      return clinicalLeads.get(code);
+    }
+
+    /** The assessment a patient of this age is booked for (adult services from 18). */
+    Visit forAge(Pathway path, Visit visit, Person patient, long time) {
+      return path.adult_visit != null && visit.specialty.equals(path.lead_specialty)
+          && patient.ageInYears(time) >= 18 ? path.adult_visit : visit;
     }
   }
 
@@ -190,6 +242,19 @@ public final class CareModule extends Module {
     if (next == null) {
       return false;
     }
+    // A delayed first assessment may cross the eighteenth birthday. Retain
+    // earlier failed attempts and booking times with the reassigned order.
+    Pathway path = settings.byCode.get(next.code);
+    Visit adult = settings.forAge(path, next.visit, p, time);
+    if (adult != next.visit) {
+      Referral replacement = new Referral(next.diagnosis, next.source, path, adult, next.ordered);
+      replacement.book(settings.network.appoint(p, adult.clinic, adult.role, time).clinician);
+      replacement.booked = next.booked;
+      replacement.missed.addAll(next.missed);
+      referrals.set(referrals.indexOf(next), replacement);
+      queue.set(queue.indexOf(next), replacement);
+      next = replacement;
+    }
     double chance = settings.probability(next, time);
     next.booked = time;
     if (educated && isDiabetes(next.code)) {
@@ -226,6 +291,7 @@ public final class CareModule extends Module {
           * settings.network.rules.pathway_share.getOrDefault(visit.clinic, 1.0)) {
         continue;
       }
+      visit = settings.forAge(path, visit, p, time);
       Referral r = new Referral(dx, origin, path, visit, time);
       r.book(settings.network.appoint(p, visit.clinic, visit.role, time).clinician);
       referrals.add(r);
@@ -274,10 +340,10 @@ public final class CareModule extends Module {
         observe(p, time, VitalSign.SYSTOLIC_BLOOD_PRESSURE, "8480-6", "Systolic blood pressure", "mm[Hg]", "vital-signs");
         observe(p, time, VitalSign.DIASTOLIC_BLOOD_PRESSURE, "8462-4", "Diastolic blood pressure", "mm[Hg]", "vital-signs");
       }
-      p.record.encounterEnd(e.stop, EncounterType.AMBULATORY);
       OmanGenerator.CareRecord chart = (OmanGenerator.CareRecord) p.record;
       chart.closedVisits.add(e.uuid);
       chart.services.put(e.uuid, seat);
+      p.record.encounterEnd(e.stop, EncounterType.AMBULATORY);
       if (r.visits.isEmpty()) {
         r.book(doctor);
       }

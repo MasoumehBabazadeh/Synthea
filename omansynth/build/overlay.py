@@ -313,6 +313,8 @@ def write_biometrics(root: Path) -> None:
     stock = yaml.safe_load(read_stock_resource("biometrics.yml"))
     bmi = yaml.safe_load(open(EPI / "anthropometry.yaml"))["synthea_lifecycle"]
     stock["lifecycle"].update(bmi)
+    # Use the stage 5 interval already used by the metabolic kidney module.
+    stock["metabolic"]["basic_panel"]["creatinine_clearance"]["esrd"] = [5, 14]
     with open(root / "biometrics.yml", "w") as f:
         yaml.safe_dump(stock, f, sort_keys=False)
 

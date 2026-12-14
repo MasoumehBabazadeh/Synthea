@@ -117,3 +117,66 @@ def test_referral_centres_receive_outpatients(network):
     assert all(c["basis"] for f in network["facilities"] for c in f["services"].values())
     dialysis = [f["name"] for f in network["facilities"] if "dialysis" in f["services"]]
     assert len(dialysis) == 32 and "Al Khaburah Extended Health Center" in dialysis
+
+
+# Hospital clinic of Tables 7-17 and 7-18 -> the clinic of the care network that holds its visits.
+HOSPITAL_CLINICS = {
+    "General medicine": "general_medicine", "Cardiology": "cardiology",
+    "Gastroenterology": "gastroenterology", "Nephrology": "nephrology",
+    "Dermatology": "dermatology", "Neurology": "neurology", "Psychiatry": "psychiatry",
+    "Oncology": "oncology", "Orthopaedics": "orthopaedics", "Ophthalmology": "ophthalmology",
+    "Gynaecology and obstetrics": "obgyn", "Paediatrics and child health": "paediatrics",
+    "Dental": "dental"}
+
+# Diagnoses whose pathway is headed by one specialty (care_pathways.json "lead_specialty") while
+# the visits the disease modules create go to another clinic (care_routing/conditions.csv).
+LEAD_AND_CLINIC_DIFFER = {
+    "91857003": "haematology", "91861009": "haematology", "109989006": "haematology",   # leukaemia, myeloma
+    "399326009": "urology",                                                              # bladder cancer
+    "64859006": "general_medicine",                                                      # osteoporosis
+    "408856003": "psychiatry", "192127007": "psychiatry",                                # autism, ADHD
+    "128188000": "neurology"}                                                            # cerebral palsy
+
+
+def test_hospital_clinic_visits_match_the_network(network):
+    """Two transcriptions of Tables 7-17 and 7-18 must agree cell by cell."""
+    import json
+    cells = json.loads((CONFIG / "care_pathways.json").read_text())["clinic_visits_2025"]
+    facilities = {f["name"]: f for f in network["facilities"]}
+    assert set(cells) == set(HOSPITAL_CLINICS)
+    checked = 0
+    for clinic, hospitals in cells.items():
+        for name, visits in hospitals.items():
+            if name == "As Suwayq Hospital":      # in Table 7-18, without an institution in Chapter 3
+                assert name not in facilities
+                continue
+            got = facilities[name]["services"][HOSPITAL_CLINICS[clinic]]
+            assert got["basis"] == "visits" and round(got["visits"]) == visits, (clinic, name)
+            checked += 1
+    assert checked == 134
+    # Table 7-18, dental clinics: Al Mazyunah 2,759, Samail 6,120, Sinaw 8,148, Bahla none.
+    assert cells["Dental"]["Samail Hospital"] == 6120 and "Bahla Hospital" not in cells["Dental"]
+
+
+def test_lead_specialties_and_routing_agree(network):
+    """The specialty that heads a pathway owns the clinic the network sends its visits to."""
+    import json
+    scenario = json.loads((CONFIG / "care_pathways.json").read_text())
+    row, services = scenario["specialty_clinics"], network["services"]
+    leads = {code: path["lead_specialty"] for path in scenario["pathways"] for code in path["codes"]}
+    leads.update({code: lead for lead, codes in scenario["encounter_specialties"].items()
+                  for code in codes})
+    offered = {s["specialty"] for s in services.values()}
+    different = {}
+    for code, lead in leads.items():
+        assert lead in offered and lead in row
+        service = network["routing"]["conditions"][code]["service"]
+        clinic = services[service]
+        # Antenatal, birth spacing and dental care are primary care clinics in the network.
+        if clinic["level"] != "phc" and row.get(clinic["specialty"]) != row[lead]:
+            different[code] = service
+    assert different == LEAD_AND_CLINIC_DIFFER
+    for path in scenario["pathways"]:
+        for visit in path["visits"] + ([path["adult_visit"]] if path.get("adult_visit") else []):
+            if visit["site"] == "HOSPITAL" and visit["specialty"] != "CLINICAL NURSE SPECIALIST":
+                assert services[visit["clinic"]]["specialty"] == visit["specialty"], visit["role"]

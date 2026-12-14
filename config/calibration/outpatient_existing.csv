@@ -1,34 +1,34 @@
 row,sex,age_band,rate
-Upper respiratory infections,F,0-4,0.235268
-Upper respiratory infections,F,10-19,0.208371
-Upper respiratory infections,F,20-29,0.199259
-Upper respiratory infections,F,30-39,0.19352
-Upper respiratory infections,F,40-49,0.186605
-Upper respiratory infections,F,5-9,0.230652
-Upper respiratory infections,F,50-59,0.188182
-Upper respiratory infections,F,60+,0.208885
-Upper respiratory infections,M,0-4,0.228856
-Upper respiratory infections,M,10-19,0.211383
-Upper respiratory infections,M,20-29,0.202566
-Upper respiratory infections,M,30-39,0.196111
-Upper respiratory infections,M,40-49,0.180746
-Upper respiratory infections,M,5-9,0.240156
-Upper respiratory infections,M,50-59,0.196663
-Upper respiratory infections,M,60+,0.192675
-Other disorders & symptoms of respiratory diseases,F,0-4,0.023425
+Upper respiratory infections,F,0-4,0.234473
+Upper respiratory infections,F,10-19,0.209431
+Upper respiratory infections,F,20-29,0.207484
+Upper respiratory infections,F,30-39,0.188776
+Upper respiratory infections,F,40-49,0.193807
+Upper respiratory infections,F,5-9,0.234415
+Upper respiratory infections,F,50-59,0.188485
+Upper respiratory infections,F,60+,0.171593
+Upper respiratory infections,M,0-4,0.228035
+Upper respiratory infections,M,10-19,0.210711
+Upper respiratory infections,M,20-29,0.201845
+Upper respiratory infections,M,30-39,0.19862
+Upper respiratory infections,M,40-49,0.186977
+Upper respiratory infections,M,5-9,0.245833
+Upper respiratory infections,M,50-59,0.180885
+Upper respiratory infections,M,60+,0.190156
+Other disorders & symptoms of respiratory diseases,F,0-4,0.023564
 Other disorders & symptoms of respiratory diseases,F,10-19,0.0
 Other disorders & symptoms of respiratory diseases,F,20-29,0.0
 Other disorders & symptoms of respiratory diseases,F,30-39,0.0
 Other disorders & symptoms of respiratory diseases,F,40-49,0.0
-Other disorders & symptoms of respiratory diseases,F,5-9,0.008993
+Other disorders & symptoms of respiratory diseases,F,5-9,0.008996
 Other disorders & symptoms of respiratory diseases,F,50-59,0.0
 Other disorders & symptoms of respiratory diseases,F,60+,0.0
-Other disorders & symptoms of respiratory diseases,M,0-4,0.021891
+Other disorders & symptoms of respiratory diseases,M,0-4,0.022036
 Other disorders & symptoms of respiratory diseases,M,10-19,0.0
 Other disorders & symptoms of respiratory diseases,M,20-29,0.0
 Other disorders & symptoms of respiratory diseases,M,30-39,0.0
 Other disorders & symptoms of respiratory diseases,M,40-49,0.0
-Other disorders & symptoms of respiratory diseases,M,5-9,0.00896
+Other disorders & symptoms of respiratory diseases,M,5-9,0.008965
 Other disorders & symptoms of respiratory diseases,M,50-59,0.0
 Other disorders & symptoms of respiratory diseases,M,60+,0.0
 Disorders of the external ear,F,0-4,0.0
@@ -242,21 +242,21 @@ Other disorders and symptoms of cardiovascular system,M,60+,0.0
 Other arthropathies,F,0-4,0.0
 Other arthropathies,F,10-19,0.0
 Other arthropathies,F,20-29,0.0
-Other arthropathies,F,30-39,0.003107
-Other arthropathies,F,40-49,0.006159
+Other arthropathies,F,30-39,0.002329
+Other arthropathies,F,40-49,0.005854
 Other arthropathies,F,5-9,0.0
-Other arthropathies,F,50-59,0.005152
-Other arthropathies,F,60+,0.001039
+Other arthropathies,F,50-59,0.005758
+Other arthropathies,F,60+,0.001569
 Other arthropathies,M,0-4,0.0
 Other arthropathies,M,10-19,0.0
 Other arthropathies,M,20-29,0.0
-Other arthropathies,M,30-39,0.002091
-Other arthropathies,M,40-49,0.005672
+Other arthropathies,M,30-39,0.002927
+Other arthropathies,M,40-49,0.005675
 Other arthropathies,M,5-9,0.0
-Other arthropathies,M,50-59,0.007058
-Other arthropathies,M,60+,0.001231
+Other arthropathies,M,50-59,0.007377
+Other arthropathies,M,60+,0.001223
 Dorsopathies (Disorders of the spine and back),F,0-4,0.0
-Dorsopathies (Disorders of the spine and back),F,10-19,0.035
+Dorsopathies (Disorders of the spine and back),F,10-19,0.030024
 Dorsopathies (Disorders of the spine and back),F,20-29,0.0
 Dorsopathies (Disorders of the spine and back),F,30-39,0.0
 Dorsopathies (Disorders of the spine and back),F,40-49,0.0
@@ -264,7 +264,7 @@ Dorsopathies (Disorders of the spine and back),F,5-9,0.0
 Dorsopathies (Disorders of the spine and back),F,50-59,0.0
 Dorsopathies (Disorders of the spine and back),F,60+,0.0
 Dorsopathies (Disorders of the spine and back),M,0-4,0.0
-Dorsopathies (Disorders of the spine and back),M,10-19,0.031692
+Dorsopathies (Disorders of the spine and back),M,10-19,0.035119
 Dorsopathies (Disorders of the spine and back),M,20-29,0.0
 Dorsopathies (Disorders of the spine and back),M,30-39,0.0
 Dorsopathies (Disorders of the spine and back),M,40-49,0.0
@@ -280,7 +280,7 @@ Other disorders & symptoms of Musculo-Skeletal system,F,5-9,0.0
 Other disorders & symptoms of Musculo-Skeletal system,F,50-59,0.0
 Other disorders & symptoms of Musculo-Skeletal system,F,60+,0.0
 Other disorders & symptoms of Musculo-Skeletal system,M,0-4,0.0
-Other disorders & symptoms of Musculo-Skeletal system,M,10-19,0.002395
+Other disorders & symptoms of Musculo-Skeletal system,M,10-19,0.002315
 Other disorders & symptoms of Musculo-Skeletal system,M,20-29,0.0
 Other disorders & symptoms of Musculo-Skeletal system,M,30-39,0.0
 Other disorders & symptoms of Musculo-Skeletal system,M,40-49,0.0
@@ -304,37 +304,37 @@ Other disorders & symptoms of Musculo-Skeletal system,M,60+,0.0
 "Meningitis, encephalitis & myelitis",M,50-59,0.0
 "Meningitis, encephalitis & myelitis",M,60+,0.0
 Other Mental or behavioural problems,F,0-4,0.0
-Other Mental or behavioural problems,F,10-19,0.002774
-Other Mental or behavioural problems,F,20-29,0.002317
-Other Mental or behavioural problems,F,30-39,0.001775
-Other Mental or behavioural problems,F,40-49,0.003695
+Other Mental or behavioural problems,F,10-19,0.002529
+Other Mental or behavioural problems,F,20-29,0.002549
+Other Mental or behavioural problems,F,30-39,0.002107
+Other Mental or behavioural problems,F,40-49,0.003081
 Other Mental or behavioural problems,F,5-9,0.0
-Other Mental or behavioural problems,F,50-59,0.006364
-Other Mental or behavioural problems,F,60+,0.005456
+Other Mental or behavioural problems,F,50-59,0.002424
+Other Mental or behavioural problems,F,60+,0.003139
 Other Mental or behavioural problems,M,0-4,0.0
-Other Mental or behavioural problems,M,10-19,0.001277
-Other Mental or behavioural problems,M,20-29,0.001238
-Other Mental or behavioural problems,M,30-39,0.00115
-Other Mental or behavioural problems,M,40-49,0.002687
+Other Mental or behavioural problems,M,10-19,0.000798
+Other Mental or behavioural problems,M,20-29,0.0009
+Other Mental or behavioural problems,M,30-39,0.001568
+Other Mental or behavioural problems,M,40-49,0.00224
 Other Mental or behavioural problems,M,5-9,0.0
-Other Mental or behavioural problems,M,50-59,0.003529
-Other Mental or behavioural problems,M,60+,0.002155
+Other Mental or behavioural problems,M,50-59,0.002245
+Other Mental or behavioural problems,M,60+,0.002446
 Other disorders & symptoms of the urinary system,F,0-4,0.0
-Other disorders & symptoms of the urinary system,F,10-19,0.056865
-Other disorders & symptoms of the urinary system,F,20-29,0.037998
-Other disorders & symptoms of the urinary system,F,30-39,0.007989
-Other disorders & symptoms of the urinary system,F,40-49,0.001848
+Other disorders & symptoms of the urinary system,F,10-19,0.057926
+Other disorders & symptoms of the urinary system,F,20-29,0.037651
+Other disorders & symptoms of the urinary system,F,30-39,0.008651
+Other disorders & symptoms of the urinary system,F,40-49,0.002773
 Other disorders & symptoms of the urinary system,F,5-9,0.0
 Other disorders & symptoms of the urinary system,F,50-59,0.000909
-Other disorders & symptoms of the urinary system,F,60+,0.00052
+Other disorders & symptoms of the urinary system,F,60+,0.0
 Other disorders & symptoms of the urinary system,M,0-4,0.0
-Other disorders & symptoms of the urinary system,M,10-19,0.001357
-Other disorders & symptoms of the urinary system,M,20-29,0.004839
-Other disorders & symptoms of the urinary system,M,30-39,0.00669
-Other disorders & symptoms of the urinary system,M,40-49,0.00791
+Other disorders & symptoms of the urinary system,M,10-19,0.001277
+Other disorders & symptoms of the urinary system,M,20-29,0.006301
+Other disorders & symptoms of the urinary system,M,30-39,0.007527
+Other disorders & symptoms of the urinary system,M,40-49,0.010006
 Other disorders & symptoms of the urinary system,M,5-9,0.0
-Other disorders & symptoms of the urinary system,M,50-59,0.014116
-Other disorders & symptoms of the urinary system,M,60+,0.016005
+Other disorders & symptoms of the urinary system,M,50-59,0.010263
+Other disorders & symptoms of the urinary system,M,60+,0.020483
 "Calculus of Kidney, ureters & lower urinary tract",F,0-4,0.0
 "Calculus of Kidney, ureters & lower urinary tract",F,10-19,0.0
 "Calculus of Kidney, ureters & lower urinary tract",F,20-29,0.0
@@ -415,18 +415,18 @@ Infections of the skin & subcutaneous tissues,M,40-49,0.0
 Infections of the skin & subcutaneous tissues,M,5-9,0.0
 Infections of the skin & subcutaneous tissues,M,50-59,0.0
 Infections of the skin & subcutaneous tissues,M,60+,0.0
-"Dermatitis, eczema, urticaria, pruritus & related conditions",F,0-4,0.009748
+"Dermatitis, eczema, urticaria, pruritus & related conditions",F,0-4,0.009745
 "Dermatitis, eczema, urticaria, pruritus & related conditions",F,10-19,0.000245
 "Dermatitis, eczema, urticaria, pruritus & related conditions",F,20-29,0.002201
-"Dermatitis, eczema, urticaria, pruritus & related conditions",F,30-39,0.001775
+"Dermatitis, eczema, urticaria, pruritus & related conditions",F,30-39,0.001664
 "Dermatitis, eczema, urticaria, pruritus & related conditions",F,40-49,0.0
 "Dermatitis, eczema, urticaria, pruritus & related conditions",F,5-9,0.000887
 "Dermatitis, eczema, urticaria, pruritus & related conditions",F,50-59,0.0
 "Dermatitis, eczema, urticaria, pruritus & related conditions",F,60+,0.0
-"Dermatitis, eczema, urticaria, pruritus & related conditions",M,0-4,0.010377
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,0-4,0.010378
 "Dermatitis, eczema, urticaria, pruritus & related conditions",M,10-19,0.00016
-"Dermatitis, eczema, urticaria, pruritus & related conditions",M,20-29,0.001801
-"Dermatitis, eczema, urticaria, pruritus & related conditions",M,30-39,0.001045
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,20-29,0.001688
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,30-39,0.00115
 "Dermatitis, eczema, urticaria, pruritus & related conditions",M,40-49,0.0
 "Dermatitis, eczema, urticaria, pruritus & related conditions",M,5-9,0.00101
 "Dermatitis, eczema, urticaria, pruritus & related conditions",M,50-59,0.0
@@ -463,20 +463,20 @@ Other disorders & symptoms of skin & subcutaneous tissues,M,40-49,0.0
 Other disorders & symptoms of skin & subcutaneous tissues,M,5-9,0.0
 Other disorders & symptoms of skin & subcutaneous tissues,M,50-59,0.0
 Other disorders & symptoms of skin & subcutaneous tissues,M,60+,0.0
-Other & Unspecified Effects of External Causes,F,0-4,0.016878
-Other & Unspecified Effects of External Causes,F,10-19,0.002692
+Other & Unspecified Effects of External Causes,F,0-4,0.016582
+Other & Unspecified Effects of External Causes,F,10-19,0.0031
 Other & Unspecified Effects of External Causes,F,20-29,0.0
 Other & Unspecified Effects of External Causes,F,30-39,0.0
 Other & Unspecified Effects of External Causes,F,40-49,0.0
-Other & Unspecified Effects of External Causes,F,5-9,0.004307
+Other & Unspecified Effects of External Causes,F,5-9,0.003294
 Other & Unspecified Effects of External Causes,F,50-59,0.0
 Other & Unspecified Effects of External Causes,F,60+,0.0
-Other & Unspecified Effects of External Causes,M,0-4,0.014499
-Other & Unspecified Effects of External Causes,M,10-19,0.002954
+Other & Unspecified Effects of External Causes,M,0-4,0.01507
+Other & Unspecified Effects of External Causes,M,10-19,0.002634
 Other & Unspecified Effects of External Causes,M,20-29,0.0
 Other & Unspecified Effects of External Causes,M,30-39,0.0
 Other & Unspecified Effects of External Causes,M,40-49,0.0
-Other & Unspecified Effects of External Causes,M,5-9,0.003912
+Other & Unspecified Effects of External Causes,M,5-9,0.004798
 Other & Unspecified Effects of External Causes,M,50-59,0.0
 Other & Unspecified Effects of External Causes,M,60+,0.0
 Other Morbidity for Communicable Disease not mention before,F,0-4,0.0

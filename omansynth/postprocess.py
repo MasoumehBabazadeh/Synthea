@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import csv
 import json
+from datetime import datetime
+import tempfile
 from pathlib import Path
 
 import pandas as pd
@@ -107,6 +109,44 @@ def ground_truth_long(csv_dir: Path) -> None:
     out["UNDIAGNOSED"] = out["TRUE_STATUS"] & ~out["RECORDED_IN_EHR"]
     out.sort_values(["CONDITION", "PATIENT"]).to_csv(csv_dir / "ground_truth_conditions.csv",
                                                       index=False)
+
+
+def separate_future_scores(csv_dir: Path, reference_date: str) -> int:
+    """Keep birthday-dated annual scores outside the visible record until due.
+
+    Synthea CSVExporter checks the wall clock instead of the simulation cutoff.
+    Only undated-by-encounter annual burden rows are eligible for separation.
+    The original rows remain available for inspection alongside the audit.
+    """
+    cutoff = datetime.strptime(reference_date, "%Y%m%d").date().isoformat()
+    with (csv_dir / "patients.csv").open(newline="") as f:
+        ends = {r["Id"]: min(cutoff, r["DEATHDATE"] or cutoff) for r in csv.DictReader(f)}
+    if cutoff.endswith("-12-31") and all(end == cutoff for end in ends.values()):
+        return 0
+    source = csv_dir / "observations.csv"
+    report = csv_dir.parent / "validation" / "excluded_annual_scores.csv"
+    count = 0
+    with tempfile.TemporaryDirectory(dir=csv_dir) as tmp:
+        visible, held = Path(tmp) / "visible", Path(tmp) / "held"
+        with source.open(newline="") as f, visible.open("w", newline="") as out, \
+                held.open("w", newline="") as extra:
+            reader = csv.DictReader(f)
+            keep = csv.DictWriter(out, fieldnames=reader.fieldnames)
+            defer = csv.DictWriter(extra, fieldnames=reader.fieldnames)
+            keep.writeheader()
+            defer.writeheader()
+            for r in reader:
+                if (not r["ENCOUNTER"] and r["CODE"] in {"QALY", "DALY", "QOLS"}
+                        and r["PATIENT"] in ends and r["DATE"][:10] > ends[r["PATIENT"]]):
+                    defer.writerow(r)
+                    count += 1
+                else:
+                    keep.writerow(r)
+        if count:
+            report.parent.mkdir(exist_ok=True)
+            held.replace(report)
+            visible.replace(source)
+    return count
 
 
 def finalize_csv(csv_dir: Path, cfg) -> None:
@@ -223,6 +263,8 @@ def module_referrals(csv_dir: Path, network_path: Path) -> int:
         "ORGANIZATION": pair["ORGANIZATION"].values, "REASONCODE": pair["REASONCODE"].values,
         "SERVICE": pair["Id"].map(svc).map(label).fillna("").values,
         "FIRST_VISIT": pair["Id"].values, "STATUS": "seen", "MISSED_COUNT": "0"})
+    rows["ORDER_KIND"] = ["follow_up" if a == b else "referral"
+                          for a, b in zip(rows["REFERRER"], rows["PROVIDER"])]
     pd.concat([old, rows[old.columns]], ignore_index=True).to_csv(path, index=False)
     return len(rows)
 

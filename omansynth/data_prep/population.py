@@ -3,7 +3,7 @@
 Method (documented in docs/METHODS.md section 2):
   1. Start from the official 2021 Omani population by 5-year group and sex
      (NCSI denominators published in the Oman Cancer Registry 2021, Table 1).
-  2. Expand to single years (uniform within group; 75+ spread over 75-94 with
+  2. Expand to single years (uniform within group; 75+ spread over 75-100 with
      geometric decline), age the cohort by 4 years (2021 -> 2025), and apply
      age-specific annual survival derived from 2025 Omani deaths by age
      (MOH Births & Deaths Facts 2025) divided by the 2021 population.
@@ -25,11 +25,12 @@ from ..paths import DATA_RAW, DATA_DERIVED
 GROUPS_5Y = ["0-4", "5-9", "10-14", "15-19", "20-24", "25-29", "30-34", "35-39",
              "40-44", "45-49", "50-54", "55-59", "60-64", "65-69", "70-74",
              "75-79", "80-84", "85+"]
+MAX_AGE = 100
+TAIL_RATIO = 0.88
 ANCHORS_2025 = {  # NCSI mid-2025 via MOH Health Facts 2025
-    (0, 4): 0.111, (5, 14): 0.367 - 0.111, (15, 49): 0.515, (50, 59): 0.057, (60, 110): 0.062,
+    (0, 4): 0.111, (5, 14): 0.367 - 0.111, (15, 49): 0.515, (50, 59): 0.057, (60, MAX_AGE): 0.062,
 }
 TOTAL_2025 = 3_039_349
-MAX_AGE = 100
 
 
 def _read(name):
@@ -44,8 +45,8 @@ def _expand_2021() -> dict[str, np.ndarray]:
         for sex, col in (("M", "male"), ("F", "female")):
             n = float(r[col])
             if g == "75+":
-                w = 0.88 ** np.arange(0, 26)           # 75..100 geometric decline
-                pop[sex][75:101] += n * w / w.sum()
+                w = TAIL_RATIO ** np.arange(MAX_AGE - 75 + 1)
+                pop[sex][75:] += n * w / w.sum()
             else:
                 lo, hi = (int(x) for x in g.split("-"))
                 pop[sex][lo:hi + 1] += n / (hi - lo + 1)

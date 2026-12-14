@@ -90,8 +90,14 @@ random stream and cannot change the simulated disease course.
      (`@specialist` in `encounters.csv`) go to the clinic that owns the diagnosis; the rule
      recorded is `referral`. [Use of services](UTILISATION.md) describes how many are referred.
    * Under-13s go to paediatrics or paediatric surgery instead of the adult medical and
-     general surgical clinics. Visits booked by a care pathway keep the pathway's specialty
-     (a child with sickle cell disease sees the haematologist).
+     general surgical clinics. Visits booked by a care pathway follow the same rule (a child
+     with sickle cell disease is booked with the paediatric clinic, and the visit carries the
+     paediatrician's title).
+   * Each care pathway names the specialty that heads it (`lead_specialty` in
+     `config/care_pathways.json`) and has a scheduled hospital visit with that specialist;
+     one pathway moves that assessment to adult services at 18 (`adult_visit`). The lead
+     table and `conditions.csv` name the same clinic for all but eight diagnoses, which
+     `tests/test_network.py` pins; see [care teams](CARE_TEAMS.md#clinical-responsibility-and-hospital-selection).
    * Clinics for women or for children are never given to other patients: an adult is seen
      by the adult service, and a shared laboratory code never sends a man to antenatal care.
 3. **Institution.** Choice is in proportion to the clinic's weight (beds for admissions)
@@ -132,15 +138,17 @@ after utilisation was fitted ([Use of services](UTILISATION.md)):
 
 | Comparison | Mismatch (half the summed absolute difference) | Before fitting |
 |---|---|---|
-| Visits by clinic type, Table 7-9 | 1.4 points | 27.2 |
-| Specialist clinics by specialty, Tables 7-16 to 7-19 | 8.2 points | 58.5 |
-| Hospitals vs centres, Table 7-1 | 1.6 points | 2.3 |
+| Visits by clinic type, Table 7-9 | 1.5 points | 27.2 |
+| Specialist clinics by specialty, Tables 7-16 to 7-19 | 8.5 points | 58.5 |
+| Hospitals vs centres, Table 7-1 | 1.8 points | 2.3 |
 
-Outpatient clinic visits per person were 5.08 (report: 5.1 per Omani). The remaining
-specialist difference is general medicine (28% simulated vs 30%), oncology (2.9% vs 0.6%),
-psychiatry, plastic and hand surgery (no visits), and clinics with visits in the cohort but
-no printed outpatient figure (haematology, chest medicine, rheumatology). Gynaecology clinics
-reach 56% of their reported visits.
+Outpatient clinic visits per person were 5.07 (report: 5.1 per Omani). The remaining
+specialist difference is oncology (2.6% simulated vs 0.6%), psychiatry (2.3% vs 4.2%),
+cardiology (0.6% vs 2.5% in this batch: the clinic depends on a few patients with heart
+failure, with 52 visits here, 310 per 10,000 people in the fitting cohorts and 174
+reported), plastic and hand surgery (almost no visits), and
+clinics with visits in the cohort but no printed outpatient figure (haematology, chest
+medicine, rheumatology). Gynaecology clinics reach 52% of their reported visits.
 
 The network sends each generated encounter to the right clinic; how many encounters of each
 kind exist is set by the disease modules and the fitted factors of

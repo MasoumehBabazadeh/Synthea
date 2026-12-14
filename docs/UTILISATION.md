@@ -58,6 +58,11 @@ Notes on the targets:
   cannot: their simulated referrals come from other parts of the model.
 * Children's surgical outpatients are counted with general surgery (not printed separately).
 * A clinic's referred patients are fitted first; its pathway patients take what is left.
+  Every care pathway has a scheduled assessment by the specialty that heads it
+  (`lead_specialty` in `config/care_pathways.json`: an internist for hypertension and
+  dyslipidaemia, an endocrinologist for obesity). `pathway_<clinic>` is the share of those
+  patients the clinic actually sees, so that common conditions do not fill the clinic beyond
+  the visits the report counts for it.
 * The referred share of a diagnosis is a clinical assumption (`refer`, default 10%). The fit
   scales the shares of a clinic's diagnoses by at most 3.5; a department whose printed
   referrals cannot be reached that way is left short. Without the limit the fit referred
@@ -130,7 +135,12 @@ row's `emergency` share, in accident and emergency. Per diagnosis the configurat
 * how long the problem stays open: 3, 6 or 9 days by default; `days` for longer ones (acne,
   kidney stone, haemorrhoids), closed by `oman_outpatient_course.json` with a weekly chance;
   `chronic` for those that stay (hearing loss, refractive error, hernia, irritable bowel
-  syndrome, allergic rhinitis, alopecia). An open problem does not start a second time.
+  syndrome, allergic rhinitis, alopecia). An open problem does not start a second time. The
+  same check keeps the module from taking over a record that another module opened for the
+  same code (a COVID-19 fever): the engine returns the open record instead of a new one, and
+  the module would close it on its own schedule, in rare cases before its start date. The
+  record quality screen found one such condition in 6,000 patients before the check covered
+  short problems too.
 * `refer`: the share of first visits that are referred (default 10%, D), scaled per clinic by
   the fitted `referral_<clinic>` and never above 90%.
 
@@ -187,154 +197,157 @@ Visits and events per person per year:
 
 | Item | Report, per Omani | Simulated | Simulated / report | Fitted |
 |---|---|---|---|---|
-| All clinic visits | 5.10 | 5.08 | 1.00 | yes |
-| General Practice Clinics | 3.02 | 3.02 | 1.00 | no |
-| Medical and Surgical Clinics | 0.701 | 0.754 | 1.08 | partly |
-| Child Health, Immunization and Paediatric Clinics | 0.543 | 0.520 | 0.96 | no |
-| Accident & Emergency Clinics | 0.331 | 0.326 | 0.98 | yes |
-| Ante & Post-Natal Clinics | 0.201 | 0.205 | 1.02 | no |
-| Dental Clinics | 0.172 | 0.167 | 0.97 | yes |
-| Gynaecology Clinics | 0.100 | 0.055 | 0.56 | partly |
-| Birth Spacing Clinics | 0.033 | 0.034 | 1.02 | yes |
-| Haemodialysis sessions | 0.126 | 0.123 | 0.98 | no |
-| Patients on haemodialysis per 100,000 | 89.5 | 100.0 | 1.12 | yes |
-| Visits for substance use | 0.0016 | 0.0040 | 2.50 | yes |
-| Haemodialysis sessions per patient per month | 11.8 | 10.3 | 0.87 | no |
+| All clinic visits | 5.10 | 5.07 | 0.99 | yes |
+| General Practice Clinics | 3.02 | 3.04 | 1.01 | no |
+| Medical and Surgical Clinics | 0.701 | 0.726 | 1.04 | partly |
+| Child Health, Immunization and Paediatric Clinics | 0.543 | 0.525 | 0.97 | no |
+| Accident & Emergency Clinics | 0.331 | 0.326 | 0.99 | yes |
+| Ante & Post-Natal Clinics | 0.201 | 0.206 | 1.03 | no |
+| Dental Clinics | 0.172 | 0.163 | 0.94 | yes |
+| Gynaecology Clinics | 0.100 | 0.052 | 0.52 | partly |
+| Birth Spacing Clinics | 0.033 | 0.037 | 1.12 | yes |
+| Haemodialysis sessions | 0.126 | 0.084 | 0.66 | no |
+| Patients on haemodialysis per 100,000 | 89.5 | 80.0 | 0.89 | yes |
+| Visits for substance use | 0.0016 | 0.0022 | 1.38 | yes |
+| Haemodialysis sessions per patient per month | 11.8 | 8.73 | 0.74 | no |
 
 Births (last five years of the cohort):
 
 | Item | Report, per Omani | Simulated | Simulated / report | Fitted |
 |---|---|---|---|---|
-| Births per 1,000 people | 20.8 | 22.1 | 1.06 | no |
-| Total fertility rate | 2.80 | 2.94 | 1.05 | no |
-| Deliveries in MOH institutions per 1,000 Omanis (all nationalities) | 17.0 | 22.1 | 1.30 | no |
-| Births per woman per year, mothers 15-19 | 0.0038 | 0.0020 | 0.53 | yes |
-| Births per woman per year, mothers 20-24 | 0.056 | 0.061 | 1.09 | yes |
-| Births per woman per year, mothers 25-29 | 0.149 | 0.144 | 0.97 | yes |
-| Births per woman per year, mothers 30-34 | 0.157 | 0.164 | 1.05 | yes |
-| Births per woman per year, mothers 35-39 | 0.127 | 0.134 | 1.06 | yes |
-| Births per woman per year, mothers 40-44 | 0.061 | 0.065 | 1.06 | yes |
-| Births per woman per year, mothers 45-49 | 0.0067 | 0.017 | 2.51 | yes |
+| Births per 1,000 people | 20.8 | 21.3 | 1.02 | no |
+| Total fertility rate | 2.80 | 2.81 | 1.00 | no |
+| Deliveries in MOH institutions per 1,000 Omanis (all nationalities) | 17.0 | 21.3 | 1.25 | no |
+| Births per woman per year, mothers 15-19 | 0.0038 | 0.0029 | 0.76 | yes |
+| Births per woman per year, mothers 20-24 | 0.056 | 0.056 | 0.99 | yes |
+| Births per woman per year, mothers 25-29 | 0.149 | 0.159 | 1.07 | yes |
+| Births per woman per year, mothers 30-34 | 0.157 | 0.158 | 1.01 | yes |
+| Births per woman per year, mothers 35-39 | 0.127 | 0.120 | 0.94 | yes |
+| Births per woman per year, mothers 40-44 | 0.061 | 0.057 | 0.93 | yes |
+| Births per woman per year, mothers 45-49 | 0.0067 | 0.0099 | 1.48 | yes |
 
 Referrals per person per year, by receiving department (Figure 7-12):
 
 | Department | Report, per Omani | Simulated | Simulated / report | Fitted |
 |---|---|---|---|---|
-| Ophthalmology | 0.037 | 0.017 | 0.45 | yes |
-| Orthopedics | 0.034 | 0.034 | 1.01 | yes |
-| General Medicine | 0.032 | 0.030 | 0.94 | yes |
-| ENT | 0.029 | 0.032 | 1.10 | yes |
-| General Surgery | 0.022 | 0.021 | 0.95 | yes |
-| Dermatology | 0.018 | 0.021 | 1.20 | yes |
+| Ophthalmology | 0.037 | 0.018 | 0.49 | yes |
+| Orthopedics | 0.034 | 0.033 | 0.99 | yes |
+| General Medicine | 0.032 | 0.035 | 1.10 | yes |
+| ENT | 0.029 | 0.029 | 1.01 | yes |
+| General Surgery | 0.022 | 0.020 | 0.94 | yes |
+| Dermatology | 0.018 | 0.018 | 1.04 | yes |
 
 Clinic visits per person by sex and age (Table 7-2), not fitted:
 
 | Sex, age | Report, per Omani | Simulated | Simulated / report | Fitted |
 |---|---|---|---|---|
-| F 0-4 | 6.90 | 6.29 | 0.91 | no |
-| F 15-59 | 6.00 | 5.74 | 0.96 | no |
-| F 5-14 | 3.20 | 4.20 | 1.31 | no |
-| F 60+ | 10.5 | 8.33 | 0.79 | no |
-| M 0-4 | 7.70 | 6.58 | 0.85 | no |
-| M 15-59 | 3.70 | 3.98 | 1.08 | no |
-| M 5-14 | 3.70 | 4.41 | 1.19 | no |
-| M 60+ | 9.90 | 7.85 | 0.79 | no |
+| F 0-4 | 6.90 | 6.23 | 0.90 | no |
+| F 15-59 | 6.00 | 5.76 | 0.96 | no |
+| F 5-14 | 3.20 | 4.25 | 1.33 | no |
+| F 60+ | 10.5 | 7.87 | 0.75 | no |
+| M 0-4 | 7.70 | 6.48 | 0.84 | no |
+| M 15-59 | 3.70 | 4.11 | 1.11 | no |
+| M 5-14 | 3.70 | 4.23 | 1.14 | no |
+| M 60+ | 9.90 | 7.25 | 0.73 | no |
 
 New outpatient episodes per person per year by group of conditions (Tables 9-3, 9-4; last three years):
 
 | Group | Report, per Omani | Simulated | Simulated / report | Fitted |
 |---|---|---|---|---|
-| Respiratory | 0.892 | 0.873 | 0.98 | yes |
-| Ear | 0.059 | 0.056 | 0.95 | yes |
-| Eye | 0.080 | 0.074 | 0.93 | yes |
-| Digestive | 0.351 | 0.339 | 0.96 | yes |
-| Circulatory symptoms | 0.023 | 0.020 | 0.89 | yes |
-| Musculoskeletal | 0.216 | 0.212 | 0.98 | yes |
-| Nervous and mental | 0.026 | 0.021 | 0.83 | yes |
-| Urinary | 0.045 | 0.049 | 1.08 | yes |
-| Female genital | 0.040 | 0.036 | 0.90 | yes |
-| Breast | 0.0048 | 0.0043 | 0.90 | yes |
-| Skin | 0.123 | 0.122 | 1.00 | yes |
-| External causes | 0.030 | 0.029 | 1.00 | yes |
-| Other communicable | 0.043 | 0.043 | 1.01 | yes |
-| Other and unspecified | 0.293 | 0.283 | 0.97 | yes |
-| Injuries | 0.049 | 0.046 | 0.95 | yes |
+| Respiratory | 0.892 | 0.871 | 0.98 | yes |
+| Ear | 0.059 | 0.058 | 0.99 | yes |
+| Eye | 0.080 | 0.077 | 0.97 | yes |
+| Digestive | 0.351 | 0.340 | 0.97 | yes |
+| Circulatory symptoms | 0.023 | 0.021 | 0.90 | yes |
+| Musculoskeletal | 0.216 | 0.210 | 0.97 | yes |
+| Nervous and mental | 0.026 | 0.022 | 0.86 | yes |
+| Urinary | 0.045 | 0.045 | 1.00 | yes |
+| Female genital | 0.040 | 0.037 | 0.92 | yes |
+| Breast | 0.0048 | 0.0042 | 0.88 | yes |
+| Skin | 0.123 | 0.125 | 1.02 | yes |
+| External causes | 0.030 | 0.028 | 0.96 | yes |
+| Other communicable | 0.043 | 0.043 | 1.00 | yes |
+| Other and unspecified | 0.293 | 0.285 | 0.97 | yes |
+| Injuries | 0.049 | 0.048 | 0.98 | yes |
 
 Rows produced by a disease module (not topped up; two have a fitted incidence):
 
 | Row of Tables 9-3, 9-4 | Report, per Omani | Simulated | Simulated / report | Fitted |
 |---|---|---|---|---|
-| Otitis media | 0.019 | 0.019 | 0.99 | yes |
-| Lower respiratory infections | 0.033 | 0.035 | 1.08 | yes |
-| Asthma | 0.018 | 0.0011 | 0.06 | no |
-| Oral Diseases | 0.049 | 0.167 | 3.43 | no |
-| Hypertension and hypertensive diseases | 0.017 | 0.0041 | 0.24 | no |
-| Diabetes & blood sugar related disorders | 0.027 | 0.015 | 0.55 | no |
-| Iron & other deficiency anaemias | 0.0060 | 0.017 | 2.77 | no |
-| Disorders of the thyroid and parathyroid glands | 0.011 | 0.0002 | 0.02 | no |
+| Otitis media | 0.019 | 0.019 | 1.00 | yes |
+| Lower respiratory infections | 0.033 | 0.032 | 0.99 | yes |
+| Asthma | 0.018 | 0.0009 | 0.05 | no |
+| Oral Diseases | 0.049 | 0.166 | 3.41 | no |
+| Hypertension and hypertensive diseases | 0.017 | 0.0058 | 0.33 | no |
+| Diabetes & blood sugar related disorders | 0.027 | 0.016 | 0.60 | no |
+| Iron & other deficiency anaemias | 0.0060 | 0.016 | 2.73 | no |
+| Disorders of the thyroid and parathyroid glands | 0.011 | 0.0001 | 0.01 | no |
 | Cataract | 0.0038 | 0.0000 | 0.00 | no |
-| Glaucoma | 0.0044 | 0.0001 | 0.02 | no |
-| Ischemic heart diseases | 0.0023 | 0.0018 | 0.78 | no |
-| Cerebrovascular diseases | 0.0012 | 0.0002 | 0.17 | no |
+| Glaucoma | 0.0044 | 0.0003 | 0.07 | no |
+| Ischemic heart diseases | 0.0023 | 0.0021 | 0.91 | no |
+| Cerebrovascular diseases | 0.0012 | 0.0001 | 0.08 | no |
 
 Shares (`validation/care_delivery.csv`), half the summed absolute difference from the report:
 
 | Comparison | Before any fitting | Now |
 |---|---|---|
-| Visits by clinic type, Table 7-9 | 27.2 points | 1.4 points |
-| Specialist clinics by specialty, Tables 7-16 to 7-19 | 58.5 points | 8.2 points |
-| Hospitals vs centres, Table 7-1 | 2.3 points | 1.6 points |
+| Visits by clinic type, Table 7-9 | 27.2 points | 1.5 points |
+| Specialist clinics by specialty, Tables 7-16 to 7-19 | 58.5 points | 8.5 points |
+| Hospitals vs centres, Table 7-1 | 2.3 points | 1.8 points |
 
 Plausibility checks on the same batch (`python scripts/plausibility_checks.py RUN_DIR`; an
 independent review had found these wrong in the earlier design):
 
 | Check | Result |
 |---|---|
-| Diagnoses of these modules outside their age range | 0 of 526,000 (the 174 such codes given to younger children were all recorded by the upstream COVID-19 module) |
+| Diagnoses of these modules outside their age range | 0 of 527,000 (the 192 such codes given to younger children were all recorded by the upstream COVID-19 module) |
 | Female-only diagnoses in males | 0 |
 | Menstrual diagnoses | ages 12.0 to 52.0 |
-| Long-term problems closed after the visit | 0 of 9,688 |
+| Long-term problems closed after the visit | 0 of 9,762 |
 | First visit of an added episode | general practice 86.4%, accident and emergency 13.5% |
-| Referred share by diagnosis (first specialist visits / first visits in 2025) | conjunctivitis 11%, tonsillitis 17%, abdominal pain 20%, indigestion 26%, low back pain 30%, menorrhagia 65%, meibomian cyst 68% |
-| Age of mother at delivery | mean 32.3; under 20: 1%, 20-29: 37%, 30-39: 52%, 40 and over: 10% |
-| Women 15-49 with an open hormonal contraceptive prescription | 17% |
-| Urgent-care visits | 0.05 per person; at most 7 for one patient (32 before) |
+| Referred share by diagnosis (first specialist visits / first visits in 2025) | conjunctivitis 10%, tonsillitis 16%, abdominal pain 22%, indigestion 28%, low back pain 27%, menorrhagia 55%, meibomian cyst 71% |
+| Age of mother at delivery | mean 31.9; under 20: 1%, 20-29: 40%, 30-39: 50%, 40 and over: 9% |
+| Women 15-49 with an open hormonal contraceptive prescription | 16% |
+| Urgent-care visits | 0.05 per person; at most 6 for one patient (32 before) |
+| Record quality screen (`validation/quality_summary.json`) | 0 errors in this batch and in the 20 fitting cohorts of 2,000 (40,000 patients) |
 
 What does not fit:
 
-* **Gynaecology clinics** reach 56% of the report. Forty per cent of gynaecological complaints
+* **Gynaecology clinics** reach 52% of the report. Forty per cent of gynaecological complaints
   are already referred; the cohort lacks the other work of these clinics (infertility, screening,
   follow-up after pregnancy loss).
-* **Ophthalmology referrals** reach 45% of Figure 7-12. Real referrals are mostly for
+* **Ophthalmology referrals** reach 49% of Figure 7-12. Real referrals are mostly for
   cataract, glaucoma, refraction and diabetic eye screening; in the simulation the yearly
   diabetic eye examination goes to the clinic without a referral record, and minor eye
   complaints are not referred to make up the number. Clinic visits match.
 * **General medicine clinics** get their volume from referred everyday problems (indigestion,
-  gastritis, chest pain, dizziness) with 4.4 visits per referral. In reality much of it is
+  gastritis, chest pain, dizziness) with 5.4 visits per referral. In reality much of it is
   follow-up of long-term disease. Counts match; the case mix of the clinic does not.
-* **Dialysis.** Patients receive 10.3 sessions a month in this batch (10.7 for those on
-  dialysis all year in the fitting cohorts) against 11.8. The engine works in weekly steps and lets a patient have one open visit: a routine
-  examination or a dental check-up blocks about two weeks of sessions, so every patient has
-  one or two such gaps a year and a few have many (75 sessions in the year for one of ten
-  patients here). Removing the gaps needs dialysis sessions generated in the Java extension.
-  The number of patients is set from six fitting rounds pooled (single rounds of 40,000
-  people have 27 to 47 patients).
+* **Dialysis.** Patients on dialysis for the whole year receive 11.0 sessions a month in
+  this batch and 10.7 in the fitting cohorts, against 11.8. The batch figure of the table
+  (8.7) counts all eight patients, three of whom started during the year. The engine works
+  in weekly steps and lets a patient have one open visit: a routine examination or a dental
+  check-up blocks about two weeks of sessions, so every patient has one or two such gaps a
+  year. Removing the gaps needs dialysis sessions generated in the Java extension. The
+  number of patients is set from the fitting rounds pooled (single rounds of 40,000 people
+  have 29 to 53 patients, the report implies 36); the fit of a single round is not used.
 * **Substance-use visits** are few (16 a year expected in 10,000 people) and come from a
-  handful of patients; this batch has 40. The factor is the pooled value of eight fitting
-  rounds (0.0107); the batch was run with 0.0171.
-* **Births to mothers aged 45-49** are two to three times the target and those to mothers of
-  15-19 uncertain: both are a few births. The age gate works at conception, so a woman who
+  handful of patients; this batch has 22. The factor is the pooled value of the fitting
+  rounds (0.0107).
+* **Births to mothers aged 45-49** are 1.5 times the target in this batch and those to mothers
+  of 15-19 three quarters of it: both are a few births and change from batch to batch. The age gate works at conception, so a woman who
   conceives at 44 delivers at 45.
-* **Small specialist clinics.** Oncology has 2.9% of specialist visits against 0.6% reported
-  and cardiology 1.9% against 2.5%, both with the pathway share at its lower limit;
-  psychiatry 3.1% against 4.2%. Plastic and hand surgery have no visits: no module produces
-  their conditions. Haematology, chest medicine and rheumatology have visits and no printed
-  figure to compare with.
-* **Visits by age** (Table 7-2, not fitted): children of 5-14 have 19 to 31% too many visits,
-  people of 60 and over 21% too few, under-fives 9 to 15% too few.
+* **Small specialist clinics.** Oncology has 2.6% of specialist visits against 0.6% reported,
+  with the pathway share at its lower limit; psychiatry 2.3% against 4.2%. Cardiology
+  depends on a few patients with heart failure who attend often: 52 visits in this batch,
+  310 per 10,000 people in the fitting cohorts, 174 reported. Plastic and hand surgery
+  have almost no visits: no module produces their conditions. Haematology, chest medicine
+  and rheumatology have visits and no printed figure to compare with.
+* **Visits by age** (Table 7-2, not fitted): children of 5-14 have 14 to 33% too many visits,
+  people of 60 and over 25 to 27% too few, under-fives 10 to 16% too few.
 * **Disease-module rows.** Oral diseases are 3.4 times the report's new episodes: every dental
   visit records a new diagnosis, while the report's dental clinic visits (fitted) are 3.5
-  times its oral episodes. Anaemias are 2.8 times. Asthma, hypertension, diabetes, thyroid
+  times its oral episodes. Anaemias are 2.7 times. Asthma, hypertension, diabetes, thyroid
   disease, cataract and glaucoma are far below: the simulation records a long-term disease
   once in a lifetime, the report counts new episodes each year.
 * **Referrals at the end of the simulation.** A referral whose first specialist visit would

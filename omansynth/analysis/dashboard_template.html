@@ -152,6 +152,12 @@ section,#benchmark{scroll-margin-top:65px}
   <button id="theme">Theme</button>
 </nav>
 <main>
+<aside class="card" style="margin:12px 0;border-left:4px solid var(--warn);line-height:1.55">
+  <strong>Simulation for technical evaluation</strong>
+  <div>Care assignments are modeled. The encounter clinician may differ from the prescriber or laboratory performer.
+  Claim amounts use model units and cannot estimate household spending in OMR.</div>
+  <div id="qualityNote" style="color:var(--warn)"></div>
+</aside>
 <section id="care" hidden>
   <div class="ctTop">
     <div><h2>Care pathways</h2><p class="lead">Follow a referral from diagnosis to a completed visit or a missed appointment.</p></div>
@@ -179,7 +185,7 @@ section,#benchmark{scroll-margin-top:65px}
     <p class="note">The comparisons below stay fixed when you filter the visit history. The national outpatient figure covers Omani nationals in ministry clinics.</p>
     <div id="ctRefs" class="tw"></div>
     <p class="note" id="ctStaff"></p>
-    <p class="note">Sources include the <a href="https://www.moh.gov.om/media/m00nvdlk/annual-health-report-2024.pdf">2024 Ministry of Health report</a> (tables 4-6 and 7-8) and the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8375741/">Royal Hospital appointment study</a> (2014–18). Primary care attendance uses the hospital average as a proxy. Individual service intervals and dietitian coverage remain scenario choices.</p>
+    <p class="note">Oman MOH Annual Health Report, tables 4-6 and 7-8. The comparison uses the 2025 report for 2025 onward and the 2024 report for earlier years. The outpatient reference applies to Omani nationals. Attendance uses the <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8375741/">Royal Hospital appointment study</a> (2014–18) as a proxy. Physician assignments and visit schedules are simulated.</p>
     <details><summary id="ctEngine"></summary><div id="ctHashes"></div></details>
   </div>
 </section>
@@ -234,7 +240,7 @@ section,#benchmark{scroll-margin-top:65px}
   <div class="grid g2" id="dispanels"></div>
   <div class="card" style="margin-top:16px">
     <div class="head"><div><h3>Full table: adult prevalence by sex and age band</h3>
-      <div class="note">% of the denominator. Age-band cells are shaded by value within each row. "Active" means no stop date on the condition.</div></div>
+      <div class="note">% of the denominator. Age-band cells are shaded by value within each row. Active conditions had no stop by the end of the reference day.</div></div>
       <div><label class="muted" style="font-size:12px">Age bands for&nbsp;</label><select id="bandsex"><option value="T">Both sexes</option><option value="M">Men</option><option value="F">Women</option></select></div></div>
     <div class="tw" id="distable"></div>
   </div>
@@ -486,7 +492,7 @@ function dotplot(W, rows, labelW = 210){
       trow("Prevalence", `${pct(r.prevalence)} <span class="ci">(${pct(r.ci_low)}–${pct(r.ci_high)})</span>`) +
       trow("Cases / denominator", `${num(r.n_cases)} / ${num(r.n_denominator)}`) +
       (r.M != null ? trow("Men", pct(r.M)) : "") + (r.F != null ? trow("Women", pct(r.F)) : "") +
-      (r.active_prevalence != null ? trow("Active (no stop date)", pct(r.active_prevalence)) : ""))}/>`;
+      (r.active_prevalence != null ? trow("Active on reference date", pct(r.active_prevalence)) : ""))}/>`;
   });
   return s + `<line class="ax" x1="${labelW}" x2="${labelW}" y1="${padT}" y2="${H - padB}"/></svg>`;
 }
@@ -523,13 +529,24 @@ function renderAll(){
 
 function init(){
   const m = D.meta, k = D.demographics.kpis;
-  $("#meta").innerHTML = `Reference date <b>${m.reference_date}</b> · ${num(k.living)} living patients · ${num(k.adults)} adults · source <code>${esc(m.source)}</code> · generated ${m.generated}`;
+  $("#meta").innerHTML = `Reference date <b>${m.reference_date}</b> · ${num(k.living)} living ${k.living===1?"patient":"patients"} · ${num(k.adults)} ${k.adults===1?"adult":"adults"} · source <code>${esc(m.source)}</code> · generated ${m.generated}`;
   $("#foot").innerHTML = `Adults = ${esc(m.adult_definition)}. Prevalence = ${esc(m.prevalence_definition)}. 95% intervals are Wilson score intervals for a binomial proportion and do not include between-run variance; generate several seeds to see that.`;
+  const screen = D.measured.hba1c_screen;
+  if (screen.flagged) {
+    $("#qualityNote").textContent = "Review required. " + num(screen.flagged) + " of " +
+      num(screen.readings) + " HbA1c results failed the 3–20% model check in " + num(screen.patients) +
+      (screen.patients===1 ? " patient." : " patients.") + " Raw records retain these values. Avoid clinical glucose-control evaluation.";
+  }
+  if (D.quality?.errors || D.quality?.review) {
+    $("#qualityNote").textContent += " CSV audit found " + num(D.quality.errors) +
+      " errors and " + num(D.quality.review) +
+      " review flags. Check validation/quality_issues.csv before using encounter links or measurements.";
+  }
   const tiles = [
     [num(k.living), "Living patients"], [num(k.deceased_in_file), "Deceased (in file)"],
-    [pct(k.male_pct), `Male · ${k.sex_ratio_m_per_100f} M per 100 F`], [k.median_age, `Median age (mean ${k.mean_age})`],
+    [pct(k.male_pct), `Male · ${k.sex_ratio_m_per_100f ?? "–"} M per 100 F`], [k.median_age, `Median age (mean ${k.mean_age})`],
     [pct(k.under5_pct), "Aged under 5"], [pct(k.under15_pct), "Aged under 15"], [pct(k.age60plus_pct), "Aged 60+"],
-    [k.dependency_ratio, "Dependency ratio (<15 & 65+ per 100 aged 15–64)"], [pct(k.omani_pct), "Omani nationals"],
+    [k.dependency_ratio ?? "–", "Dependency ratio (<15 & 65+ per 100 aged 15–64)"], [pct(k.omani_pct), "Omani nationals"],
     [num(D.utilisation.per_person_year), "Encounters per person, last 12 months"]];
   $("#kpis").innerHTML = tiles.map(([v, l]) => `<div class="kpi"><div class="v">${v}</div><div class="l">${esc(l)}</div></div>`).join("");
 
@@ -645,7 +662,11 @@ function contribRows(r){
     return o;
   });
   const sum = {};
-  for (const sx of sexes) sum[sx] = rows.reduce((t, o) => t + (o[`c_${sx}`] || 0), 0);
+  for (const sx of sexes) {
+    const complete = rows.some(o => o[`c_${sx}`] != null)
+      && rows.every(o => !o[`n_${sx}`] || o[`c_${sx}`] != null);
+    sum[sx] = complete ? rows.reduce((t,o) => t + (o[`c_${sx}`] || 0), 0) : null;
+  }
   return {rows, sexes, sum, only};
 }
 function renderContrib(r, t){
@@ -653,7 +674,8 @@ function renderContrib(r, t){
   const SX = {T: "Both sexes", M: "Men", F: "Women"};
   $("#contribtitle").textContent = `${r.label}: prevalence × share of adult population, by age band`;
   $("#contribnote").innerHTML = `Contribution = band prevalence × band share of ${only ? (only === "F" ? "adult women" : "adult men") : "adults (same sex for the sex columns)"}. ` +
-    `The contributions add up to the overall adult prevalence` + (t === "m" ? `. For a measured indicator the prevalence uses measured adults, so the sum is that prevalence re-weighted to the whole adult age structure` : "") + `.`;
+    (t === "m" ? "The total weights measured prevalence by the whole adult age structure. A missing measurement band prevents a total." :
+      "Contributions sum to the adult prevalence apart from rounding. A dash indicates insufficient data.");
   const el = $("#contrib"), W = el.clientWidth || 800;
   const pctpp = v => v == null ? "–" : v.toFixed(2) + " pp";
   if (contribMode === "chart") {
@@ -661,7 +683,7 @@ function renderContrib(r, t){
     el.innerHTML = legend(series.map(s => ({n: s.n, c: s.cls === "fm" ? "--m" : "--f"}))) +
       vbars(W, rows, series, {H: 240, unit: " pp", fmt: pctpp, tipFn: o => `<b>Age ${o.band}</b>` + sexes.map(sx =>
         trow(SX[sx], `${pct(o[`prev_${sx}`])} × ${pct(o[`share_${sx}`])} = ${pctpp(o[`c_${sx}`])}`)).join("")}) +
-      `<div class="note">Bars are in percentage points of the adult population. Totals: ${sexes.map(sx => `${SX[sx]} ${sum[sx].toFixed(2)}%`).join(" · ")}</div>`;
+      `<div class="note">Bars are in percentage points of the adult population. Totals: ${sexes.map(sx => `${SX[sx]} ${pct(sum[sx])}`).join(" · ")}</div>`;
     return;
   }
   let h = `<div class="tw small"><table><thead><tr><th rowspan="2">Age band</th><th rowspan="2">Share of all patients</th>` +
@@ -674,7 +696,7 @@ function renderContrib(r, t){
     h += `</tr>`;
   }
   h += `<tr><td><b>Total (sum)</b></td><td class="muted">${pct(rows.reduce((t, o) => t + (o.share_pop || 0), 0))}</td>`;
-  for (const sx of sexes) h += `<td style="border-left:1px solid var(--grid)"></td><td class="muted">100%</td><td><b>${sum[sx].toFixed(2)}%</b></td>`;
+  for (const sx of sexes) h += `<td style="border-left:1px solid var(--grid)"></td><td class="muted">${rows.some(o=>o[`n_${sx}`])?"100%":"–"}</td><td><b>${pct(sum[sx])}</b></td>`;
   h += `</tr></tbody></table></div>`;
   h += `<div class="note" style="margin-top:6px">Reported overall adult prevalence: ${pct(r.prevalence)}${r.M != null && !only ? ` (men ${pct(r.M)}, women ${pct(r.F)})` : ""}. "Share of all patients" is that band's share of all living patients, children included, for reference.</div>`;
   el.innerHTML = h;
@@ -682,6 +704,10 @@ function renderContrib(r, t){
 /* ---------- measured ---------- */
 function buildMeasured(){
   const M = D.measured;
+  if (M.flagged_hba1c) {
+    $("#meas .lead").textContent += " The HbA1c estimates exclude " + num(M.flagged_hba1c) +
+      " adults whose latest result failed the 3–20% model check. Review values and units before using HbA1c.";
+  }
   card(document.querySelector('[data-chart="meas"]'), {title: "Risk-factor prevalence", note: "Adults, most recent value",
     legendHtml: DOTLEG, draw: W => dotplot(W, M.rows.map(r => ({...r, population: `${num(r.n_measured)} adults measured (${pct(r.coverage_pct)} coverage)`, n_cases: Math.round((r.prevalence || 0) * r.n_measured / 100), n_denominator: r.n_measured, active_prevalence: null})), Math.min(260, W * 0.5)),
     table: () => ({cols: ["Indicator", "Measured", "Coverage", "Prevalence", "95% CI", "Men", "Women", ...BANDS], rows: M.rows.map(r => [esc(r.label), num(r.n_measured), pct(r.coverage_pct), pct(r.prevalence), `${pct(r.ci_low)}–${pct(r.ci_high)}`, pct(r.M), pct(r.F), ...BANDS.map(b => pct(r[`${b}|T`]))])})});
@@ -702,7 +728,7 @@ function buildMeasured(){
 /* ---------- truth ---------- */
 function buildTruth(){
   const el = document.querySelector('[data-chart="truth"]');
-  if (!D.truth.length) { el.innerHTML = `<div class="muted">ground_truth_attributes.csv not found in this output; enable <code>ground_truth</code> in the pipeline to see it.</div>`; return; }
+  if (!D.truth.length) { el.innerHTML = `<div class="muted">Ground truth is unavailable for this date. Use the simulation reference date and an export with <code>ground_truth</code> enabled.</div>`; return; }
   const rows = [...D.truth].sort((a, b) => b.true_prevalence - a.true_prevalence);
   card(el, {title: "Adults 18+: recorded vs undiagnosed", note: "Full bar = true prevalence",
     legendHtml: legend([{n: "Has condition, diagnosis recorded", c: "--dx"}, {n: "Has condition, undiagnosed", c: "--undx"}]),
@@ -776,10 +802,11 @@ function renderCare(c) {
     ]).sort((a,b) => b.date.localeCompare(a.date));
     $("#ctProfile").textContent = mine.length ? patient.value + " · " + unique(mine.map(o=>o.team)).length + " team(s)" : "No matching appointments or orders.";
     $("#ctHistory").innerHTML = events.map(({o,v,date,referral}) => {
-      let title = referral ? "Referral · " + o.role : v ? o.role : "Missed · " + o.role;
-      const detail = referral ? [o.referrer && "Referred by " + o.referrer, o.service] :
+      const kind = o.kind === "follow_up" ? "Follow-up" : o.kind === "referral" ? "Referral" : "Order";
+      let title = referral ? kind + " · " + o.role : v ? o.role : "Missed · " + o.role;
+      const detail = referral ? [o.referrer && "Ordered by " + o.referrer, o.service] :
         [o.name, o.facility, o.service];
-      const billing = v ? [...v.labs, v.cost == null ? "" : "Claim cost " + v.cost.toFixed(2),
+      const billing = v ? [...v.labs, v.cost == null ? "" : "Claim in model units " + v.cost.toFixed(2),
         v.claims == null ? "" : num(v.claims) + " claim(s)"] : [];
       return '<article class="' + (!v && !referral ? "miss" : "") + '"><time>' + esc(date)
         + '</time><b>' + esc(title) + '</b><small>' + esc(detail.filter(Boolean).join(" · "))
@@ -811,8 +838,8 @@ function renderCare(c) {
     const cards = [
       [num(visits.length),"Completed visits"], [num(missed),"Missed attempts"],
       [rate(visits.length, visits.length+missed),"Attendance"],
-      [num(ordered.length),"Referrals ordered"], [num(pending),"Still awaiting first visit"],
-      [num(unique(shown.map(o=>o.team)).length),"Teams with referrals"],
+      [num(ordered.length),"Orders incl. follow-ups"], [num(pending),"Still awaiting first visit"],
+      [num(unique(shown.map(o=>o.team)).length),"Teams with orders"],
       [num(unique(shown.filter(o=>o.visits.length).map(o=>o.provider)).length),"Clinicians seen"],
       [costs.length && costs.length === visits.length ? num(Math.round(total(costs,v=>v.cost))) : "–","Claim cost · model units"]
     ];
@@ -839,7 +866,7 @@ function renderCare(c) {
   ];
   $("#ctRefs").innerHTML = "<table><thead><tr><th>Measure</th><th>Simulation</th><th>Reference</th><th>Difference</th><th>Scope</th></tr></thead><tbody>"
     + compare.map(([label,x,target,note])=>"<tr><td>"+label+"</td><td><b>"+(x==null?"–":x.toFixed(2))+"</b></td><td>"
-      +target.toFixed(2)+"</td><td>"+(x==null?"–":(x>target?"+":"")+(x-target).toFixed(2))+"</td><td>"+esc(note)+"</td></tr>").join("")+"</tbody></table>";
+      +(target==null?"Citizen cohort only":target.toFixed(2))+"</td><td>"+(x==null||target==null?"–":(x>target?"+":"")+(x-target).toFixed(2))+"</td><td>"+esc(note)+"</td></tr>").join("")+"</tbody></table>";
   $("#ctStaff").textContent = r.sites ? [num(r.sites)+" facilities",num(r.gp)+" GPs",num(r.specialists)+" specialists",num(r.nurses)+" nursing staff",num(r.dietitians)+" dietitians"].join(" · ") : "Network roster unavailable.";
   $("#ctEngine").textContent = !e.sha256 ? "Engine information unavailable" :
     e.matches_reference ? "Engine matches the repository checksum" : "Engine differs from the reference build · show checksums";
@@ -851,7 +878,7 @@ function inventory(l){
   if (!l) return;
   $("#localization").hidden = $("#loLink").hidden = false;
   $("#loText").textContent = (l.profile === "tietai" ? "TIET-AI" : "Synthea") +
-    " preferred for shared definitions · " + l.scope.replace("_"," ") + " · " + num(l.n) +
+    " preferred for shared definitions · " + ({omani:"Omani nationals", non_omani:"Non-Omani residents", total:"All residents"}[l.scope] || l.scope) + " · " + num(l.n) +
     " living patients. Availability of a module does not imply national validation.";
   const cards=[[l.modules.length,"Inventory entries"],[l.actions.disable||0,"Disabled"],
     [l.observed_codes,"Codes recorded"],[l.route_codes,"Codes with referral rules"],
@@ -859,7 +886,7 @@ function inventory(l){
   $("#loCards").innerHTML=cards.map(([n,k])=>'<div class="kpi"><div class="v">'+num(n)+'</div><div class="l">'+k+'</div></div>').join("");
   if(l.fit){
     $("#loTarget").hidden=false;
-    $("#loScore").textContent=l.fit.weighted_mean_abs_error_pp.toFixed(2)+" percentage points of weighted mean absolute error across "+num(l.fit.n_comparisons)+" comparisons";
+    $("#loScore").textContent=l.fit.weighted_mean_abs_error_pp.toFixed(2)+" percentage points of weighted mean absolute error across "+num(l.fit.n_comparisons)+" citizen target comparisons. Small samples can produce large differences.";
     $("#loDiff").innerHTML="<table><thead><tr><th>Indicator</th><th>Sex</th><th>Age</th><th>Eligible</th><th>Simulated</th><th>Reference</th><th>Gap (pp)</th><th>Source</th></tr></thead><tbody>"+
       l.targets.map(r=>"<tr>"+[r.indicator.replaceAll("_"," "),r.sex,r.age_group,num(r.n),pct(r.simulated),pct(r.target),(r.simulated-r.target).toFixed(2),r.source||"—"]
         .map((c,i)=>'<td class="'+(i===7?'lbl':'')+'">'+esc(c)+'</td>').join("")+"</tr>").join("")+"</tbody></table>";

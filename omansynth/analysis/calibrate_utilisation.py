@@ -46,10 +46,34 @@ REFERRAL_MAX = 3.5
 
 
 def _cohort(cfg) -> str:
+    from ..paths import ROOT
     from ..pipeline import run  # local import to avoid a cycle
-    out = Path(run(cfg)["output"])
+    out = Path(cfg.output_dir)
+    out = out if out.is_absolute() else ROOT / out
+    try:
+        run(cfg)
+    except ValueError as error:
+        # A record that fails the quality screen stops a production run.  A fitting cohort only
+        # supplies rates: it is kept, and the failure is reported with the round.
+        if "quality checks failed" not in str(error):
+            raise
     (out / "care_events.ndjson").unlink(missing_ok=True)
     return str(out)
+
+
+def _quality(paths: list[Path], tag: str) -> None:
+    """Report the records of the fitting cohorts that the quality screen rejects."""
+    import json
+    rules: dict = {}
+    failed = 0
+    for path in paths:
+        summary = json.loads((path / "validation" / "quality_summary.json").read_text())
+        failed += bool(summary["errors"])
+        issues = pd.read_csv(path / "validation" / "quality_issues.csv", dtype=str, usecols=["SEVERITY", "RULE"])
+        for rule, n in issues[issues["SEVERITY"] == "error"]["RULE"].value_counts().items():
+            rules[rule] = rules.get(rule, 0) + int(n)
+    print(f"[utilisation] {tag} quality screen: {failed} of {len(paths)} cohorts with errors {rules or ''}",
+          flush=True)
 
 
 def _mean(dicts: list[dict]) -> dict:
@@ -119,9 +143,12 @@ def calibrate(cfg, iterations: int = 3, seeds=(401, 402), damping: float = 0.8,
             c.output_dir = str(Path("build") / f"calib_use_{seed}")
             jobs.append(c)
         if workers <= 1:
-            return [Path(_cohort(c)) for c in jobs]
-        with ProcessPoolExecutor(max_workers=workers) as pool:
-            return [Path(p) for p in pool.map(_cohort, jobs)]
+            paths = [Path(_cohort(c)) for c in jobs]
+        else:
+            with ProcessPoolExecutor(max_workers=workers) as pool:
+                paths = [Path(p) for p in pool.map(_cohort, jobs)]
+        _quality(paths, tag)
+        return paths
 
     def put(key: str, new: float, target: float, simulated: float, tag: str, low: float, high: float):
         old = factors.get(key, 1.0)

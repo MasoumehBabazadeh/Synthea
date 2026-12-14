@@ -1,0 +1,65 @@
+comparison,item,report_per_omani,simulated,ratio,fitted
+visits and events per person per year,"clinic visits, all",5.1,5.235,1.03,yes
+visits and events per person per year,General Practice Clinics,3.0189,3.135,1.04,no
+visits and events per person per year,Medical and Surgical Clinics,0.7005,0.705,1.01,partly
+visits and events per person per year,"Child Health, Immunization and Paediatric Clinics",0.5432,0.58,1.07,no
+visits and events per person per year,Accident & Emergency Clinics,0.331,0.28,0.85,yes
+visits and events per person per year,Ante & Post-Natal Clinics,0.2013,0.25,1.24,no
+visits and events per person per year,Dental Clinics,0.1723,0.16,0.93,yes
+visits and events per person per year,Gynaecology Clinics,0.0996,0.07,0.7,partly
+visits and events per person per year,Birth Spacing Clinics,0.0332,0.055,1.65,yes
+visits and events per person per year,haemodialysis sessions,0.1264,0.0,0.0,no
+visits and events per person per year,"patients on haemodialysis per 100,000",89.4861,0.0,0.0,yes
+visits and events per person per year,visits for substance use,0.0016,0.0,0.0,yes
+visits and events per person per year,haemodialysis sessions per patient per month,11.7746,0.0,0.0,no
+births,"births per 1,000 people",20.8,29.7556,1.43,no
+births,total fertility rate,2.8,3.4452,1.23,no
+births,"deliveries in MOH institutions per 1,000 Omanis (all nationalities)",17.0004,29.7556,1.75,no
+births,"births per woman per year, mothers 15-19",0.0038,0.0,0.0,yes
+births,"births per woman per year, mothers 20-24",0.0563,0.0513,0.91,yes
+births,"births per woman per year, mothers 25-29",0.1486,0.1852,1.25,yes
+births,"births per woman per year, mothers 30-34",0.1565,0.2308,1.47,yes
+births,"births per woman per year, mothers 35-39",0.127,0.1429,1.12,yes
+births,"births per woman per year, mothers 40-44",0.061,0.0789,1.29,yes
+births,"births per woman per year, mothers 45-49",0.0067,0.0,0.0,yes
+referrals per person per year,Ophthalmology,0.0375,0.015,0.4,yes
+referrals per person per year,Orthopedics,0.0336,0.025,0.74,yes
+referrals per person per year,General Medicine,0.0322,0.03,0.93,yes
+referrals per person per year,Ent,0.0292,0.015,0.51,yes
+referrals per person per year,General Surgery,0.0217,0.015,0.69,yes
+referrals per person per year,Dermatology,0.0178,0.03,1.68,yes
+clinic visits per person by sex and age,F 0-4,6.9,7.1429,1.04,no
+clinic visits per person by sex and age,F 15-59,6.0,5.8507,0.98,no
+clinic visits per person by sex and age,F 5-14,3.2,3.9412,1.23,no
+clinic visits per person by sex and age,F 60+,10.5,6.875,0.65,no
+clinic visits per person by sex and age,M 0-4,7.7,7.0588,0.92,no
+clinic visits per person by sex and age,M 15-59,3.7,4.0392,1.09,no
+clinic visits per person by sex and age,M 5-14,3.7,3.7273,1.01,no
+clinic visits per person by sex and age,M 60+,9.9,6.25,0.63,no
+new outpatient episodes per person per year,Respiratory,0.9299,0.9058,0.97,yes
+new outpatient episodes per person per year,Ear,0.0591,0.0599,1.01,yes
+new outpatient episodes per person per year,Eye,0.0815,0.0719,0.88,yes
+new outpatient episodes per person per year,Digestive,0.352,0.3356,0.95,yes
+new outpatient episodes per person per year,Circulatory symptoms,0.0236,0.0257,1.09,yes
+new outpatient episodes per person per year,Musculoskeletal,0.2177,0.1986,0.91,yes
+new outpatient episodes per person per year,Nervous and mental,0.0265,0.0223,0.84,yes
+new outpatient episodes per person per year,Urinary,0.0472,0.0582,1.23,yes
+new outpatient episodes per person per year,Female genital,0.0446,0.0377,0.84,yes
+new outpatient episodes per person per year,Breast,0.0054,0.0068,1.26,yes
+new outpatient episodes per person per year,Skin,0.1274,0.113,0.89,yes
+new outpatient episodes per person per year,External causes,0.0302,0.0171,0.57,yes
+new outpatient episodes per person per year,Other communicable,0.0447,0.0497,1.11,yes
+new outpatient episodes per person per year,Other and unspecified,0.3017,0.2928,0.97,yes
+new outpatient episodes per person per year,Injuries,0.0471,0.0377,0.8,yes
+"new outpatient episodes per person per year, disease modules",Otitis media,0.0206,0.0103,0.5,yes
+"new outpatient episodes per person per year, disease modules",Lower respiratory infections,0.0392,0.0274,0.7,yes
+"new outpatient episodes per person per year, disease modules",Asthma,0.0184,0.0,0.0,no
+"new outpatient episodes per person per year, disease modules",Oral Diseases,0.0516,0.161,3.12,no
+"new outpatient episodes per person per year, disease modules",Hypertension and hypertensive diseases,0.0187,0.0034,0.18,no
+"new outpatient episodes per person per year, disease modules",Diabetes & blood sugar related disorders,0.0293,0.0086,0.29,no
+"new outpatient episodes per person per year, disease modules",Iron & other deficiency anaemias,0.0069,0.0154,2.22,no
+"new outpatient episodes per person per year, disease modules",Disorders of the thyroid and parathyroid glands,0.0118,0.0017,0.14,no
+"new outpatient episodes per person per year, disease modules",Cataract,0.0039,0.0,0.0,no
+"new outpatient episodes per person per year, disease modules",Glaucoma,0.0046,0.0,0.0,no
+"new outpatient episodes per person per year, disease modules",Ischemic heart diseases,0.0023,0.0034,1.5,no
+"new outpatient episodes per person per year, disease modules",Cerebrovascular diseases,0.0012,0.0,0.0,no

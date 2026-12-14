@@ -95,8 +95,9 @@ def run_synthea(*, overlay: Path, modules_dir: Path, properties: Path, populatio
     jar = ensure_jar()
     sep = os.pathsep
     cp = sep.join(str(p) for p in (overlay, jar, ext_jar()) if Path(p).exists())
-    # Dates must not depend on the time zone of the machine that runs the simulation.
-    jvm = ["java", f"-Xmx{heap}", "-Duser.timezone=UTC", "-cp", cp]
+    # Keep the reference day and numeric CSV formatting stable on other hosts.
+    jvm = ["java", f"-Xmx{heap}", "-Duser.timezone=UTC", "-Duser.language=en",
+           "-Dfile.encoding=UTF-8", "-cp", cp]
     cmd = jvm + ["App",
            "-p", str(population), "-s", str(seed), "-cs", str(clinician_seed),
            "-c", str(properties), "-d", str(modules_dir)]
@@ -117,7 +118,7 @@ def run_synthea(*, overlay: Path, modules_dir: Path, properties: Path, populatio
                      str(care_pathways) if care_pathways else "",
                      str(care_network) if care_network else ""]
     log_file.parent.mkdir(parents=True, exist_ok=True)
-    print("[engine] " + " ".join(cmd[:5]) + " ... " + " ".join(cmd[6:]))
+    print("[engine] " + " ".join(cmd[:7]) + " ... " + " ".join(cmd[8:]))
     with open(log_file, "w") as log:
         proc = subprocess.run(cmd, stdout=log, stderr=subprocess.STDOUT)
     return proc.returncode

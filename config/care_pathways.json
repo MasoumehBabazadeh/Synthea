@@ -7,10 +7,228 @@
     "120": 0.744,
     "2147483647": 0.713
   },
+  "staffing": {
+    "gp": 4643,
+    "specialists": 3267,
+    "nurses": 17416
+  },
   "repeat_scale": 1.0,
   "education_attendance_delta": 0.0,
   "retry_days": 28,
   "medication_review": true,
+  "referral_evidence": "Scenario defaults unless a visit has an explicit source",
+  "transport_attendance_delta": 0.0,
+  "source": "Oman MOH Annual Health Report 2025, Tables 4-6, 7-17 and 7-18. Hospital names are those of the care network (config/care_delivery.yaml), which places every visit; the hospital cells are checked against it by the tests. Specialty crosswalk, schedules and referral rates are simulation assumptions.",
+  "clinic_visits_2025": {
+    "General medicine": {
+      "Al Buraymi Hospital": 17923,
+      "Khasab Hospital": 13591,
+      "As Sultan Qaboos Hospital": 25547,
+      "Al Masarra Hospital": 544,
+      "An Nahdah Hospital": 11322,
+      "Khawlah Hospital": 4308,
+      "Royal Hospital": 25220,
+      "Hayma Hospital": 9189,
+      "Ibri Hospital": 22380,
+      "Ibra Hospital": 19330,
+      "Sur Hospital": 14338,
+      "Ar Rustaq Hospital": 28472,
+      "Sohar Hospital": 34202,
+      "Nizwa Hospital": 34547,
+      "As Suwayq Hospital": 281,
+      "Samail Hospital": 20472,
+      "Jaalan Bani Bu Ali Hospital": 698,
+      "Sinaw Hospital": 23607,
+      "Bahla Hospital": 865
+    },
+    "Cardiology": {
+      "Khasab Hospital": 687,
+      "As Sultan Qaboos Hospital": 34073,
+      "Royal Hospital": 22772,
+      "Ibra Hospital": 7397,
+      "Sur Hospital": 9171
+    },
+    "Gastroenterology": {
+      "As Sultan Qaboos Hospital": 4870,
+      "Royal Hospital": 4843
+    },
+    "Nephrology": {
+      "Al Buraymi Hospital": 2065,
+      "Khasab Hospital": 382,
+      "As Sultan Qaboos Hospital": 8765,
+      "Royal Hospital": 5120,
+      "Hayma Hospital": 178,
+      "Ibri Hospital": 2977,
+      "Ibra Hospital": 1451,
+      "Sur Hospital": 1102,
+      "Ar Rustaq Hospital": 3693,
+      "Sohar Hospital": 2907,
+      "Nizwa Hospital": 5733,
+      "Samail Hospital": 1424,
+      "Sinaw Hospital": 1086
+    },
+    "Dermatology": {
+      "Al Buraymi Hospital": 11569,
+      "Khasab Hospital": 7317,
+      "As Sultan Qaboos Hospital": 19713,
+      "Ibra Hospital": 10782,
+      "Samail Hospital": 9202,
+      "Sinaw Hospital": 13754
+    },
+    "Neurology": {
+      "As Sultan Qaboos Hospital": 9328,
+      "Khawlah Hospital": 27057,
+      "Sohar Hospital": 8005,
+      "Nizwa Hospital": 440
+    },
+    "Psychiatry": {
+      "Al Buraymi Hospital": 3357,
+      "Khasab Hospital": 973,
+      "As Sultan Qaboos Hospital": 16100,
+      "Al Masarra Hospital": 20471,
+      "Royal Hospital": 403,
+      "Ibri Hospital": 4610,
+      "Sohar Hospital": 869,
+      "Nizwa Hospital": 1668,
+      "Samail Hospital": 2131,
+      "Sinaw Hospital": 1679,
+      "Bahla Hospital": 474
+    },
+    "Oncology": {
+      "As Sultan Qaboos Hospital": 1570,
+      "Royal Hospital": 16275
+    },
+    "Orthopaedics": {
+      "Al Buraymi Hospital": 15230,
+      "Khasab Hospital": 10364,
+      "As Sultan Qaboos Hospital": 21724,
+      "Khawlah Hospital": 43791,
+      "Royal Hospital": 39,
+      "Hayma Hospital": 1980,
+      "Ibri Hospital": 15120,
+      "Ibra Hospital": 23676,
+      "Sur Hospital": 8575,
+      "Ar Rustaq Hospital": 25294,
+      "Sohar Hospital": 16627,
+      "Nizwa Hospital": 34196,
+      "As Suwayq Hospital": 178,
+      "Samail Hospital": 10076,
+      "Jaalan Bani Bu Ali Hospital": 16617
+    },
+    "Ophthalmology": {
+      "Al Buraymi Hospital": 5818,
+      "Khasab Hospital": 4753,
+      "As Sultan Qaboos Hospital": 33771,
+      "An Nahdah Hospital": 49493,
+      "Khawlah Hospital": 2412,
+      "Hayma Hospital": 1058,
+      "Ibri Hospital": 18476,
+      "Ibra Hospital": 20712,
+      "Sur Hospital": 9481,
+      "Ar Rustaq Hospital": 16301,
+      "Sohar Hospital": 14163,
+      "Nizwa Hospital": 18777,
+      "Samail Hospital": 9691,
+      "Sinaw Hospital": 9122
+    },
+    "Gynaecology and obstetrics": {
+      "Al Buraymi Hospital": 3175,
+      "Khasab Hospital": 2854,
+      "As Sultan Qaboos Hospital": 5940,
+      "Khawlah Hospital": 43597,
+      "Royal Hospital": 33496,
+      "Hayma Hospital": 984,
+      "Ibri Hospital": 7249,
+      "Ibra Hospital": 3604,
+      "Sur Hospital": 2135,
+      "Ar Rustaq Hospital": 3969,
+      "Sohar Hospital": 16406,
+      "Nizwa Hospital": 5602,
+      "Samail Hospital": 3867,
+      "Jaalan Bani Bu Ali Hospital": 3097,
+      "Sinaw Hospital": 6072,
+      "Bahla Hospital": 1590
+    },
+    "Paediatrics and child health": {
+      "Al Buraymi Hospital": 3477,
+      "Khasab Hospital": 11735,
+      "As Sultan Qaboos Hospital": 52765,
+      "An Nahdah Hospital": 931,
+      "Khawlah Hospital": 204,
+      "Royal Hospital": 53600,
+      "Hayma Hospital": 4287,
+      "Ibri Hospital": 10492,
+      "Ibra Hospital": 12007,
+      "Sur Hospital": 5717,
+      "Ar Rustaq Hospital": 4019,
+      "Sohar Hospital": 13486,
+      "Nizwa Hospital": 16605,
+      "As Suwayq Hospital": 186,
+      "Samail Hospital": 22708,
+      "Sinaw Hospital": 7779,
+      "Bahla Hospital": 571
+    },
+    "Dental": {
+      "Al Buraymi Hospital": 4539,
+      "Khasab Hospital": 5299,
+      "As Sultan Qaboos Hospital": 5489,
+      "Al Masarra Hospital": 127,
+      "An Nahdah Hospital": 31935,
+      "Khawlah Hospital": 157,
+      "Royal Hospital": 775,
+      "Hayma Hospital": 4559,
+      "Ibri Hospital": 3791,
+      "Ar Rustaq Hospital": 10,
+      "Sohar Hospital": 8748,
+      "Samail Hospital": 6120,
+      "Sinaw Hospital": 8148
+    }
+  },
+  "specialty_clinics": {
+    "CARDIOVASCULAR DISEASE (CARDIOLOGY)": "Cardiology",
+    "GASTROENTEROLOGY": "Gastroenterology",
+    "NEPHROLOGY": "Nephrology",
+    "DERMATOLOGY": "Dermatology",
+    "NEUROLOGY": "Neurology",
+    "PSYCHIATRY": "Psychiatry",
+    "MEDICAL ONCOLOGY": "Oncology",
+    "ORTHOPEDIC SURGERY": "Orthopaedics",
+    "OPHTHALMOLOGY": "Ophthalmology",
+    "OBSTETRICS/GYNECOLOGY": "Gynaecology and obstetrics",
+    "PEDIATRIC MEDICINE": "Paediatrics and child health",
+    "DENTIST": "Dental",
+    "INTERNAL MEDICINE": "General medicine",
+    "PULMONARY DISEASE": "General medicine",
+    "HEMATOLOGY": "General medicine",
+    "RHEUMATOLOGY": "General medicine",
+    "INFECTIOUS DISEASE": "General medicine",
+    "ENDOCRINOLOGY": "General medicine"
+  },
+  "encounter_specialties": {
+    "DENTIST": [
+      "103697008",
+      "109570002",
+      "1255252008",
+      "18718003",
+      "196416002",
+      "278558000",
+      "278588009",
+      "278598003",
+      "278602001",
+      "37320007",
+      "427898007",
+      "66383009"
+    ],
+    "OBSTETRICS/GYNECOLOGY": [
+      "72892002",
+      "198992004",
+      "609496007",
+      "79586000",
+      "389095005",
+      "156073000",
+      "35999006"
+    ]
+  },
   "pathways": [
     {
       "name": "Diabetes",
@@ -55,7 +273,8 @@
           "repeat_days": 365,
           "clinic": "ophthalmology"
         }
-      ]
+      ],
+      "lead_specialty": "ENDOCRINOLOGY"
     },
     {
       "name": "Diabetic kidney disease",
@@ -76,7 +295,8 @@
           "repeat_days": 365,
           "clinic": "nephrology"
         }
-      ]
+      ],
+      "lead_specialty": "NEPHROLOGY"
     },
     {
       "name": "Chronic kidney disease stages 3 to 5",
@@ -104,7 +324,8 @@
           "repeat_days": 365,
           "clinic": "phc_nurse"
         }
-      ]
+      ],
+      "lead_specialty": "NEPHROLOGY"
     },
     {
       "name": "Hypertension",
@@ -120,8 +341,18 @@
           "delay_days": 14,
           "repeat_days": 180,
           "clinic": "phc_nurse"
+        },
+        {
+          "role": "Internist",
+          "specialty": "INTERNAL MEDICINE",
+          "site": "HOSPITAL",
+          "service": "Hypertension specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "general_medicine"
         }
-      ]
+      ],
+      "lead_specialty": "INTERNAL MEDICINE"
     },
     {
       "name": "Asthma",
@@ -138,8 +369,18 @@
           "delay_days": 14,
           "repeat_days": 365,
           "clinic": "phc_nurse"
+        },
+        {
+          "role": "Pulmonologist",
+          "specialty": "PULMONARY DISEASE",
+          "site": "HOSPITAL",
+          "service": "Asthma specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "pulmonology"
         }
-      ]
+      ],
+      "lead_specialty": "PULMONARY DISEASE"
     },
     {
       "name": "Coeliac disease",
@@ -155,8 +396,18 @@
           "delay_days": 14,
           "repeat_days": 365,
           "clinic": "dietitian"
+        },
+        {
+          "role": "Gastroenterologist",
+          "specialty": "GASTROENTEROLOGY",
+          "site": "HOSPITAL",
+          "service": "Coeliac disease specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "gastroenterology"
         }
-      ]
+      ],
+      "lead_specialty": "GASTROENTEROLOGY"
     },
     {
       "name": "Cirrhosis",
@@ -173,7 +424,8 @@
           "repeat_days": 180,
           "clinic": "gastroenterology"
         }
-      ]
+      ],
+      "lead_specialty": "GASTROENTEROLOGY"
     },
     {
       "name": "Epilepsy",
@@ -191,7 +443,8 @@
           "repeat_days": 365,
           "clinic": "neurology"
         }
-      ]
+      ],
+      "lead_specialty": "NEUROLOGY"
     },
     {
       "name": "Cancer",
@@ -238,7 +491,8 @@
           "repeat_days": 0,
           "clinic": "hospital_nurse"
         }
-      ]
+      ],
+      "lead_specialty": "MEDICAL ONCOLOGY"
     },
     {
       "name": "Coronary disease",
@@ -259,7 +513,8 @@
           "referral_probability": 0.75,
           "clinic": "cardiology"
         }
-      ]
+      ],
+      "lead_specialty": "CARDIOVASCULAR DISEASE (CARDIOLOGY)"
     },
     {
       "name": "Heart failure",
@@ -278,7 +533,8 @@
           "referral_probability": 0.8,
           "clinic": "cardiology"
         }
-      ]
+      ],
+      "lead_specialty": "CARDIOVASCULAR DISEASE (CARDIOLOGY)"
     },
     {
       "name": "Atrial fibrillation",
@@ -296,7 +552,8 @@
           "referral_probability": 0.65,
           "clinic": "cardiology"
         }
-      ]
+      ],
+      "lead_specialty": "CARDIOVASCULAR DISEASE (CARDIOLOGY)"
     },
     {
       "name": "Valvular heart disease",
@@ -321,7 +578,8 @@
           "referral_probability": 0.7,
           "clinic": "cardiology"
         }
-      ]
+      ],
+      "lead_specialty": "CARDIOVASCULAR DISEASE (CARDIOLOGY)"
     },
     {
       "name": "Stroke",
@@ -339,7 +597,8 @@
           "referral_probability": 0.75,
           "clinic": "neurology"
         }
-      ]
+      ],
+      "lead_specialty": "NEUROLOGY"
     },
     {
       "name": "Parkinson disease",
@@ -357,7 +616,8 @@
           "referral_probability": 0.8,
           "clinic": "neurology"
         }
-      ]
+      ],
+      "lead_specialty": "NEUROLOGY"
     },
     {
       "name": "Multiple sclerosis",
@@ -375,7 +635,8 @@
           "referral_probability": 0.85,
           "clinic": "neurology"
         }
-      ]
+      ],
+      "lead_specialty": "NEUROLOGY"
     },
     {
       "name": "Migraine",
@@ -395,7 +656,8 @@
           "referral_probability": 0.2,
           "clinic": "neurology"
         }
-      ]
+      ],
+      "lead_specialty": "NEUROLOGY"
     },
     {
       "name": "Dementia",
@@ -413,8 +675,18 @@
           "repeat_days": 0,
           "referral_probability": 0.7,
           "clinic": "phc_nurse"
+        },
+        {
+          "role": "Neurologist",
+          "specialty": "NEUROLOGY",
+          "site": "HOSPITAL",
+          "service": "Dementia specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "neurology"
         }
-      ]
+      ],
+      "lead_specialty": "NEUROLOGY"
     },
     {
       "name": "Chronic respiratory disease",
@@ -434,7 +706,8 @@
           "referral_probability": 0.6,
           "clinic": "pulmonology"
         }
-      ]
+      ],
+      "lead_specialty": "PULMONARY DISEASE"
     },
     {
       "name": "Sleep apnoea",
@@ -453,7 +726,8 @@
           "referral_probability": 0.55,
           "clinic": "pulmonology"
         }
-      ]
+      ],
+      "lead_specialty": "PULMONARY DISEASE"
     },
     {
       "name": "Pneumonia",
@@ -470,8 +744,18 @@
           "repeat_days": 0,
           "referral_probability": 0.4,
           "clinic": "phc_nurse"
+        },
+        {
+          "role": "Pulmonologist",
+          "specialty": "PULMONARY DISEASE",
+          "site": "HOSPITAL",
+          "service": "Pneumonia specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "pulmonology"
         }
-      ]
+      ],
+      "lead_specialty": "PULMONARY DISEASE"
     },
     {
       "name": "Chronic viral hepatitis",
@@ -490,7 +774,8 @@
           "referral_probability": 0.7,
           "clinic": "gastroenterology"
         }
-      ]
+      ],
+      "lead_specialty": "GASTROENTEROLOGY"
     },
     {
       "name": "Inflammatory bowel disease",
@@ -509,7 +794,8 @@
           "referral_probability": 0.8,
           "clinic": "gastroenterology"
         }
-      ]
+      ],
+      "lead_specialty": "GASTROENTEROLOGY"
     },
     {
       "name": "Reflux disease",
@@ -527,7 +813,8 @@
           "referral_probability": 0.15,
           "clinic": "gastroenterology"
         }
-      ]
+      ],
+      "lead_specialty": "GASTROENTEROLOGY"
     },
     {
       "name": "MASLD",
@@ -544,8 +831,18 @@
           "repeat_days": 0,
           "referral_probability": 0.5,
           "clinic": "dietitian"
+        },
+        {
+          "role": "Hepatologist",
+          "specialty": "GASTROENTEROLOGY",
+          "site": "HOSPITAL",
+          "service": "MASLD specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "gastroenterology"
         }
-      ]
+      ],
+      "lead_specialty": "GASTROENTEROLOGY"
     },
     {
       "name": "Dyslipidaemia",
@@ -562,8 +859,18 @@
           "repeat_days": 0,
           "referral_probability": 0.3,
           "clinic": "dietitian"
+        },
+        {
+          "role": "Internist",
+          "specialty": "INTERNAL MEDICINE",
+          "site": "HOSPITAL",
+          "service": "Dyslipidaemia specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "general_medicine"
         }
-      ]
+      ],
+      "lead_specialty": "INTERNAL MEDICINE"
     },
     {
       "name": "Obesity",
@@ -581,8 +888,18 @@
           "repeat_days": 0,
           "referral_probability": 0.35,
           "clinic": "dietitian"
+        },
+        {
+          "role": "Endocrinologist",
+          "specialty": "ENDOCRINOLOGY",
+          "site": "HOSPITAL",
+          "service": "Obesity specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "diabetes_endocrine"
         }
-      ]
+      ],
+      "lead_specialty": "ENDOCRINOLOGY"
     },
     {
       "name": "Haemoglobin disorders",
@@ -602,7 +919,8 @@
           "referral_probability": 0.85,
           "clinic": "haematology"
         }
-      ]
+      ],
+      "lead_specialty": "HEMATOLOGY"
     },
     {
       "name": "G6PD deficiency",
@@ -619,8 +937,18 @@
           "repeat_days": 0,
           "referral_probability": 0.7,
           "clinic": "phc_nurse"
+        },
+        {
+          "role": "Haematologist",
+          "specialty": "HEMATOLOGY",
+          "site": "HOSPITAL",
+          "service": "G6PD deficiency specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "haematology"
         }
-      ]
+      ],
+      "lead_specialty": "HEMATOLOGY"
     },
     {
       "name": "Iron deficiency anaemia",
@@ -637,8 +965,18 @@
           "repeat_days": 0,
           "referral_probability": 0.5,
           "clinic": "phc_nurse"
+        },
+        {
+          "role": "Haematologist",
+          "specialty": "HEMATOLOGY",
+          "site": "HOSPITAL",
+          "service": "Iron deficiency anaemia specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "haematology"
         }
-      ]
+      ],
+      "lead_specialty": "HEMATOLOGY"
     },
     {
       "name": "Glaucoma",
@@ -656,7 +994,8 @@
           "referral_probability": 0.8,
           "clinic": "ophthalmology"
         }
-      ]
+      ],
+      "lead_specialty": "OPHTHALMOLOGY"
     },
     {
       "name": "Psoriasis",
@@ -674,7 +1013,8 @@
           "referral_probability": 0.5,
           "clinic": "dermatology"
         }
-      ]
+      ],
+      "lead_specialty": "DERMATOLOGY"
     },
     {
       "name": "Inflammatory joint disease",
@@ -694,7 +1034,8 @@
           "referral_probability": 0.8,
           "clinic": "rheumatology"
         }
-      ]
+      ],
+      "lead_specialty": "RHEUMATOLOGY"
     },
     {
       "name": "Bone and joint disease",
@@ -715,7 +1056,8 @@
           "referral_probability": 0.2,
           "clinic": "orthopaedics"
         }
-      ]
+      ],
+      "lead_specialty": "ORTHOPEDIC SURGERY"
     },
     {
       "name": "Depression and anxiety",
@@ -734,7 +1076,8 @@
           "referral_probability": 0.3,
           "clinic": "psychiatry"
         }
-      ]
+      ],
+      "lead_specialty": "PSYCHIATRY"
     },
     {
       "name": "Bipolar disorder",
@@ -753,7 +1096,8 @@
           "referral_probability": 0.75,
           "clinic": "psychiatry"
         }
-      ]
+      ],
+      "lead_specialty": "PSYCHIATRY"
     },
     {
       "name": "Polycystic ovary syndrome",
@@ -771,7 +1115,8 @@
           "referral_probability": 0.6,
           "clinic": "obgyn"
         }
-      ]
+      ],
+      "lead_specialty": "OBSTETRICS/GYNECOLOGY"
     },
     {
       "name": "HIV",
@@ -790,7 +1135,8 @@
           "referral_probability": 0.9,
           "clinic": "infectious_disease"
         }
-      ]
+      ],
+      "lead_specialty": "INFECTIOUS DISEASE"
     },
     {
       "name": "Developmental support",
@@ -810,8 +1156,27 @@
           "repeat_days": 0,
           "referral_probability": 0.7,
           "clinic": "phc_nurse"
+        },
+        {
+          "role": "Paediatrician",
+          "specialty": "PEDIATRIC MEDICINE",
+          "site": "HOSPITAL",
+          "service": "Developmental support specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "paediatrics"
         }
-      ]
+      ],
+      "lead_specialty": "PEDIATRIC MEDICINE",
+      "adult_visit": {
+        "role": "Internist",
+        "specialty": "INTERNAL MEDICINE",
+        "site": "HOSPITAL",
+        "service": "Adult developmental support assessment",
+        "delay_days": 28,
+        "repeat_days": 0,
+        "clinic": "general_medicine"
+      }
     },
     {
       "name": "Early chronic kidney disease",
@@ -829,10 +1194,18 @@
           "repeat_days": 0,
           "referral_probability": 0.35,
           "clinic": "phc_nurse"
+        },
+        {
+          "role": "Nephrologist",
+          "specialty": "NEPHROLOGY",
+          "site": "HOSPITAL",
+          "service": "Early chronic kidney disease specialist assessment",
+          "delay_days": 28,
+          "repeat_days": 0,
+          "clinic": "nephrology"
         }
-      ]
+      ],
+      "lead_specialty": "NEPHROLOGY"
     }
-  ],
-  "referral_evidence": "Scenario defaults unless a visit has an explicit source",
-  "transport_attendance_delta": 0.0
+  ]
 }

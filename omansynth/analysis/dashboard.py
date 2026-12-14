@@ -25,7 +25,9 @@ import numpy as np
 import pandas as pd
 
 from .care_dashboard import care_stats
+from .quality import valid_hba1c
 from .disease_definitions import DISEASES, IMMUNIZATION_GROUPS, MEASURES, TRUTH
+from .prevalence import attained_age, run_metadata, snapshot_matches, to_dt as _dt
 
 ADULT_BANDS = [("18-29", 18, 29), ("30-44", 30, 44), ("45-59", 45, 59), ("60+", 60, 200)]
 BROAD_BANDS = [("0-4", 0, 4), ("5-14", 5, 14), ("15-49", 15, 49), ("50-59", 50, 59),
@@ -35,10 +37,6 @@ BROAD_BANDS = [("0-4", 0, 4), ("5-14", 5, 14), ("15-49", 15, 49), ("50-59", 50, 
 # --------------------------------------------------------------------------- #
 # helpers
 # --------------------------------------------------------------------------- #
-def _dt(s: pd.Series) -> pd.Series:
-    return pd.to_datetime(s, utc=True, errors="coerce", format="mixed").dt.tz_localize(None)
-
-
 def wilson(k: int, n: int, z: float = 1.96) -> tuple[float, float]:
     if n == 0:
         return (math.nan, math.nan)
@@ -64,15 +62,20 @@ class Data:
         self.dir = Path(csv_dir)
         p = pd.read_csv(self.dir / "patients.csv", dtype=str, keep_default_na=False)
         self.all_patients = p
-        self.ref = (pd.Timestamp(reference_date) if reference_date
+        reference_date = reference_date or run_metadata(self.dir).get("reference_date")
+        self.ref = (pd.Timestamp(reference_date).normalize() if reference_date
                     else self._infer_reference_date())
+        # Include the complete reference day through the next UTC midnight, exclusive.
+        self.end = self.ref + pd.Timedelta(days=1)
+        self.snapshot_matches = snapshot_matches(self.dir, self.ref)
         p = p.assign(BIRTH=_dt(p["BIRTHDATE"]), DEATH=_dt(p["DEATHDATE"].replace("", None)))
-        alive = p["DEATH"].isna() | (p["DEATH"] > self.ref)
+        alive = p["DEATH"].isna() | (p["DEATH"] >= self.end)
         self.deceased = p[~alive]
         p = p[alive].copy()
-        from .prevalence import attained_age
         p["AGE"] = attained_age(p["BIRTH"], self.ref)
         p = p[p["AGE"] >= 0]
+        if p.empty:
+            raise ValueError("No living patients at this reference date. Check the run date.")
         self.p = p.set_index("Id")
         self.adults = self.p[self.p["AGE"] >= 18]
 
@@ -91,7 +94,9 @@ class Data:
                             dtype={"CODE": str, "DESCRIPTION": str})
             c["START"] = _dt(c["START"])
             c["STOP"] = _dt(c["STOP"])
-            self._c = c[(c["START"] <= self.ref) & c["PATIENT"].isin(self.p.index)]
+            # A future resolution is unknown at the time of this snapshot.
+            c.loc[c["STOP"] >= self.end, "STOP"] = pd.NaT
+            self._c = c[(c["START"] < self.end) & c["PATIENT"].isin(self.p.index)]
         return self._c
 
     def latest_observations(self) -> dict[str, pd.Series]:
@@ -101,13 +106,23 @@ class Data:
         codes = {m["code"]: k for k, m in MEASURES.items()}
         keep = []
         for ch in pd.read_csv(self.dir / "observations.csv",
-                              usecols=["DATE", "PATIENT", "CODE", "VALUE"],
+                              usecols=lambda k: k in {"DATE", "PATIENT", "CODE", "VALUE", "UNITS"},
+                              keep_default_na=False,
                               dtype={"CODE": str, "VALUE": str}, chunksize=2_000_000):
             keep.append(ch[ch["CODE"].isin(codes)])
         o = pd.concat(keep) if keep else pd.DataFrame(columns=["DATE", "PATIENT", "CODE",
                                                                "VALUE"])
         o["DATE"] = _dt(o["DATE"])
-        o = o[(o["DATE"] <= self.ref) & o["PATIENT"].isin(self.p.index)].sort_values("DATE")
+        o = o[(o["DATE"] < self.end) & o["PATIENT"].isin(self.p.index)].sort_values("DATE", kind="stable")
+        hb = o[o["CODE"] == MEASURES["hba1c"]["code"]]
+        failures = hb.index[[not valid_hba1c(r.VALUE, getattr(r, "UNITS", "%"))
+                             for r in hb.itertuples()]]
+        self.hba1c_screen = {"readings": len(hb), "flagged": len(failures),
+                             "patients": int(hb.loc[failures, "PATIENT"].nunique())}
+        self.flagged_latest = hb.drop_duplicates("PATIENT", keep="last").loc[
+            lambda t: t.index.isin(failures), "PATIENT"]
+        # A failed latest test must not silently fall back to an earlier value.
+        o.loc[failures, "VALUE"] = ""
         out = {}
         for code, key in codes.items():
             last = o[o["CODE"] == code].groupby("PATIENT")["VALUE"].last()
@@ -157,14 +172,14 @@ def demographics(d: Data) -> dict:
         "living": n, "deceased_in_file": int(len(d.deceased)),
         "male_pct": _pct(int((p["GENDER"] == "M").sum()), n),
         "sex_ratio_m_per_100f": _r(100 * (p["GENDER"] == "M").sum() /
-                                   max(1, (p["GENDER"] == "F").sum()), 1),
+                                   ((p["GENDER"] == "F").sum() or math.nan), 1),
         "median_age": _r(p["AGE"].median(), 1), "mean_age": _r(p["AGE"].mean(), 1),
         "under5_pct": _pct(int((p["AGE"] < 5).sum()), n),
         "under15_pct": _pct(int((p["AGE"] < 15).sum()), n),
         "age60plus_pct": _pct(int((p["AGE"] >= 60).sum()), n),
         "adults": int(len(d.adults)),
         "dependency_ratio": _r(100 * ((p["AGE"] < 15) | (p["AGE"] >= 65)).sum() /
-                               max(1, ((p["AGE"] >= 15) & (p["AGE"] < 65)).sum()), 1),
+                               (((p["AGE"] >= 15) & (p["AGE"] < 65)).sum() or math.nan), 1),
         "omani_pct": _pct(int((p["ETHNICITY"].str.lower() == "omani").sum()), n),
         "median_income": _r(income.median(), 0),
     }
@@ -253,6 +268,7 @@ def measured(d: Data) -> dict:
     a = d.adults
     bmi, sbp, dbp = obs["bmi"], obs["sbp"], obs["dbp"]
     hba1c, chol, smk = obs["hba1c"], obs["chol"], obs["smoking"]
+    flagged_hba1c = int(d.flagged_latest.isin(a.index).sum())
     defs = [
         ("underweight", "Underweight (BMI < 18.5)", bmi, lambda v: v < 18.5),
         ("overweight_obese", "Overweight or obese (BMI ≥ 25)", bmi, lambda v: v >= 25),
@@ -313,7 +329,8 @@ def measured(d: Data) -> dict:
         vs = v[a.loc[v.index, "GENDER"] == sex].clip(upper=hist_edges[-1] - 0.01)
         counts, _ = np.histogram(vs, bins=hist_edges)
         hist.append({"sex": sex, "counts": [int(c) for c in counts]})
-    return {"rows": rows, "bmi_table": bmi_tab,
+    return {"rows": rows, "bmi_table": bmi_tab, "flagged_hba1c": flagged_hba1c,
+            "hba1c_screen": d.hba1c_screen,
             "bmi_hist": {"edges": hist_edges, "series": hist}}
 
 
@@ -322,7 +339,7 @@ def measured(d: Data) -> dict:
 # --------------------------------------------------------------------------- #
 def truth_vs_recorded(d: Data) -> list[dict]:
     path = d.dir / "ground_truth_attributes.csv"
-    if not path.exists():
+    if not d.snapshot_matches or not path.exists():
         return []
     gt = pd.read_csv(path, dtype=str).set_index("PATIENT")
     a = d.adults
@@ -353,7 +370,7 @@ def children(d: Data) -> dict:
     path = d.dir / "immunizations.csv"
     if path.exists() and len(kids):
         im = pd.read_csv(path, usecols=["DATE", "PATIENT", "CODE"], dtype={"CODE": str})
-        im = im[im["PATIENT"].isin(kids.index)]
+        im = im[im["PATIENT"].isin(kids.index) & (_dt(im["DATE"]) < d.end)].copy()
         im["CODE"] = im["CODE"].str.lstrip("0").replace("", "0")
         for label, (codes, doses) in IMMUNIZATION_GROUPS.items():
             cs = [c.lstrip("0") for c in codes]
@@ -378,13 +395,13 @@ def children(d: Data) -> dict:
 
 
 def utilisation(d: Data) -> dict:
-    start = d.ref - pd.Timedelta(days=365)
+    start = d.end - pd.DateOffset(years=1)
     counts, per_class = 0, {}
     for ch in pd.read_csv(d.dir / "encounters.csv", usecols=["START", "PATIENT",
                                                             "ENCOUNTERCLASS"],
                           chunksize=1_000_000):
         t = _dt(ch["START"])
-        ch = ch[(t > start) & (t <= d.ref) & ch["PATIENT"].isin(d.p.index)]
+        ch = ch[(t >= start) & (t < d.end) & ch["PATIENT"].isin(d.p.index)]
         counts += len(ch)
         for k, v in ch["ENCOUNTERCLASS"].value_counts().items():
             per_class[k] = per_class.get(k, 0) + int(v)
@@ -399,8 +416,8 @@ def allergies(d: Data) -> dict:
     path = d.dir / "allergies.csv"
     if not path.exists():
         return {}
-    al = pd.read_csv(path, usecols=["PATIENT", "CATEGORY", "DESCRIPTION"], dtype=str)
-    al = al[al["PATIENT"].isin(d.p.index)]
+    al = pd.read_csv(path, usecols=["START", "PATIENT", "CATEGORY", "DESCRIPTION"], dtype=str)
+    al = al[al["PATIENT"].isin(d.p.index) & (_dt(al["START"]) < d.end)]
     n = len(d.p)
     rows = []
     for cat, g in al.groupby(al["CATEGORY"].fillna("unspecified")):
@@ -421,20 +438,32 @@ def compute(csv_dir: Path, reference_date: str | None = None) -> dict:
     if local and (local["reference_date"] != str(d.ref.date()) or local["n"] != len(d.p)):
         local = None
     report = d.dir.parent / "validation" / "validation_prevalence.csv"
-    if local and report.is_file():
+    validation_meta = report.with_name("validation_summary.json")
+    report_date = (json.loads(validation_meta.read_text()).get("reference_date")
+                   if validation_meta.exists() else None)
+    if local and report.is_file() and (not report_date or pd.Timestamp(report_date) == d.ref):
         from .validate import score
         targets = pd.read_csv(report).dropna(subset=["simulated"])
         if not targets.empty:
             local["fit"] = score(targets)
             local["targets"] = json.loads(targets.sort_values(
                 "abs_error_pp", ascending=False).to_json(orient="records"))
-    out = {"localization": local, "meta": {"source": Path(csv_dir).name,
+    care = care_stats(d.dir, d.p.index, d.ref)
+    if care and (d.p.ETHNICITY != "omani").any():
+        care["targets"] = dict(care["targets"], visits=None)
+    if care and not d.snapshot_matches:
+        care["hidden"] = None
+    quality_file = d.dir.parent / "validation" / "quality_summary.json"
+    quality = json.loads(quality_file.read_text()) if quality_file.is_file() else {}
+    if quality.get("reference_date") != str(d.ref.date()):
+        quality = {}
+    out = {"quality": quality, "localization": local, "meta": {"source": Path(csv_dir).name,
                     "reference_date": str(d.ref.date()),
                     "generated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
                     "adult_definition": "living patients aged 18+ at the reference date",
                     "prevalence_definition": "condition recorded on or before the reference "
-                    "date (lifetime diagnosed); 'active' = no stop date"},
-           "care": care_stats(d.dir, d.p.index, d.ref),
+                    "date (lifetime diagnosed). Active conditions had no stop by the end of that day."},
+           "care": care,
            "demographics": demographics(d),
            "diseases": diseases(d),
            "measured": measured(d),
@@ -454,7 +483,7 @@ def write_dashboard(csv_dir: Path, out_html: Path | None = None,
         "epidemiology_dashboard.html"
     out_html.parent.mkdir(parents=True, exist_ok=True)
     stats = compute(csv_dir, reference_date)
-    out_html.with_suffix(".json").write_text(json.dumps(stats, indent=1))
+    out_html.with_suffix(".json").write_text(json.dumps(stats, indent=1, allow_nan=False))
     pd.DataFrame(stats["diseases"]).to_csv(out_html.with_name("disease_prevalence_adults.csv"),
                                            index=False)
     template = (Path(__file__).parent / "dashboard_template.html").read_text(encoding="utf-8")

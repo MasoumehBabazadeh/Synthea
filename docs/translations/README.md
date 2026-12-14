@@ -1,10 +1,6 @@
 # English translations of the Arabic source documents
 
-The `Facts/` folder supplied for this project contains seven documents written
-wholly or mainly in Arabic.  Each was translated into English (structured
-translation of all health-relevant text, tables and figures; decorative text,
-repeated headers and page furniture omitted).  Figures were read directly from
-the rendered pages.
+These English summaries cover seven Arabic source documents. They preserve health-related tables and figures while omitting page furniture and repeated headings. The original files are external to this repository.
 
 | Arabic file | English title | Translation | Used in pipeline for |
 |---|---|---|---|
@@ -16,7 +12,4 @@ the rendered pages.
 | المواليد-الأحياء-في-وزارة-الصحة-حسب-المؤسسة-2024-البيانات-المفتوحة.xlsx | Live Births in MOH by Institution 2024 (open data) | [open_data_spreadsheets.en.md](open_data_spreadsheets.en.md) | births context |
 | عدد-العمليا-ت-الجراحية-داخل-غرف-العمليات-في-وزارة-الصحة-حسب-المستشفيات-2025.xlsx | Number of Surgical Operations in MOH Operating Theatres by Hospital 2025 | [open_data_spreadsheets.en.md](open_data_spreadsheets.en.md) | procedures context |
 
-Bilingual / English documents in the folder (STEPS 2025 data books and fact
-sheets, MOH Health Facts 2024/2025, Births & Deaths Facts 2025, Cancer
-Incidence 2020/2021, Dhofar Health Report 2023, food-KAP executive summaries)
-were used directly; their extracted numbers are in `data/raw/`.
+See [data sources](../DATA_SOURCES.md) for the bilingual and English reports and their extracts.

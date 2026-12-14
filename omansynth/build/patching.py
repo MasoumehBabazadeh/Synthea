@@ -254,6 +254,33 @@ OPS = {"scale_field": op_scale_field, "transfer": op_transfer, "scale": op_scale
        "set_field": op_set_field, "redirect": op_redirect}
 
 
+TIME_UNITS = {"seconds", "minutes", "hours", "days", "weeks", "months", "years"}
+
+
+def bound_durations(module: Json) -> list[str]:
+    """Give every normally distributed duration that can fall below zero a lower bound.
+
+    Upstream draws some procedure durations and delays from a normal distribution without a
+    minimum (transcatheter aortic valve implantation: mean 62 minutes, SD 28). About one draw
+    in a hundred is then negative: the procedure ends before it starts, or the next event is
+    dated before the previous one. The engine clamps a draw at ``min`` when it is given. The
+    bound is a quarter of the mean (D); states where a negative draw is rarer than one in a
+    million are left alone. Returns the names of the states that changed.
+    """
+    changed = []
+    for name, state in module.get("states", {}).items():
+        dist = state.get("distribution")
+        if not isinstance(dist, dict) or dist.get("kind") != "GAUSSIAN" or state.get("unit") not in TIME_UNITS:
+            continue
+        par = dist.get("parameters", {})
+        mean, sd = par.get("mean"), par.get("standardDeviation")
+        if "min" in par or not mean or not sd or mean <= 0 or mean / sd > 4.75:
+            continue
+        par["min"] = round(mean / 4, 4)
+        changed.append(name)
+    return changed
+
+
 def apply_ops(module: Json, ops: list[Json]) -> Json:
     module = copy.deepcopy(module)
     for spec in ops:

@@ -61,6 +61,16 @@ def _report_visits_per_omani() -> float:
     return float(t["value"].iloc[0])
 
 
+def report_year(reference_date: str) -> int:
+    """The last complete calendar year at the reference date.
+
+    The report counts whole years. A cohort cut on 13 December 2026 is compared on its 2025
+    records, not on eleven and a half months of 2026.
+    """
+    year = int(reference_date[:4])
+    return year if reference_date[4:8] == "1231" else year - 1
+
+
 def outpatient(out: Path, year: str) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Encounters of one year that the report counts as outpatient, and the clinic visits among them."""
     csv_dir = out / "csv"
@@ -95,7 +105,7 @@ def reported_specialist(network: dict) -> tuple[list, dict]:
 def compare(out: Path, reference_date: str) -> pd.DataFrame:
     """One row per compared item: simulated and reported count and share."""
     network = json.loads((out / "care_network.json").read_text(encoding="utf8"))
-    opd, clinic = outpatient(out, reference_date[:4])
+    opd, clinic = outpatient(out, str(report_year(reference_date)))
     rows = []
 
     def table(name, simulated: dict, reported: dict, source: str):
@@ -146,7 +156,7 @@ def write_report(out: Path, reference_date: str, patients: int) -> dict:
     folder.mkdir(parents=True, exist_ok=True)
     df.to_csv(folder / "care_delivery.csv", index=False, quoting=csv.QUOTE_MINIMAL)
     scored = df[df["comparison"] == "clinic_type"]["simulated_visits"].sum()
-    result = {"reference_year": reference_date[:4],
+    result = {"reference_year": str(report_year(reference_date)),
               "share_mismatch_pp": score(df),
               "outpatient_clinic_visits_per_person": round(float(scored) / patients, 2) if patients else None,
               "report_visits_per_omani": _report_visits_per_omani(),

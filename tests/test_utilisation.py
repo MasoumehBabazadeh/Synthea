@@ -241,3 +241,38 @@ def test_tuned_modules_for_births_dialysis_and_transplants(tmp_path):
     tops = [st["range"]["high"] for st in ckd.values() if st["type"] == "Symptom" and "range" in st]
     assert tops and max(tops) <= 45
     assert states("contraceptives.json")["Route_To_Guard"]["exact"]["quantity"] == 24
+
+
+def test_partial_years_are_compared_on_the_last_complete_year():
+    from omansynth.analysis.care_delivery import report_year
+    assert report_year("20251231") == 2025
+    assert report_year("20261213") == 2025      # the README example: 2026 is not complete
+    assert report_year("20240630") == 2023
+
+
+def test_no_onset_takes_over_an_open_record():
+    """An onset is reached only when no record of that code is open.
+
+    The engine returns the open record for a second onset of the same code. A module that then
+    closes "its" problem closes the other module's record, possibly before it started.
+    """
+    from omansynth.build.morbidity import MODULE, morbidity_modules
+    states = morbidity_modules()[MODULE]["states"]
+
+    def active(condition):
+        if not condition:
+            return set()
+        if condition.get("condition_type") == "Active Condition":
+            return {condition["codes"][0]["code"]}
+        return set().union(*(active(c) for c in condition.get("conditions", [])))
+
+    paths = 0
+    for name, state in states.items():
+        moves = state.get("conditional_transition", []) + state.get("distributed_transition", [])
+        for target in [state.get("direct_transition")] + [t.get("transition") for t in moves]:
+            if target and target.startswith("Onset_"):
+                first = state["conditional_transition"][0]
+                assert first["transition"] == "Wait", name
+                assert states[target]["codes"][0]["code"] in active(first["condition"]), name
+                paths += 1
+    assert paths > 300

@@ -6,6 +6,7 @@ describing what was done to every module and why.
 """
 from __future__ import annotations
 
+import copy
 import json
 import shutil
 from pathlib import Path
@@ -16,7 +17,7 @@ import yaml
 from ..paths import CALIBRATION, CUSTOM_MODULES, EPI
 from . import cancer, genetics, morbidity, stock_patches
 from .catalog import resolve, describe
-from .patching import apply_ops, disabled_module, validate_module
+from .patching import apply_ops, bound_durations, disabled_module, validate_module
 from .templates import _detection_block, _onset_block, chronic_module
 
 Json = dict[str, Any]
@@ -183,6 +184,20 @@ def build_modules(out_dir: Path, factors: dict[str, float] | None = None,
                              "source": catalog[rel]["base"]}
             if catalog[rel]["override"]:
                 modules[rel] = mod
+    # A duration cannot be negative: bound the normal ones, in every module of the build.
+    for rel, mod in {**stock, **modules}.items():
+        if manifest[rel]["action"] == "disable":
+            continue
+        fixed = copy.deepcopy(mod)
+        bounded = bound_durations(fixed)
+        if not bounded:
+            continue
+        if manifest[rel]["action"] == "keep":
+            put(rel, fixed, "tune", "Lower limit for normally distributed durations: upstream could draw a "
+                "procedure that ends before it starts", "D: a quarter of the mean (docs/METHODS.md)")
+        else:
+            modules[rel] = fixed
+        manifest[rel]["bounded_durations"] = bounded
     describe({**stock, **modules}, manifest, catalog)
     for rel, mod in modules.items():
         dest = out_dir / rel

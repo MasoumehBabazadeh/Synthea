@@ -8,6 +8,8 @@ import java.time.LocalDate;
 import java.time.ZoneOffset;
 import java.time.format.DateTimeFormatter;
 import org.mitre.synthea.engine.Generator;
+import org.mitre.synthea.modules.LifecycleModule;
+import org.mitre.synthea.export.CSVConstants;
 import org.mitre.synthea.helpers.Config;
 import org.mitre.synthea.helpers.RandomNumberGenerator;
 import java.util.Map;
@@ -49,15 +51,58 @@ public final class OmanGenerator extends Generator {
     final transient Set<UUID> closedVisits = new HashSet<>();
     /** Clinic that handled each encounter, for the service and care team exports. */
     final transient Map<UUID, Network.Assignment> services = new java.util.HashMap<>();
+    private final transient Person patient;
 
     CareRecord(Person p) {
       super(p);
+      patient = p;
       HealthRecord base = p.record;
       encounters = base.encounters;
       present = base.present;
       provider = base.provider;
       death = base.death;
       demographicsAtRecordCreation = base.demographicsAtRecordCreation;
+    }
+
+    private final transient Measurements.Panel panel = new Measurements.Panel();
+
+    @Override
+    public Observation observation(long time, String type, Object value) {
+      Observation obs = super.observation(time, type, value);
+      panel.add(patient, currentEncounter(time), obs);
+      return obs;
+    }
+
+    // Closing a problem by attribute also closes whatever episode of that code is open. A
+    // module whose clock is behind (a referral follow-up, a three-day symptom) would close
+    // an episode that another module starts later in the same step, before its start date.
+    // That episode is not the caller's: leave it open for its own module to close.
+    @Override
+    public void conditionEnd(long time, String primaryCode) {
+      Entry open = present.get(primaryCode);
+      if (open != null && open.start > time) {
+        return;
+      }
+      super.conditionEnd(time, primaryCode);
+    }
+
+    // Modules can process a backdated discontinuation after another module
+    // has opened the same RxNorm code. Treat that order as cancelled at start.
+    @Override
+    public void medicationEnd(long time, String type, Code reason) {
+      if (present.get(type) instanceof Medication med) {
+        super.medicationEnd(Math.max(time, med.start), type, reason);
+      }
+    }
+
+    @Override
+    public void medicationEndByState(long time, String state, Code reason) {
+      for (Entry e : present.values()) {
+        if (e instanceof Medication && state.equals(e.name)) {
+          medicationEnd(time, e.type, reason);
+          return;
+        }
+      }
     }
 
     // Some SNOMED codes occur both as a procedure and as a care plan. Synthea
@@ -110,17 +155,34 @@ public final class OmanGenerator extends Generator {
 
   @Override
   public void updatePerson(Person person) {
-    if (person.currentModules.stream().noneMatch(CareModule.class::isInstance)) {
+    if (person.currentModules.stream().noneMatch(Measurements.class::isInstance)) {
       if (person.hasMultipleRecords || person.lossOfCareEnabled) {
         throw new IllegalStateException("Oman care requires a unified health record");
       }
       person.record = person.defaultRecord = new CareRecord(person);
+      int lifecycle = 0;
+      while (lifecycle < person.currentModules.size()
+          && !(person.currentModules.get(lifecycle) instanceof LifecycleModule)) {
+        lifecycle++;
+      }
+      if (lifecycle == person.currentModules.size()) {
+        throw new IllegalStateException("Missing Synthea lifecycle module");
+      }
+      person.currentModules.add(lifecycle + 1, new Measurements());
       if (settings != null) {
         person.currentModules.add(new CareModule(settings, stop));
       }
     }
     super.updatePerson(person);
+    // A death scheduled inside the engine's last step falls after the snapshot. The patient
+    // is alive on the reference date, yet the engine certifies the death when the step is
+    // over. Nothing dated after the snapshot belongs to the record.
+    if (person.alive(stop - 1)) {
+      person.record.encounters.removeIf(e -> e.start >= stop);
+    }
     // The whole chart is known now: send each encounter to the clinic that owns its problem.
+    // The network decides clinic, institution and clinician for every encounter; the lead
+    // specialty of a diagnosis (care_pathways.json) heads its pathway visits.
     if (settings != null && person.record instanceof CareRecord chart) {
       settings.network.routeAll(person, chart.services);
     }
@@ -156,6 +218,10 @@ public final class OmanGenerator extends Generator {
       }
       PopulationProfile population = new Gson().fromJson(Files.readString(
           Path.of(args[0]).resolveSibling("population_profile.json")), PopulationProfile.class);
+      if (population.max_age != 84 + population.age85plus.length) {
+        throw new IllegalArgumentException("Invalid age profile");
+      }
+      options.maxAge = population.max_age;
       OmanGenerator generator = new OmanGenerator(options, settings, population);
       Path output = Files.createDirectories(Path.of(Config.get("exporter.baseDirectory")));
       if (settings != null) {
@@ -164,6 +230,20 @@ public final class OmanGenerator extends Generator {
       generator.run();
       if (generator.stats.get("alive").get() != options.population) {
         throw new IllegalStateException("Incomplete population. Inspect the earlier engine errors.");
+      }
+      // The upstream exporter creates a table only on the first event. A small
+      // cohort may have no events of a given kind. Preserve the engine schema
+      // for those tables only. Missing patient, visit or billing files still fail.
+      if (Config.getAsBoolean("exporter.csv.export", false)) {
+        for (String table : Set.of("allergies", "devices", "imaging_studies", "immunizations",
+            "medications", "procedures", "supplies", "careplans", "conditions", "observations")) {
+          Path csv = output.resolve("csv").resolve(table + ".csv");
+          if (Files.notExists(csv)) {
+            String header = CSVConstants.HEADER_LINE_MAP.get(table);
+            Files.writeString(csv, header.stripTrailing() + "\n",
+                java.nio.file.StandardOpenOption.CREATE_NEW);
+          }
+        }
       }
     }
   }

@@ -110,9 +110,11 @@ def measure(out: Path, year: int = 2025, birth_years: int = 5) -> dict:
     out = Path(out)
     people = pd.read_csv(out / "csv" / "patients.csv", dtype=str, keep_default_na=False,
                          usecols=["Id", "BIRTHDATE", "GENDER"]).set_index("Id")
+    born = people["BIRTHDATE"].str[:4].astype(int)
+    # People born after the compared year are in the export but had no part in that year.
+    people, born = people[born <= year], born[born <= year]
     n = len(people)
     opd, clinic = care_delivery.outpatient(out, str(year))
-    born = people["BIRTHDATE"].str[:4].astype(int)
     enc = pd.read_csv(out / "csv" / "encounters.csv", dtype=str, keep_default_na=False,
                       usecols=["Id", "START", "PATIENT", "CODE"])
     years = range(year - birth_years + 1, year + 1)
@@ -274,7 +276,7 @@ def morbidity_table(out: Path, year: int = 2025, window: int = WINDOW) -> pd.Dat
 def write_report(out: Path, reference_date: str) -> dict:
     """validation/utilisation.csv: rates per person against the report."""
     out = Path(out)
-    year = int(reference_date[:4])
+    year = care_delivery.report_year(reference_date)
     use = table(measure(out, year))
     df = pd.concat([use, morbidity_table(out, year)])[COLUMNS]
     folder = out / "validation"

@@ -339,8 +339,11 @@ def morbidity_modules(factors: dict | None = None, existing: dict | None = None,
             outside.append({"condition_type": "Age", "operator": ">=", "quantity": hi, "unit": "years"})
         if not gate["pregnant"]:
             outside.append({"condition_type": "Attribute", "attribute": "pregnant", "operator": "==", "value": True})
-        if keep:      # a problem that is still open does not start again
-            outside.append({"condition_type": "Active Condition", "codes": _code(code, display[code])})
+        # A problem that is still open does not start again.  The check also keeps this module
+        # from taking over the record another module opened for the same code (a COVID-19 fever):
+        # the engine returns the open record instead of a new one, and this module would then
+        # close it on its own schedule, before its start when the other module ran first.
+        outside.append({"condition_type": "Active Condition", "codes": _code(code, display[code])})
         if outside:
             checks.append({"condition": outside[0] if len(outside) == 1 else
                            {"condition_type": "Or", "conditions": outside}, "transition": "Wait"})
