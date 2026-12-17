@@ -1,0 +1,51 @@
+table_no,pdf_page,report_page,year,coverage,procedure_group,procedure_type,n_procedures
+7-39,281,7-74,2025,MOH,Special Contrast,Gastro-Intestinal Studies,1011
+7-39,281,7-74,2025,MOH,Special Contrast,Urinary Tract Studies,609
+7-39,281,7-74,2025,MOH,Special Contrast,Biliary Studies,159
+7-39,281,7-74,2025,MOH,Special Contrast,"""T"" tube Cholangiography",0
+7-39,281,7-74,2025,MOH,Special Contrast,Myelography / Radiculography,94
+7-39,281,7-74,2025,MOH,Special Contrast,Hystero-salpingo-graphy,711
+7-39,281,7-74,2025,MOH,Special Contrast,Sialography,0
+7-39,281,7-74,2025,MOH,Special Contrast,Dacro-cystography,0
+7-39,281,7-74,2025,MOH,Special Contrast,Sinography / Fistulography,159
+7-39,281,7-74,2025,MOH,Special Contrast,Arthrography,108
+7-39,281,7-74,2025,MOH,Special Contrast,Venography,327
+7-39,281,7-74,2025,MOH,Special Contrast,Angiography,1687
+7-39,281,7-74,2025,MOH,Special Contrast,Angioplasty,797
+7-39,281,7-74,2025,MOH,Special Contrast,Cardioangiography,0
+7-39,281,7-74,2025,MOH,Special Contrast,Computerised Tomography (CT),44096
+7-39,281,7-74,2025,MOH,Special Contrast,Mammography / Galactography,26
+7-39,281,7-74,2025,MOH,Special Contrast,Radio-Nuclide Imaging,0
+7-39,281,7-74,2025,MOH,Special Contrast,Magnetic Resonance Imaging (MRI),16111
+7-39,281,7-74,2025,MOH,Special Contrast,Others,5
+7-39,281,7-74,2025,MOH,Special Contrast,Sub Total,65900
+7-39,281,7-74,2025,MOH,Plain X-Rays,Chest & Thoracic Contents,360421
+7-39,281,7-74,2025,MOH,Plain X-Rays,Abdomen,82469
+7-39,281,7-74,2025,MOH,Plain X-Rays,Pelvis,35676
+7-39,281,7-74,2025,MOH,Plain X-Rays,Skull,67356
+7-39,281,7-74,2025,MOH,Plain X-Rays,Spine,158134
+7-39,281,7-74,2025,MOH,Plain X-Rays,Lower Limbs,359397
+7-39,281,7-74,2025,MOH,Plain X-Rays,Upper Limbs,254961
+7-39,281,7-74,2025,MOH,Plain X-Rays,Others,9654
+7-39,281,7-74,2025,MOH,Plain X-Rays,Sub Total,1328068
+7-39,281,7-74,2025,MOH,Ultra-Sonographic,Abdominal,120086
+7-39,281,7-74,2025,MOH,Ultra-Sonographic,Pelvic Obstetric,4058
+7-39,281,7-74,2025,MOH,Ultra-Sonographic,Pelvic Others,16629
+7-39,281,7-74,2025,MOH,Ultra-Sonographic,Skeleto-Muscular,44142
+7-39,281,7-74,2025,MOH,Ultra-Sonographic,Biopsy,808
+7-39,281,7-74,2025,MOH,Ultra-Sonographic,Other Ultra-sonographic exams.,56829
+7-39,281,7-74,2025,MOH,Ultra-Sonographic,Sub Total,242552
+7-39,281,7-74,2025,MOH,Special Non-Contrast,Tomography,
+7-39,281,7-74,2025,MOH,Special Non-Contrast,Skeletal Survey,237
+7-39,281,7-74,2025,MOH,Special Non-Contrast,Orthoscanography,9
+7-39,281,7-74,2025,MOH,Special Non-Contrast,Computerized Tomography (CT),94543
+7-39,281,7-74,2025,MOH,Special Non-Contrast,Mamography,11798
+7-39,281,7-74,2025,MOH,Special Non-Contrast,OrthoPantomgraphy (OPG),30172
+7-39,281,7-74,2025,MOH,Special Non-Contrast,Magnatic Resonance Imaging (MRI),21315
+7-39,281,7-74,2025,MOH,Special Non-Contrast,Bone Densitometer,7932
+7-39,281,7-74,2025,MOH,Special Non-Contrast,Others,6
+7-39,281,7-74,2025,MOH,Special Non-Contrast,Sub Total,166012
+7-39,281,7-74,2025,MOH,Operation Theater Procedures,Total,16408
+7-39,281,7-74,2025,MOH,Mobile Procedures,Total,88210
+7-39,281,7-74,2025,MOH,Others Not specified,Total,238198
+7-39,281,7-74,2025,MOH,Grand Total,Grand Total,2145348

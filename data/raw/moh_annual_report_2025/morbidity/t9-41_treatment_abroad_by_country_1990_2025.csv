@@ -1,0 +1,109 @@
+table_no,pdf_page,report_page,year,country,measure,value,value_as_printed
+9-41,501,9-76,2025,Total,patients_treated_at_MOH_expense_count,1869,1869
+9-41,501,9-76,2025,Others,patients_treated_at_MOH_expense_count,5,5
+9-41,501,9-76,2025,Inside Oman#,patients_treated_at_MOH_expense_count,1471,1471
+9-41,501,9-76,2025,Turkey,patients_treated_at_MOH_expense_count,57,57
+9-41,501,9-76,2025,UAE,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2025,Thailand,patients_treated_at_MOH_expense_count,11,11
+9-41,501,9-76,2025,Germany,patients_treated_at_MOH_expense_count,3,3
+9-41,501,9-76,2025,India,patients_treated_at_MOH_expense_count,320,320
+9-41,501,9-76,2025,UK,patients_treated_at_MOH_expense_count,2,2
+9-41,501,9-76,2024,Total,patients_treated_at_MOH_expense_count,1682,1682
+9-41,501,9-76,2024,Others,patients_treated_at_MOH_expense_count,13,13
+9-41,501,9-76,2024,Inside Oman#,patients_treated_at_MOH_expense_count,1113,1113
+9-41,501,9-76,2024,Turkey,patients_treated_at_MOH_expense_count,87,87
+9-41,501,9-76,2024,UAE,patients_treated_at_MOH_expense_count,3,3
+9-41,501,9-76,2024,Thailand,patients_treated_at_MOH_expense_count,4,4
+9-41,501,9-76,2024,Germany,patients_treated_at_MOH_expense_count,4,4
+9-41,501,9-76,2024,India,patients_treated_at_MOH_expense_count,450,450
+9-41,501,9-76,2024,UK,patients_treated_at_MOH_expense_count,9,9
+9-41,501,9-76,2023,Total,patients_treated_at_MOH_expense_count,1315,1315
+9-41,501,9-76,2023,Others,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2023,Inside Oman#,patients_treated_at_MOH_expense_count,546,546
+9-41,501,9-76,2023,Turkey,patients_treated_at_MOH_expense_count,95,95
+9-41,501,9-76,2023,UAE,patients_treated_at_MOH_expense_count,5,5
+9-41,501,9-76,2023,Thailand,patients_treated_at_MOH_expense_count,7,7
+9-41,501,9-76,2023,Germany,patients_treated_at_MOH_expense_count,2,2
+9-41,501,9-76,2023,India,patients_treated_at_MOH_expense_count,658,658
+9-41,501,9-76,2023,UK,patients_treated_at_MOH_expense_count,2,2
+9-41,501,9-76,2022,Total,patients_treated_at_MOH_expense_count,1040,1040
+9-41,501,9-76,2022,Others,patients_treated_at_MOH_expense_count,12,12
+9-41,501,9-76,2022,Inside Oman#,patients_treated_at_MOH_expense_count,398,398
+9-41,501,9-76,2022,Turkey,patients_treated_at_MOH_expense_count,106,106
+9-41,501,9-76,2022,UAE,patients_treated_at_MOH_expense_count,6,6
+9-41,501,9-76,2022,Thailand,patients_treated_at_MOH_expense_count,7,7
+9-41,501,9-76,2022,Germany,patients_treated_at_MOH_expense_count,0,0
+9-41,501,9-76,2022,India,patients_treated_at_MOH_expense_count,510,510
+9-41,501,9-76,2022,UK,patients_treated_at_MOH_expense_count,1,1
+9-41,501,9-76,2021,Total,patients_treated_at_MOH_expense_count,655,655
+9-41,501,9-76,2021,Others,patients_treated_at_MOH_expense_count,249,249
+9-41,501,9-76,2021,Inside Oman#,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2021,Turkey,patients_treated_at_MOH_expense_count,85,85
+9-41,501,9-76,2021,UAE,patients_treated_at_MOH_expense_count,0,0
+9-41,501,9-76,2021,Thailand,patients_treated_at_MOH_expense_count,1,1
+9-41,501,9-76,2021,Germany,patients_treated_at_MOH_expense_count,0,0
+9-41,501,9-76,2021,India,patients_treated_at_MOH_expense_count,319,319
+9-41,501,9-76,2021,UK,patients_treated_at_MOH_expense_count,1,1
+9-41,501,9-76,2020,Total,patients_treated_at_MOH_expense_count,390,390
+9-41,501,9-76,2020,Others,patients_treated_at_MOH_expense_count,109,109
+9-41,501,9-76,2020,Inside Oman#,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2020,Turkey,patients_treated_at_MOH_expense_count,51,51
+9-41,501,9-76,2020,UAE,patients_treated_at_MOH_expense_count,1,1
+9-41,501,9-76,2020,Thailand,patients_treated_at_MOH_expense_count,2,2
+9-41,501,9-76,2020,Germany,patients_treated_at_MOH_expense_count,2,2
+9-41,501,9-76,2020,India,patients_treated_at_MOH_expense_count,223,223
+9-41,501,9-76,2020,UK,patients_treated_at_MOH_expense_count,2,2
+9-41,501,9-76,2015,Total,patients_treated_at_MOH_expense_count,1655,1655
+9-41,501,9-76,2015,Others,patients_treated_at_MOH_expense_count,22,22
+9-41,501,9-76,2015,Inside Oman#,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2015,Turkey,patients_treated_at_MOH_expense_count,119,119
+9-41,501,9-76,2015,UAE,patients_treated_at_MOH_expense_count,414,414
+9-41,501,9-76,2015,Thailand,patients_treated_at_MOH_expense_count,83,83
+9-41,501,9-76,2015,Germany,patients_treated_at_MOH_expense_count,20,20
+9-41,501,9-76,2015,India,patients_treated_at_MOH_expense_count,961,961
+9-41,501,9-76,2015,UK,patients_treated_at_MOH_expense_count,36,36
+9-41,501,9-76,2010,Total,patients_treated_at_MOH_expense_count,610,610
+9-41,501,9-76,2010,Others,patients_treated_at_MOH_expense_count,20,20
+9-41,501,9-76,2010,Inside Oman#,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2010,Turkey,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2010,UAE,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2010,Thailand,patients_treated_at_MOH_expense_count,11,11
+9-41,501,9-76,2010,Germany,patients_treated_at_MOH_expense_count,11,11
+9-41,501,9-76,2010,India,patients_treated_at_MOH_expense_count,550,550
+9-41,501,9-76,2010,UK,patients_treated_at_MOH_expense_count,18,18
+9-41,501,9-76,2005,Total,patients_treated_at_MOH_expense_count,121,121
+9-41,501,9-76,2005,Others,patients_treated_at_MOH_expense_count,16,16
+9-41,501,9-76,2005,Inside Oman#,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2005,Turkey,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2005,UAE,patients_treated_at_MOH_expense_count,1,1
+9-41,501,9-76,2005,Thailand,patients_treated_at_MOH_expense_count,1,1
+9-41,501,9-76,2005,Germany,patients_treated_at_MOH_expense_count,1,1
+9-41,501,9-76,2005,India,patients_treated_at_MOH_expense_count,85,85
+9-41,501,9-76,2005,UK,patients_treated_at_MOH_expense_count,17,17
+9-41,501,9-76,2000,Total,patients_treated_at_MOH_expense_count,315,315
+9-41,501,9-76,2000,Others,patients_treated_at_MOH_expense_count,100,100
+9-41,501,9-76,2000,Inside Oman#,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2000,Turkey,patients_treated_at_MOH_expense_count,6,6
+9-41,501,9-76,2000,UAE,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2000,Thailand,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2000,Germany,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,2000,India,patients_treated_at_MOH_expense_count,169,169
+9-41,501,9-76,2000,UK,patients_treated_at_MOH_expense_count,40,40
+9-41,501,9-76,1995,Total,patients_treated_at_MOH_expense_count,347,347
+9-41,501,9-76,1995,Others,patients_treated_at_MOH_expense_count,40,40
+9-41,501,9-76,1995,Inside Oman#,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,1995,Turkey,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,1995,UAE,patients_treated_at_MOH_expense_count,78,78
+9-41,501,9-76,1995,Thailand,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,1995,Germany,patients_treated_at_MOH_expense_count,4,4
+9-41,501,9-76,1995,India,patients_treated_at_MOH_expense_count,97,97
+9-41,501,9-76,1995,UK,patients_treated_at_MOH_expense_count,128,128
+9-41,501,9-76,1990,Total,patients_treated_at_MOH_expense_count,418,418
+9-41,501,9-76,1990,Others,patients_treated_at_MOH_expense_count,137,137
+9-41,501,9-76,1990,Inside Oman#,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,1990,Turkey,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,1990,UAE,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,1990,Thailand,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,1990,Germany,patients_treated_at_MOH_expense_count,,
+9-41,501,9-76,1990,India,patients_treated_at_MOH_expense_count,109,109
+9-41,501,9-76,1990,UK,patients_treated_at_MOH_expense_count,172,172

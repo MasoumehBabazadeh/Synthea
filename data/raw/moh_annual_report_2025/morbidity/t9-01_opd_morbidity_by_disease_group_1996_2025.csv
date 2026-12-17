@@ -1,0 +1,369 @@
+table_no,pdf_page,report_page,year,disease_group,row_type,parent_group,measure,value,value_as_printed
+9-1,428,9-3,2025,Communicable Diseases,group,,rate_per_10000_population,5163,"5,163"
+9-1,428,9-3,2025,Communicable Diseases,group,,pct_of_total_outpatient_morbidity,34.5,34.5%
+9-1,428,9-3,2024,Communicable Diseases,group,,rate_per_10000_population,5170,"5,170"
+9-1,428,9-3,2024,Communicable Diseases,group,,pct_of_total_outpatient_morbidity,34.3,34.3%
+9-1,428,9-3,2020,Communicable Diseases,group,,rate_per_10000_population,3388,"3,388"
+9-1,428,9-3,2020,Communicable Diseases,group,,pct_of_total_outpatient_morbidity,28.20,28.20%
+9-1,428,9-3,2015,Communicable Diseases,group,,rate_per_10000_population,6762,"6,762"
+9-1,428,9-3,2015,Communicable Diseases,group,,pct_of_total_outpatient_morbidity,31.60,31.60%
+9-1,428,9-3,2010,Communicable Diseases,group,,rate_per_10000_population,6301,"6,301"
+9-1,428,9-3,2010,Communicable Diseases,group,,pct_of_total_outpatient_morbidity,30.40,30.40%
+9-1,428,9-3,2005,Communicable Diseases,group,,rate_per_10000_population,6064,"6,064"
+9-1,428,9-3,2005,Communicable Diseases,group,,pct_of_total_outpatient_morbidity,35.10,35.10%
+9-1,428,9-3,2000,Communicable Diseases,group,,rate_per_10000_population,5760,"5,760"
+9-1,428,9-3,2000,Communicable Diseases,group,,pct_of_total_outpatient_morbidity,34.20,34.20%
+9-1,428,9-3,1996,Communicable Diseases,group,,rate_per_10000_population,11901,"11,901"
+9-1,428,9-3,1996,Communicable Diseases,group,,pct_of_total_outpatient_morbidity,43.20,43.20%
+9-1,428,9-3,2025,1. Airborne infection,sub,Communicable Diseases,rate_per_10000_population,4629,"4,629"
+9-1,428,9-3,2025,1. Airborne infection,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,30.9,30.9%
+9-1,428,9-3,2024,1. Airborne infection,sub,Communicable Diseases,rate_per_10000_population,4595,"4,595"
+9-1,428,9-3,2024,1. Airborne infection,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,30.5,30.5%
+9-1,428,9-3,2020,1. Airborne infection,sub,Communicable Diseases,rate_per_10000_population,2619,"2,619"
+9-1,428,9-3,2020,1. Airborne infection,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,24.40,24.40%
+9-1,428,9-3,2015,1. Airborne infection,sub,Communicable Diseases,rate_per_10000_population,5409,"5,409"
+9-1,428,9-3,2015,1. Airborne infection,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,25.30,25.30%
+9-1,428,9-3,2010,1. Airborne infection,sub,Communicable Diseases,rate_per_10000_population,5017,"5,017"
+9-1,428,9-3,2010,1. Airborne infection,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,24.20,24.20%
+9-1,428,9-3,2005,1. Airborne infection,sub,Communicable Diseases,rate_per_10000_population,4985,"4,985"
+9-1,428,9-3,2005,1. Airborne infection,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,28.80,28.80%
+9-1,428,9-3,2000,1. Airborne infection,sub,Communicable Diseases,rate_per_10000_population,4738,"4,738"
+9-1,428,9-3,2000,1. Airborne infection,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,28.10,28.10%
+9-1,428,9-3,1996,1. Airborne infection,sub,Communicable Diseases,rate_per_10000_population,10573,"10,573"
+9-1,428,9-3,1996,1. Airborne infection,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,38.40,38.40%
+9-1,428,9-3,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,rate_per_10000_population,293,293
+9-1,428,9-3,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,pct_of_total_outpatient_morbidity,2.0,2.0%
+9-1,428,9-3,2024,"2. From contaminated hands, food & water",sub,Communicable Diseases,rate_per_10000_population,328,328
+9-1,428,9-3,2024,"2. From contaminated hands, food & water",sub,Communicable Diseases,pct_of_total_outpatient_morbidity,2.2,2.2%
+9-1,428,9-3,2020,"2. From contaminated hands, food & water",sub,Communicable Diseases,rate_per_10000_population,188,188
+9-1,428,9-3,2020,"2. From contaminated hands, food & water",sub,Communicable Diseases,pct_of_total_outpatient_morbidity,1.90,1.90%
+9-1,428,9-3,2015,"2. From contaminated hands, food & water",sub,Communicable Diseases,rate_per_10000_population,469,469
+9-1,428,9-3,2015,"2. From contaminated hands, food & water",sub,Communicable Diseases,pct_of_total_outpatient_morbidity,2.20,2.20%
+9-1,428,9-3,2010,"2. From contaminated hands, food & water",sub,Communicable Diseases,rate_per_10000_population,554,554
+9-1,428,9-3,2010,"2. From contaminated hands, food & water",sub,Communicable Diseases,pct_of_total_outpatient_morbidity,2.70,2.70%
+9-1,428,9-3,2005,"2. From contaminated hands, food & water",sub,Communicable Diseases,rate_per_10000_population,220,220
+9-1,428,9-3,2005,"2. From contaminated hands, food & water",sub,Communicable Diseases,pct_of_total_outpatient_morbidity,1.30,1.30%
+9-1,428,9-3,2000,"2. From contaminated hands, food & water",sub,Communicable Diseases,rate_per_10000_population,229,229
+9-1,428,9-3,2000,"2. From contaminated hands, food & water",sub,Communicable Diseases,pct_of_total_outpatient_morbidity,1.40,1.40%
+9-1,428,9-3,1996,"2. From contaminated hands, food & water",sub,Communicable Diseases,rate_per_10000_population,450,450
+9-1,428,9-3,1996,"2. From contaminated hands, food & water",sub,Communicable Diseases,pct_of_total_outpatient_morbidity,1.60,1.60%
+9-1,428,9-3,2025,3. Others,sub,Communicable Diseases,rate_per_10000_population,241,241
+9-1,428,9-3,2025,3. Others,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,1.6,1.6%
+9-1,428,9-3,2024,3. Others,sub,Communicable Diseases,rate_per_10000_population,247,247
+9-1,428,9-3,2024,3. Others,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,1.6,1.6%
+9-1,428,9-3,2020,3. Others,sub,Communicable Diseases,rate_per_10000_population,384,384
+9-1,428,9-3,2020,3. Others,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,1.90,1.90%
+9-1,428,9-3,2015,3. Others,sub,Communicable Diseases,rate_per_10000_population,883,883
+9-1,428,9-3,2015,3. Others,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,4.20,4.20%
+9-1,428,9-3,2010,3. Others,sub,Communicable Diseases,rate_per_10000_population,729,729
+9-1,428,9-3,2010,3. Others,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,3.50,3.50%
+9-1,428,9-3,2005,3. Others,sub,Communicable Diseases,rate_per_10000_population,859,859
+9-1,428,9-3,2005,3. Others,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,5.00,5.00%
+9-1,428,9-3,2000,3. Others,sub,Communicable Diseases,rate_per_10000_population,793,793
+9-1,428,9-3,2000,3. Others,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,4.70,4.70%
+9-1,428,9-3,1996,3. Others,sub,Communicable Diseases,rate_per_10000_population,878,878
+9-1,428,9-3,1996,3. Others,sub,Communicable Diseases,pct_of_total_outpatient_morbidity,3.20,3.20%
+9-1,428,9-3,2025,Non Communicable Diseases,group,,rate_per_10000_population,6905,"6,905"
+9-1,428,9-3,2025,Non Communicable Diseases,group,,pct_of_total_outpatient_morbidity,46.1,46.1%
+9-1,428,9-3,2024,Non Communicable Diseases,group,,rate_per_10000_population,6933,"6,933"
+9-1,428,9-3,2024,Non Communicable Diseases,group,,pct_of_total_outpatient_morbidity,46.0,46.0%
+9-1,428,9-3,2020,Non Communicable Diseases,group,,rate_per_10000_population,6210,"6,210"
+9-1,428,9-3,2020,Non Communicable Diseases,group,,pct_of_total_outpatient_morbidity,50.60,50.60%
+9-1,428,9-3,2015,Non Communicable Diseases,group,,rate_per_10000_population,9466,"9,466"
+9-1,428,9-3,2015,Non Communicable Diseases,group,,pct_of_total_outpatient_morbidity,44.30,44.30%
+9-1,428,9-3,2010,Non Communicable Diseases,group,,rate_per_10000_population,10276,"10,276"
+9-1,428,9-3,2010,Non Communicable Diseases,group,,pct_of_total_outpatient_morbidity,49.60,49.60%
+9-1,428,9-3,2005,Non Communicable Diseases,group,,rate_per_10000_population,9442,"9,442"
+9-1,428,9-3,2005,Non Communicable Diseases,group,,pct_of_total_outpatient_morbidity,54.60,54.60%
+9-1,428,9-3,2000,Non Communicable Diseases,group,,rate_per_10000_population,8973,"8,973"
+9-1,428,9-3,2000,Non Communicable Diseases,group,,pct_of_total_outpatient_morbidity,53.20,53.20%
+9-1,428,9-3,1996,Non Communicable Diseases,group,,rate_per_10000_population,11714,"11,714"
+9-1,428,9-3,1996,Non Communicable Diseases,group,,pct_of_total_outpatient_morbidity,42.50,42.50%
+9-1,428,9-3,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,rate_per_10000_population,288,288
+9-1,428,9-3,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.9,1.9%
+9-1,428,9-3,2024,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,rate_per_10000_population,296,296
+9-1,428,9-3,2024,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.0,2.0%
+9-1,428,9-3,2020,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,rate_per_10000_population,235,235
+9-1,428,9-3,2020,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.30,2.30%
+9-1,428,9-3,2015,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,rate_per_10000_population,357,357
+9-1,428,9-3,2015,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.70,1.70%
+9-1,428,9-3,2010,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,rate_per_10000_population,278,278
+9-1,428,9-3,2010,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.30,1.30%
+9-1,428,9-3,2005,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,rate_per_10000_population,217,217
+9-1,428,9-3,2005,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.30,1.30%
+9-1,428,9-3,2000,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,rate_per_10000_population,140,140
+9-1,428,9-3,2000,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.80,0.80%
+9-1,428,9-3,1996,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,rate_per_10000_population,152,152
+9-1,428,9-3,1996,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.60,0.60%
+9-1,428,9-3,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,rate_per_10000_population,169,169
+9-1,428,9-3,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.1,1.1%
+9-1,428,9-3,2024,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,rate_per_10000_population,173,173
+9-1,428,9-3,2024,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.1,1.1%
+9-1,428,9-3,2020,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,rate_per_10000_population,148,148
+9-1,428,9-3,2020,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.40,1.40%
+9-1,428,9-3,2015,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,rate_per_10000_population,183,183
+9-1,428,9-3,2015,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.90,0.90%
+9-1,428,9-3,2010,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,rate_per_10000_population,160,160
+9-1,428,9-3,2010,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.80,0.80%
+9-1,428,9-3,2005,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,rate_per_10000_population,97,97
+9-1,428,9-3,2005,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.60,0.60%
+9-1,428,9-3,2000,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,rate_per_10000_population,89,89
+9-1,428,9-3,2000,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.50,0.50%
+9-1,428,9-3,1996,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,rate_per_10000_population,86,86
+9-1,428,9-3,1996,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.30,0.30%
+9-1,428,9-3,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,rate_per_10000_population,165,165
+9-1,428,9-3,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.1,1.1%
+9-1,428,9-3,2024,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,rate_per_10000_population,165,165
+9-1,428,9-3,2024,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.1,1.1%
+9-1,428,9-3,2020,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,rate_per_10000_population,3,3
+9-1,428,9-3,2020,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.40,1.40%
+9-1,428,9-3,2015,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,rate_per_10000_population,176,176
+9-1,428,9-3,2015,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.90,0.90%
+9-1,428,9-3,2010,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,rate_per_10000_population,84,84
+9-1,428,9-3,2010,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.40,0.40%
+9-1,428,9-3,2005,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,rate_per_10000_population,100,100
+9-1,428,9-3,2005,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.60,0.60%
+9-1,428,9-3,2000,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,rate_per_10000_population,65,65
+9-1,428,9-3,2000,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.40,0.40%
+9-1,428,9-3,1996,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,rate_per_10000_population,44,44
+9-1,428,9-3,1996,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,rate_per_10000_population,519,519
+9-1,428,9-3,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,3.5,3.5%
+9-1,428,9-3,2024,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,rate_per_10000_population,537,537
+9-1,428,9-3,2024,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,3.6,3.6%
+9-1,428,9-3,2020,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,rate_per_10000_population,128,128
+9-1,428,9-3,2020,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,3.70,3.70%
+9-1,428,9-3,2015,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,rate_per_10000_population,206,206
+9-1,428,9-3,2015,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.00,1.00%
+9-1,428,9-3,2010,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,rate_per_10000_population,380,380
+9-1,428,9-3,2010,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.80,1.80%
+9-1,428,9-3,2005,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,rate_per_10000_population,333,333
+9-1,428,9-3,2005,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.90,1.90%
+9-1,428,9-3,2000,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,rate_per_10000_population,389,389
+9-1,428,9-3,2000,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.30,2.30%
+9-1,428,9-3,1996,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,rate_per_10000_population,521,521
+9-1,428,9-3,1996,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.90,1.90%
+9-1,428,9-3,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,rate_per_10000_population,346,346
+9-1,428,9-3,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.3,2.3%
+9-1,428,9-3,2024,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,rate_per_10000_population,371,371
+9-1,428,9-3,2024,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.5,2.5%
+9-1,428,9-3,2020,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,rate_per_10000_population,247,247
+9-1,428,9-3,2020,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.40,2.40%
+9-1,428,9-3,2015,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,rate_per_10000_population,326,326
+9-1,428,9-3,2015,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.50,1.50%
+9-1,428,9-3,2010,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,rate_per_10000_population,331,331
+9-1,428,9-3,2010,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.60,1.60%
+9-1,428,9-3,2005,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,rate_per_10000_population,269,269
+9-1,428,9-3,2005,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.60,1.60%
+9-1,428,9-3,2000,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,rate_per_10000_population,287,287
+9-1,428,9-3,2000,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.70,1.70%
+9-1,428,9-3,1996,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,rate_per_10000_population,241,241
+9-1,428,9-3,1996,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.90,0.90%
+9-1,428,9-3,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,rate_per_10000_population,260,260
+9-1,428,9-3,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.7,1.7%
+9-1,428,9-3,2024,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,rate_per_10000_population,262,262
+9-1,428,9-3,2024,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.7,1.7%
+9-1,428,9-3,2020,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,rate_per_10000_population,172,172
+9-1,428,9-3,2020,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.20,2.20%
+9-1,428,9-3,2015,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,rate_per_10000_population,298,298
+9-1,428,9-3,2015,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.40,1.40%
+9-1,428,9-3,2010,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,rate_per_10000_population,301,301
+9-1,428,9-3,2010,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.50,1.50%
+9-1,428,9-3,2005,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,rate_per_10000_population,308,308
+9-1,428,9-3,2005,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.80,1.80%
+9-1,428,9-3,2000,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,rate_per_10000_population,211,211
+9-1,428,9-3,2000,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.30,1.30%
+9-1,428,9-3,1996,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,rate_per_10000_population,244,244
+9-1,428,9-3,1996,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.90,0.90%
+9-1,428,9-3,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,rate_per_10000_population,290,290
+9-1,428,9-3,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.9,1.9%
+9-1,428,9-3,2024,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,rate_per_10000_population,307,307
+9-1,428,9-3,2024,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.0,2.0%
+9-1,428,9-3,2020,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,rate_per_10000_population,122,122
+9-1,428,9-3,2020,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.20,2.20%
+9-1,428,9-3,2015,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,rate_per_10000_population,291,291
+9-1,428,9-3,2015,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.40,1.40%
+9-1,428,9-3,2010,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,rate_per_10000_population,1544,"1,544"
+9-1,428,9-3,2010,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,7.50,7.50%
+9-1,428,9-3,2005,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,rate_per_10000_population,1419,"1,419"
+9-1,428,9-3,2005,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,8.20,8.20%
+9-1,428,9-3,2000,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,rate_per_10000_population,1549,"1,549"
+9-1,428,9-3,2000,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,9.20,9.20%
+9-1,428,9-3,1996,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,rate_per_10000_population,,n.a.
+9-1,428,9-3,1996,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,,n.a.
+9-1,428,9-3,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,rate_per_10000_population,2108,"2,108"
+9-1,428,9-3,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,14.1,14.1%
+9-1,428,9-3,2024,8. Diseases of the Digestive System,sub,Non Communicable Diseases,rate_per_10000_population,2061,2061
+9-1,428,9-3,2024,8. Diseases of the Digestive System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,13.7,13.7%
+9-1,428,9-3,2020,8. Diseases of the Digestive System,sub,Non Communicable Diseases,rate_per_10000_population,893,893
+9-1,428,9-3,2020,8. Diseases of the Digestive System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,14.20,14.20%
+9-1,428,9-3,2015,8. Diseases of the Digestive System,sub,Non Communicable Diseases,rate_per_10000_population,1533,"1,533"
+9-1,428,9-3,2015,8. Diseases of the Digestive System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,7.20,7.20%
+9-1,428,9-3,2010,8. Diseases of the Digestive System,sub,Non Communicable Diseases,rate_per_10000_population,1700,"1,700"
+9-1,428,9-3,2010,8. Diseases of the Digestive System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,8.20,8.20%
+9-1,428,9-3,2005,8. Diseases of the Digestive System,sub,Non Communicable Diseases,rate_per_10000_population,1911,"1,911"
+9-1,428,9-3,2005,8. Diseases of the Digestive System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,11.00,11.00%
+9-1,428,9-3,2000,8. Diseases of the Digestive System,sub,Non Communicable Diseases,rate_per_10000_population,2241,"2,241"
+9-1,428,9-3,2000,8. Diseases of the Digestive System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,13.30,13.30%
+9-1,428,9-3,1996,8. Diseases of the Digestive System,sub,Non Communicable Diseases,rate_per_10000_population,3407,"3,407"
+9-1,428,9-3,1996,8. Diseases of the Digestive System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,12.40,12.40%
+9-1,428,9-3,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,rate_per_10000_population,28,28
+9-1,428,9-3,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.2,0.2%
+9-1,428,9-3,2024,9. Disorders of the Breast,sub,Non Communicable Diseases,rate_per_10000_population,28,28
+9-1,428,9-3,2024,9. Disorders of the Breast,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.2,0.2%
+9-1,428,9-3,2020,9. Disorders of the Breast,sub,Non Communicable Diseases,rate_per_10000_population,25,25
+9-1,428,9-3,2020,9. Disorders of the Breast,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,2015,9. Disorders of the Breast,sub,Non Communicable Diseases,rate_per_10000_population,25,25
+9-1,428,9-3,2015,9. Disorders of the Breast,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.10,0.10%
+9-1,428,9-3,2010,9. Disorders of the Breast,sub,Non Communicable Diseases,rate_per_10000_population,33,33
+9-1,428,9-3,2010,9. Disorders of the Breast,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,2005,9. Disorders of the Breast,sub,Non Communicable Diseases,rate_per_10000_population,41,41
+9-1,428,9-3,2005,9. Disorders of the Breast,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,2000,9. Disorders of the Breast,sub,Non Communicable Diseases,rate_per_10000_population,40,40
+9-1,428,9-3,2000,9. Disorders of the Breast,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,1996,9. Disorders of the Breast,sub,Non Communicable Diseases,rate_per_10000_population,26,26
+9-1,428,9-3,1996,9. Disorders of the Breast,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.10,0.10%
+9-1,428,9-3,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,rate_per_10000_population,585,585
+9-1,428,9-3,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,3.9,3.9%
+9-1,428,9-3,2024,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,rate_per_10000_population,621,621
+9-1,428,9-3,2024,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,4.1,4.1%
+9-1,428,9-3,2020,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,rate_per_10000_population,403,403
+9-1,428,9-3,2020,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,5.10,5.10%
+9-1,428,9-3,2015,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,rate_per_10000_population,578,578
+9-1,428,9-3,2015,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.70,2.70%
+9-1,428,9-3,2010,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,rate_per_10000_population,720,720
+9-1,428,9-3,2010,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,3.50,3.50%
+9-1,428,9-3,2005,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,rate_per_10000_population,1057,"1,057"
+9-1,428,9-3,2005,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,6.10,6.10%
+9-1,428,9-3,2000,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,rate_per_10000_population,739,739
+9-1,428,9-3,2000,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,4.40,4.40%
+9-1,428,9-3,1996,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,rate_per_10000_population,1696,"1,696"
+9-1,428,9-3,1996,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,6.20,6.20%
+9-1,428,9-3,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,rate_per_10000_population,1353,"1,353"
+9-1,428,9-3,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,9.0,9.0%
+9-1,428,9-3,2024,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,rate_per_10000_population,1329,1329
+9-1,428,9-3,2024,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,8.8,8.8%
+9-1,428,9-3,2020,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,rate_per_10000_population,901,901
+9-1,428,9-3,2020,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,8.80,8.80%
+9-1,428,9-3,2015,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,rate_per_10000_population,1279,"1,279"
+9-1,428,9-3,2015,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,6.00,6.00%
+9-1,428,9-3,2010,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,rate_per_10000_population,1205,1205
+9-1,428,9-3,2010,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,5.80,5.80%
+9-1,428,9-3,2005,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,rate_per_10000_population,929,929
+9-1,428,9-3,2005,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,5.40,5.40%
+9-1,428,9-3,2000,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,rate_per_10000_population,952,952
+9-1,428,9-3,2000,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,5.70,5.70%
+9-1,428,9-3,1996,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,rate_per_10000_population,1914,"1,914"
+9-1,428,9-3,1996,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,7.00,7.00%
+9-1,428,9-3,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,rate_per_10000_population,281,281
+9-1,428,9-3,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.1,0.1%
+9-1,428,9-3,2024,12. Diseases of the Urinary System,sub,Non Communicable Diseases,rate_per_10000_population,283,283
+9-1,428,9-3,2024,12. Diseases of the Urinary System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.1,0.1%
+9-1,428,9-3,2020,12. Diseases of the Urinary System,sub,Non Communicable Diseases,rate_per_10000_population,119,119
+9-1,428,9-3,2020,12. Diseases of the Urinary System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.20,1.20%
+9-1,428,9-3,2015,12. Diseases of the Urinary System,sub,Non Communicable Diseases,rate_per_10000_population,190,190
+9-1,428,9-3,2015,12. Diseases of the Urinary System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.90,0.90%
+9-1,428,9-3,2010,12. Diseases of the Urinary System,sub,Non Communicable Diseases,rate_per_10000_population,266,266
+9-1,428,9-3,2010,12. Diseases of the Urinary System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.30,1.30%
+9-1,428,9-3,2005,12. Diseases of the Urinary System,sub,Non Communicable Diseases,rate_per_10000_population,333,333
+9-1,428,9-3,2005,12. Diseases of the Urinary System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.90,1.90%
+9-1,428,9-3,2000,12. Diseases of the Urinary System,sub,Non Communicable Diseases,rate_per_10000_population,348,348
+9-1,428,9-3,2000,12. Diseases of the Urinary System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,2.10,2.10%
+9-1,428,9-3,1996,12. Diseases of the Urinary System,sub,Non Communicable Diseases,rate_per_10000_population,228,228
+9-1,428,9-3,1996,12. Diseases of the Urinary System,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.80,0.80%
+9-1,428,9-3,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,35,35
+9-1,428,9-3,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.6,1.6%
+9-1,428,9-3,2024,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,35,35
+9-1,428,9-3,2024,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.6,1.6%
+9-1,428,9-3,2020,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,30,30
+9-1,428,9-3,2020,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,2015,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,41,41
+9-1,428,9-3,2015,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.10,0.10%
+9-1,428,9-3,2010,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,43,43
+9-1,428,9-3,2010,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.10,0.10%
+9-1,428,9-3,2005,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,85,85
+9-1,428,9-3,2005,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.30,0.30%
+9-1,428,9-3,2000,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,45,45
+9-1,428,9-3,2000,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.30,0.30%
+9-1,428,9-3,1996,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,55,55
+9-1,428,9-3,1996,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,0.10,0.10%
+9-1,428,9-3,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,607,607
+9-1,428,9-3,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,3.1,3.1%
+9-1,428,9-3,2024,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,604,604
+9-1,428,9-3,2024,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,3.4,3.4%
+9-1,428,9-3,2020,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,470,470
+9-1,428,9-3,2020,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.70,1.70%
+9-1,428,9-3,2015,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,730,730
+9-1,428,9-3,2015,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.20,1.20%
+9-1,428,9-3,2010,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,720,720
+9-1,428,9-3,2010,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.30,1.30%
+9-1,428,9-3,2005,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,598,598
+9-1,428,9-3,2005,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.40,1.40%
+9-1,428,9-3,2000,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,286,286
+9-1,428,9-3,2000,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.70,1.70%
+9-1,428,9-3,1996,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,rate_per_10000_population,630,630
+9-1,428,9-3,1996,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,pct_of_total_outpatient_morbidity,1.00,1.00%
+9-1,428,9-3,2025,Injuries and Poisoning,group,,rate_per_10000_population,466,466
+9-1,428,9-3,2025,Injuries and Poisoning,group,,pct_of_total_outpatient_morbidity,1.1,1.1%
+9-1,428,9-3,2024,Injuries and Poisoning,group,,rate_per_10000_population,505,505
+9-1,428,9-3,2024,Injuries and Poisoning,group,,pct_of_total_outpatient_morbidity,1.1,1.1%
+9-1,428,9-3,2020,Injuries and Poisoning,group,,rate_per_10000_population,429,429
+9-1,428,9-3,2020,Injuries and Poisoning,group,,pct_of_total_outpatient_morbidity,4.20,4.20%
+9-1,428,9-3,2015,Injuries and Poisoning,group,,rate_per_10000_population,880,880
+9-1,428,9-3,2015,Injuries and Poisoning,group,,pct_of_total_outpatient_morbidity,4.10,4.10%
+9-1,428,9-3,2010,Injuries and Poisoning,group,,rate_per_10000_population,797,797
+9-1,428,9-3,2010,Injuries and Poisoning,group,,pct_of_total_outpatient_morbidity,3.80,3.80%
+9-1,428,9-3,2005,Injuries and Poisoning,group,,rate_per_10000_population,1015,"1,015"
+9-1,428,9-3,2005,Injuries and Poisoning,group,,pct_of_total_outpatient_morbidity,5.90,5.90%
+9-1,428,9-3,2000,Injuries and Poisoning,group,,rate_per_10000_population,1262,"1,262"
+9-1,428,9-3,2000,Injuries and Poisoning,group,,pct_of_total_outpatient_morbidity,7.50,7.50%
+9-1,428,9-3,1996,Injuries and Poisoning,group,,rate_per_10000_population,3259,"3,259"
+9-1,428,9-3,1996,Injuries and Poisoning,group,,pct_of_total_outpatient_morbidity,11.80,11.80%
+9-1,428,9-3,2025,Maternal Causes*,group,,rate_per_10000_population,740,740
+9-1,428,9-3,2025,Maternal Causes*,group,,pct_of_total_outpatient_morbidity,0.2,0.2%
+9-1,428,9-3,2024,Maternal Causes*,group,,rate_per_10000_population,757,757
+9-1,428,9-3,2024,Maternal Causes*,group,,pct_of_total_outpatient_morbidity,0.2,0.2%
+9-1,428,9-3,2020,Maternal Causes*,group,,rate_per_10000_population,942,942
+9-1,428,9-3,2020,Maternal Causes*,group,,pct_of_total_outpatient_morbidity,1.90,1.90%
+9-1,428,9-3,2015,Maternal Causes*,group,,rate_per_10000_population,1444,"1,444"
+9-1,428,9-3,2015,Maternal Causes*,group,,pct_of_total_outpatient_morbidity,1.40,1.40%
+9-1,428,9-3,2010,Maternal Causes*,group,,rate_per_10000_population,785,785
+9-1,428,9-3,2010,Maternal Causes*,group,,pct_of_total_outpatient_morbidity,0.90,0.90%
+9-1,428,9-3,2005,Maternal Causes*,group,,rate_per_10000_population,351,351
+9-1,428,9-3,2005,Maternal Causes*,group,,pct_of_total_outpatient_morbidity,0.60,0.60%
+9-1,428,9-3,2000,Maternal Causes*,group,,rate_per_10000_population,403,403
+9-1,428,9-3,2000,Maternal Causes*,group,,pct_of_total_outpatient_morbidity,0.50,0.50%
+9-1,428,9-3,1996,Maternal Causes*,group,,rate_per_10000_population,299,299
+9-1,428,9-3,1996,Maternal Causes*,group,,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,2025,Perinatal Causes**,group,,rate_per_10000_population,2490,"2,490"
+9-1,428,9-3,2025,Perinatal Causes**,group,,pct_of_total_outpatient_morbidity,0.0,0.0%
+9-1,428,9-3,2024,Perinatal Causes**,group,,rate_per_10000_population,2280,2280
+9-1,428,9-3,2024,Perinatal Causes**,group,,pct_of_total_outpatient_morbidity,0.00,0.00%
+9-1,428,9-3,2020,Perinatal Causes**,group,,rate_per_10000_population,1648,"1,648"
+9-1,428,9-3,2020,Perinatal Causes**,group,,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,2015,Perinatal Causes**,group,,rate_per_10000_population,2236,"2,236"
+9-1,428,9-3,2015,Perinatal Causes**,group,,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,2010,Perinatal Causes**,group,,rate_per_10000_population,2169,"2,169"
+9-1,428,9-3,2010,Perinatal Causes**,group,,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,2005,Perinatal Causes**,group,,rate_per_10000_population,1569,"1,569"
+9-1,428,9-3,2005,Perinatal Causes**,group,,pct_of_total_outpatient_morbidity,0.20,0.20%
+9-1,428,9-3,2000,Perinatal Causes**,group,,rate_per_10000_population,1480,"1,480"
+9-1,428,9-3,2000,Perinatal Causes**,group,,pct_of_total_outpatient_morbidity,0.10,0.10%
+9-1,428,9-3,1996,Perinatal Causes**,group,,rate_per_10000_population,851,851
+9-1,428,9-3,1996,Perinatal Causes**,group,,pct_of_total_outpatient_morbidity,0.10,0.10%
+9-1,428,9-3,2025,Total Outpatient Morbidity@,total,,rate_per_10000_population,14983,"14,983"
+9-1,428,9-3,2025,Total Outpatient Morbidity@,total,,total_outpatient_morbidity_episodes_count,8029972,"8,029,972"
+9-1,428,9-3,2024,Total Outpatient Morbidity@,total,,rate_per_10000_population,15080,15080
+9-1,428,9-3,2024,Total Outpatient Morbidity@,total,,total_outpatient_morbidity_episodes_count,7944161,"7,944,161"
+9-1,428,9-3,2020,Total Outpatient Morbidity@,total,,rate_per_10000_population,13764,"13,764"
+9-1,428,9-3,2020,Total Outpatient Morbidity@,total,,total_outpatient_morbidity_episodes_count,4752647,"4,752,647"
+9-1,428,9-3,2015,Total Outpatient Morbidity@,total,,rate_per_10000_population,21381,"21,381"
+9-1,428,9-3,2015,Total Outpatient Morbidity@,total,,total_outpatient_morbidity_episodes_count,8892743,"8,892,743"
+9-1,428,9-3,2010,Total Outpatient Morbidity@,total,,rate_per_10000_population,20718,"20,718"
+9-1,428,9-3,2010,Total Outpatient Morbidity@,total,,total_outpatient_morbidity_episodes_count,6707174,"6,707,174"
+9-1,428,9-3,2005,Total Outpatient Morbidity@,total,,rate_per_10000_population,17302,"17,302"
+9-1,428,9-3,2005,Total Outpatient Morbidity@,total,,total_outpatient_morbidity_episodes_count,4340678,"4,340,678"
+9-1,428,9-3,2000,Total Outpatient Morbidity@,total,,rate_per_10000_population,16844,"16,844"
+9-1,428,9-3,2000,Total Outpatient Morbidity@,total,,total_outpatient_morbidity_episodes_count,4044715,"4,044,715"
+9-1,428,9-3,1996,Total Outpatient Morbidity@,total,,rate_per_10000_population,27541,"27,541"
+9-1,428,9-3,1996,Total Outpatient Morbidity@,total,,total_outpatient_morbidity_episodes_count,5882362,"5,882,362"

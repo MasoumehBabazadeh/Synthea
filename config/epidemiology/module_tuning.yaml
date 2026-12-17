@@ -60,13 +60,21 @@ tune:
     source: "C: WHO Global Health Estimates 2019 (Oman age-standardised suicide rate 1.6/100k)"
     ops: [{op: scale, to: Attempted_Suicide_Incidence_By_Age, factor: 0.15}]
   opioid_addiction.json:
-    why: "Opioid misuse / addiction is rare in Oman; opioids tightly controlled"
-    source: "C: UNODC World Drug Report 2024 (GCC); D"
-    ops: [{op: scale, to: [Enter_Directed_Use, Misuse], factor: 0.1, states: [General_Population]}]
+    why: "Opioid misuse / addiction is rare in Oman; opioids tightly controlled; entry into misuse is fitted to MOH visits for substance use"
+    source: "C: UNODC World Drug Report 2024 (GCC); A: MOH Annual Health Report 2025 Table 8-41 (5,205 visits); D"
+    ops:
+      - {op: scale, to: Enter_Directed_Use, factor: 0.1, states: [General_Population]}
+      - {op: scale, to: Misuse, factor: 0.1, states: [General_Population], calibrate: addiction}
+      # Misuse of prescribed opioids (upstream figure from one US city); both paths into misuse
+      # (not the prescribing itself) are fitted to
+      # the 5,205 visits for substance use of Annual Health Report 2025 Table 8-41.
+      - {op: scale, to: End_Prescription_Towards_Misuse, factor: 1.0, states: [Directed_Use], calibrate: addiction}
   injuries.json:
-    why: "Firearm injuries are very rare in Oman"
-    source: "C: WHO; D"
-    ops: [{op: scale, to: Gunshot_Injury, factor: 0.05}]
+    why: "Firearm injuries are very rare in Oman; injuries seen as outpatients fitted to the report (upstream US rates gave about three times as many)"
+    source: "C: WHO; D (firearms). A: MOH Annual Health Report 2025 Tables 9-3/9-4, Injuries (all injuries)"
+    ops:
+      - {op: scale, to: Gunshot_Injury, factor: 0.05}
+      - {op: scale, to: [Broken Jaw, Broken_Bone_Injury, Burn_Injury, Concussion_Injury, Gunshot_Injury, Knee_Injury, Laceration_Injury, Shoulder_Injury, Spinal_Injury, Sprain_Injury, Whiplash_Injury], factor: 1.0, states: [Child_Incidence_Rates, Adult_Incidence_Rates, Elderly_Incidence_Rates], calibrate: injuries}
   pregnancy.json:
     why: "Elective termination of pregnancy is illegal in Oman (permitted only to save the mother's life)"
     source: "A: Omani Penal Code (Royal Decree 7/2018) art. 315-318"
@@ -145,22 +153,124 @@ tune:
     source: "C: Saudi/UAE thyroid surveys; Oman MOH NCD clinic data"
     ops: [{op: scale, to: "Hypothyroid symptom", factor: 1.1}]
   chronic_kidney_disease.json:
-    why: "Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded"
-    source: "C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); D: coding of early CKD"
+    why: "Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded; progression to end-stage disease fitted to MOH haemodialysis patients; symptom scores lowered because upstream scores send patients to urgent care weekly, which blocks dialysis sessions"
+    source: "C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on haemodialysis); D: coding of early CKD, symptom scores"
     ops:
       - {op: scale, to: "Set_CKD_1 Damage", factor: 0.35, states: [Nephropathy_Progression], when: {condition_type: Attribute, attribute: ckd, operator: "==", value: 0}, calibrate: ckd}
       - {op: scale, to: "Set_CKD_1 Damage", factor: 0.35, states: [Nephropathy_Progression], when: {condition_type: And}, calibrate: ckd}
+      # Stage 4 to end-stage disease: upstream 1% a month.  Fitted to the patients on
+      # haemodialysis in MOH units (Annual Health Report 2025, Table 7-1: 2,842).
+      - {op: scale, to: Expected_Lifespan_for_ESRD, factor: 1.0, states: [Nephropathy_Progression], calibrate: end_stage_kidney}
+      # Symptom scores.  Upstream resets four symptoms of up to 100 points every month at every
+      # stage; above 300 points in total the engine sends the patient to urgent care, one visit
+      # a week until each symptom is "addressed" (up to 32 visits a year for one patient), and
+      # each such visit blocks every other visit of that week, haemodialysis included (measured:
+      # 4.7 sessions per patient per month instead of 11.8).  Scores are kept below the threshold
+      # (D); stages 4 and 5 lowest, because their patients have other symptoms that add to the
+      # total and they are seen by the nephrologist every month anyway.
+      - {op: set_field, state: CKD1_Symptom_1, field: range, value: {low: 1, high: 30}}
+      - {op: set_field, state: CKD1_Symptom_2, field: range, value: {low: 1, high: 30}}
+      - {op: set_field, state: CKD1_Symptom_3, field: range, value: {low: 1, high: 30}}
+      - {op: set_field, state: CKD1_Symptom_4, field: range, value: {low: 1, high: 30}}
+      - {op: set_field, state: CKD2_Symptom_1, field: range, value: {low: 1, high: 30}}
+      - {op: set_field, state: CKD2_Symptom_2, field: range, value: {low: 1, high: 30}}
+      - {op: set_field, state: CKD2_Symptom_3, field: range, value: {low: 1, high: 30}}
+      - {op: set_field, state: CKD2_Symptom_4, field: range, value: {low: 1, high: 30}}
+      - {op: set_field, state: CKD3_Symptom_1, field: range, value: {low: 10, high: 45}}
+      - {op: set_field, state: CKD3_Symptom_2, field: range, value: {low: 10, high: 45}}
+      - {op: set_field, state: CKD3_Symptom_3, field: range, value: {low: 10, high: 45}}
+      - {op: set_field, state: CKD3_Symptom_4, field: range, value: {low: 10, high: 45}}
+      - {op: set_field, state: CKD4_Symptom_1, field: range, value: {low: 10, high: 40}}
+      - {op: set_field, state: CKD4_Symptom_2, field: range, value: {low: 10, high: 40}}
+      - {op: set_field, state: CKD4_Symptom_3, field: range, value: {low: 10, high: 40}}
+      - {op: set_field, state: CKD4_Symptom_4, field: range, value: {low: 10, high: 40}}
+      - {op: set_field, state: CKD5_Symptom_1, field: range, value: {low: 10, high: 40}}
+      - {op: set_field, state: CKD5_Symptom_2, field: range, value: {low: 10, high: 40}}
+      - {op: set_field, state: CKD5_Symptom_3, field: range, value: {low: 10, high: 40}}
+      - {op: set_field, state: CKD5_Symptom_4, field: range, value: {low: 10, high: 40}}
   encounter/anxiety_screening.json:
     why: "Upstream GAD-7 positivity (US 14-23%) far above Omani anxiety prevalence; screening not routine in MOH primary care"
     source: "C: GCC/MENA anxiety prevalence 3-6% (WMH surveys); D"
     ops: [{op: scale, to: "Has Anxiety", factor: 0.25}]
   contraceptives.json:
-    why: "Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8)"
-    source: "A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users)"
+    why: "Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8); the share of injections against pills and the time between two method choices are fitted to MOH birth-spacing clinic visits"
+    source: "A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users); A: MOH Annual Health Report 2025 Table 7-9 (birth-spacing clinics)"
     ops:
       - {op: set, state: Young_Contraceptive_Use, to: Using_No_Contraceptive, value: 0.65}
       - {op: set, state: Mid_Contraceptive_Use, to: Using_No_Contraceptive, value: 0.62}
       - {op: set, state: Mature_Contraceptive_Use, to: Using_No_Contraceptive, value: 0.55}
       - {op: scale, to: Using_Sterilization, factor: 0.12, states: [Mid_Contraceptive_Use, Mature_Contraceptive_Use]}
       - {op: scale, to: Delay_For_Male_Sterilization, factor: 0.05, states: [Select_For_Male_Sterilization]}
+      # Method mix, not use: an injectable needs a clinic visit every three months, a pill one a
+      # year.  The share of injectable users that stay on injections (the others take the pill)
+      # is fitted to the birth-spacing visits of Table 7-9 (105,067); use of any method and of
+      # modern methods is unchanged (D for the mix).
+      - {op: transfer, give: Using_Injectable, to: Using_Oral_Contraceptive, factor: 1.0, states: [Young_Contraceptive_Use, Mid_Contraceptive_Use, Mature_Contraceptive_Use], calibrate: birth_spacing}
+      # Upstream lets every woman choose a method afresh every 12 months, with a new consultation
+      # (and a new device) each time.  The months between two choices are fitted to the same
+      # visits once the injectable share is at its lower limit (D).
+      - {op: scale_field, state: Route_To_Guard, field: exact.quantity, factor: 1.0, calibrate: birth_spacing_review}
 
+  # ---- utilisation, fitted to the MOH Annual Health Report 2025 (docs/UTILISATION.md) ----
+  female_reproduction.json:
+    why: "Upstream gives a sexually active woman without contraception a 19.3% chance of conceiving per cycle at every age and has no birth spacing: about four times the Omani birth rate, with a mean age at delivery of 35. An age gate after conception reproduces Omani fertility by age of mother"
+    source: "B: age-specific fertility of Omani women 2023, NCSI as tabulated by the Gulf Labour Markets and Migration programme (15-19: 3.94, 20-24: 57.71, 25-29: 152.38, 30-34: 160.44, 35-39: 130.24, 40-44: 62.53, 45-49: 6.84 per 1,000; a total fertility rate of 2.87 against the 2.90 printed with them), scaled to the total fertility rate 2.8 of MOH Annual Health Report 2025 Table 1-2; the share that passes the gate is fitted per age band"
+    ops:
+      - {op: redirect, state: Contraceptive_Incidence, old: Become_Pregnant, new: Oman_Fertility_Age}
+      - op: set_state
+        state: Oman_Fertility_Age
+        definition:
+          type: Simple
+          conditional_transition:
+            - {condition: {condition_type: Age, operator: "<", quantity: 20, unit: years}, transition: Oman_Fertility_15}
+            - {condition: {condition_type: Age, operator: "<", quantity: 25, unit: years}, transition: Oman_Fertility_20}
+            - {condition: {condition_type: Age, operator: "<", quantity: 30, unit: years}, transition: Oman_Fertility_25}
+            - {condition: {condition_type: Age, operator: "<", quantity: 35, unit: years}, transition: Oman_Fertility_30}
+            - {condition: {condition_type: Age, operator: "<", quantity: 40, unit: years}, transition: Oman_Fertility_35}
+            - {condition: {condition_type: Age, operator: "<", quantity: 45, unit: years}, transition: Oman_Fertility_40}
+            - {condition: {condition_type: Age, operator: "<", quantity: 50, unit: years}, transition: Oman_Fertility_45}
+            - {transition: Next_Reproductive_Cycle}
+      - {op: set_state, state: Oman_Fertility_15, definition: {type: Simple, distributed_transition: [{transition: Become_Pregnant, distribution: 0.025}, {transition: Next_Reproductive_Cycle, distribution: 0.975}]}}
+      - {op: scale, to: Become_Pregnant, factor: 1.0, states: [Oman_Fertility_15], calibrate: fertility_15}
+      - {op: set_state, state: Oman_Fertility_20, definition: {type: Simple, distributed_transition: [{transition: Become_Pregnant, distribution: 0.36}, {transition: Next_Reproductive_Cycle, distribution: 0.64}]}}
+      - {op: scale, to: Become_Pregnant, factor: 1.0, states: [Oman_Fertility_20], calibrate: fertility_20}
+      - {op: set_state, state: Oman_Fertility_25, definition: {type: Simple, distributed_transition: [{transition: Become_Pregnant, distribution: 0.95}, {transition: Next_Reproductive_Cycle, distribution: 0.05}]}}
+      - {op: scale, to: Become_Pregnant, factor: 1.0, states: [Oman_Fertility_25], calibrate: fertility_25}
+      - {op: set_state, state: Oman_Fertility_30, definition: {type: Simple, distributed_transition: [{transition: Become_Pregnant, distribution: 1.0}, {transition: Next_Reproductive_Cycle, distribution: 0.0}]}}
+      - {op: scale, to: Become_Pregnant, factor: 1.0, states: [Oman_Fertility_30], calibrate: fertility_30}
+      - {op: set_state, state: Oman_Fertility_35, definition: {type: Simple, distributed_transition: [{transition: Become_Pregnant, distribution: 0.81}, {transition: Next_Reproductive_Cycle, distribution: 0.19}]}}
+      - {op: scale, to: Become_Pregnant, factor: 1.0, states: [Oman_Fertility_35], calibrate: fertility_35}
+      - {op: set_state, state: Oman_Fertility_40, definition: {type: Simple, distributed_transition: [{transition: Become_Pregnant, distribution: 0.39}, {transition: Next_Reproductive_Cycle, distribution: 0.61}]}}
+      - {op: scale, to: Become_Pregnant, factor: 1.0, states: [Oman_Fertility_40], calibrate: fertility_40}
+      - {op: set_state, state: Oman_Fertility_45, definition: {type: Simple, distributed_transition: [{transition: Become_Pregnant, distribution: 0.043}, {transition: Next_Reproductive_Cycle, distribution: 0.957}]}}
+      - {op: scale, to: Become_Pregnant, factor: 1.0, states: [Oman_Fertility_45], calibrate: fertility_45}
+  dental_and_oral_examination.json:
+    why: "Upstream sends every patient to the dentist after each routine examination (US recall practice); the share that attends is fitted to MOH dental clinic visits"
+    source: "A: MOH Annual Health Report 2025 Table 7-9 (544,787 dental clinic visits)"
+    ops: [{op: thin, to: "Dental Encounter", factor: 1.0, states: ["Wait for Dental Referral"], fallback: "Reset Dental Referral", calibrate: dental_visits}]
+  dialysis.json:
+    why: "Upstream starts dialysis at CKD stage 4 with a session every 3 days; in Oman renal replacement is for end-stage disease, 11.8 sessions per patient per month (one every 62 hours)"
+    source: "A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on dialysis, 401,560 sessions, 11.8 sessions per patient per month)"
+    ops:
+      - {op: set_state, state: "CKD guard", definition: {type: Guard, allow: {condition_type: And, conditions: [{condition_type: Attribute, attribute: ckd, operator: "is not nil"}, {condition_type: Attribute, attribute: ckd, operator: ">=", value: 5}]}, distributed_transition: [{transition: Check_Anemia_Exist, distribution: 0.534}, {transition: "3 day delay", distribution: 0.466}]}}
+      # 59 hours between the end of a session and the next one: with a session of 2 to 4 hours
+      # that is one session every 62 hours, 11.8 a month.
+      - {op: set_state, state: "3 day delay", definition: {type: Delay, exact: {quantity: 59, unit: hours}, conditional_transition: [{transition: "CKD guard", condition: {condition_type: Attribute, attribute: ckd, operator: "<", value: 5}}, {transition: Dialysis_Encounter}]}}
+  ear_infections.json:
+    why: "Upstream US incidence of otitis media gives more outpatient episodes than MOH records; the chance of an infection is fitted to the reported episodes"
+    source: "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (otitis media by age and sex)"
+    ops: [{op: scale, to: Gets_Ear_Infection, factor: 1.0, calibrate: otitis_media}]
+  bronchitis.json:
+    why: "Upstream US incidence of acute bronchitis gives more outpatient episodes than MOH records for lower respiratory infections; the chance of an infection is fitted to the reported episodes"
+    source: "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (lower respiratory infections by age and sex)"
+    ops: [{op: scale, to: Bronchitis_Infection, factor: 1.0, calibrate: lower_respiratory}]
+  kidney_transplant.json:
+    why: "Upstream transplants every patient about five years after stage 4 kidney disease; Oman did 38 kidney transplants in 2025 for some 3,100 patients on dialysis"
+    source: "A: MOH Annual Health Report 2025 Table 8-55 (38 kidney transplants), Table 7-1 (2,842 on haemodialysis), Table 7-22 (301 on peritoneal dialysis); D: share derived (38 a year against about 3,143 / 7 new patients a year, five in six alive after the wait)"
+    ops:
+      - {op: set_state, state: "Oman_No_Transplant", definition: {type: Terminal}}
+      - {op: set_state, state: "Wait Until Kidney Required", definition: {type: Guard, allow: {condition_type: Attribute, attribute: ckd, operator: ">=", value: 5}, distributed_transition: [{transition: "Wait for Consultation", distribution: 0.10}, {transition: "Oman_No_Transplant", distribution: 0.90}]}}
+  allergies/immunotherapy.json:
+    why: "Upstream gives 75% of referred patients 60 allergen injections; the MOH clinic tables list no allergy or immunology clinic"
+    source: "A: MOH Annual Health Report 2025 Tables 7-16 to 7-19 (no such clinic); D: share treated"
+    ops: [{op: set, state: Immunotherapy_Consultation, to: Immunotherapy_Given, value: 0.05}]

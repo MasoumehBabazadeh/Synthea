@@ -1,0 +1,90 @@
+class,code,display,service,note
+ambulatory,108219001,Physician visit with evaluation AND/OR management service (procedure),,
+ambulatory,169762003,Postnatal visit (regime/therapy),antenatal,PHC ante- & post-natal clinic
+ambulatory,170837001,Allergic disorder initial assessment (regime/therapy),general_medicine,allergy clinic; no allergy/immunology service in vocabulary (same choice as the allergy condition codes); alt blank
+ambulatory,170838006,Allergic disorder follow-up assessment (regime/therapy),general_medicine,allergy clinic; no allergy/immunology service in vocabulary (same choice as the allergy condition codes); alt blank
+ambulatory,183646003,Postoperative visit (finding),,generic post-op visit; module context cerebral_palsy
+ambulatory,185317003,Telephone encounter (procedure),,
+ambulatory,185345009,Encounter for symptom (procedure),,
+ambulatory,185347001,Encounter for problem (procedure),,
+ambulatory,185349003,Encounter for check up (procedure),,
+ambulatory,185387006,New patient consultation (procedure),,generic code; module context is ophthalmology but reason is the diabetes stage
+ambulatory,185389009,Follow-up visit (procedure),,
+ambulatory,223484005,Discussion about treatment (procedure),,
+ambulatory,270427003,Patient-initiated encounter (procedure),,
+ambulatory,281036007,Follow-up consultation (procedure),,
+ambulatory,308335008,Patient encounter procedure (procedure),,
+ambulatory,310061009,Gynecology service (qualifier value),obgyn,gynaecology clinic
+ambulatory,32485007,Hospital admission (procedure),,
+ambulatory,36228007,Ophthalmic examination and evaluation (procedure),ophthalmology,
+ambulatory,371883000,Outpatient procedure (procedure),,mostly allergen-immunotherapy injections (reason: allergic disposition)
+ambulatory,386395000,Preoperative coordination (regime/therapy),,generic; module context bone-marrow transplant work-up (haematology)
+ambulatory,390906007,Follow-up encounter (procedure),,
+ambulatory,394701000,Asthma follow-up (regime/therapy),,"left blank on purpose: reason is always asthma, so the asthma condition (GP-led, pulmonology owner) decides; alt pulmonology"
+ambulatory,40274000,General outpatient clinic admission (procedure),,generic; module context cerebral_palsy sialorrhoea surgery
+ambulatory,410410006,Screening surveillance (regime/therapy),,"generic; module context mammogram follow-up, reason breast cancer"
+ambulatory,410620009,Well child visit (procedure),child_health,
+ambulatory,424441002,Prenatal initial visit (regime/therapy),antenatal,
+ambulatory,424619006,Prenatal visit (regime/therapy),antenatal,
+ambulatory,439740005,Postoperative follow-up visit (procedure),,
+ambulatory,448337001,Telemedicine consultation with patient (procedure),,
+ambulatory,453131000124105,Videotelephony encounter (procedure),,
+ambulatory,86013001,Periodic reevaluation and management of healthy individual (procedure),gp,"check of a healthy individual; module context is the screening-mammogram visit (reason is an attribute, not a condition); alt radiology"
+emergency,183452005,Emergency hospital admission (procedure),,
+emergency,183460006,Obstetric emergency hospital admission (procedure),obgyn,
+emergency,183478001,Emergency hospital admission for asthma (procedure),emergency,acute asthma is managed in A&E; equivalent to automatic emergency routing
+emergency,185345009,Encounter for symptom (procedure),,
+emergency,185347001,Encounter for problem (procedure),,
+emergency,32485007,Hospital admission (procedure),,
+emergency,390906007,Follow-up encounter (procedure),,
+emergency,4525004,Emergency department patient visit (procedure),,
+emergency,50849002,Emergency room admission (procedure),,
+home,439708006,Home visit (procedure),gp,home care is delivered by the PHC health-centre team (community nursing); alt blank
+hospice,305336008,Admission to hospice (procedure),palliative_care,
+inpatient,1505002,Hospital admission for isolation (procedure),infectious_disease,isolation admission (COVID-19); alt general_medicine
+inpatient,16602611000119108,Awaiting transplantation of lung (situation),transplant,lung-transplant waiting status used as encounter code (cystic fibrosis); alt pulmonology/cardiothoracic_surgery
+inpatient,183495009,Non-urgent orthopedic admission (procedure),orthopaedics,
+inpatient,185347001,Encounter for problem (procedure),,
+inpatient,185389009,Follow-up visit (procedure),,generic; module context sleep study follow-up
+inpatient,305342007,Admission to ward (procedure),,generic ward admission; module context post cardiac surgery
+inpatient,305351004,Admission to intensive care unit (procedure),critical_care,
+inpatient,305408004,Admission to surgical department (procedure),,"surgical but specialty not determined by code; both emitting modules are obgyn (ectopic pregnancy surgery, tubal ligation) - candidate for a module-level override"
+inpatient,305411003,Admission to thoracic surgery department (procedure),cardiothoracic_surgery,
+inpatient,305432006,Admission to surgical transplant department (procedure),transplant,"also emitted by bone_marrow_transplant, which is a haematology service in practice"
+inpatient,308251003,Admission to clinical oncology department (procedure),oncology,emitted for leukaemia admission before BMT; alt haematology
+inpatient,308540004,Inpatient stay (finding),,
+inpatient,32485007,Hospital admission (procedure),,
+inpatient,387713003,Surgical procedure (procedure),,generic; module context LVAD / heart transplant (cardiothoracic_surgery) but reason is heart failure
+inpatient,397821002,Patient transfer to intensive care unit (procedure),critical_care,
+inpatient,449214001,Transfer to stepdown unit (procedure),,step-down after TAVR; not a distinct service (alt critical_care/cardiology)
+inpatient,56876005,Drug rehabilitation and detoxification (regime/therapy),addiction,
+inpatient,67799006,"Cystic fibrosis, prenatal detection (procedure)",genetics,code says prenatal detection but module uses it for the neonatal-screen / sweat-test diagnostic visit; alt blank (CF reason decides)
+inpatient,711495003,Patient transfer to coronary care unit (procedure),cardiology,coronary care unit; alt critical_care
+inpatient,76464004,"Hospital admission, for observation (procedure)",,
+outpatient,185345009,Encounter for symptom (procedure),,
+outpatient,185347001,Encounter for problem (procedure),,
+outpatient,185349003,Encounter for check up (procedure),,"no reason is recorded on these encounters in sample output, so they need a default (gp)"
+outpatient,185387006,New patient consultation (procedure),@specialist,first specialist visit of a referred patient (referral module): the clinic that owns the reason
+outpatient,185389009,Follow-up visit (procedure),@specialist,specialist follow-up of a referred patient (referral module): the clinic that owns the reason
+outpatient,308335008,Patient encounter procedure (procedure),,
+outpatient,33879002,Administration of vaccine to produce active immunity (procedure),gp,"no reason recorded; recipients are mostly adolescents/adults in sample output, vaccination by PHC nurse; alt child_health"
+outpatient,390906007,Follow-up encounter (procedure),,
+outpatient,698314001,Consultation for treatment (procedure),birth_spacing,only emitted by the contraceptive modules
+snf,32485007,Hospital admission (procedure),,"skilled-nursing stay; no MOH equivalent, reason is the transfer procedure"
+urgentcare,308335008,Patient encounter procedure (procedure),,
+urgentcare,702927004,Urgent care clinic (environment),gp,no reason recorded; walk-in acute care in Oman is the health-centre GP; alt emergency
+virtual,185316007,Indirect encounter (procedure),,
+virtual,185317003,Telephone encounter (procedure),,
+virtual,185345009,Encounter for symptom (procedure),,
+virtual,185347001,Encounter for problem (procedure),,
+virtual,185349003,Encounter for check up (procedure),,
+virtual,223484005,Discussion about treatment (procedure),,
+virtual,281036007,Follow-up consultation (procedure),,
+virtual,390906007,Follow-up encounter (procedure),,
+virtual,439740005,Postoperative follow-up visit (procedure),,
+virtual,448337001,Telemedicine consultation with patient (procedure),,
+virtual,453131000124105,Videotelephony encounter (procedure),,
+wellness,,,,"no encounter code (module wellness placeholder); route as wellness visit: gp for adults, child_health for children"
+wellness,162673000,General examination of patient (procedure),gp,adult wellness visit (all patients 18+ in sample output)
+wellness,185349003,Encounter for check up (procedure),,generic; school scoliosis screening context
+wellness,410620009,Well child visit (procedure),child_health,

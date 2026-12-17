@@ -1,0 +1,769 @@
+table_no,pdf_page,report_page,year,coverage,hospital,section,specialty_or_unit,bed_occupancy_pct,as_printed
+7-26,260,7-53,2025,MOH,Hayma,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Ibra,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Sur,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Sohar,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Khasab,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,(section-level value printed on section heading row),62.0,62%
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Royal,Medicine,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Hayma,Medicine,General,58.0,58.0%
+7-26,260,7-53,2025,MOH,Ibri,Medicine,General,94.3,94.3%
+7-26,260,7-53,2025,MOH,Ibra,Medicine,General,100.0,100.0%
+7-26,260,7-53,2025,MOH,Sur,Medicine,General,59.0,59.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,General,79.0,79.0%
+7-26,260,7-53,2025,MOH,Sohar,Medicine,General,91.1,91.1%
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,General,81.7,81.7%
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,General,84.0,84.0%
+7-26,260,7-53,2025,MOH,Khasab,Medicine,General,100.0,100.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,General,80.9,80.9%
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,General,,
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,General,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,General,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,General,95.3,95.3%
+7-26,260,7-53,2025,MOH,Hayma,Medicine,Cardiology,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,Cardiology,,
+7-26,260,7-53,2025,MOH,Ibra,Medicine,Cardiology,,
+7-26,260,7-53,2025,MOH,Sur,Medicine,Cardiology,46.0,46.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,Cardiology,,
+7-26,260,7-53,2025,MOH,Sohar,Medicine,Cardiology,79.2,79.2%
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,Cardiology,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,Cardiology,,
+7-26,260,7-53,2025,MOH,Khasab,Medicine,Cardiology,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,Cardiology,37.5,37.5%
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,Cardiology,,
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,Cardiology,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,Cardiology,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,Cardiology,87.8,87.8%
+7-26,260,7-53,2025,MOH,Hayma,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Ibra,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Sur,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Sohar,Medicine,Chest,32.5,32.5%
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Khasab,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,Chest,,
+7-26,260,7-53,2025,MOH,Hayma,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Ibra,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Sur,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Sohar,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Khasab,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,Gastro-entrology,,
+7-26,260,7-53,2025,MOH,Hayma,Medicine,Nephrology,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,Nephrology,37.8,37.8%
+7-26,260,7-53,2025,MOH,Ibra,Medicine,Nephrology,100.0,100.0%
+7-26,260,7-53,2025,MOH,Sur,Medicine,Nephrology,10.0,10.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,Nephrology,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sohar,Medicine,Nephrology,95.9,95.9%
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,Nephrology,35.9,35.9%
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,Nephrology,61.0,61.0%
+7-26,260,7-53,2025,MOH,Khasab,Medicine,Nephrology,5.0,5.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,Nephrology,,
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,Nephrology,,
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,Nephrology,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,Nephrology,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,Nephrology,,
+7-26,260,7-53,2025,MOH,Hayma,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Ibra,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Sur,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Sohar,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Khasab,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,Hematology,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,Hematology,100.0,100.0%
+7-26,260,7-53,2025,MOH,Hayma,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,Ibra,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,Sur,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,Dermatology,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sohar,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,Dermatology,5.0,5.0%
+7-26,260,7-53,2025,MOH,Khasab,Medicine,Dermatology,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,Dermatology,,
+7-26,260,7-53,2025,MOH,Hayma,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Ibra,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Sur,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Sohar,Medicine,Neurology,77.0,77.0%
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Khasab,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,Neurology,100.0,100.0%
+7-26,260,7-53,2025,MOH,Royal,Medicine,Neurology,,
+7-26,260,7-53,2025,MOH,Hayma,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Ibra,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Sur,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Sohar,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Khasab,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,Oncology,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,Oncology,100.0,100.0%
+7-26,260,7-53,2025,MOH,Hayma,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Ibra,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Sur,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Sohar,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Khasab,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,SMU,46.0,46%
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,SMU,,
+7-26,260,7-53,2025,MOH,Hayma,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Ibra,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Sur,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Sohar,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Khasab,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,Half Way House,73.0,73%
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,Half Way House,,
+7-26,260,7-53,2025,MOH,Hayma,Medicine,Psychiatry,,
+7-26,260,7-53,2025,MOH,Ibri,Medicine,Psychiatry,0.0,0.0%
+7-26,260,7-53,2025,MOH,Ibra,Medicine,Psychiatry,,
+7-26,260,7-53,2025,MOH,Sur,Medicine,Psychiatry,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Medicine,Psychiatry,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sohar,Medicine,Psychiatry,,
+7-26,260,7-53,2025,MOH,Nizwa,Medicine,Psychiatry,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Medicine,Psychiatry,0.3,0.3%
+7-26,260,7-53,2025,MOH,Khasab,Medicine,Psychiatry,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Medicine,Psychiatry,51.4,51.4%
+7-26,260,7-53,2025,MOH,Al Masarra,Medicine,Psychiatry,59.0,59%
+7-26,260,7-53,2025,MOH,AlNahdah,Medicine,Psychiatry,,
+7-26,260,7-53,2025,MOH,Khawlah,Medicine,Psychiatry,,
+7-26,260,7-53,2025,MOH,Royal,Medicine,Psychiatry,,
+7-26,260,7-53,2025,MOH,Hayma,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Ibra,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Sur,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Sohar,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Khasab,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,(section-level value printed on section heading row),47.0,47%
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Royal,Surgery,(section-level value printed on section heading row),,
+7-26,260,7-53,2025,MOH,Hayma,Surgery,General,26.7,26.7%
+7-26,260,7-53,2025,MOH,Ibri,Surgery,General,75.5,75.5%
+7-26,260,7-53,2025,MOH,Ibra,Surgery,General,78.7,78.7%
+7-26,260,7-53,2025,MOH,Sur,Surgery,General,57.0,57.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,General,74.0,74.0%
+7-26,260,7-53,2025,MOH,Sohar,Surgery,General,85.6,85.6%
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,General,86.1,86.1%
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,General,40.0,40.0%
+7-26,260,7-53,2025,MOH,Khasab,Surgery,General,33.0,33.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,General,75.4,75.4%
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,General,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,General,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,General,,
+7-26,260,7-53,2025,MOH,Royal,Surgery,General,56.6,56.6%
+7-26,260,7-53,2025,MOH,Hayma,Surgery,Plastic & Burns,,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,Plastic & Burns,0.0,0.0%
+7-26,260,7-53,2025,MOH,Ibra,Surgery,Plastic & Burns,4.4,4.4%
+7-26,260,7-53,2025,MOH,Sur,Surgery,Plastic & Burns,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,Plastic & Burns,,
+7-26,260,7-53,2025,MOH,Sohar,Surgery,Plastic & Burns,61.6,61.6%
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,Plastic & Burns,23.4,23.4%
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,Plastic & Burns,,
+7-26,260,7-53,2025,MOH,Khasab,Surgery,Plastic & Burns,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,Plastic & Burns,73.7,73.7%
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,Plastic & Burns,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,Plastic & Burns,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,Plastic & Burns,100.0,100.0%
+7-26,260,7-53,2025,MOH,Royal,Surgery,Plastic & Burns,,
+7-26,260,7-53,2025,MOH,Hayma,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Ibra,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Sur,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Sohar,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Khasab,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,Hand Surgery,100.0,100.0% (single merged cell spanning Plastic & Burns and Hand Surgery rows)
+7-26,260,7-53,2025,MOH,Royal,Surgery,Hand Surgery,,
+7-26,260,7-53,2025,MOH,Hayma,Surgery,Orthopedics,,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,Orthopedics,70.0,70.0%
+7-26,260,7-53,2025,MOH,Ibra,Surgery,Orthopedics,74.5,74.5%
+7-26,260,7-53,2025,MOH,Sur,Surgery,Orthopedics,44.0,44.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,Orthopedics,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sohar,Surgery,Orthopedics,55.7,55.7%
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,Orthopedics,83.7,83.7%
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,Orthopedics,53.0,53.0%
+7-26,260,7-53,2025,MOH,Khasab,Surgery,Orthopedics,5.0,5.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,Orthopedics,75.0,75.0%
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,Orthopedics,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,Orthopedics,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,Orthopedics,56.0,56.0%
+7-26,260,7-53,2025,MOH,Royal,Surgery,Orthopedics,,
+7-26,260,7-53,2025,MOH,Hayma,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Ibra,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Sur,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Sohar,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,Urology,83.3,83.3%
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Khasab,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,Urology,,
+7-26,260,7-53,2025,MOH,Royal,Surgery,Urology,100.0,100.0%
+7-26,260,7-53,2025,MOH,Hayma,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,Ibra,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,Sur,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,Sohar,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,Neurosurgery,65.2,65.2%
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,Khasab,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,Neurosurgery,95.4,95.4%
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,Neurosurgery,100.0,100.0%
+7-26,260,7-53,2025,MOH,Royal,Surgery,Neurosurgery,,
+7-26,260,7-53,2025,MOH,Hayma,Surgery,Ophthalmology,,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,Ophthalmology,25.3,25.3%
+7-26,260,7-53,2025,MOH,Ibra,Surgery,Ophthalmology,34.5,34.5%
+7-26,260,7-53,2025,MOH,Sur,Surgery,Ophthalmology,6.0,6.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,Ophthalmology,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sohar,Surgery,Ophthalmology,17.1,17.1%
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,Ophthalmology,23.7,23.7%
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,Ophthalmology,8.0,8.0%
+7-26,260,7-53,2025,MOH,Khasab,Surgery,Ophthalmology,11.0,11.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,Ophthalmology,,
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,Ophthalmology,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,Ophthalmology,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,Ophthalmology,,
+7-26,260,7-53,2025,MOH,Royal,Surgery,Ophthalmology,,
+7-26,260,7-53,2025,MOH,Hayma,Surgery,ENT,,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,ENT,45.6,45.6%
+7-26,260,7-53,2025,MOH,Ibra,Surgery,ENT,36.2,36.2%
+7-26,260,7-53,2025,MOH,Sur,Surgery,ENT,40.0,40.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,ENT,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sohar,Surgery,ENT,76.7,76.7%
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,ENT,64.3,64.3%
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,ENT,27.0,27.0%
+7-26,260,7-53,2025,MOH,Khasab,Surgery,ENT,17.0,17.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,ENT,,
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,ENT,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,ENT,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,ENT,,
+7-26,260,7-53,2025,MOH,Royal,Surgery,ENT,,
+7-26,260,7-53,2025,MOH,Hayma,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Ibra,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Sur,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Sohar,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Khasab,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,Cardio-Thoracic,,
+7-26,260,7-53,2025,MOH,Royal,Surgery,Cardio-Thoracic,59.3,59.3%
+7-26,260,7-53,2025,MOH,Hayma,Surgery,Dental,,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,Dental,40.8,40.8%
+7-26,260,7-53,2025,MOH,Ibra,Surgery,Dental,,
+7-26,260,7-53,2025,MOH,Sur,Surgery,Dental,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,Dental,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sohar,Surgery,Dental,,
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,Dental,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,Dental,46.0,46.0%
+7-26,260,7-53,2025,MOH,Khasab,Surgery,Dental,1.0,1.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,Dental,,
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,Dental,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,Dental,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,Dental,,
+7-26,260,7-53,2025,MOH,Royal,Surgery,Dental,,
+7-26,260,7-53,2025,MOH,Hayma,Surgery,Pediatrics,,
+7-26,260,7-53,2025,MOH,Ibri,Surgery,Pediatrics,26.9,26.9%
+7-26,260,7-53,2025,MOH,Ibra,Surgery,Pediatrics,,
+7-26,260,7-53,2025,MOH,Sur,Surgery,Pediatrics,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Surgery,Pediatrics,,
+7-26,260,7-53,2025,MOH,Sohar,Surgery,Pediatrics,84.9,84.9%
+7-26,260,7-53,2025,MOH,Nizwa,Surgery,Pediatrics,74.4,74.4%
+7-26,260,7-53,2025,MOH,Al Buraymi,Surgery,Pediatrics,28.0,28.0%
+7-26,260,7-53,2025,MOH,Khasab,Surgery,Pediatrics,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Surgery,Pediatrics,44.9,44.9%
+7-26,260,7-53,2025,MOH,Al Masarra,Surgery,Pediatrics,,
+7-26,260,7-53,2025,MOH,AlNahdah,Surgery,Pediatrics,,
+7-26,260,7-53,2025,MOH,Khawlah,Surgery,Pediatrics,58.0,58.0%
+7-26,260,7-53,2025,MOH,Royal,Surgery,Pediatrics,95.8,95.8%
+7-26,260,7-53,2025,MOH,Hayma,Pediatrics,Pediatrics,80.5,80.5%
+7-26,260,7-53,2025,MOH,Ibri,Pediatrics,Pediatrics,100.0,100.0%
+7-26,260,7-53,2025,MOH,Ibra,Pediatrics,Pediatrics,96.8,96.8%
+7-26,260,7-53,2025,MOH,Sur,Pediatrics,Pediatrics,100.0,100.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Pediatrics,Pediatrics,54.0,54.0%
+7-26,260,7-53,2025,MOH,Sohar,Pediatrics,Pediatrics,60.6,60.6%
+7-26,260,7-53,2025,MOH,Nizwa,Pediatrics,Pediatrics,74.9,74.9%
+7-26,260,7-53,2025,MOH,Al Buraymi,Pediatrics,Pediatrics,32.0,32.0%
+7-26,260,7-53,2025,MOH,Khasab,Pediatrics,Pediatrics,16.0,16.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Pediatrics,Pediatrics,72.1,72.1%
+7-26,260,7-53,2025,MOH,Al Masarra,Pediatrics,Pediatrics,,
+7-26,260,7-53,2025,MOH,AlNahdah,Pediatrics,Pediatrics,,
+7-26,260,7-53,2025,MOH,Khawlah,Pediatrics,Pediatrics,,
+7-26,260,7-53,2025,MOH,Royal,Pediatrics,Pediatrics,57.5,57.5%
+7-26,260,7-53,2025,MOH,Hayma,Pediatrics,SCBU/Nursery,0.0,0.0%
+7-26,260,7-53,2025,MOH,Ibri,Pediatrics,SCBU/Nursery,13.8,13.8%
+7-26,260,7-53,2025,MOH,Ibra,Pediatrics,SCBU/Nursery,69.1,69.1%
+7-26,260,7-53,2025,MOH,Sur,Pediatrics,SCBU/Nursery,19.0,19.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Pediatrics,SCBU/Nursery,81.0,81.0%
+7-26,260,7-53,2025,MOH,Sohar,Pediatrics,SCBU/Nursery,78.8,78.8%
+7-26,260,7-53,2025,MOH,Nizwa,Pediatrics,SCBU/Nursery,56.9,56.9%
+7-26,260,7-53,2025,MOH,Al Buraymi,Pediatrics,SCBU/Nursery,24.0,24.0%
+7-26,260,7-53,2025,MOH,Khasab,Pediatrics,SCBU/Nursery,9.0,9.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Pediatrics,SCBU/Nursery,68.3,68.3%
+7-26,260,7-53,2025,MOH,Al Masarra,Pediatrics,SCBU/Nursery,,
+7-26,260,7-53,2025,MOH,AlNahdah,Pediatrics,SCBU/Nursery,,
+7-26,260,7-53,2025,MOH,Khawlah,Pediatrics,SCBU/Nursery,,
+7-26,260,7-53,2025,MOH,Royal,Pediatrics,SCBU/Nursery,77.8,77.8%
+7-26,260,7-53,2025,MOH,Hayma,Pediatrics,Intensive Care Unit,,
+7-26,260,7-53,2025,MOH,Ibri,Pediatrics,Intensive Care Unit,,
+7-26,260,7-53,2025,MOH,Ibra,Pediatrics,Intensive Care Unit,,
+7-26,260,7-53,2025,MOH,Sur,Pediatrics,Intensive Care Unit,54.0,54.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Pediatrics,Intensive Care Unit,65.0,65.0%
+7-26,260,7-53,2025,MOH,Sohar,Pediatrics,Intensive Care Unit,68.5,68.5%
+7-26,260,7-53,2025,MOH,Nizwa,Pediatrics,Intensive Care Unit,61.8,61.8%
+7-26,260,7-53,2025,MOH,Al Buraymi,Pediatrics,Intensive Care Unit,,
+7-26,260,7-53,2025,MOH,Khasab,Pediatrics,Intensive Care Unit,11.0,11.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Pediatrics,Intensive Care Unit,62.7,62.7%
+7-26,260,7-53,2025,MOH,Al Masarra,Pediatrics,Intensive Care Unit,,
+7-26,260,7-53,2025,MOH,AlNahdah,Pediatrics,Intensive Care Unit,,
+7-26,260,7-53,2025,MOH,Khawlah,Pediatrics,Intensive Care Unit,66.0,66.0%
+7-26,260,7-53,2025,MOH,Royal,Pediatrics,Intensive Care Unit,100.0,100.0%
+7-26,260,7-53,2025,MOH,Hayma,Pediatrics,Pediatrics Isolation,,
+7-26,260,7-53,2025,MOH,Ibri,Pediatrics,Pediatrics Isolation,53.6,53.6%
+7-26,260,7-53,2025,MOH,Ibra,Pediatrics,Pediatrics Isolation,63.3,63.3%
+7-26,260,7-53,2025,MOH,Sur,Pediatrics,Pediatrics Isolation,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Pediatrics,Pediatrics Isolation,,
+7-26,260,7-53,2025,MOH,Sohar,Pediatrics,Pediatrics Isolation,0.0,0.0%
+7-26,260,7-53,2025,MOH,Nizwa,Pediatrics,Pediatrics Isolation,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Pediatrics,Pediatrics Isolation,21.0,21.0%
+7-26,260,7-53,2025,MOH,Khasab,Pediatrics,Pediatrics Isolation,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Pediatrics,Pediatrics Isolation,,
+7-26,260,7-53,2025,MOH,Al Masarra,Pediatrics,Pediatrics Isolation,,
+7-26,260,7-53,2025,MOH,AlNahdah,Pediatrics,Pediatrics Isolation,,
+7-26,260,7-53,2025,MOH,Khawlah,Pediatrics,Pediatrics Isolation,,
+7-26,260,7-53,2025,MOH,Royal,Pediatrics,Pediatrics Isolation,,
+7-26,260,7-53,2025,MOH,Hayma,Gynecology & Obstetrics,Gynecology & Obstetrics,7.8,7.8%
+7-26,260,7-53,2025,MOH,Ibri,Gynecology & Obstetrics,Gynecology & Obstetrics,61.9,61.9%
+7-26,260,7-53,2025,MOH,Ibra,Gynecology & Obstetrics,Gynecology & Obstetrics,72.5,72.5%
+7-26,260,7-53,2025,MOH,Sur,Gynecology & Obstetrics,Gynecology & Obstetrics,70.0,70.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Gynecology & Obstetrics,Gynecology & Obstetrics,68.0,68.0%
+7-26,260,7-53,2025,MOH,Sohar,Gynecology & Obstetrics,Gynecology & Obstetrics,90.5,90.5%
+7-26,260,7-53,2025,MOH,Nizwa,Gynecology & Obstetrics,Gynecology & Obstetrics,91.1,91.1%
+7-26,260,7-53,2025,MOH,Al Buraymi,Gynecology & Obstetrics,Gynecology & Obstetrics,25.0,25.0%
+7-26,260,7-53,2025,MOH,Khasab,Gynecology & Obstetrics,Gynecology & Obstetrics,16.9,16.9%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Gynecology & Obstetrics,Gynecology & Obstetrics,56.7,56.7%
+7-26,260,7-53,2025,MOH,Al Masarra,Gynecology & Obstetrics,Gynecology & Obstetrics,,
+7-26,260,7-53,2025,MOH,AlNahdah,Gynecology & Obstetrics,Gynecology & Obstetrics,,
+7-26,260,7-53,2025,MOH,Khawlah,Gynecology & Obstetrics,Gynecology & Obstetrics,70.0,70.0%
+7-26,260,7-53,2025,MOH,Royal,Gynecology & Obstetrics,Gynecology & Obstetrics,80.4,80.4%
+7-26,260,7-53,2025,MOH,Hayma,Special Units,Intensive Care Unit (ICU),,
+7-26,260,7-53,2025,MOH,Ibri,Special Units,Intensive Care Unit (ICU),58.8,58.8%
+7-26,260,7-53,2025,MOH,Ibra,Special Units,Intensive Care Unit (ICU),71.7,71.7%
+7-26,260,7-53,2025,MOH,Sur,Special Units,Intensive Care Unit (ICU),100.0,100.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Special Units,Intensive Care Unit (ICU),78.0,78.0%
+7-26,260,7-53,2025,MOH,Sohar,Special Units,Intensive Care Unit (ICU),61.2,61.2%
+7-26,260,7-53,2025,MOH,Nizwa,Special Units,Intensive Care Unit (ICU),68.4,68.4%
+7-26,260,7-53,2025,MOH,Al Buraymi,Special Units,Intensive Care Unit (ICU),46.0,46.0%
+7-26,260,7-53,2025,MOH,Khasab,Special Units,Intensive Care Unit (ICU),36.7,36.7%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Special Units,Intensive Care Unit (ICU),89.8,89.8%
+7-26,260,7-53,2025,MOH,Al Masarra,Special Units,Intensive Care Unit (ICU),,
+7-26,260,7-53,2025,MOH,AlNahdah,Special Units,Intensive Care Unit (ICU),,
+7-26,260,7-53,2025,MOH,Khawlah,Special Units,Intensive Care Unit (ICU),100.0,100.0%
+7-26,260,7-53,2025,MOH,Royal,Special Units,Intensive Care Unit (ICU),61.6,61.6%
+7-26,260,7-53,2025,MOH,Hayma,Special Units,Coronary Care Unit (CCU),,
+7-26,260,7-53,2025,MOH,Ibri,Special Units,Coronary Care Unit (CCU),,
+7-26,260,7-53,2025,MOH,Ibra,Special Units,Coronary Care Unit (CCU),74.2,74.2%
+7-26,260,7-53,2025,MOH,Sur,Special Units,Coronary Care Unit (CCU),31.0,31.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Special Units,Coronary Care Unit (CCU),0.0,0.0%
+7-26,260,7-53,2025,MOH,Sohar,Special Units,Coronary Care Unit (CCU),82.0,82.0%
+7-26,260,7-53,2025,MOH,Nizwa,Special Units,Coronary Care Unit (CCU),83.6,83.6%
+7-26,260,7-53,2025,MOH,Al Buraymi,Special Units,Coronary Care Unit (CCU),,
+7-26,260,7-53,2025,MOH,Khasab,Special Units,Coronary Care Unit (CCU),,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Special Units,Coronary Care Unit (CCU),61.4,61.4%
+7-26,260,7-53,2025,MOH,Al Masarra,Special Units,Coronary Care Unit (CCU),,
+7-26,260,7-53,2025,MOH,AlNahdah,Special Units,Coronary Care Unit (CCU),,
+7-26,260,7-53,2025,MOH,Khawlah,Special Units,Coronary Care Unit (CCU),,
+7-26,260,7-53,2025,MOH,Royal,Special Units,Coronary Care Unit (CCU),87.9,87.9%
+7-26,260,7-53,2025,MOH,Hayma,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Ibri,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Ibra,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Sur,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Sohar,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Nizwa,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Khasab,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Al Masarra,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,AlNahdah,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Khawlah,Special Units,Burns Unit,79.6,79.6%
+7-26,260,7-53,2025,MOH,Royal,Special Units,Burns Unit,,
+7-26,260,7-53,2025,MOH,Hayma,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Ibri,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Ibra,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Sur,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Al Rustaq,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Sohar,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Nizwa,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Al Buraymi,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Khasab,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Al Masarra,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,AlNahdah,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Khawlah,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",90.0,90.0%
+7-26,260,7-53,2025,MOH,Royal,Special Units,"(no English label; row below ""Burns Unit""; Arabic label reads as respiratory intensive care unit - translation not verified)",,
+7-26,260,7-53,2025,MOH,Hayma,Miscellaneous Beds,VIP & Private,,
+7-26,260,7-53,2025,MOH,Ibri,Miscellaneous Beds,VIP & Private,,
+7-26,260,7-53,2025,MOH,Ibra,Miscellaneous Beds,VIP & Private,44.4,44.4%
+7-26,260,7-53,2025,MOH,Sur,Miscellaneous Beds,VIP & Private,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Miscellaneous Beds,VIP & Private,,
+7-26,260,7-53,2025,MOH,Sohar,Miscellaneous Beds,VIP & Private,0.0,0.0%
+7-26,260,7-53,2025,MOH,Nizwa,Miscellaneous Beds,VIP & Private,41.4,41.4%
+7-26,260,7-53,2025,MOH,Al Buraymi,Miscellaneous Beds,VIP & Private,,
+7-26,260,7-53,2025,MOH,Khasab,Miscellaneous Beds,VIP & Private,25.0,25.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Miscellaneous Beds,VIP & Private,72.7,72.7%
+7-26,260,7-53,2025,MOH,Al Masarra,Miscellaneous Beds,VIP & Private,,
+7-26,260,7-53,2025,MOH,AlNahdah,Miscellaneous Beds,VIP & Private,,
+7-26,260,7-53,2025,MOH,Khawlah,Miscellaneous Beds,VIP & Private,55.0,55.0%
+7-26,260,7-53,2025,MOH,Royal,Miscellaneous Beds,VIP & Private,20.8,20.8%
+7-26,260,7-53,2025,MOH,Hayma,Miscellaneous Beds,Isolation,0.0,0.0%
+7-26,260,7-53,2025,MOH,Ibri,Miscellaneous Beds,Isolation,41.6,41.6%
+7-26,260,7-53,2025,MOH,Ibra,Miscellaneous Beds,Isolation,72.3,72.3%
+7-26,260,7-53,2025,MOH,Sur,Miscellaneous Beds,Isolation,63.0,63.0%
+7-26,260,7-53,2025,MOH,Al Rustaq,Miscellaneous Beds,Isolation,,
+7-26,260,7-53,2025,MOH,Sohar,Miscellaneous Beds,Isolation,0.0,0.0%
+7-26,260,7-53,2025,MOH,Nizwa,Miscellaneous Beds,Isolation,52.7,52.7%
+7-26,260,7-53,2025,MOH,Al Buraymi,Miscellaneous Beds,Isolation,44.0,44.0%
+7-26,260,7-53,2025,MOH,Khasab,Miscellaneous Beds,Isolation,0.0,0.0%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Miscellaneous Beds,Isolation,48.5,48.5%
+7-26,260,7-53,2025,MOH,Al Masarra,Miscellaneous Beds,Isolation,,
+7-26,260,7-53,2025,MOH,AlNahdah,Miscellaneous Beds,Isolation,,
+7-26,260,7-53,2025,MOH,Khawlah,Miscellaneous Beds,Isolation,,
+7-26,260,7-53,2025,MOH,Royal,Miscellaneous Beds,Isolation,42.3,42.3%
+7-26,260,7-53,2025,MOH,Hayma,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Ibri,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Ibra,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Sur,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Sohar,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Nizwa,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Khasab,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Al Masarra,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,AlNahdah,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Khawlah,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Royal,Miscellaneous Beds,High-dependency unit,,
+7-26,260,7-53,2025,MOH,Hayma,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Ibri,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Ibra,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Sur,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Al Rustaq,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Sohar,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Nizwa,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Al Buraymi,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Khasab,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Miscellaneous Beds,Special Nursing Ward,54.3,54.3%
+7-26,260,7-53,2025,MOH,Al Masarra,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,AlNahdah,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Khawlah,Miscellaneous Beds,Special Nursing Ward,,
+7-26,260,7-53,2025,MOH,Royal,Miscellaneous Beds,Special Nursing Ward,35.6,35.6%
+7-26,260,7-53,2025,MOH,Hayma,Total,Total,51.5,51.50%
+7-26,260,7-53,2025,MOH,Ibri,Total,Total,56.0,56.0%
+7-26,260,7-53,2025,MOH,Ibra,Total,Total,80.6,80.6%
+7-26,260,7-53,2025,MOH,Sur,Total,Total,62.6,62.6%
+7-26,260,7-53,2025,MOH,Al Rustaq,Total,Total,82.0,82.0%
+7-26,260,7-53,2025,MOH,Sohar,Total,Total,77.3,77.3%
+7-26,260,7-53,2025,MOH,Nizwa,Total,Total,53.4,53.4%
+7-26,260,7-53,2025,MOH,Al Buraymi,Total,Total,45.2,45.2%
+7-26,260,7-53,2025,MOH,Khasab,Total,Total,24.4,24.4%
+7-26,260,7-53,2025,MOH,Sultan Qaboos,Total,Total,65.6,65.6%
+7-26,260,7-53,2025,MOH,Al Masarra,Total,Total,63.1,63.1%
+7-26,260,7-53,2025,MOH,AlNahdah,Total,Total,58.7,58.7%
+7-26,260,7-53,2025,MOH,Khawlah,Total,Total,65.7,65.7%
+7-26,260,7-53,2025,MOH,Royal,Total,Total,74.1,74.1%
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,General,62.3,62.3%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,General,9.6,9.6%
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,General,96.0,96.0%
+7-27,261,7-54,2025,MOH,Saham,Medicine,General,16.0,16.0%
+7-27,261,7-54,2025,MOH,Bahla,Medicine,General,76.5,76.5%
+7-27,261,7-54,2025,MOH,Samail,Medicine,General,60.2,60.2%
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,Cardiology,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,Cardiology,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,Cardiology,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,Cardiology,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,Cardiology,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,Cardiology,,
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,Chest,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,Chest,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,Chest,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,Chest,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,Chest,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,Chest,,
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,Gastro-entrology,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,Gastro-entrology,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,Gastro-entrology,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,Gastro-entrology,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,Gastro-entrology,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,Gastro-entrology,,
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,Nephrology,100.0,100.0%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,Nephrology,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,Nephrology,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,Nephrology,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,Nephrology,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,Nephrology,,
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,Hematology,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,Hematology,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,Hematology,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,Hematology,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,Hematology,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,Hematology,,
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,Dermatology,100.0,100.0%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,Dermatology,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,Dermatology,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,Dermatology,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,Dermatology,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,Dermatology,,
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,Neurology,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,Neurology,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,Neurology,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,Neurology,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,Neurology,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,Neurology,,
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,Oncology,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,Oncology,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,Oncology,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,Oncology,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,Oncology,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,Oncology,,
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,SMU,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,SMU,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,SMU,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,SMU,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,SMU,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,SMU,,
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,Half Way House,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,Half Way House,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,Half Way House,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,Half Way House,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,Half Way House,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,Half Way House,,
+7-27,261,7-54,2025,MOH,Sinaw,Medicine,Psychiatry,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Medicine,Psychiatry,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Medicine,Psychiatry,,
+7-27,261,7-54,2025,MOH,Saham,Medicine,Psychiatry,,
+7-27,261,7-54,2025,MOH,Bahla,Medicine,Psychiatry,,
+7-27,261,7-54,2025,MOH,Samail,Medicine,Psychiatry,,
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,General,15.0,15.0%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,General,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,General,79.0,79.0%
+7-27,261,7-54,2025,MOH,Saham,Surgery,General,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,General,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,General,32.4,32.4%
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,Plastic & Burns,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,Plastic & Burns,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,Plastic & Burns,,
+7-27,261,7-54,2025,MOH,Saham,Surgery,Plastic & Burns,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,Plastic & Burns,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,Plastic & Burns,,
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,Orthopedics,100.0,100.0%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,Orthopedics,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,Orthopedics,48.0,48.0%
+7-27,261,7-54,2025,MOH,Saham,Surgery,Orthopedics,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,Orthopedics,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,Orthopedics,41.9,41.9%
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,Hand Surgery,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,Hand Surgery,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,Hand Surgery,,
+7-27,261,7-54,2025,MOH,Saham,Surgery,Hand Surgery,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,Hand Surgery,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,Hand Surgery,,
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,Urology,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,Urology,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,Urology,,
+7-27,261,7-54,2025,MOH,Saham,Surgery,Urology,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,Urology,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,Urology,,
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,Neurosurgery,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,Neurosurgery,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,Neurosurgery,,
+7-27,261,7-54,2025,MOH,Saham,Surgery,Neurosurgery,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,Neurosurgery,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,Neurosurgery,,
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,Ophthalmology,100.0,100.0%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,Ophthalmology,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,Ophthalmology,,
+7-27,261,7-54,2025,MOH,Saham,Surgery,Ophthalmology,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,Ophthalmology,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,Ophthalmology,0.8,0.8%
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,ENT,83.0,83.0%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,ENT,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,ENT,43.0,43.0%
+7-27,261,7-54,2025,MOH,Saham,Surgery,ENT,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,ENT,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,ENT,11.2,11.2%
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,Cardio-Thoracic,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,Cardio-Thoracic,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,Cardio-Thoracic,,
+7-27,261,7-54,2025,MOH,Saham,Surgery,Cardio-Thoracic,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,Cardio-Thoracic,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,Cardio-Thoracic,,
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,Dental,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,Dental,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,Dental,,
+7-27,261,7-54,2025,MOH,Saham,Surgery,Dental,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,Dental,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,Dental,14.0,14.0%
+7-27,261,7-54,2025,MOH,Sinaw,Surgery,Pediatrics,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Surgery,Pediatrics,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Surgery,Pediatrics,,
+7-27,261,7-54,2025,MOH,Saham,Surgery,Pediatrics,,
+7-27,261,7-54,2025,MOH,Bahla,Surgery,Pediatrics,,
+7-27,261,7-54,2025,MOH,Samail,Surgery,Pediatrics,44.9,44.9%
+7-27,261,7-54,2025,MOH,Sinaw,Pediatrics,(section-level value printed on section heading row),,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Pediatrics,(section-level value printed on section heading row),59.8,59.8%
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Pediatrics,(section-level value printed on section heading row),,
+7-27,261,7-54,2025,MOH,Saham,Pediatrics,(section-level value printed on section heading row),,
+7-27,261,7-54,2025,MOH,Bahla,Pediatrics,(section-level value printed on section heading row),,
+7-27,261,7-54,2025,MOH,Samail,Pediatrics,(section-level value printed on section heading row),,
+7-27,261,7-54,2025,MOH,Sinaw,Pediatrics,Pediatrics,42.4,42.4%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Pediatrics,Pediatrics,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Pediatrics,Pediatrics,95.0,95.0%
+7-27,261,7-54,2025,MOH,Saham,Pediatrics,Pediatrics,23.0,23.0%
+7-27,261,7-54,2025,MOH,Bahla,Pediatrics,Pediatrics,40.8,40.8%
+7-27,261,7-54,2025,MOH,Samail,Pediatrics,Pediatrics,31.5,31.5%
+7-27,261,7-54,2025,MOH,Sinaw,Pediatrics,SCBU/Nursery,66.6,66.6%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Pediatrics,SCBU/Nursery,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Pediatrics,SCBU/Nursery,28.0,28.0%
+7-27,261,7-54,2025,MOH,Saham,Pediatrics,SCBU/Nursery,,
+7-27,261,7-54,2025,MOH,Bahla,Pediatrics,SCBU/Nursery,,
+7-27,261,7-54,2025,MOH,Samail,Pediatrics,SCBU/Nursery,10.4,10.4%
+7-27,261,7-54,2025,MOH,Sinaw,Pediatrics,Intensive Care Unit,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Pediatrics,Intensive Care Unit,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Pediatrics,Intensive Care Unit,,
+7-27,261,7-54,2025,MOH,Saham,Pediatrics,Intensive Care Unit,,
+7-27,261,7-54,2025,MOH,Bahla,Pediatrics,Intensive Care Unit,,
+7-27,261,7-54,2025,MOH,Samail,Pediatrics,Intensive Care Unit,,
+7-27,261,7-54,2025,MOH,Sinaw,Pediatrics,Pediatrics Isolation,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Pediatrics,Pediatrics Isolation,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Pediatrics,Pediatrics Isolation,,
+7-27,261,7-54,2025,MOH,Saham,Pediatrics,Pediatrics Isolation,,
+7-27,261,7-54,2025,MOH,Bahla,Pediatrics,Pediatrics Isolation,,
+7-27,261,7-54,2025,MOH,Samail,Pediatrics,Pediatrics Isolation,19.5,19.5%
+7-27,261,7-54,2025,MOH,Sinaw,Gynecology & Obstetrics,Gynecology & Obstetrics,47.3,47.3%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Gynecology & Obstetrics,Gynecology & Obstetrics,51.1,51.1%
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Gynecology & Obstetrics,Gynecology & Obstetrics,63.0,63.0%
+7-27,261,7-54,2025,MOH,Saham,Gynecology & Obstetrics,Gynecology & Obstetrics,20.0,20.0%
+7-27,261,7-54,2025,MOH,Bahla,Gynecology & Obstetrics,Gynecology & Obstetrics,51.0,51%
+7-27,261,7-54,2025,MOH,Samail,Gynecology & Obstetrics,Gynecology & Obstetrics,62.9,62.9%
+7-27,261,7-54,2025,MOH,Sinaw,Special Units,Intensive Care Unit (ICU),,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Special Units,Intensive Care Unit (ICU),,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Special Units,Intensive Care Unit (ICU),,
+7-27,261,7-54,2025,MOH,Saham,Special Units,Intensive Care Unit (ICU),,
+7-27,261,7-54,2025,MOH,Bahla,Special Units,Intensive Care Unit (ICU),,
+7-27,261,7-54,2025,MOH,Samail,Special Units,Intensive Care Unit (ICU),,
+7-27,261,7-54,2025,MOH,Sinaw,Special Units,Coronary Care Unit (CCU),,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Special Units,Coronary Care Unit (CCU),,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Special Units,Coronary Care Unit (CCU),,
+7-27,261,7-54,2025,MOH,Saham,Special Units,Coronary Care Unit (CCU),,
+7-27,261,7-54,2025,MOH,Bahla,Special Units,Coronary Care Unit (CCU),,
+7-27,261,7-54,2025,MOH,Samail,Special Units,Coronary Care Unit (CCU),,
+7-27,261,7-54,2025,MOH,Sinaw,Miscellaneous Beds,VIP & Private,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Miscellaneous Beds,VIP & Private,0.0,0.0
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Miscellaneous Beds,VIP & Private,,
+7-27,261,7-54,2025,MOH,Saham,Miscellaneous Beds,VIP & Private,,
+7-27,261,7-54,2025,MOH,Bahla,Miscellaneous Beds,VIP & Private,,
+7-27,261,7-54,2025,MOH,Samail,Miscellaneous Beds,VIP & Private,,
+7-27,261,7-54,2025,MOH,Sinaw,Miscellaneous Beds,"VIP & Private + Isolation (single value printed across both rows, with asterisk; no footnote)",,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Miscellaneous Beds,"VIP & Private + Isolation (single value printed across both rows, with asterisk; no footnote)",,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Miscellaneous Beds,"VIP & Private + Isolation (single value printed across both rows, with asterisk; no footnote)",,
+7-27,261,7-54,2025,MOH,Saham,Miscellaneous Beds,"VIP & Private + Isolation (single value printed across both rows, with asterisk; no footnote)",,
+7-27,261,7-54,2025,MOH,Bahla,Miscellaneous Beds,"VIP & Private + Isolation (single value printed across both rows, with asterisk; no footnote)",,
+7-27,261,7-54,2025,MOH,Samail,Miscellaneous Beds,"VIP & Private + Isolation (single value printed across both rows, with asterisk; no footnote)",22.3,22.3%*
+7-27,261,7-54,2025,MOH,Sinaw,Miscellaneous Beds,Isolation,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Miscellaneous Beds,Isolation,0.0,0.0%
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Miscellaneous Beds,Isolation,,
+7-27,261,7-54,2025,MOH,Saham,Miscellaneous Beds,Isolation,,
+7-27,261,7-54,2025,MOH,Bahla,Miscellaneous Beds,Isolation,,
+7-27,261,7-54,2025,MOH,Samail,Miscellaneous Beds,Isolation,,
+7-27,261,7-54,2025,MOH,Sinaw,Miscellaneous Beds,High-dependency unit,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Miscellaneous Beds,High-dependency unit,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Miscellaneous Beds,High-dependency unit,,
+7-27,261,7-54,2025,MOH,Saham,Miscellaneous Beds,High-dependency unit,,
+7-27,261,7-54,2025,MOH,Bahla,Miscellaneous Beds,High-dependency unit,,
+7-27,261,7-54,2025,MOH,Samail,Miscellaneous Beds,High-dependency unit,,
+7-27,261,7-54,2025,MOH,Sinaw,Miscellaneous Beds,Special Nursing Ward,,
+7-27,261,7-54,2025,MOH,AL Mazyonah,Miscellaneous Beds,Special Nursing Ward,,
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Miscellaneous Beds,Special Nursing Ward,,
+7-27,261,7-54,2025,MOH,Saham,Miscellaneous Beds,Special Nursing Ward,,
+7-27,261,7-54,2025,MOH,Bahla,Miscellaneous Beds,Special Nursing Ward,,
+7-27,261,7-54,2025,MOH,Samail,Miscellaneous Beds,Special Nursing Ward,,
+7-27,261,7-54,2025,MOH,Sinaw,Total,Total,65.8,65.8%
+7-27,261,7-54,2025,MOH,AL Mazyonah,Total,Total,27.2,27.2%
+7-27,261,7-54,2025,MOH,Jaalan Bani Bu Ali,Total,Total,84.3,84.3%
+7-27,261,7-54,2025,MOH,Saham,Total,Total,20.5,20.5%
+7-27,261,7-54,2025,MOH,Bahla,Total,Total,50.3,50.3%
+7-27,261,7-54,2025,MOH,Samail,Total,Total,33.5,33.5%

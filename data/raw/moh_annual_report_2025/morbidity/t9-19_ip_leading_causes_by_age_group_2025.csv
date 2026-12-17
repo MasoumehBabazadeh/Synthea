@@ -1,0 +1,68 @@
+table_no,pdf_page,report_page,year,age_group,rank,condition,row_type,measure,value,pct_of_age_group_total
+9-19,466,9-41,2025,<7 days (early neonates),1,Neonatal Jaundice From all causes,cause,discharges_count,2409,15.8
+9-19,466,9-41,2025,<7 days (early neonates),2,"Slow fetal growth, fetal malnutrition & Disorders related to short gestation and low birth weight",cause,discharges_count,1948,12.8
+9-19,466,9-41,2025,<7 days (early neonates),3,Transitory Endocrine & Metabolic Disorders Specific to Fetus & Newborn,cause,discharges_count,1383,9.1
+9-19,466,9-41,2025,<7 days (early neonates),4,"Respiratory Distress Of Newborn, Unspecified",cause,discharges_count,1033,6.8
+9-19,466,9-41,2025,<7 days (early neonates),5,Transient Tachypnoea Of Newborn,cause,discharges_count,705,4.6
+9-19,466,9-41,2025,<7 days (early neonates),6,Neonatal Aspiration Of Meconium,cause,discharges_count,199,1.3
+9-19,466,9-41,2025,<7 days (early neonates),7,Birth Asphyxia,cause,discharges_count,154,1.0
+9-19,466,9-41,2025,<7 days (early neonates),,Age group total (all causes),total,discharges_count,15216,
+9-19,466,9-41,2025,"7-364 days (printed ""Late Neonates"")",1,Bronchities & Bronchiolitis & Other lower respiratory diseases,cause,discharges_count,3716,21.3
+9-19,466,9-41,2025,"7-364 days (printed ""Late Neonates"")",2,Neonatal jaundice from all causes,cause,discharges_count,1357,7.8
+9-19,466,9-41,2025,"7-364 days (printed ""Late Neonates"")",3,Pyrexia of unknown origin,cause,discharges_count,1278,7.3
+9-19,466,9-41,2025,"7-364 days (printed ""Late Neonates"")",4,"Slow fetal growth, fetal malnutrition & Disorders",cause,discharges_count,1173,6.7
+9-19,466,9-41,2025,"7-364 days (printed ""Late Neonates"")",5,Acute Upper Respriatory Infections (Others),cause,discharges_count,822,4.7
+9-19,466,9-41,2025,"7-364 days (printed ""Late Neonates"")",6,Pneumonia,cause,discharges_count,812,4.7
+9-19,466,9-41,2025,"7-364 days (printed ""Late Neonates"")",7,Respiratory conditions in the perinatal period,cause,discharges_count,530,3.0
+9-19,466,9-41,2025,"7-364 days (printed ""Late Neonates"")",,Age group total (all causes),total,discharges_count,17419,
+9-19,466,9-41,2025,1-4 years,1,"Tonsillitis, pharyngitis",cause,discharges_count,1874,6.2
+9-19,466,9-41,2025,1-4 years,2,"Acute Upper Respiratory Infection, Unspecified",cause,discharges_count,1543,5.1
+9-19,466,9-41,2025,1-4 years,3,Pneumonia,cause,discharges_count,1472,4.9
+9-19,466,9-41,2025,1-4 years,4,Bronchities & Bronchiolitis & Other lower respiratory diseases,cause,discharges_count,1328,4.4
+9-19,466,9-41,2025,1-4 years,5,Hypertrophy Of Tonsils / Adenoids,cause,discharges_count,1288,4.2
+9-19,466,9-41,2025,1-4 years,6,Bronchial Asthma,cause,discharges_count,1190,3.9
+9-19,466,9-41,2025,1-4 years,7,Diarrhoea And Gastroenteritis Of Presumed Infectious Origin,cause,discharges_count,982,3.2
+9-19,466,9-41,2025,1-4 years,,Age group total (all causes),total,discharges_count,30348,
+9-19,467,9-42,2025,5-14 years,1,"Tonsillitis, pharyngitis, Laryngitis, tracheitis, adenoids & Otitis media & Mastoiditis",cause,discharges_count,4919,15.0
+9-19,467,9-42,2025,5-14 years,2,Diseases of appendix,cause,discharges_count,1181,3.6
+9-19,467,9-42,2025,5-14 years,3,Bronchial Asthma,cause,discharges_count,1069,3.3
+9-19,467,9-42,2025,5-14 years,4,Pneumonia,cause,discharges_count,1044,3.2
+9-19,467,9-42,2025,5-14 years,5,"Acute Upper Respiratory Infection, Unspecified",cause,discharges_count,975,3.0
+9-19,467,9-42,2025,5-14 years,6,Sickle-cell disorders,cause,discharges_count,853,2.6
+9-19,467,9-42,2025,5-14 years,7,Abdominal & Pelvic pain,cause,discharges_count,752,2.3
+9-19,467,9-42,2025,5-14 years,,Age group total (all causes),total,discharges_count,32883,
+9-19,467,9-42,2025,15-49 years Male,1,Sickle-cell disorders,cause,discharges_count,10608,21.5
+9-19,467,9-42,2025,15-49 years Male,2,"Tonsillitis, pharyngitis and Other Acute Upper Respiratory Infections",cause,discharges_count,1744,3.5
+9-19,467,9-42,2025,15-49 years Male,3,Diseases of appendix,cause,discharges_count,1349,2.7
+9-19,467,9-42,2025,15-49 years Male,4,Urolithiasis,cause,discharges_count,1321,2.7
+9-19,467,9-42,2025,15-49 years Male,5,Ischaemic Heart Diseases,cause,discharges_count,1184,2.4
+9-19,467,9-42,2025,15-49 years Male,6,Derangements Of Knee,cause,discharges_count,662,1.3
+9-19,467,9-42,2025,15-49 years Male,7,Diabetes Mellitus,cause,discharges_count,635,1.3
+9-19,467,9-42,2025,15-49 years Male,,Age group total (all causes),total,discharges_count,49299,
+9-19,467,9-42,2025,15-49 years Female,1,Maternal Care after Cesarian section,cause,discharges_count,9845,8.4
+9-19,467,9-42,2025,15-49 years Female,2,Abortions,cause,discharges_count,8220,7.0
+9-19,467,9-42,2025,15-49 years Female,3,Maternal Care related to fetus & amonitic cavity and possible delivery problems,cause,discharges_count,6594,5.6
+9-19,467,9-42,2025,15-49 years Female,4,High-Risk Pregnancy,cause,discharges_count,5457,4.7
+9-19,467,9-42,2025,15-49 years Female,5,Complications of Pregnancy & Delivery,cause,discharges_count,5114,4.4
+9-19,467,9-42,2025,15-49 years Female,6,Nutritional Anaemias,cause,discharges_count,4242,3.6
+9-19,467,9-42,2025,15-49 years Female,7,Sickle-cell disorders,cause,discharges_count,2474,2.1
+9-19,467,9-42,2025,15-49 years Female,,Age group total (all causes),total,discharges_count,117054,
+9-19,468,9-43,2025,50-59 years,1,Ischaemic Heart Diseases,cause,discharges_count,1503,7.9
+9-19,468,9-43,2025,50-59 years,2,Chemotherapy Session For Neoplasm,cause,discharges_count,977,5.2
+9-19,468,9-43,2025,50-59 years,3,Malignant Neoplasms,cause,discharges_count,933,4.9
+9-19,468,9-43,2025,50-59 years,4,Cerebrovascular Diseases,cause,discharges_count,571,3.0
+9-19,468,9-43,2025,50-59 years,5,Noninflammatory Disorders of Female Genitl Tract,cause,discharges_count,520,2.7
+9-19,468,9-43,2025,50-59 years,6,Gonarthrosis & other Arthritis,cause,discharges_count,442,2.3
+9-19,468,9-43,2025,50-59 years,7,Renal Failure,cause,discharges_count,439,2.3
+9-19,468,9-43,2025,50-59 years,,Age group total (all causes),total,discharges_count,18925,
+9-19,468,9-43,2025,60 years & above,1,Other forms Of Heart Diseases,cause,discharges_count,3342,6.7
+9-19,468,9-43,2025,60 years & above,2,Ischaemic Heart Diseases,cause,discharges_count,3251,6.5
+9-19,468,9-43,2025,60 years & above,3,Pneumonia,cause,discharges_count,2948,5.9
+9-19,468,9-43,2025,60 years & above,4,Malignant Neoplasms,cause,discharges_count,2071,4.1
+9-19,468,9-43,2025,60 years & above,5,Urinary Tract Infection,cause,discharges_count,1933,3.8
+9-19,468,9-43,2025,60 years & above,6,Cerebrovascular Diseases,cause,discharges_count,1935,3.9
+9-19,468,9-43,2025,60 years & above,7,Chemotherapy Session For Neoplasm,cause,discharges_count,1609,3.2
+9-19,468,9-43,2025,60 years & above,8,Cataract,cause,discharges_count,1581,3.1
+9-19,468,9-43,2025,60 years & above,9,Asthma & Other Chronic Lower Respiratory Diseases,cause,discharges_count,1378,2.7
+9-19,468,9-43,2025,60 years & above,10,Gonarthrosis & other Arthritis,cause,discharges_count,1270,2.5
+9-19,468,9-43,2025,60 years & above,,Age group total (all causes),total,discharges_count,50233,

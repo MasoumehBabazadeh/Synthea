@@ -37,6 +37,6 @@ Both use Synthea's Java Generic Module Framework (GMF), clinical core and lifecy
 
 ## Interpreting calibration results
 
-The current [factors](../config/calibration/factors.yaml) were fitted on seeds 301 and 302 with 1,000 people per seed and one update at damping 0.65. The [historical comparison](GMF_CALIBRATION.csv) used separate seeds 303 and 304. Its weighted mean absolute error decreased from 2.985 to 2.930 percentage points, while both diabetes measures worsened. Those results predate the 2025 hospital routing changes and the combined type 1 and type 2 diabetes measure.
+The current [factors](../config/calibration/factors.yaml) were fitted on seeds 301 and 302 with 1,000 people per seed and one update at damping 0.65. The [historical comparison](GMF_CALIBRATION.csv) used separate seeds 303 and 304. Its weighted mean absolute error decreased from 2.985 to 2.930 percentage points, while both diabetes measures worsened. Those results predate the 2025 care network and the combined type 1 and type 2 diabetes measure. The same file holds the factors for births, visits, referrals and outpatient problems, which are fitted separately on 20 cohorts of 2,000 (seeds 401 to 420); see [use of services](UTILISATION.md).
 
 For current results use the validation files from the run being evaluated. Compare profiles at the same population size, reference date, seed set and batch size. Review individual indicators and subgroup denominators alongside the aggregate score. See [methods](METHODS.md#7-calibration-and-validation) for the measure definitions and limits.

@@ -1,0 +1,66 @@
+table_no,pdf_page,report_page,year,scope,facility_type,governorate,description_as_printed,no_of_beds,year_opening,remarks
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Muscat,"Renal Dialysis Centre, Bowshar",52,1998,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Muscat,"Renal Dialysis Unit, Royal Hospital",6,1987,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Muscat,"Renal Dialysis Unit, Quriyaat Hospital",6,2005,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Muscat,"Renal Dialysis Centre, Seeb",37,2016,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Muscat,"Renal Dialysis Centre, Al Amrat",42,2021,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Dhofar,"Renal Dialysis Unit, Sultan Qaboos Hospital",31,1992,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Dhofar,"Renal Dialysis Unit, Taqah Hospital",16,2018,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Dhofar,"Renal Dialysis Unit, ALMazyoona Hospital",4,2025,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Musandam,"Renal Dialysis Unit, Khasab Hospital",7,1996,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Musandam,"Renal Dialysis Unit, Dibba Hospital",2,2002,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Al Buraymi,"Renal Dialysis Unit, Al Buraymi Hospital",12,2008,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Ad Dakhliyah,"Renal Dialysis Unit, Nizwa Hospital",19,1998,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Ad Dakhliyah,"Renal Dialysis Unit, Samail Hospital",15,2008,
+3-22,117,3-48,2025,MOH institutions only,renal_dialysis,Ad Dakhliyah,"Renal Dialysis Unit, Bahla EHC",19,2023,"Table 3-7 remark says ""Open Renal Dialysis Unit in May2023 (20 Beds)""; Table 3-22 prints 19"
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Batinah North,"Renal Dialysis Unit, Sohar Hospital",26,1997,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Batinah North,"Renal Dialysis Unit, Sohar EHC",13,1991,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Batinah North,"Renal Dialysis Unit, Shinas EHC",16,2016,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Batinah North,"Renal Dialysis Unit, Suwaiq EHC",19,2017,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Batinah North,"Renal Dialysis Unit, Saham EHC",18,2025,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Batinah North,"Renal Dialysis Unit, Saham EHC",16,2025,"English prints ""Saham EHC"" a second time; the Arabic cell of this row reads Al Khaburah EHC"
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Batinah South,"Renal Dialysis Unit, Rustaq Hospital",23,1995,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Batinah South,"Renal Dialysis Unit, Musannah EHC",20,2008,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Ash Sharqiyah South,"Renal Dialysis Unit, Sur Hospital",16,2000,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Ash Sharqiyah South,"Renal Dialysis Unit, Jaalan Bani Bu Ali EHC",17,2004,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Ash Sharqiyah South,"Renal Dialysis Unit, Masirah",4,2016,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Ash Sharqiyah North,"Renal Dialysis Unit, Ibra Hospital",22,2005,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Ash Sharqiyah North,"Renal Dialysis Unit, Sinaw Hospital",13,2011,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Adh Dhahirah,"Renal Dialysis Unit, Ibri Hospital",18,1995,New Building in 2018
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Adh Dhahirah,"Renal Dialysis Unit, Yankul Hospital",10,2022,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Wusta,"Renal Dialysis Unit, Haima Hospital",3,2018,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Wusta,"Renal Dialysis Unit, Al Jazer Hospital",3,2022,
+3-22,118,3-49,2025,MOH institutions only,renal_dialysis,Al Wusta,"Renal Dialysis Unit, Mahawt Health Center",3,2024,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Muscat,"Central Blood Bank, Bowshar",,Mid-1970,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Dhofar,"Blood Bank, Sultan Qaboos Hospital",,1977,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Musandam,"Blood Bank, Khasab Hospital",,1996,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Musandam,"Blood Bank, Dibba Hospital",,2003,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Al Buraymi,"Blood Bank, Al Buraymi, Hospital",,2010,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Ad Dakhliyah,"Blood Bank, Nizwa Hospital",,1988,New Building in 2025
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Al Batinah North,"Blood Bank, Sohar Hospital",,1997,New Building in 2015
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Al Batinah South,"Blood Bank, Rustaq Hospital",,1972,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Ash Sharqiyah South,"Blood Bank, Sur Hospital",,1973,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Ash Sharqiyah South,"Blood Bank, Jaalan Bani Bu Ali Hosp.",,1975,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Ash Sharqiyah South,"Blood Bank, Masirah Hospital",,1991,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Ash Sharqiyah North,"Blood Bank, Ibra Hospital",,2005,
+3-22,119,3-50,2025,MOH institutions only,blood_bank,Adh Dhahirah,"Blood Bank, Ibri Hospital",,1995,New Building in 2015
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Muscat,"Medical Fitness Examination Center, Darsait",,1991,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Muscat,"Medical Fitness Examination Center, As Sharadi",,2012,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Muscat,"Medical Fitness Examination Center, Rusayal",,2013,closed
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Dhofar,"Medical Fitness Examination Center, Salalah",,1998,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Musandam,"Medical Fitness Examination Center, Khasab",,1991,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Al Buraymi,"Medical Fitness Examination Center, Al Buraymi",,2004,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Ad Dakhliyah,"Medical Fitness Examination Center, Nizwa",,1991,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Ad Dakhliyah,"Medical Fitness Examination Center, Bahla",,2013,closed
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Al Batinah North,"Medical Fitness Examination Center, Sohar",,1991,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Al Batinah North,"Medical Fitness Examination Center, Saham",,2016,closed
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Al Batinah South,"Medical Fitness Examination Center, Rustaq",,1993,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Ash Sharqiyah South,"Medical Fitness Examination Center, Sur",,1988,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Ash Sharqiyah South,"Medical Fitness Examination Center, Jaalan Bani bu Hassan",,2016,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Ash Sharqiyah South,"Medical Fitness Examination Center, Masirah",,2016,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Ash Sharqiyah North,"Medical Fitness Examination Center, Ibra",,1992,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Ash Sharqiyah North,"Medical Fitness Examination Center, Al Mudhayabi",,2009,closed
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Adh Dhahirah,"Medical Fitness Examination Center, Ibri",,1973,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Adh Dhahirah,"Medical Fitness Examination Center, Yankul",,2016,closed
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Al Wusta,"Medical Fitness Examination Center, Hayma",,2007,
+3-22,120,3-51,2025,MOH institutions only,cdc_medical_fitness_examination_center,Al Wusta,"Medical Fitness Examination Center, Duqm",,2016,

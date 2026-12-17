@@ -1,50 +1,51 @@
 MODULE,KIND,BASE,ACTION,SOURCE,CODES,PATIENTS_MATCHING_CODES
-AIS_From_School_Screening_to_SOSORT_Recommendations.json,module,synthea,keep,synthea,1,1
+AIS_From_School_Screening_to_SOSORT_Recommendations.json,module,synthea,keep,synthea,1,2
+Oman care network,native,oman,native,MOH Annual Health Report 2025; config/care_delivery.yaml; config/care_routing,0,0
 Oman multidisciplinary care,native,oman,native,config/care_pathways.json,0,0
 acute_myeloid_leukemia.json,module,synthea,tune,A: Oman Cancer Registry 2020-21,4,1
-allergic_rhinitis.json,module,synthea,keep,synthea,3,28
+allergic_rhinitis.json,module,synthea,keep,synthea,3,29
 allergies.json,module,synthea,keep,synthea,0,0
 allergies/allergy_panel.json,submodule,synthea,keep,synthea,0,0
 allergies/drug_allergy_incidence.json,submodule,synthea,keep,synthea,0,0
 allergies/environmental_allergy_incidence.json,submodule,synthea,keep,synthea,0,0
 allergies/food_allergy_incidence.json,submodule,synthea,keep,synthea,0,0
-allergies/immunotherapy.json,submodule,synthea,keep,synthea,0,0
+allergies/immunotherapy.json,submodule,synthea,tune,A: MOH Annual Health Report 2025 Tables 7-16 to 7-19 (no such clinic); D: share treated,0,0
 allergies/outgrow_env_allergies.json,submodule,synthea,keep,synthea,0,0
 allergies/outgrow_food_allergies.json,submodule,synthea,keep,synthea,0,0
-allergies/severe_allergic_reaction.json,submodule,synthea,keep,synthea,1,17
-anemia/anemia_sub.json,submodule,synthea,keep,synthea,1,48
+allergies/severe_allergic_reaction.json,submodule,synthea,keep,synthea,1,69
+anemia/anemia_sub.json,submodule,synthea,keep,synthea,1,25
 anemia___unknown_etiology.json,module,synthea,tune,D,0,0
-appendicitis.json,module,synthea,keep,synthea,3,5
-asthma.json,module,synthea,tune,B: Al-Riyami et al. 2003 (ISAAC Oman); A: STEPS 2025 p.112,2,8
+appendicitis.json,module,synthea,keep,synthea,3,4
+asthma.json,module,synthea,tune,B: Al-Riyami et al. 2003 (ISAAC Oman); A: STEPS 2025 p.112,2,3
 atopy.json,module,synthea,keep,synthea,0,0
-atrial_fibrillation.json,module,synthea,oman,A: STEPS 2025 CVD history; C: GBD 2021 Oman,1,1
-attention_deficit_disorder.json,module,synthea,tune,B: Al-Sharbati et al. 2008 (Oman school survey 7.8% symptomatic; low diagnosis); D: diagnosed fraction,1,5
+atrial_fibrillation.json,module,synthea,oman,A: STEPS 2025 CVD history; C: GBD 2021 Oman,1,0
+attention_deficit_disorder.json,module,synthea,tune,B: Al-Sharbati et al. 2008 (Oman school survey 7.8% symptomatic; low diagnosis); D: diagnosed fraction,1,6
 bipolar_disorder.json,module,tietai,vendor+oman,C: WMH surveys MENA - lifetime bipolar I/II ~0.6-1.0%,2,0
-bone_marrow_transplant.json,module,synthea,keep,synthea,4,0
+bone_marrow_transplant.json,module,synthea,tune,D: a quarter of the mean (docs/METHODS.md),4,0
 breast_cancer.json,module,synthea,oman,A: Oman NCR 2020-21,1,0
 breast_cancer/chemotherapy_breast.json,submodule,synthea,keep,synthea,0,0
 breast_cancer/hormone_diagnosis.json,submodule,synthea,keep,synthea,0,0
 breast_cancer/hormonetherapy_breast.json,submodule,synthea,keep,synthea,0,0
-breast_cancer/surgery_therapy_breast.json,submodule,synthea,keep,synthea,0,0
+breast_cancer/surgery_therapy_breast.json,submodule,synthea,tune,D: a quarter of the mean (docs/METHODS.md),0,0
 breast_cancer/tnm_diagnosis.json,submodule,synthea,keep,synthea,0,0
-bronchitis.json,module,synthea,keep,synthea,1,127
-cerebral_palsy.json,module,synthea,keep,synthea,16,20
-chronic_kidney_disease.json,module,synthea,tune,C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); D: coding of early CKD,1,0
-cirrhosis.json,module,tietai,vendor+oman,C: GBD 2021 Oman - cirrhosis & chronic liver disease prevalence ~0.15-0.25% (MASLD/HBV dominant aetiology),2,2
-colorectal_cancer.json,module,synthea,tune,A: Oman Cancer Registry 2020-21; B: no national CRC screening programme,8,1
-congestive_heart_failure.json,module,synthea,keep,synthea,2,1
+bronchitis.json,module,synthea,tune,"A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (lower respiratory infections by age and sex)",1,98
+cerebral_palsy.json,module,synthea,keep,synthea,16,156
+chronic_kidney_disease.json,module,synthea,tune,"C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on haemodialysis); D: coding of early CKD, symptom scores",1,0
+cirrhosis.json,module,tietai,vendor+oman,C: GBD 2021 Oman - cirrhosis & chronic liver disease prevalence ~0.15-0.25% (MASLD/HBV dominant aetiology),2,3
+colorectal_cancer.json,module,synthea,tune,A: Oman Cancer Registry 2020-21; B: no national CRC screening programme,8,2
+congestive_heart_failure.json,module,synthea,keep,synthea,2,0
 contraceptive_maintenance.json,module,synthea,keep,synthea,0,0
-contraceptives.json,module,synthea,tune,"A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users)",0,0
+contraceptives.json,module,synthea,tune,"A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users); A: MOH Annual Health Report 2025 Table 7-9 (birth-spacing clinics)",0,0
 contraceptives/clear_contraceptive.json,submodule,synthea,keep,synthea,0,0
-contraceptives/female_sterilization.json,submodule,synthea,keep,synthea,2,3
+contraceptives/female_sterilization.json,submodule,synthea,keep,synthea,2,1
 contraceptives/implant_contraceptive.json,submodule,synthea,keep,synthea,0,0
 contraceptives/injectable_contraceptive.json,submodule,synthea,keep,synthea,0,0
 contraceptives/intrauterine_device.json,submodule,synthea,keep,synthea,0,0
-contraceptives/male_sterilization.json,submodule,synthea,keep,synthea,1,3
+contraceptives/male_sterilization.json,submodule,synthea,keep,synthea,1,1
 contraceptives/oral_contraceptive.json,submodule,synthea,keep,synthea,0,0
 contraceptives/patch_contraceptive.json,submodule,synthea,keep,synthea,0,0
 contraceptives/ring_contraceptive.json,submodule,synthea,keep,synthea,0,0
-copd.json,module,synthea,keep,synthea,2,2
+copd.json,module,synthea,keep,synthea,2,1
 covid19.json,module,synthea,keep,synthea,0,0
 covid19/admission.json,submodule,synthea,keep,synthea,0,0
 covid19/determine_risk.json,submodule,synthea,keep,synthea,0,0
@@ -52,24 +53,24 @@ covid19/diagnose_bacterial_infection.json,submodule,synthea,keep,synthea,1,0
 covid19/diagnose_blood_clot.json,submodule,synthea,keep,synthea,2,1
 covid19/end_outcomes.json,submodule,synthea,keep,synthea,0,0
 covid19/end_symptoms.json,submodule,synthea,keep,synthea,0,0
-covid19/infection.json,submodule,synthea,keep,synthea,2,21
+covid19/infection.json,submodule,synthea,keep,synthea,2,20
 covid19/measurements_daily.json,submodule,synthea,keep,synthea,0,0
 covid19/measurements_frequent.json,submodule,synthea,keep,synthea,0,0
 covid19/measurements_vitals.json,submodule,synthea,keep,synthea,0,0
 covid19/medications.json,submodule,synthea,keep,synthea,0,0
 covid19/nonsurvivor_lab_values.json,submodule,synthea,keep,synthea,0,0
-covid19/outcomes.json,submodule,synthea,keep,synthea,11,16
+covid19/outcomes.json,submodule,synthea,keep,synthea,11,14
 covid19/supplies_hospitalization.json,submodule,synthea,keep,synthea,0,0
 covid19/supplies_icu.json,submodule,synthea,keep,synthea,0,0
 covid19/supplies_intubation.json,submodule,synthea,keep,synthea,0,0
 covid19/survivor_lab_values.json,submodule,synthea,keep,synthea,0,0
-covid19/symptoms.json,submodule,synthea,keep,synthea,18,21
+covid19/symptoms.json,submodule,synthea,keep,synthea,18,188
 covid19/treat_blood_clot.json,submodule,synthea,keep,synthea,0,0
 cystic_fibrosis.json,module,synthea,tune,B/C: Al-Mahroos 1998; Banjar 2003 (Arabian Peninsula CF incidence),10,0
-dementia.json,module,synthea,tune,C: Alzheimer's Disease International MENA report; D,3,17
-dental_and_oral_examination.json,module,synthea,keep,synthea,8,151
-dentures.json,module,synthea,keep,synthea,5,18
-dermatitis.json,module,synthea,keep,synthea,2,12
+dementia.json,module,synthea,tune,C: Alzheimer's Disease International MENA report; D,3,14
+dental_and_oral_examination.json,module,synthea,tune,"A: MOH Annual Health Report 2025 Table 7-9 (544,787 dental clinic visits)",8,118
+dentures.json,module,synthea,keep,synthea,5,3
+dermatitis.json,module,synthea,keep,synthea,2,66
 dermatitis/early_moderate_eczema_obs.json,submodule,synthea,keep,synthea,0,0
 dermatitis/early_severe_eczema_obs.json,submodule,synthea,keep,synthea,0,0
 dermatitis/mid_moderate_eczema_obs.json,submodule,synthea,keep,synthea,0,0
@@ -77,29 +78,29 @@ dermatitis/mid_severe_eczema_obs.json,submodule,synthea,keep,synthea,0,0
 dermatitis/moderate_cd_obs.json,submodule,synthea,keep,synthea,0,0
 dermatitis/severe_cd_obs.json,submodule,synthea,keep,synthea,0,0
 diabetic_retinopathy_treatment.json,module,synthea,keep,synthea,0,0
-dialysis.json,module,synthea,keep,synthea,0,0
+dialysis.json,module,synthea,tune,"A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on dialysis, 401,560 sessions, 11.8 sessions per patient per month)",0,0
 dme/wheelchair.json,submodule,synthea,keep,synthea,0,0
 dme/wheelchair_end.json,submodule,synthea,keep,synthea,0,0
-ear_infections.json,module,synthea,keep,synthea,1,143
-encounter/anxiety_screening.json,submodule,synthea,tune,C: GCC/MENA anxiety prevalence 3-6% (WMH surveys); D,1,8
+ear_infections.json,module,synthea,tune,"A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (otitis media by age and sex)",1,95
+encounter/anxiety_screening.json,submodule,synthea,tune,C: GCC/MENA anxiety prevalence 3-6% (WMH surveys); D,1,7
 encounter/depression_screening.json,submodule,synthea,keep,synthea,0,0
 encounter/fall_risk_screening.json,submodule,synthea,keep,synthea,0,0
 encounter/hark_screening.json,submodule,synthea,disable,,0,0
 encounter/hospital_basic_labs.json,submodule,synthea,keep,synthea,0,0
 encounter/sdoh_hrsn.json,submodule,synthea,disable,,0,0
-encounter/substance_use_screening.json,submodule,synthea,tune,A: STEPS 2025 fact sheet (Omani),3,8
+encounter/substance_use_screening.json,submodule,synthea,tune,A: STEPS 2025 fact sheet (Omani),3,6
 encounter/vitals.json,submodule,synthea,keep,synthea,0,0
-epilepsy.json,module,synthea,tune,C: Al Rajeh 2001; Benamer & Grosset 2009 (Arab-world epilepsy prevalence 2.3-6.5/1000),3,3
+epilepsy.json,module,synthea,tune,C: Al Rajeh 2001; Benamer & Grosset 2009 (Arab-world epilepsy prevalence 2.3-6.5/1000),3,2
 eye/intraocular_pressure.json,submodule,synthea,keep,synthea,0,0
 eye/ophthalmic_progression.json,submodule,synthea,keep,synthea,0,0
 eye/ophthalmic_tomography.json,submodule,synthea,keep,synthea,0,0
 eye/visual_acuity.json,submodule,synthea,keep,synthea,0,0
-female_reproduction.json,module,synthea,keep,synthea,0,0
+female_reproduction.json,module,synthea,tune,"B: age-specific fertility of Omani women 2023, NCSI as tabulated by the Gulf Labour Markets and Migration programme (15-19: 3.94, 20-24: 57.71, 25-29: 152.38, 30-34: 160.44, 35-39: 130.24, 40-44: 62.53, 45-49: 6.84 per 1,000; a total fertility rate of 2.87 against the 2.90 printed with them), scaled to the total fertility rate 2.8 of MOH Annual Health Report 2025 Table 1-2; the share that passes the gate is fitted per age band",0,0
 fibromyalgia.json,module,synthea,keep,synthea,1,0
 food_allergies.json,module,synthea,keep,synthea,0,0
-gallstones.json,module,synthea,keep,synthea,2,0
+gallstones.json,module,synthea,keep,synthea,2,2
 generalized_anxiety_disorder.json,module,tietai,vendor+oman,C: GCC/MENA community surveys - GAD 12-month 2-5%; low help-seeking (Al-Sinawi 2012 Oman primary care),1,0
-gerd.json,module,tietai,vendor+oman,"C: GCC GERD symptom prevalence 20-30% (Saudi, UAE); coded GERD ~30-40% of symptomatic",1,5
+gerd.json,module,tietai,vendor+oman,"C: GCC GERD symptom prevalence 20-30% (Saudi, UAE); coded GERD ~30-40% of symptomatic",1,8
 glaucoma.json,module,tietai,vendor+oman,"B: Oman National Glaucoma Survey (Khandekar et al. 2008) - glaucoma 4.75% of adults 30+, ~50% undiagnosed",1,1
 gout.json,module,synthea,tune,C: GBD 2021 North Africa & Middle East gout prevalence ~0.4%,1,0
 heart/acs_anticoagulant.json,submodule,synthea,keep,synthea,0,0
@@ -109,19 +110,19 @@ heart/acs_discharge_meds.json,submodule,synthea,keep,synthea,0,0
 heart/avrr/antithrombotic.json,submodule,synthea,keep,synthea,0,0
 heart/avrr/avrr_referral.json,submodule,synthea,keep,synthea,0,0
 heart/avrr/intraop_meds_blood.json,submodule,synthea,keep,synthea,0,0
-heart/avrr/outcomes.json,submodule,synthea,keep,synthea,7,1
+heart/avrr/outcomes.json,submodule,synthea,tune,D: a quarter of the mean (docs/METHODS.md),7,3
 heart/avrr/preoperative.json,submodule,synthea,keep,synthea,0,0
-heart/avrr/savrr_operation.json,submodule,synthea,keep,synthea,2,1
+heart/avrr/savrr_operation.json,submodule,synthea,tune,D: a quarter of the mean (docs/METHODS.md),2,1
 heart/avrr/savrr_postop.json,submodule,synthea,keep,synthea,0,0
 heart/avrr/sequence.json,submodule,synthea,keep,synthea,0,0
 heart/cabg/cabg_referral.json,submodule,synthea,keep,synthea,1,3
 heart/cabg/details.json,submodule,synthea,keep,synthea,0,0
 heart/cabg/icu_meds_devices.json,submodule,synthea,keep,synthea,0,0
 heart/cabg/labs_common.json,submodule,synthea,keep,synthea,0,0
-heart/cabg/operation.json,submodule,synthea,keep,synthea,1,1
+heart/cabg/operation.json,submodule,synthea,keep,synthea,1,2
 heart/cabg/or_intraop.json,submodule,synthea,keep,synthea,0,0
 heart/cabg/or_labs_meds.json,submodule,synthea,keep,synthea,0,0
-heart/cabg/outcomes.json,submodule,synthea,keep,synthea,7,1
+heart/cabg/outcomes.json,submodule,synthea,keep,synthea,7,3
 heart/cabg/postop.json,submodule,synthea,keep,synthea,0,0
 heart/cabg/postop_blood.json,submodule,synthea,keep,synthea,0,0
 heart/cabg/preoperative.json,submodule,synthea,keep,synthea,0,0
@@ -144,9 +145,9 @@ heart/savreplace/operative_status.json,submodule,synthea,keep,synthea,0,0
 heart/stemi_fibrinolytic.json,submodule,synthea,keep,synthea,0,0
 heart/stemi_pathway.json,submodule,synthea,keep,synthea,1,0
 heart/tavr/alt_access.json,submodule,synthea,keep,synthea,0,0
-heart/tavr/operation.json,submodule,synthea,keep,synthea,1,1
+heart/tavr/operation.json,submodule,synthea,tune,D: a quarter of the mean (docs/METHODS.md),1,1
 heart/tavr/operative_status.json,submodule,synthea,keep,synthea,0,0
-heart/tavr/outcomes.json,submodule,synthea,keep,synthea,6,0
+heart/tavr/outcomes.json,submodule,synthea,tune,D: a quarter of the mean (docs/METHODS.md),6,2
 heart/tavr/postop.json,submodule,synthea,keep,synthea,0,0
 heart/vhd_risks.json,submodule,synthea,keep,synthea,0,0
 hepatitis_b.json,module,tietai,vendor+oman,B: Oman HBsAg carriage 2-7% before universal infant HBV vaccination (introduced 1990); <0.5% in vaccinated cohorts; A: MOH Health Facts 2025 - HepB3 coverage 99.7%; blood-donor anti-HBc positivity 0.12%,2,3
@@ -158,7 +159,7 @@ hiv/art_sequence_1997_2002.json,submodule,synthea,keep,synthea,0,0
 hiv/art_sequence_2003_2005.json,submodule,synthea,keep,synthea,0,0
 hiv/art_sequence_2006_2014.json,submodule,synthea,keep,synthea,0,0
 hiv/art_sequence_2015.json,submodule,synthea,keep,synthea,0,0
-hiv/hiv_baseline.json,submodule,synthea,keep,synthea,4,50
+hiv/hiv_baseline.json,submodule,synthea,keep,synthea,4,28
 hiv/hiv_cd4.json,submodule,synthea,keep,synthea,0,0
 hiv/hiv_oi_prophylaxis.json,submodule,synthea,keep,synthea,0,0
 hiv/hiv_screening.json,submodule,synthea,keep,synthea,0,0
@@ -170,17 +171,17 @@ home_health_treatment.json,module,synthea,keep,synthea,0,0
 home_hospice_snf.json,module,synthea,keep,synthea,0,0
 homelessness.json,module,synthea,disable,,0,0
 hospice_treatment.json,module,synthea,keep,synthea,1,0
-hypertension.json,module,synthea,oman,A: STEPS 2025,1,20
-hypothyroidism.json,module,synthea,tune,C: Saudi/UAE thyroid surveys; Oman MOH NCD clinic data,1,0
+hypertension.json,module,synthea,oman,A: STEPS 2025,1,21
+hypothyroidism.json,module,synthea,tune,C: Saudi/UAE thyroid surveys; Oman MOH NCD clinic data,1,1
 inflammatory_bowel_disease.json,module,tietai,vendor+oman,"B/C: Oman & GCC IBD prevalence ~30-60 per 100,000, rising (Al-Shamsi 2019; Mosli 2021)",2,0
-injuries.json,module,synthea,tune,C: WHO; D,40,147
-injuries/broken_jaw.json,submodule,synthea,keep,synthea,4,2
-kidney_transplant.json,module,synthea,keep,synthea,3,1
+injuries.json,module,synthea,tune,"C: WHO; D (firearms). A: MOH Annual Health Report 2025 Tables 9-3/9-4, Injuries (all injuries)",40,85
+injuries/broken_jaw.json,submodule,synthea,keep,synthea,4,1
+kidney_transplant.json,module,synthea,tune,"A: MOH Annual Health Report 2025 Table 8-55 (38 kidney transplants), Table 7-1 (2,842 on haemodialysis), Table 7-22 (301 on peritoneal dialysis); D: share derived (38 a year against about 3,143 / 7 new patients a year, five in six alive after the wait)",3,0
 lung_cancer.json,module,synthea,tune,A: Oman Cancer Registry 2020-21,11,0
 lung_cancer/lung_cancer_probabilities.json,submodule,synthea,keep,synthea,0,0
 lupus.json,module,synthea,keep,synthea,1,0
 mTBI.json,module,synthea,disable,,0,0
-major_depressive_disorder.json,module,tietai,vendor+oman,"A: STEPS 2025 Omani - depressive episode in last 12 months 7.1% (M 5.9%, F 8.2%); only 10.1% received antidepressants, 9.4% counselling; D: lifetime curve chosen so that 12-month episode prevalence ~7%; coded diagnosis limited to help-seekers",2,3
+major_depressive_disorder.json,module,tietai,vendor+oman,"A: STEPS 2025 Omani - depressive episode in last 12 months 7.1% (M 5.9%, F 8.2%); only 10.1% received antidepressants, 9.4% counselling; D: lifetime curve chosen so that 12-month episode prevalence ~7%; coded diagnosis limited to help-seekers",2,0
 med_rec.json,module,synthea,keep,synthea,1,200
 medications/ace_arb.json,submodule,synthea,keep,synthea,0,0
 medications/beta_blocker.json,submodule,synthea,keep,synthea,0,0
@@ -195,12 +196,12 @@ medications/statin.json,submodule,synthea,keep,synthea,0,0
 medications/strong_opioid_pain_reliever.json,submodule,synthea,keep,synthea,0,0
 mend_program.json,module,synthea,disable,,0,0
 metabolic_syndrome/amputations.json,submodule,synthea,keep,synthea,4,0
-metabolic_syndrome/diabetic_retinopathy_diagnoses.json,submodule,synthea,keep,synthea,4,4
+metabolic_syndrome/diabetic_retinopathy_diagnoses.json,submodule,synthea,keep,synthea,4,3
 metabolic_syndrome/diabetic_retinopathy_progression.json,submodule,synthea,keep,synthea,0,0
 metabolic_syndrome/dme_supplies.json,submodule,synthea,keep,synthea,0,0
-metabolic_syndrome/kidney_conditions.json,submodule,synthea,keep,synthea,8,11
+metabolic_syndrome/kidney_conditions.json,submodule,synthea,keep,synthea,8,12
 metabolic_syndrome/medications.json,submodule,synthea,keep,synthea,0,0
-metabolic_syndrome_care.json,module,synthea,oman,A: STEPS 2025 awareness,6,21
+metabolic_syndrome_care.json,module,synthea,oman,A: STEPS 2025 awareness,6,15
 metabolic_syndrome_disease.json,module,synthea,oman,A: STEPS 2025,0,0
 migraine.json,module,tietai,vendor+oman,"C: Global Burden of Disease / MENA - migraine F 12-15%, M 5-7%; diagnosed ~40%",1,7
 multiple_sclerosis.json,module,tietai,vendor+oman,"B: Oman MS prevalence 26-38 per 100,000 (Al-Asmi et al. 2016-2022), F:M ~2:1, onset 20-40",1,0
@@ -213,52 +214,55 @@ oman_body_weight.json,module,oman,new,A: STEPS 2025 BMI,0,0
 oman_brain_cancer.json,module,oman,new,A: Oman NCR 2020-21,1,0
 oman_celiac_disease.json,module,oman,new,C: MENA seroprevalence ~1% (Barada 2010; Al-Hussaini 2017 Saudi children 1.5%); diagnosed fraction ~15%,1,0
 oman_cervical_cancer.json,module,oman,new,A: Oman NCR 2020-21,1,0
-oman_down_syndrome.json,module,oman,new,"B: Oman birth-defects data - Down syndrome ~2.0-2.5 per 1,000 live births (high maternal age, high parity)",1,0
-oman_dyslipidemia.json,module,oman,new,A: Oman STEPS 2025 Omani databook p.159 (TC>=5.0 mmol/L or meds or previously diagnosed); A: STEPS 2025 p.103 (ever told raised cholesterol) -> diagnosed fraction; A: STEPS 2025 p.105 (60.3% of diagnosed on medication),1,21
+oman_down_syndrome.json,module,oman,new,"B: Oman birth-defects data - Down syndrome ~2.0-2.5 per 1,000 live births (high maternal age, high parity)",1,1
+oman_dyslipidemia.json,module,oman,new,A: Oman STEPS 2025 Omani databook p.159 (TC>=5.0 mmol/L or meds or previously diagnosed); A: STEPS 2025 p.103 (ever told raised cholesterol) -> diagnosed fraction; A: STEPS 2025 p.105 (60.3% of diagnosed on medication),1,27
 oman_g6pd_deficiency.json,module,oman,new,A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys,1,22
 oman_genetics.json,module,oman,new,A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys,0,0
 oman_hodgkin_lymphoma.json,module,oman,new,A: Oman NCR 2020-21,1,0
-oman_iron_deficiency_anemia.json,module,oman,new,"A: Oman National Nutrition Survey 2017 (MOH/UNICEF): anaemia in women 15-49 ~28-30%, children 6-59 m ~25%; A: MOH Health Facts 2025 - anaemia 37 per 10,000 hospital discharges; blood diseases 7% of admissions; D: ~60% of anaemia iron-deficient; episodic with treatment resolution",1,35
+oman_iron_deficiency_anemia.json,module,oman,new,"A: Oman National Nutrition Survey 2017 (MOH/UNICEF): anaemia in women 15-49 ~28-30%, children 6-59 m ~25%; A: MOH Health Facts 2025 - anaemia 37 per 10,000 hospital discharges; blood diseases 7% of admissions; D: ~60% of anaemia iron-deficient; episodic with treatment resolution",1,39
 oman_kidney_cancer.json,module,oman,new,A: Oman NCR 2020-21,1,0
 oman_lifestyle.json,module,oman,new,A: STEPS 2025,0,0
 oman_liver_cancer.json,module,oman,new,A: Oman NCR 2020-21,1,0
 oman_lymphoid_leukaemia.json,module,oman,new,A: Oman NCR 2020-21,1,0
 oman_lymphoma_nhl.json,module,oman,new,A: Oman NCR 2020-21,1,0
-oman_masld.json,module,oman,new,"C: Younossi et al. Hepatology 2016/2023 global meta-analysis - MENA NAFLD prevalence 32-36%; C: GCC hospital/primary-care ultrasound studies (Saudi Arabia, UAE, Oman) 25-45% of adults; D: diagnosed fraction ~25% (mostly incidental abdominal ultrasound)",1,11
+oman_masld.json,module,oman,new,"C: Younossi et al. Hepatology 2016/2023 global meta-analysis - MENA NAFLD prevalence 32-36%; C: GCC hospital/primary-care ultrasound studies (Saudi Arabia, UAE, Oman) 25-45% of adults; D: diagnosed fraction ~25% (mostly incidental abdominal ultrasound)",1,9
 oman_multiple_myeloma.json,module,oman,new,A: Oman NCR 2020-21,1,0
+oman_outpatient_course.json,module,oman,new,"A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (rates), 7-2, 1-3 (per-Omani basis), Figures 7-12, 7-13 (referrals, waiting time); D: diagnoses within a row (config/epidemiology/outpatient_morbidity.yaml)",0,0
+oman_outpatient_morbidity.json,module,oman,new,"A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (rates), 7-2, 1-3 (per-Omani basis), Figures 7-12, 7-13 (referrals, waiting time); D: diagnoses within a row (config/epidemiology/outpatient_morbidity.yaml)",82,199
 oman_ovarian_cancer.json,module,oman,new,A: Oman NCR 2020-21,1,0
 oman_pancreatic_cancer.json,module,oman,new,A: Oman NCR 2020-21,1,0
-oman_pcos.json,module,oman,new,C: GCC/MENA PCOS prevalence 8-16% of reproductive-age women (Rotterdam); Oman hospital data (Al-Busaidi); D: diagnosed ~45% (infertility / menstrual work-up),1,8
-oman_sickle_cell.json,module,oman,new,A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys,3,10
-oman_stomach_cancer.json,module,oman,new,A: Oman NCR 2020-21,1,0
+oman_pcos.json,module,oman,new,C: GCC/MENA PCOS prevalence 8-16% of reproductive-age women (Rotterdam); Oman hospital data (Al-Busaidi); D: diagnosed ~45% (infertility / menstrual work-up),1,6
+oman_sickle_cell.json,module,oman,new,A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys,3,9
+oman_specialist_referral.json,module,oman,new,"A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (rates), 7-2, 1-3 (per-Omani basis), Figures 7-12, 7-13 (referrals, waiting time); D: diagnoses within a row (config/epidemiology/outpatient_morbidity.yaml)",0,0
+oman_stomach_cancer.json,module,oman,new,A: Oman NCR 2020-21,1,1
 oman_thyroid_cancer.json,module,oman,new,A: Oman NCR 2020-21,1,1
 oman_type1_diabetes.json,module,oman,new,"B: Al-Yaarubi et al. 2014; Soliman 1996 - Oman T1D incidence 2.5-7/100,000 children <15y (rising); C: IDF Atlas 2025 MENA - T1D prevalence ~0.1-0.2% under 20",1,0
-oman_vitamin_d_deficiency.json,module,oman,new,B: Abiaka et al. 2013; Al-Kindi 2011 (Oman): 25(OH)D <50 nmol/L in 60-90% of Omani women and children; C: GCC systematic reviews (Bassil 2013; Chakhtoura 2018) - very high deficiency prevalence; D: coded diagnosis only after testing (~20-30% of deficient adults ever coded),1,36
-opioid_addiction.json,module,synthea,tune,C: UNODC World Drug Report 2024 (GCC); D,5,43
-osteoarthritis.json,module,synthea,keep,synthea,3,6
-osteoporosis.json,module,synthea,tune,C: Sadat-Ali 2012; Oman Al-Kindi 2018 hospital DXA series; D: coding fraction,1,0
-parkinsons_disease.json,module,tietai,vendor+oman,C: GBD 2021 MENA - Parkinson's prevalence ~0.5-1% of 60+,2,3
-pneumonia.json,module,tietai,vendor,,1,15
-pregnancy.json,module,synthea,tune,A: Omani Penal Code (Royal Decree 7/2018) art. 315-318,13,61
-prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json,module,synthea,keep,synthea,7,42
+oman_vitamin_d_deficiency.json,module,oman,new,B: Abiaka et al. 2013; Al-Kindi 2011 (Oman): 25(OH)D <50 nmol/L in 60-90% of Omani women and children; C: GCC systematic reviews (Bassil 2013; Chakhtoura 2018) - very high deficiency prevalence; D: coded diagnosis only after testing (~20-30% of deficient adults ever coded),1,34
+opioid_addiction.json,module,synthea,tune,"C: UNODC World Drug Report 2024 (GCC); A: MOH Annual Health Report 2025 Table 8-41 (5,205 visits); D",5,37
+osteoarthritis.json,module,synthea,keep,synthea,3,7
+osteoporosis.json,module,synthea,tune,C: Sadat-Ali 2012; Oman Al-Kindi 2018 hospital DXA series; D: coding fraction,1,1
+parkinsons_disease.json,module,tietai,vendor+oman,C: GBD 2021 MENA - Parkinson's prevalence ~0.5-1% of 60+,2,0
+pneumonia.json,module,tietai,vendor,,1,14
+pregnancy.json,module,synthea,tune,A: Omani Penal Code (Royal Decree 7/2018) art. 315-318,13,52
+prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json,module,synthea,keep,synthea,7,37
 prostate_cancer.json,module,tietai,vendor+oman,,2,0
-psoriasis.json,module,tietai,vendor+oman,"C: GCC dermatology surveys - psoriasis 0.8-1.8% (Saudi Arabia, UAE)",2,1
-rheumatoid_arthritis.json,module,synthea,tune,C: Almoallim et al. 2021 (Saudi RA 0.22%); Oman rheumatology registry,1,1
+psoriasis.json,module,tietai,vendor+oman,"C: GCC dermatology surveys - psoriasis 0.8-1.8% (Saudi Arabia, UAE)",2,0
+rheumatoid_arthritis.json,module,synthea,tune,C: Almoallim et al. 2021 (Saudi RA 0.22%); Oman rheumatology registry,1,0
 self_harm.json,module,synthea,tune,C: WHO Global Health Estimates 2019 (Oman age-standardised suicide rate 1.6/100k),6,0
-sepsis.json,module,synthea,keep,synthea,3,4
+sepsis.json,module,synthea,keep,synthea,3,3
 sexual_activity.json,module,synthea,tune,A: NCSI marriage statistics 2023; C: Oman MICS 2014,0,0
-sinusitis.json,module,synthea,keep,synthea,4,154
-sleep_apnea.json,module,synthea,keep,synthea,3,2
+sinusitis.json,module,synthea,keep,synthea,4,156
+sleep_apnea.json,module,synthea,keep,synthea,3,7
 snf/skilled_nursing_facility.json,submodule,synthea,keep,synthea,0,0
-sore_throat.json,module,synthea,keep,synthea,2,159
-spina_bifida.json,module,synthea,keep,synthea,12,0
+sore_throat.json,module,synthea,keep,synthea,2,156
+spina_bifida.json,module,synthea,keep,synthea,12,68
 stable_ischemic_heart_disease.json,module,synthea,oman,A: STEPS 2025 CVD history; C: GBD 2021 Oman,1,3
-stroke.json,module,synthea,oman,A: STEPS 2025 CVD history; C: GBD 2021 Oman,1,0
-surgery/general_anesthesia.json,submodule,synthea,keep,synthea,0,0
+stroke.json,module,synthea,oman,A: STEPS 2025 CVD history; C: GBD 2021 Oman,1,2
+surgery/general_anesthesia.json,submodule,synthea,tune,D: a quarter of the mean (docs/METHODS.md),0,0
 total_joint_replacement.json,module,synthea,keep,synthea,1,0
 total_joint_replacement/functional_status_assessments.json,submodule,synthea,keep,synthea,0,0
 trigger_bone_marrow_transplant.json,module,synthea,keep,synthea,2,0
-urinary_tract_infections.json,module,synthea,keep,synthea,3,75
+urinary_tract_infections.json,module,synthea,keep,synthea,3,73
 uti/abx_tx.json,submodule,synthea,keep,synthea,0,0
 uti/ambulatory_eval.json,submodule,synthea,keep,synthea,0,0
 uti/ambulatory_path.json,submodule,synthea,keep,synthea,0,0
@@ -280,9 +284,9 @@ veteran_self_harm.json,module,synthea,disable,,0,0
 veteran_substance_abuse_conditions.json,module,synthea,disable,,0,0
 veteran_substance_abuse_treatment.json,module,synthea,disable,,0,0
 veterans/veteran_suicide_probabilities.json,submodule,synthea,keep,synthea,0,0
-vhd_aortic.json,module,synthea,keep,synthea,2,1
+vhd_aortic.json,module,synthea,keep,synthea,2,3
 vhd_mitral.json,module,synthea,keep,synthea,2,0
 vhd_pulmonic.json,module,synthea,keep,synthea,2,0
-vhd_tricuspid.json,module,synthea,keep,synthea,2,0
+vhd_tricuspid.json,module,synthea,keep,synthea,2,1
 weight_loss/mend_week.json,submodule,synthea,keep,synthea,0,0
-wellness_encounters.json,module,synthea,keep,synthea,3,140
+wellness_encounters.json,module,synthea,keep,synthea,3,144

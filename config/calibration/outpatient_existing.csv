@@ -1,0 +1,529 @@
+row,sex,age_band,rate
+Upper respiratory infections,F,0-4,0.234473
+Upper respiratory infections,F,10-19,0.209431
+Upper respiratory infections,F,20-29,0.207484
+Upper respiratory infections,F,30-39,0.188776
+Upper respiratory infections,F,40-49,0.193807
+Upper respiratory infections,F,5-9,0.234415
+Upper respiratory infections,F,50-59,0.188485
+Upper respiratory infections,F,60+,0.171593
+Upper respiratory infections,M,0-4,0.228035
+Upper respiratory infections,M,10-19,0.210711
+Upper respiratory infections,M,20-29,0.201845
+Upper respiratory infections,M,30-39,0.19862
+Upper respiratory infections,M,40-49,0.186977
+Upper respiratory infections,M,5-9,0.245833
+Upper respiratory infections,M,50-59,0.180885
+Upper respiratory infections,M,60+,0.190156
+Other disorders & symptoms of respiratory diseases,F,0-4,0.023564
+Other disorders & symptoms of respiratory diseases,F,10-19,0.0
+Other disorders & symptoms of respiratory diseases,F,20-29,0.0
+Other disorders & symptoms of respiratory diseases,F,30-39,0.0
+Other disorders & symptoms of respiratory diseases,F,40-49,0.0
+Other disorders & symptoms of respiratory diseases,F,5-9,0.008996
+Other disorders & symptoms of respiratory diseases,F,50-59,0.0
+Other disorders & symptoms of respiratory diseases,F,60+,0.0
+Other disorders & symptoms of respiratory diseases,M,0-4,0.022036
+Other disorders & symptoms of respiratory diseases,M,10-19,0.0
+Other disorders & symptoms of respiratory diseases,M,20-29,0.0
+Other disorders & symptoms of respiratory diseases,M,30-39,0.0
+Other disorders & symptoms of respiratory diseases,M,40-49,0.0
+Other disorders & symptoms of respiratory diseases,M,5-9,0.008965
+Other disorders & symptoms of respiratory diseases,M,50-59,0.0
+Other disorders & symptoms of respiratory diseases,M,60+,0.0
+Disorders of the external ear,F,0-4,0.0
+Disorders of the external ear,F,10-19,0.0
+Disorders of the external ear,F,20-29,0.0
+Disorders of the external ear,F,30-39,0.0
+Disorders of the external ear,F,40-49,0.0
+Disorders of the external ear,F,5-9,0.0
+Disorders of the external ear,F,50-59,0.0
+Disorders of the external ear,F,60+,0.0
+Disorders of the external ear,M,0-4,0.0
+Disorders of the external ear,M,10-19,0.0
+Disorders of the external ear,M,20-29,0.0
+Disorders of the external ear,M,30-39,0.0
+Disorders of the external ear,M,40-49,0.0
+Disorders of the external ear,M,5-9,0.0
+Disorders of the external ear,M,50-59,0.0
+Disorders of the external ear,M,60+,0.0
+Hearing loss and deafness,F,0-4,0.0
+Hearing loss and deafness,F,10-19,0.0
+Hearing loss and deafness,F,20-29,0.0
+Hearing loss and deafness,F,30-39,0.0
+Hearing loss and deafness,F,40-49,0.0
+Hearing loss and deafness,F,5-9,0.0
+Hearing loss and deafness,F,50-59,0.0
+Hearing loss and deafness,F,60+,0.0
+Hearing loss and deafness,M,0-4,0.0
+Hearing loss and deafness,M,10-19,0.0
+Hearing loss and deafness,M,20-29,0.0
+Hearing loss and deafness,M,30-39,0.0
+Hearing loss and deafness,M,40-49,0.0
+Hearing loss and deafness,M,5-9,0.0
+Hearing loss and deafness,M,50-59,0.0
+Hearing loss and deafness,M,60+,0.0
+Other Disorder of Ear & Mastoid process,F,0-4,0.0
+Other Disorder of Ear & Mastoid process,F,10-19,0.0
+Other Disorder of Ear & Mastoid process,F,20-29,0.0
+Other Disorder of Ear & Mastoid process,F,30-39,0.0
+Other Disorder of Ear & Mastoid process,F,40-49,0.0
+Other Disorder of Ear & Mastoid process,F,5-9,0.0
+Other Disorder of Ear & Mastoid process,F,50-59,0.0
+Other Disorder of Ear & Mastoid process,F,60+,0.0
+Other Disorder of Ear & Mastoid process,M,0-4,0.0
+Other Disorder of Ear & Mastoid process,M,10-19,0.0
+Other Disorder of Ear & Mastoid process,M,20-29,0.0
+Other Disorder of Ear & Mastoid process,M,30-39,0.0
+Other Disorder of Ear & Mastoid process,M,40-49,0.0
+Other Disorder of Ear & Mastoid process,M,5-9,0.0
+Other Disorder of Ear & Mastoid process,M,50-59,0.0
+Other Disorder of Ear & Mastoid process,M,60+,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",F,0-4,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",F,10-19,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",F,20-29,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",F,30-39,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",F,40-49,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",F,5-9,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",F,50-59,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",F,60+,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",M,0-4,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",M,10-19,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",M,20-29,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",M,30-39,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",M,40-49,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",M,5-9,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",M,50-59,0.0
+"Disorders of Eyelid, Lacrimal system & Orbit",M,60+,0.0
+Disorders of refraction & accommodations,F,0-4,0.0
+Disorders of refraction & accommodations,F,10-19,0.0
+Disorders of refraction & accommodations,F,20-29,0.0
+Disorders of refraction & accommodations,F,30-39,0.0
+Disorders of refraction & accommodations,F,40-49,0.0
+Disorders of refraction & accommodations,F,5-9,0.0
+Disorders of refraction & accommodations,F,50-59,0.0
+Disorders of refraction & accommodations,F,60+,0.0
+Disorders of refraction & accommodations,M,0-4,0.0
+Disorders of refraction & accommodations,M,10-19,0.0
+Disorders of refraction & accommodations,M,20-29,0.0
+Disorders of refraction & accommodations,M,30-39,0.0
+Disorders of refraction & accommodations,M,40-49,0.0
+Disorders of refraction & accommodations,M,5-9,0.0
+Disorders of refraction & accommodations,M,50-59,0.0
+Disorders of refraction & accommodations,M,60+,0.0
+Disorders of Conjunctiva,F,0-4,0.0
+Disorders of Conjunctiva,F,10-19,0.0
+Disorders of Conjunctiva,F,20-29,0.0
+Disorders of Conjunctiva,F,30-39,0.0
+Disorders of Conjunctiva,F,40-49,0.0
+Disorders of Conjunctiva,F,5-9,0.0
+Disorders of Conjunctiva,F,50-59,0.0
+Disorders of Conjunctiva,F,60+,0.0
+Disorders of Conjunctiva,M,0-4,0.0
+Disorders of Conjunctiva,M,10-19,0.0
+Disorders of Conjunctiva,M,20-29,0.0
+Disorders of Conjunctiva,M,30-39,0.0
+Disorders of Conjunctiva,M,40-49,0.0
+Disorders of Conjunctiva,M,5-9,0.0
+Disorders of Conjunctiva,M,50-59,0.0
+Disorders of Conjunctiva,M,60+,0.0
+Other Disorders of Eye & Adnexa,F,0-4,0.0
+Other Disorders of Eye & Adnexa,F,10-19,0.0
+Other Disorders of Eye & Adnexa,F,20-29,0.0
+Other Disorders of Eye & Adnexa,F,30-39,0.0
+Other Disorders of Eye & Adnexa,F,40-49,0.0
+Other Disorders of Eye & Adnexa,F,5-9,0.0
+Other Disorders of Eye & Adnexa,F,50-59,0.0
+Other Disorders of Eye & Adnexa,F,60+,0.0
+Other Disorders of Eye & Adnexa,M,0-4,0.0
+Other Disorders of Eye & Adnexa,M,10-19,0.0
+Other Disorders of Eye & Adnexa,M,20-29,0.0
+Other Disorders of Eye & Adnexa,M,30-39,0.0
+Other Disorders of Eye & Adnexa,M,40-49,0.0
+Other Disorders of Eye & Adnexa,M,5-9,0.0
+Other Disorders of Eye & Adnexa,M,50-59,0.0
+Other Disorders of Eye & Adnexa,M,60+,0.0
+Other Disorders of digestive system,F,0-4,0.0
+Other Disorders of digestive system,F,10-19,0.0
+Other Disorders of digestive system,F,20-29,0.0
+Other Disorders of digestive system,F,30-39,0.0
+Other Disorders of digestive system,F,40-49,0.0
+Other Disorders of digestive system,F,5-9,0.0
+Other Disorders of digestive system,F,50-59,0.0
+Other Disorders of digestive system,F,60+,0.0
+Other Disorders of digestive system,M,0-4,0.0
+Other Disorders of digestive system,M,10-19,0.0
+Other Disorders of digestive system,M,20-29,0.0
+Other Disorders of digestive system,M,30-39,0.0
+Other Disorders of digestive system,M,40-49,0.0
+Other Disorders of digestive system,M,5-9,0.0
+Other Disorders of digestive system,M,50-59,0.0
+Other Disorders of digestive system,M,60+,0.0
+Diseases of Appendix,F,0-4,0.0
+Diseases of Appendix,F,10-19,0.0
+Diseases of Appendix,F,20-29,0.0
+Diseases of Appendix,F,30-39,0.0
+Diseases of Appendix,F,40-49,0.0
+Diseases of Appendix,F,5-9,0.0
+Diseases of Appendix,F,50-59,0.0
+Diseases of Appendix,F,60+,0.0
+Diseases of Appendix,M,0-4,0.0
+Diseases of Appendix,M,10-19,0.0
+Diseases of Appendix,M,20-29,0.0
+Diseases of Appendix,M,30-39,0.0
+Diseases of Appendix,M,40-49,0.0
+Diseases of Appendix,M,5-9,0.0
+Diseases of Appendix,M,50-59,0.0
+Diseases of Appendix,M,60+,0.0
+Irritable bowel and other functional intestinal disorders,F,0-4,0.0
+Irritable bowel and other functional intestinal disorders,F,10-19,0.0
+Irritable bowel and other functional intestinal disorders,F,20-29,0.0
+Irritable bowel and other functional intestinal disorders,F,30-39,0.0
+Irritable bowel and other functional intestinal disorders,F,40-49,0.0
+Irritable bowel and other functional intestinal disorders,F,5-9,0.0
+Irritable bowel and other functional intestinal disorders,F,50-59,0.0
+Irritable bowel and other functional intestinal disorders,F,60+,0.0
+Irritable bowel and other functional intestinal disorders,M,0-4,0.0
+Irritable bowel and other functional intestinal disorders,M,10-19,0.0
+Irritable bowel and other functional intestinal disorders,M,20-29,0.0
+Irritable bowel and other functional intestinal disorders,M,30-39,0.0
+Irritable bowel and other functional intestinal disorders,M,40-49,0.0
+Irritable bowel and other functional intestinal disorders,M,5-9,0.0
+Irritable bowel and other functional intestinal disorders,M,50-59,0.0
+Irritable bowel and other functional intestinal disorders,M,60+,0.0
+Hernia,F,0-4,0.0
+Hernia,F,10-19,0.0
+Hernia,F,20-29,0.0
+Hernia,F,30-39,0.0
+Hernia,F,40-49,0.0
+Hernia,F,5-9,0.0
+Hernia,F,50-59,0.0
+Hernia,F,60+,0.0
+Hernia,M,0-4,0.0
+Hernia,M,10-19,0.0
+Hernia,M,20-29,0.0
+Hernia,M,30-39,0.0
+Hernia,M,40-49,0.0
+Hernia,M,5-9,0.0
+Hernia,M,50-59,0.0
+Hernia,M,60+,0.0
+"Peptic ulcer, gastritis, duodenitis",F,0-4,0.0
+"Peptic ulcer, gastritis, duodenitis",F,10-19,0.0
+"Peptic ulcer, gastritis, duodenitis",F,20-29,0.0
+"Peptic ulcer, gastritis, duodenitis",F,30-39,0.0
+"Peptic ulcer, gastritis, duodenitis",F,40-49,0.0
+"Peptic ulcer, gastritis, duodenitis",F,5-9,0.0
+"Peptic ulcer, gastritis, duodenitis",F,50-59,0.0
+"Peptic ulcer, gastritis, duodenitis",F,60+,0.0
+"Peptic ulcer, gastritis, duodenitis",M,0-4,0.0
+"Peptic ulcer, gastritis, duodenitis",M,10-19,0.0
+"Peptic ulcer, gastritis, duodenitis",M,20-29,0.0
+"Peptic ulcer, gastritis, duodenitis",M,30-39,0.0
+"Peptic ulcer, gastritis, duodenitis",M,40-49,0.0
+"Peptic ulcer, gastritis, duodenitis",M,5-9,0.0
+"Peptic ulcer, gastritis, duodenitis",M,50-59,0.0
+"Peptic ulcer, gastritis, duodenitis",M,60+,0.0
+Other disorders and symptoms of cardiovascular system,F,0-4,0.0
+Other disorders and symptoms of cardiovascular system,F,10-19,0.0
+Other disorders and symptoms of cardiovascular system,F,20-29,0.0
+Other disorders and symptoms of cardiovascular system,F,30-39,0.0
+Other disorders and symptoms of cardiovascular system,F,40-49,0.0
+Other disorders and symptoms of cardiovascular system,F,5-9,0.0
+Other disorders and symptoms of cardiovascular system,F,50-59,0.0
+Other disorders and symptoms of cardiovascular system,F,60+,0.0
+Other disorders and symptoms of cardiovascular system,M,0-4,0.0
+Other disorders and symptoms of cardiovascular system,M,10-19,0.0
+Other disorders and symptoms of cardiovascular system,M,20-29,0.0
+Other disorders and symptoms of cardiovascular system,M,30-39,0.0
+Other disorders and symptoms of cardiovascular system,M,40-49,0.0
+Other disorders and symptoms of cardiovascular system,M,5-9,0.0
+Other disorders and symptoms of cardiovascular system,M,50-59,0.0
+Other disorders and symptoms of cardiovascular system,M,60+,0.0
+Other arthropathies,F,0-4,0.0
+Other arthropathies,F,10-19,0.0
+Other arthropathies,F,20-29,0.0
+Other arthropathies,F,30-39,0.002329
+Other arthropathies,F,40-49,0.005854
+Other arthropathies,F,5-9,0.0
+Other arthropathies,F,50-59,0.005758
+Other arthropathies,F,60+,0.001569
+Other arthropathies,M,0-4,0.0
+Other arthropathies,M,10-19,0.0
+Other arthropathies,M,20-29,0.0
+Other arthropathies,M,30-39,0.002927
+Other arthropathies,M,40-49,0.005675
+Other arthropathies,M,5-9,0.0
+Other arthropathies,M,50-59,0.007377
+Other arthropathies,M,60+,0.001223
+Dorsopathies (Disorders of the spine and back),F,0-4,0.0
+Dorsopathies (Disorders of the spine and back),F,10-19,0.030024
+Dorsopathies (Disorders of the spine and back),F,20-29,0.0
+Dorsopathies (Disorders of the spine and back),F,30-39,0.0
+Dorsopathies (Disorders of the spine and back),F,40-49,0.0
+Dorsopathies (Disorders of the spine and back),F,5-9,0.0
+Dorsopathies (Disorders of the spine and back),F,50-59,0.0
+Dorsopathies (Disorders of the spine and back),F,60+,0.0
+Dorsopathies (Disorders of the spine and back),M,0-4,0.0
+Dorsopathies (Disorders of the spine and back),M,10-19,0.035119
+Dorsopathies (Disorders of the spine and back),M,20-29,0.0
+Dorsopathies (Disorders of the spine and back),M,30-39,0.0
+Dorsopathies (Disorders of the spine and back),M,40-49,0.0
+Dorsopathies (Disorders of the spine and back),M,5-9,0.0
+Dorsopathies (Disorders of the spine and back),M,50-59,0.0
+Dorsopathies (Disorders of the spine and back),M,60+,0.0
+Other disorders & symptoms of Musculo-Skeletal system,F,0-4,0.0
+Other disorders & symptoms of Musculo-Skeletal system,F,10-19,0.002448
+Other disorders & symptoms of Musculo-Skeletal system,F,20-29,0.0
+Other disorders & symptoms of Musculo-Skeletal system,F,30-39,0.0
+Other disorders & symptoms of Musculo-Skeletal system,F,40-49,0.0
+Other disorders & symptoms of Musculo-Skeletal system,F,5-9,0.0
+Other disorders & symptoms of Musculo-Skeletal system,F,50-59,0.0
+Other disorders & symptoms of Musculo-Skeletal system,F,60+,0.0
+Other disorders & symptoms of Musculo-Skeletal system,M,0-4,0.0
+Other disorders & symptoms of Musculo-Skeletal system,M,10-19,0.002315
+Other disorders & symptoms of Musculo-Skeletal system,M,20-29,0.0
+Other disorders & symptoms of Musculo-Skeletal system,M,30-39,0.0
+Other disorders & symptoms of Musculo-Skeletal system,M,40-49,0.0
+Other disorders & symptoms of Musculo-Skeletal system,M,5-9,0.0
+Other disorders & symptoms of Musculo-Skeletal system,M,50-59,0.0
+Other disorders & symptoms of Musculo-Skeletal system,M,60+,0.0
+"Meningitis, encephalitis & myelitis",F,0-4,0.0
+"Meningitis, encephalitis & myelitis",F,10-19,0.0
+"Meningitis, encephalitis & myelitis",F,20-29,0.0
+"Meningitis, encephalitis & myelitis",F,30-39,0.0
+"Meningitis, encephalitis & myelitis",F,40-49,0.0
+"Meningitis, encephalitis & myelitis",F,5-9,0.0
+"Meningitis, encephalitis & myelitis",F,50-59,0.0
+"Meningitis, encephalitis & myelitis",F,60+,0.0
+"Meningitis, encephalitis & myelitis",M,0-4,0.0
+"Meningitis, encephalitis & myelitis",M,10-19,0.0
+"Meningitis, encephalitis & myelitis",M,20-29,0.0
+"Meningitis, encephalitis & myelitis",M,30-39,0.0
+"Meningitis, encephalitis & myelitis",M,40-49,0.0
+"Meningitis, encephalitis & myelitis",M,5-9,0.0
+"Meningitis, encephalitis & myelitis",M,50-59,0.0
+"Meningitis, encephalitis & myelitis",M,60+,0.0
+Other Mental or behavioural problems,F,0-4,0.0
+Other Mental or behavioural problems,F,10-19,0.002529
+Other Mental or behavioural problems,F,20-29,0.002549
+Other Mental or behavioural problems,F,30-39,0.002107
+Other Mental or behavioural problems,F,40-49,0.003081
+Other Mental or behavioural problems,F,5-9,0.0
+Other Mental or behavioural problems,F,50-59,0.002424
+Other Mental or behavioural problems,F,60+,0.003139
+Other Mental or behavioural problems,M,0-4,0.0
+Other Mental or behavioural problems,M,10-19,0.000798
+Other Mental or behavioural problems,M,20-29,0.0009
+Other Mental or behavioural problems,M,30-39,0.001568
+Other Mental or behavioural problems,M,40-49,0.00224
+Other Mental or behavioural problems,M,5-9,0.0
+Other Mental or behavioural problems,M,50-59,0.002245
+Other Mental or behavioural problems,M,60+,0.002446
+Other disorders & symptoms of the urinary system,F,0-4,0.0
+Other disorders & symptoms of the urinary system,F,10-19,0.057926
+Other disorders & symptoms of the urinary system,F,20-29,0.037651
+Other disorders & symptoms of the urinary system,F,30-39,0.008651
+Other disorders & symptoms of the urinary system,F,40-49,0.002773
+Other disorders & symptoms of the urinary system,F,5-9,0.0
+Other disorders & symptoms of the urinary system,F,50-59,0.000909
+Other disorders & symptoms of the urinary system,F,60+,0.0
+Other disorders & symptoms of the urinary system,M,0-4,0.0
+Other disorders & symptoms of the urinary system,M,10-19,0.001277
+Other disorders & symptoms of the urinary system,M,20-29,0.006301
+Other disorders & symptoms of the urinary system,M,30-39,0.007527
+Other disorders & symptoms of the urinary system,M,40-49,0.010006
+Other disorders & symptoms of the urinary system,M,5-9,0.0
+Other disorders & symptoms of the urinary system,M,50-59,0.010263
+Other disorders & symptoms of the urinary system,M,60+,0.020483
+"Calculus of Kidney, ureters & lower urinary tract",F,0-4,0.0
+"Calculus of Kidney, ureters & lower urinary tract",F,10-19,0.0
+"Calculus of Kidney, ureters & lower urinary tract",F,20-29,0.0
+"Calculus of Kidney, ureters & lower urinary tract",F,30-39,0.0
+"Calculus of Kidney, ureters & lower urinary tract",F,40-49,0.0
+"Calculus of Kidney, ureters & lower urinary tract",F,5-9,0.0
+"Calculus of Kidney, ureters & lower urinary tract",F,50-59,0.0
+"Calculus of Kidney, ureters & lower urinary tract",F,60+,0.0
+"Calculus of Kidney, ureters & lower urinary tract",M,0-4,0.0
+"Calculus of Kidney, ureters & lower urinary tract",M,10-19,0.0
+"Calculus of Kidney, ureters & lower urinary tract",M,20-29,0.0
+"Calculus of Kidney, ureters & lower urinary tract",M,30-39,0.0
+"Calculus of Kidney, ureters & lower urinary tract",M,40-49,0.0
+"Calculus of Kidney, ureters & lower urinary tract",M,5-9,0.0
+"Calculus of Kidney, ureters & lower urinary tract",M,50-59,0.0
+"Calculus of Kidney, ureters & lower urinary tract",M,60+,0.0
+Inflammatory disease of female pelvic organs,F,0-4,0.0
+Inflammatory disease of female pelvic organs,F,10-19,0.0
+Inflammatory disease of female pelvic organs,F,20-29,0.0
+Inflammatory disease of female pelvic organs,F,30-39,0.0
+Inflammatory disease of female pelvic organs,F,40-49,0.0
+Inflammatory disease of female pelvic organs,F,5-9,0.0
+Inflammatory disease of female pelvic organs,F,50-59,0.0
+Inflammatory disease of female pelvic organs,F,60+,0.0
+Inflammatory disease of female pelvic organs,M,0-4,0.0
+Inflammatory disease of female pelvic organs,M,10-19,0.0
+Inflammatory disease of female pelvic organs,M,20-29,0.0
+Inflammatory disease of female pelvic organs,M,30-39,0.0
+Inflammatory disease of female pelvic organs,M,40-49,0.0
+Inflammatory disease of female pelvic organs,M,5-9,0.0
+Inflammatory disease of female pelvic organs,M,50-59,0.0
+Inflammatory disease of female pelvic organs,M,60+,0.0
+Non Inflammatory disorders of female genital tract,F,0-4,0.0
+Non Inflammatory disorders of female genital tract,F,10-19,0.0
+Non Inflammatory disorders of female genital tract,F,20-29,0.0
+Non Inflammatory disorders of female genital tract,F,30-39,0.0
+Non Inflammatory disorders of female genital tract,F,40-49,0.0
+Non Inflammatory disorders of female genital tract,F,5-9,0.0
+Non Inflammatory disorders of female genital tract,F,50-59,0.0
+Non Inflammatory disorders of female genital tract,F,60+,0.0
+Non Inflammatory disorders of female genital tract,M,0-4,0.0
+Non Inflammatory disorders of female genital tract,M,10-19,0.0
+Non Inflammatory disorders of female genital tract,M,20-29,0.0
+Non Inflammatory disorders of female genital tract,M,30-39,0.0
+Non Inflammatory disorders of female genital tract,M,40-49,0.0
+Non Inflammatory disorders of female genital tract,M,5-9,0.0
+Non Inflammatory disorders of female genital tract,M,50-59,0.0
+Non Inflammatory disorders of female genital tract,M,60+,0.0
+Disorders of the Breast,F,0-4,0.0
+Disorders of the Breast,F,10-19,0.0
+Disorders of the Breast,F,20-29,0.0
+Disorders of the Breast,F,30-39,0.0
+Disorders of the Breast,F,40-49,0.0
+Disorders of the Breast,F,5-9,0.0
+Disorders of the Breast,F,50-59,0.0
+Disorders of the Breast,F,60+,0.0
+Disorders of the Breast,M,0-4,0.0
+Disorders of the Breast,M,10-19,0.0
+Disorders of the Breast,M,20-29,0.0
+Disorders of the Breast,M,30-39,0.0
+Disorders of the Breast,M,40-49,0.0
+Disorders of the Breast,M,5-9,0.0
+Disorders of the Breast,M,50-59,0.0
+Disorders of the Breast,M,60+,0.0
+Infections of the skin & subcutaneous tissues,F,0-4,0.0
+Infections of the skin & subcutaneous tissues,F,10-19,0.0
+Infections of the skin & subcutaneous tissues,F,20-29,0.0
+Infections of the skin & subcutaneous tissues,F,30-39,0.0
+Infections of the skin & subcutaneous tissues,F,40-49,0.0
+Infections of the skin & subcutaneous tissues,F,5-9,0.0
+Infections of the skin & subcutaneous tissues,F,50-59,0.0
+Infections of the skin & subcutaneous tissues,F,60+,0.0
+Infections of the skin & subcutaneous tissues,M,0-4,0.0
+Infections of the skin & subcutaneous tissues,M,10-19,0.0
+Infections of the skin & subcutaneous tissues,M,20-29,0.0
+Infections of the skin & subcutaneous tissues,M,30-39,0.0
+Infections of the skin & subcutaneous tissues,M,40-49,0.0
+Infections of the skin & subcutaneous tissues,M,5-9,0.0
+Infections of the skin & subcutaneous tissues,M,50-59,0.0
+Infections of the skin & subcutaneous tissues,M,60+,0.0
+"Dermatitis, eczema, urticaria, pruritus & related conditions",F,0-4,0.009745
+"Dermatitis, eczema, urticaria, pruritus & related conditions",F,10-19,0.000245
+"Dermatitis, eczema, urticaria, pruritus & related conditions",F,20-29,0.002201
+"Dermatitis, eczema, urticaria, pruritus & related conditions",F,30-39,0.001664
+"Dermatitis, eczema, urticaria, pruritus & related conditions",F,40-49,0.0
+"Dermatitis, eczema, urticaria, pruritus & related conditions",F,5-9,0.000887
+"Dermatitis, eczema, urticaria, pruritus & related conditions",F,50-59,0.0
+"Dermatitis, eczema, urticaria, pruritus & related conditions",F,60+,0.0
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,0-4,0.010378
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,10-19,0.00016
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,20-29,0.001688
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,30-39,0.00115
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,40-49,0.0
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,5-9,0.00101
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,50-59,0.0
+"Dermatitis, eczema, urticaria, pruritus & related conditions",M,60+,0.0
+Disorder of skin appendages,F,0-4,0.0
+Disorder of skin appendages,F,10-19,0.0
+Disorder of skin appendages,F,20-29,0.0
+Disorder of skin appendages,F,30-39,0.0
+Disorder of skin appendages,F,40-49,0.0
+Disorder of skin appendages,F,5-9,0.0
+Disorder of skin appendages,F,50-59,0.0
+Disorder of skin appendages,F,60+,0.0
+Disorder of skin appendages,M,0-4,0.0
+Disorder of skin appendages,M,10-19,0.0
+Disorder of skin appendages,M,20-29,0.0
+Disorder of skin appendages,M,30-39,0.0
+Disorder of skin appendages,M,40-49,0.0
+Disorder of skin appendages,M,5-9,0.0
+Disorder of skin appendages,M,50-59,0.0
+Disorder of skin appendages,M,60+,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,F,0-4,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,F,10-19,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,F,20-29,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,F,30-39,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,F,40-49,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,F,5-9,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,F,50-59,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,F,60+,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,M,0-4,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,M,10-19,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,M,20-29,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,M,30-39,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,M,40-49,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,M,5-9,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,M,50-59,0.0
+Other disorders & symptoms of skin & subcutaneous tissues,M,60+,0.0
+Other & Unspecified Effects of External Causes,F,0-4,0.016582
+Other & Unspecified Effects of External Causes,F,10-19,0.0031
+Other & Unspecified Effects of External Causes,F,20-29,0.0
+Other & Unspecified Effects of External Causes,F,30-39,0.0
+Other & Unspecified Effects of External Causes,F,40-49,0.0
+Other & Unspecified Effects of External Causes,F,5-9,0.003294
+Other & Unspecified Effects of External Causes,F,50-59,0.0
+Other & Unspecified Effects of External Causes,F,60+,0.0
+Other & Unspecified Effects of External Causes,M,0-4,0.01507
+Other & Unspecified Effects of External Causes,M,10-19,0.002634
+Other & Unspecified Effects of External Causes,M,20-29,0.0
+Other & Unspecified Effects of External Causes,M,30-39,0.0
+Other & Unspecified Effects of External Causes,M,40-49,0.0
+Other & Unspecified Effects of External Causes,M,5-9,0.004798
+Other & Unspecified Effects of External Causes,M,50-59,0.0
+Other & Unspecified Effects of External Causes,M,60+,0.0
+Other Morbidity for Communicable Disease not mention before,F,0-4,0.0
+Other Morbidity for Communicable Disease not mention before,F,10-19,0.0
+Other Morbidity for Communicable Disease not mention before,F,20-29,0.0
+Other Morbidity for Communicable Disease not mention before,F,30-39,0.0
+Other Morbidity for Communicable Disease not mention before,F,40-49,0.0
+Other Morbidity for Communicable Disease not mention before,F,5-9,0.0
+Other Morbidity for Communicable Disease not mention before,F,50-59,0.0
+Other Morbidity for Communicable Disease not mention before,F,60+,0.0
+Other Morbidity for Communicable Disease not mention before,M,0-4,0.0
+Other Morbidity for Communicable Disease not mention before,M,10-19,0.0
+Other Morbidity for Communicable Disease not mention before,M,20-29,0.0
+Other Morbidity for Communicable Disease not mention before,M,30-39,0.0
+Other Morbidity for Communicable Disease not mention before,M,40-49,0.0
+Other Morbidity for Communicable Disease not mention before,M,5-9,0.0
+Other Morbidity for Communicable Disease not mention before,M,50-59,0.0
+Other Morbidity for Communicable Disease not mention before,M,60+,0.0
+Other Morbidity for Non-Communicable Disease not mention before,F,0-4,0.0
+Other Morbidity for Non-Communicable Disease not mention before,F,10-19,0.0
+Other Morbidity for Non-Communicable Disease not mention before,F,20-29,0.0
+Other Morbidity for Non-Communicable Disease not mention before,F,30-39,0.0
+Other Morbidity for Non-Communicable Disease not mention before,F,40-49,0.0
+Other Morbidity for Non-Communicable Disease not mention before,F,5-9,0.0
+Other Morbidity for Non-Communicable Disease not mention before,F,50-59,0.0
+Other Morbidity for Non-Communicable Disease not mention before,F,60+,0.0
+Other Morbidity for Non-Communicable Disease not mention before,M,0-4,0.0
+Other Morbidity for Non-Communicable Disease not mention before,M,10-19,0.0
+Other Morbidity for Non-Communicable Disease not mention before,M,20-29,0.0
+Other Morbidity for Non-Communicable Disease not mention before,M,30-39,0.0
+Other Morbidity for Non-Communicable Disease not mention before,M,40-49,0.0
+Other Morbidity for Non-Communicable Disease not mention before,M,5-9,0.0
+Other Morbidity for Non-Communicable Disease not mention before,M,50-59,0.0
+Other Morbidity for Non-Communicable Disease not mention before,M,60+,0.0
+Other Morbidity Unspecified,F,0-4,0.0
+Other Morbidity Unspecified,F,10-19,0.0
+Other Morbidity Unspecified,F,20-29,0.0
+Other Morbidity Unspecified,F,30-39,0.0
+Other Morbidity Unspecified,F,40-49,0.0
+Other Morbidity Unspecified,F,5-9,0.0
+Other Morbidity Unspecified,F,50-59,0.0
+Other Morbidity Unspecified,F,60+,0.0
+Other Morbidity Unspecified,M,0-4,0.0
+Other Morbidity Unspecified,M,10-19,0.0
+Other Morbidity Unspecified,M,20-29,0.0
+Other Morbidity Unspecified,M,30-39,0.0
+Other Morbidity Unspecified,M,40-49,0.0
+Other Morbidity Unspecified,M,5-9,0.0
+Other Morbidity Unspecified,M,50-59,0.0
+Other Morbidity Unspecified,M,60+,0.0

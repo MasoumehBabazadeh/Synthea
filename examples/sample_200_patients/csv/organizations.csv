@@ -1,132 +1,194 @@
-Id,NAME,ADDRESS,CITY,STATE,ZIP,LAT,LON,PHONE,REVENUE,UTILIZATION,NPI
-ee55335a-11d9-320e-aec8-f29964a3ca6b,Al Nahdha Hospital,Muscat  Muscat,Muscat,OM,113,23.596,58.439,+968 2400 0000,0.0,33,9000100003
-32867132-6d4f-3161-b705-5badbb089f3a,Ibra Hospital,Ibra  North Ash Sharqiyah,Ibra,OM,413,22.688,58.54,+968 2400 0000,0.0,550,9000100032
-e5c1b6c2-2d18-3c5a-90fd-804a7570ac39,Wadi Al Maawil Health Centre,Wadi Al Maawil  South Al Batinah,Wadi Al Maawil,OM,327,23.45,57.79,+968 2400 0000,0.0,5,9000200020
-00666856-c5d2-362e-aee1-7b721c6e032c,Sohar Extended Health Centre (Polyclinic),Sohar  North Al Batinah,Sohar,OM,311,24.337,56.699000000000005,+968 2400 0000,0.0,96,9000300010
-85c6c2a0-9df6-3ced-94b8-71ab80621cf3,As Seeb Hospital,As Seeb  Muscat,As Seeb,OM,111,23.665,58.163,+968 2400 0000,0.0,488,9000100007
-23cd32e9-75a9-3d1b-8d50-0d89bf480a87,Khasab Extended Health Centre (Polyclinic),Khasab  Musandam,Khasab,OM,811,26.169999999999998,56.237,+968 2400 0000,0.0,24,9000300067
-e00a5670-9b9c-32db-b409-6b27bc40da7d,Ibri Health Centre,Ibri  Ad Dhahirah,Ibri,OM,511,23.226,56.516,+968 2400 0000,0.0,179,9000200058
-336d3a7c-da03-3e4d-968c-ce51710edd2e,Jaalan Bani Bu Ali Health Centre,Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,22.0,59.33,+968 2400 0000,0.0,27,9000200055
-0373ce44-270c-395b-884a-65ffcb0407d7,Shinas Hospital,Shinas  North Al Batinah,Shinas,OM,324,24.747,56.46,+968 2400 0000,0.0,295,9000100012
-f1436664-5f78-3215-b7dd-9a76c9557fa9,Al Musanaah Hospital,Al Musanaah  South Al Batinah,Al Musanaah,OM,328,23.75,57.63,+968 2400 0000,0.0,29,9000100020
-9df83e5c-e2da-3d84-b744-1eb47f64d1f2,Daba Hospital,Daba  Musandam,Daba,OM,813,25.62,56.26,+968 2400 0000,0.0,11,9000100042
-6bb44bf4-0734-3b69-a2d3-6a532b7a0bc1,Ar Rustaq Extended Health Centre (Polyclinic),Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.380999999999997,57.414,+968 2400 0000,0.0,16,9000300017
-ce4fe29e-e51c-3a3a-b73b-f455a0c501d1,Nizwa Health Centre,Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.933,57.53,+968 2400 0000,0.0,85,9000200024
-2a45cba1-2dfe-319c-831e-c52886f3a1e8,Thumrait Hospital,Thumrait  Dhofar,Thumrait,OM,214,17.666,54.027,+968 2400 0000,0.0,56,9000100031
-209774f3-11af-3c58-b8f8-efbbbb64d33b,Manah Health Centre,Manah  Ad Dakhiliyah,Manah,OM,615,22.8,57.6,+968 2400 0000,0.0,113,9000200027
-a0475275-f071-34c3-bf19-d1a4cc52bea6,Jaalan Bani Bu Hassan Health Centre,Jaalan Bani Bu Hassan  South Ash Sharqiyah,Jaalan Bani Bu Hassan,OM,421,22.08,59.33,+968 2400 0000,0.0,390,9000200054
-29743ed9-3f67-3092-a048-e9378e22907c,Muscat Health Centre,Muscat  Muscat,Muscat,OM,113,23.6139,58.5922,+968 2400 0000,0.0,107,9000200001
-ecfd9ca3-bcbf-38fb-8193-3907eff83ee4,Bahla Health Centre,Bahla  Ad Dakhiliyah,Bahla,OM,612,22.964,57.297,+968 2400 0000,0.0,202,9000200026
-71934298-cae5-3b58-a2ef-b06e95efeb43,Al Buraimi Hospital - Nursing Unit,Al Buraimi  Al Buraimi,Al Buraimi,OM,512,24.24,55.8,+968 2400 0000,0.0,5,9000800013
-aea3fb6f-c838-3ba5-bcd2-261c762b3dc1,As Suwayq Extended Health Centre (Polyclinic),As Suwayq  North Al Batinah,As Suwayq,OM,315,23.839,57.428000000000004,+968 2400 0000,0.0,56,9000300015
-ba16a503-1d81-358f-9c2d-a0f5db5f3b80,Barka Health Centre,Barka  South Al Batinah,Barka,OM,320,23.707,57.889,+968 2400 0000,0.0,92,9000200021
-22d6214f-994a-351d-b55a-8543bb5c7e84,Daba Health Centre,Daba  Musandam,Daba,OM,813,25.616,56.261,+968 2400 0000,0.0,23,9000200069
-b57a3a85-52cd-3a75-8f3f-ae9194012ce8,As Suwayq Hospital,As Suwayq  North Al Batinah,As Suwayq,OM,315,23.846,57.44,+968 2400 0000,0.0,330,9000100015
-d2ecf282-22e5-333d-b638-179fd3ac2494,Jaalan Bani Bu Ali Extended Health Centre (Polyclinic),Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,21.99,59.32,+968 2400 0000,0.0,8,9000300056
-43097cf6-9c71-3b9b-96d6-79e4cca0e186,Adam Hospital,Adam  Ad Dakhiliyah,Adam,OM,618,22.38,57.53,+968 2400 0000,0.0,94,9000100025
-b226a3f5-d379-3584-bc5a-346bb0368742,Nizwa Health Centre 2,Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.943,57.54,+968 2400 0000,0.0,16,9000200025
-173dd10d-701a-3820-b524-59a211c7bef5,Royal Oman Police Hospital,As Seeb  Muscat,As Seeb,OM,111,23.586,58.29,+968 2400 0000,0.0,1,9000100010
-faff3e6c-4c79-3935-8204-0a56e55f02e9,As Seeb Health Centre,As Seeb  Muscat,As Seeb,OM,111,23.67,58.189,+968 2400 0000,0.0,387,9000200005
-cde1fda2-cbfd-3af9-bea9-152405843e84,Ibra Health Centre,Ibra  North Ash Sharqiyah,Ibra,OM,413,22.69,58.533,+968 2400 0000,0.0,103,9000200044
-fb44af5a-fbac-3d83-b764-38666b1688bf,Sur Hospital - Nursing Unit,Sur  South Ash Sharqiyah,Sur,OM,411,22.56,59.5,+968 2400 0000,0.0,10,9000800011
-5010319d-11b8-371e-afe9-8b2558fc38a2,Bawshar Extended Health Centre (Polyclinic),Bawshar  Muscat,Bawshar,OM,112,23.544999999999998,58.39,+968 2400 0000,0.0,79,9000300004
-7a38c5dc-ac43-3a5c-b095-8c0fdcf05052,Ar Rustaq Health Centre,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.391,57.424,+968 2400 0000,0.0,66,9000200016
-a61931ef-7555-38d4-a750-0871fc1e7121,Sultan Qaboos Hospital - Nursing Unit,Salalah  Dhofar,Salalah,OM,211,17.023,54.073,+968 2400 0000,0.0,3,9000800009
-475a42ca-c249-355a-8758-8fc1dd92b121,Nakhal Hospital,Nakhal  South Al Batinah,Nakhal,OM,323,23.394,57.83,+968 2400 0000,0.0,2,9000100019
-208a0a04-8289-300a-ac12-a31c2d25ae24,Bidbid Health Centre,Bidbid  Ad Dakhiliyah,Bidbid,OM,621,23.408,58.127,+968 2400 0000,0.0,41,9000200032
-8e110e90-9956-30e2-b24b-7e629789e467,Mahout Health Centre 2,Mahout  Al Wusta,Mahout,OM,712,20.560000000000002,58.16,+968 2400 0000,0.0,13,9000200074
-14fba6d4-51aa-3460-8381-93f7c83b530f,Muttrah Health Centre,Muttrah  Muscat,Muttrah,OM,114,23.617,58.564,+968 2400 0000,0.0,30,9000200002
-58603a66-c357-30fa-83c0-7bb70cd2fc9c,Shinas Health Centre,Shinas  North Al Batinah,Shinas,OM,324,24.743,56.465,+968 2400 0000,0.0,429,9000200011
-92683e38-7209-3c24-aa1a-cf3c40133d7f,Ibri Extended Health Centre (Polyclinic),Ibri  Ad Dhahirah,Ibri,OM,511,23.215999999999998,56.506,+968 2400 0000,0.0,36,9000300059
-b7b13ab0-dd8c-3306-b1ef-80987b6883e6,Al Hamra Hospital,Al Hamra  Ad Dakhiliyah,Al Hamra,OM,616,23.12,57.29,+968 2400 0000,0.0,162,9000100026
-74b904c5-189c-322a-ab77-8ca917aa00a1,Salalah Health Centre,Salalah  Dhofar,Salalah,OM,211,17.019,54.089,+968 2400 0000,0.0,306,9000200033
-7ccaf09c-cbd2-38e5-869b-fe7d3dbb8b83,Rakhyut Health Centre,Rakhyut  Dhofar,Rakhyut,OM,215,16.74,53.42,+968 2400 0000,0.0,25,9000200037
-0290e1e4-aeba-3593-9f31-9b07fb1def26,Dima Wa At Taiyyin Health Centre,Dima Wa At Taiyyin  North Ash Sharqiyah,Dima Wa At Taiyyin,OM,415,22.95,58.62,+968 2400 0000,0.0,16,9000200049
-d455b204-47fe-3a71-9abc-7eab8bf9d2bb,Ar Rustaq Hospital - Nursing Unit,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.392,57.425,+968 2400 0000,0.0,5,9000800007
-817d4b5b-ba94-30c7-8e29-0a1026316df6,Al Mudaybi Hospital,Al Mudaybi  North Ash Sharqiyah,Al Mudaybi,OM,414,22.57,58.12,+968 2400 0000,0.0,140,9000100033
-b84cee15-b942-3f75-8ac9-9f3ec841dd82,Ar Rustaq Health Centre 2,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.401,57.434,+968 2400 0000,0.0,76,9000200017
-afeb559f-b01a-3600-9b05-e822003e7756,Ar Rustaq Hospital - Hospice Unit,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.392,57.425,+968 2400 0000,0.0,1,9000600007
-e98f30b1-1d90-300d-a57a-2c75d4449552,Barka Hospital,Barka  South Al Batinah,Barka,OM,320,23.68,57.88,+968 2400 0000,0.0,221,9000100018
-6b1518a9-3c32-39b3-82c0-bfba5c196239,Bidiyah Health Centre,Bidiyah  North Ash Sharqiyah,Bidiyah,OM,419,22.45,58.8,+968 2400 0000,0.0,41,9000200046
-31fb4928-6a39-349f-ac7f-fc102343549b,Nizwa Extended Health Centre (Polyclinic),Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.923,57.52,+968 2400 0000,0.0,36,9000300025
-861f6e5d-b2dd-368b-8b77-68ab283f248f,Dhank Health Centre,Dhank  Ad Dhahirah,Dhank,OM,515,23.548,56.256,+968 2400 0000,0.0,29,9000200061
-53a2dffc-fa15-3478-99a8-55d361012a6f,Saham Hospital,Saham  North Al Batinah,Saham,OM,319,24.174,56.885,+968 2400 0000,0.0,93,9000100013
-5193d45f-32e1-3f1f-940e-50c8f802085d,Ibri Hospital - Nursing Unit,Ibri  Ad Dhahirah,Ibri,OM,511,23.23,56.5,+968 2400 0000,0.0,3,9000800012
-ad0631c0-b50a-3288-b2f3-c6947c75c109,Royal Hospital,Bawshar  Muscat,Bawshar,OM,112,23.588,58.421,+968 2400 0000,0.0,1126,9000100001
-6d43a0ee-c3dc-3932-afda-d043633ee6e1,Salalah Mother and Child Hospital,Salalah  Dhofar,Salalah,OM,211,17.04,54.13,+968 2400 0000,0.0,75,9000100028
-af43b056-2383-3694-a94a-4d5ab45dfa9b,Jaalan Bani Bu Ali Hospital,Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,22.0,59.33,+968 2400 0000,0.0,1098,9000100036
-85f8a604-eecd-333d-a636-4a01f6b4bc66,Sinaw Health Centre,Sinaw  North Ash Sharqiyah,Sinaw,OM,416,22.5,58.03,+968 2400 0000,0.0,14,9000200050
-08203eb0-cf12-36bd-a0f1-5e3690dfff68,Barka Health Centre 2,Barka  South Al Batinah,Barka,OM,320,23.717000000000002,57.899,+968 2400 0000,0.0,184,9000200022
-732b6d78-a03d-3b5b-a953-02e008da0b3d,Ibri Hospital,Ibri  Ad Dhahirah,Ibri,OM,511,23.23,56.5,+968 2400 0000,0.0,1021,9000100038
-c8348a91-9f0d-3980-801d-16be82b29004,Sohar Health Centre,Sohar  North Al Batinah,Sohar,OM,311,24.347,56.709,+968 2400 0000,0.0,313,9000200009
-eef6f803-7e8f-3425-a89c-f153fe71ac93,Al Masarra Hospital,Bawshar  Muscat,Bawshar,OM,112,23.593,58.406,+968 2400 0000,0.0,431,9000100005
-bb3ba5ff-0bc2-31ea-bd22-8a4b6a15d721,Al Awabi Health Centre,Al Awabi  South Al Batinah,Al Awabi,OM,330,23.303,57.53,+968 2400 0000,0.0,62,9000200018
-f393e3d8-84f0-34df-8d19-07c484c9fca9,As Seeb Health Centre 2,As Seeb  Muscat,As Seeb,OM,111,23.680000000000003,58.199,+968 2400 0000,0.0,111,9000200006
-ad55def0-524e-3a63-82a2-361ae84b462e,Al Khaburah Hospital,Al Khaburah  North Al Batinah,Al Khaburah,OM,326,23.97,57.1,+968 2400 0000,0.0,54,9000100014
-4c8788b5-615a-3886-bfae-66d357face4c,Royal Hospital - Nursing Unit,Bawshar  Muscat,Bawshar,OM,112,23.588,58.421,+968 2400 0000,0.0,2,9000800001
-6f1f4d88-b280-326f-8cbe-ce580a85874c,Barka Extended Health Centre (Polyclinic),Barka  South Al Batinah,Barka,OM,320,23.697,57.879000000000005,+968 2400 0000,0.0,65,9000300022
-098bc7fc-d16d-334d-bb03-0a15df818c67,Sohar Hospital,Sohar  North Al Batinah,Sohar,OM,311,24.356,56.73,+968 2400 0000,0.0,2065,9000100011
-2985ed82-17c6-3dab-be8c-e420b50b45d3,Al Buraimi Extended Health Centre (Polyclinic),Al Buraimi  Al Buraimi,Al Buraimi,OM,512,24.24,55.783,+968 2400 0000,0.0,35,9000300063
-42e4c267-474b-3200-888c-3a2b8fb04aab,Samail Extended Health Centre (Polyclinic),Samail  Ad Dakhiliyah,Samail,OM,620,23.293,57.938,+968 2400 0000,0.0,49,9000300031
-138ea545-a286-3e3c-bd58-d2cb22e5494c,Al Amrat Hospital,Al Amrat  Muscat,Al Amrat,OM,116,23.52,58.495,+968 2400 0000,0.0,285,9000100008
-198d93bb-cd82-34d0-a8b7-d2f46771918c,Samail Hospital,Samail  Ad Dakhiliyah,Samail,OM,620,23.3,57.95,+968 2400 0000,0.0,1002,9000100023
-02f4eaf6-b217-379e-825a-3866ed405b64,Al Buraimi Health Centre,Al Buraimi  Al Buraimi,Al Buraimi,OM,512,24.25,55.793,+968 2400 0000,0.0,77,9000200062
-f1f2f581-7345-3023-831b-05c60c52f7a7,Qurayyat Health Centre,Qurayyat  Muscat,Qurayyat,OM,131,23.264,58.918,+968 2400 0000,0.0,99,9000200008
-e927303c-53b0-367b-896a-bfbda5888395,Ibri Health Centre 2,Ibri  Ad Dhahirah,Ibri,OM,511,23.236,56.525999999999996,+968 2400 0000,0.0,206,9000200059
-d077b616-1bb0-3aa0-900f-8fcfdc7b3f3a,Saham Extended Health Centre (Polyclinic),Saham  North Al Batinah,Saham,OM,319,24.162,56.878,+968 2400 0000,0.0,3,9000300013
-0c5bcba8-7cd9-3e93-b497-d837ed06a0bc,Al Mudaybi Health Centre,Al Mudaybi  North Ash Sharqiyah,Al Mudaybi,OM,414,22.57,58.12,+968 2400 0000,0.0,185,9000200045
-2b768b56-0c5a-3fad-ab25-18446d54e65c,As Seeb Extended Health Centre (Polyclinic),As Seeb  Muscat,As Seeb,OM,111,23.66,58.179,+968 2400 0000,0.0,192,9000300006
-fd9f70e6-f518-3826-b2de-4b0f6c5810ae,Sohar Health Centre 2,Sohar  North Al Batinah,Sohar,OM,311,24.357000000000003,56.719,+968 2400 0000,0.0,262,9000200010
-ea9e03af-131c-3e74-b87a-518885416376,Izki Health Centre,Izki  Ad Dakhiliyah,Izki,OM,614,22.933,57.767,+968 2400 0000,0.0,89,9000200030
-3328665a-dec9-3223-be7e-36528250b818,Al Khaburah Health Centre,Al Khaburah  North Al Batinah,Al Khaburah,OM,326,23.971,57.098,+968 2400 0000,0.0,96,9000200014
-a63d9b92-92e0-3910-8733-0626a46eb74a,Jaalan Bani Bu Hassan Extended Health Centre (Polyclinic),Jaalan Bani Bu Hassan  South Ash Sharqiyah,Jaalan Bani Bu Hassan,OM,421,22.069999999999997,59.32,+968 2400 0000,0.0,122,9000300054
-2d6278e3-e7ba-35c0-b229-0c6e13679ca3,Nizwa Hospital,Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.93,57.543,+968 2400 0000,0.0,517,9000100021
-cc36e7df-b2da-351c-9669-f209eb57c502,Al Qabil Health Centre,Al Qabil  North Ash Sharqiyah,Al Qabil,OM,417,22.57,58.69,+968 2400 0000,0.0,89,9000200047
-2d7c2e7e-3bc1-3230-9b7f-336c23bfd100,Sur Health Centre,Sur  South Ash Sharqiyah,Sur,OM,411,22.567,59.529,+968 2400 0000,0.0,227,9000200051
-e12e8528-f7d4-37c1-a226-e3b84a5e8a77,Sultan Qaboos Hospital - Hospice Unit,Salalah  Dhofar,Salalah,OM,211,17.023,54.073,+968 2400 0000,0.0,0,9000600009
-44d96dc5-99ac-3ac8-9278-6aea446f57b2,Bahla Extended Health Centre (Polyclinic),Bahla  Ad Dakhiliyah,Bahla,OM,612,22.953999999999997,57.287,+968 2400 0000,0.0,41,9000300026
-def21d02-c8e0-38c0-b2d0-117352c53255,Ar Rustaq Hospital,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.392,57.425,+968 2400 0000,0.0,816,9000100017
-caba0ec2-b0e7-3bd9-948f-ef26919e4336,Khasab Hospital,Khasab  Musandam,Khasab,OM,811,26.18,56.25,+968 2400 0000,0.0,368,9000100041
-41cb6f3b-9b0d-359e-88ec-7dd36734daba,As Sunaynah Health Centre,As Sunaynah  Al Buraimi,As Sunaynah,OM,514,23.67,55.99,+968 2400 0000,0.0,55,9000200065
-834c4a17-c5c5-3cda-abb7-e85691599141,Samail Health Centre,Samail  Ad Dakhiliyah,Samail,OM,620,23.303,57.948,+968 2400 0000,0.0,118,9000200031
-20b05592-b74d-30c9-a79b-b86060103110,Dhank Extended Health Centre (Polyclinic),Dhank  Ad Dhahirah,Dhank,OM,515,23.537999999999997,56.246,+968 2400 0000,0.0,10,9000300061
-a5f68de8-9119-3dba-bf25-dcfdc7a1f004,Al Amrat Health Centre,Al Amrat  Muscat,Al Amrat,OM,116,23.52,58.5,+968 2400 0000,0.0,334,9000200007
-a551512a-2c17-3856-b237-70b9f81140fd,Khasab Health Centre,Khasab  Musandam,Khasab,OM,811,26.18,56.247,+968 2400 0000,0.0,35,9000200066
-77842c46-4945-3ada-a8c5-c17c6b5f1a71,Bahla Hospital,Bahla  Ad Dakhiliyah,Bahla,OM,612,22.964,57.3,+968 2400 0000,0.0,799,9000100022
-8d822745-47b1-38aa-bf6b-d838b04b1a18,Sur Hospital,Sur  South Ash Sharqiyah,Sur,OM,411,22.56,59.5,+968 2400 0000,0.0,663,9000100035
-70e1053e-3ab0-3862-b251-005d3f173479,Salalah Extended Health Centre (Polyclinic),Salalah  Dhofar,Salalah,OM,211,17.008999999999997,54.079,+968 2400 0000,0.0,41,9000300034
-35fc297d-6c81-3d69-8c94-47c038686de2,Al Buraimi Hospital,Al Buraimi  Al Buraimi,Al Buraimi,OM,512,24.24,55.8,+968 2400 0000,0.0,376,9000100040
-a0b2f50c-db43-37a1-9540-e56bb44b1bd8,Sur Health Centre 2,Sur  South Ash Sharqiyah,Sur,OM,411,22.577,59.539,+968 2400 0000,0.0,205,9000200052
-61eaa3ae-9b73-35dc-9449-f4894f090c52,Al Buraimi Health Centre 2,Al Buraimi  Al Buraimi,Al Buraimi,OM,512,24.26,55.803,+968 2400 0000,0.0,166,9000200063
-0ad0883e-7d7c-3cd1-8665-38d3a6593fd8,Sohar Hospital - Home Health Agencies Unit,Sohar  North Al Batinah,Sohar,OM,311,24.356,56.73,+968 2400 0000,0.0,3,9000700006
-4b41e68b-96b5-30c4-b327-2990091251f4,Sultan Qaboos University Hospital,As Seeb  Muscat,As Seeb,OM,111,23.59,58.17,+968 2400 0000,0.0,84,9000100004
-9b19670b-5d8f-3f6e-91fb-419f4c65a5c3,Khoula Hospital - Nursing Unit,Muttrah  Muscat,Muttrah,OM,114,23.599,58.461,+968 2400 0000,0.0,5,9000800002
-032c4c24-2425-34b1-80a4-22c648dba025,Al Musanaah Health Centre,Al Musanaah  South Al Batinah,Al Musanaah,OM,328,23.751,57.628,+968 2400 0000,0.0,59,9000200023
-d822f10b-5af1-3b30-850a-b46d2ec82522,Khasab Health Centre 2,Khasab  Musandam,Khasab,OM,811,26.19,56.257,+968 2400 0000,0.0,159,9000200067
-55e64f15-9abf-3908-9415-d82f9372433e,Mahout Extended Health Centre (Polyclinic),Mahout  Al Wusta,Mahout,OM,712,20.54,58.14,+968 2400 0000,0.0,1,9000300074
-78d91ce0-8992-3fb6-8ffb-3131b9fd6d76,Al Khaburah Extended Health Centre (Polyclinic),Al Khaburah  North Al Batinah,Al Khaburah,OM,326,23.961,57.088,+968 2400 0000,0.0,19,9000300014
-2cec1980-4b06-33a6-b2ac-e320f4bf5ab9,Ibra Extended Health Centre (Polyclinic),Ibra  North Ash Sharqiyah,Ibra,OM,413,22.68,58.523,+968 2400 0000,0.0,17,9000300044
-829f0557-b424-3a27-b435-5e5cebbcc98c,Izki Hospital,Izki  Ad Dakhiliyah,Izki,OM,614,22.93,57.77,+968 2400 0000,0.0,36,9000100024
-aa5bfacc-a2b4-39d4-ad76-6ca6f5036403,Al Hamra Health Centre,Al Hamra  Ad Dakhiliyah,Al Hamra,OM,616,23.12,57.29,+968 2400 0000,0.0,141,9000200028
-e4efb880-b9ea-3f5f-8047-e1511a204198,Salalah Health Centre 2,Salalah  Dhofar,Salalah,OM,211,17.029,54.099,+968 2400 0000,0.0,127,9000200034
-ed4c22e0-c53b-3c1c-bd81-62b70e033cd2,Qurayyat Hospital,Qurayyat  Muscat,Qurayyat,OM,131,23.264,58.915,+968 2400 0000,0.0,152,9000100009
-dd01fb3e-b1d1-3b15-91ce-2ac9921f5022,Sinaw Hospital,Sinaw  North Ash Sharqiyah,Sinaw,OM,416,22.5,58.03,+968 2400 0000,0.0,683,9000100034
-a07b4ade-ac69-30ca-aa13-8232396bc0aa,Masirah Hospital,Masirah  South Ash Sharqiyah,Masirah,OM,425,20.67,58.88,+968 2400 0000,0.0,6,9000100037
-14c7a204-e9d9-3ab2-b99a-ba06e66ed30f,Bawshar Health Centre 2,Bawshar  Muscat,Bawshar,OM,112,23.565,58.41,+968 2400 0000,0.0,198,9000200004
-d2ec27cb-0c5b-3bdb-8d9f-bfc91c90895d,Ibn Sina Hospital,Bawshar  Muscat,Bawshar,OM,112,23.606,58.348,+968 2400 0000,0.0,91,9000100006
-ec318f23-f998-3a22-b19f-d4cbaef495c3,Ibra Hospital - Nursing Unit,Ibra  North Ash Sharqiyah,Ibra,OM,413,22.688,58.54,+968 2400 0000,0.0,2,9000800010
-5f9039ef-b66f-3e9c-8ca1-a2e5de39f105,Al Mudaybi Extended Health Centre (Polyclinic),Al Mudaybi  North Ash Sharqiyah,Al Mudaybi,OM,414,22.56,58.11,+968 2400 0000,0.0,3,9000300045
-5cfa85d2-d427-3a10-a7a4-33b149a893a7,Nizwa Hospital - Nursing Unit,Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.93,57.543,+968 2400 0000,0.0,5,9000800008
-93187045-bb53-389d-a179-f027287a7a27,Khoula Hospital,Muttrah  Muscat,Muttrah,OM,114,23.599,58.461,+968 2400 0000,0.0,761,9000100002
-ef3fb40f-54c6-34b8-bfa4-39c3b6bf0d8a,Thumrait Health Centre,Thumrait  Dhofar,Thumrait,OM,214,17.666,54.027,+968 2400 0000,0.0,47,9000200038
-06bda62f-06fd-3d6a-8c62-5eafcb6075b2,Bawshar Health Centre,Bawshar  Muscat,Bawshar,OM,112,23.555,58.4,+968 2400 0000,0.0,89,9000200003
-70d16f04-e04a-3774-9423-011ae6468a63,Jaalan Bani Bu Ali Health Centre 2,Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,22.01,59.339999999999996,+968 2400 0000,0.0,100,9000200056
-63965223-6e51-38d1-96bf-7d6f9aba8aa4,As Suwayq Health Centre,As Suwayq  North Al Batinah,As Suwayq,OM,315,23.849,57.438,+968 2400 0000,0.0,367,9000200015
-8c2c8be9-338c-3f86-afa2-7ee951efa952,Saham Health Centre,Saham  North Al Batinah,Saham,OM,319,24.172,56.888,+968 2400 0000,0.0,175,9000200013
-b639c278-2415-36e2-bbe8-056ccb821706,Sultan Qaboos Hospital,Salalah  Dhofar,Salalah,OM,211,17.023,54.073,+968 2400 0000,0.0,973,9000100027
-80fa0c19-ede3-3331-b267-e9342de7edae,Yanqul Hospital,Yanqul  Ad Dhahirah,Yanqul,OM,516,23.587,56.539,+968 2400 0000,0.0,24,9000100039
-1b6e1762-4893-3c57-8ddf-429e46b3bc83,Adam Health Centre,Adam  Ad Dakhiliyah,Adam,OM,618,22.379,57.527,+968 2400 0000,0.0,90,9000200029
-7a0fcd61-30f5-3fd7-a93f-073be4b9dec0,Sohar Hospital - Nursing Unit,Sohar  North Al Batinah,Sohar,OM,311,24.356,56.73,+968 2400 0000,0.0,8,9000800006
-ed0f6a9d-a7ef-38c0-afc0-06f07294aa14,Sur Extended Health Centre (Polyclinic),Sur  South Ash Sharqiyah,Sur,OM,411,22.557,59.519000000000005,+968 2400 0000,0.0,58,9000300052
-75690198-9b3b-356e-b442-16b68247b65f,Sohar Hospital - Hospice Unit,Sohar  North Al Batinah,Sohar,OM,311,24.356,56.73,+968 2400 0000,0.0,1,9000600006
-bab868da-39b0-3384-b1e7-6147358da327,Sultan Qaboos University Hospital - Nursing Unit,As Seeb  Muscat,As Seeb,OM,111,23.59,58.17,+968 2400 0000,0.0,8,9000800004
+Id,NAME,ADDRESS,CITY,STATE,ZIP,LAT,LON,PHONE,REVENUE,UTILIZATION,NPI,FACILITY_LEVEL,GOVERNORATE,WILAYAT,BEDS,YEAR_OPENED
+34d7233d-760c-343f-9838-47fda7b1cf4e,Abu Baqrah Health Center,Shinas  North Al Batinah,Shinas,OM,324,24.76641,56.46935,+968 2400 0000,239861.67,544,9000200151,health_centre,North Al Batinah,Shinas,0,1974
+a63de8af-189d-3fc8-8c28-34be05f6ccaa,Adam Hospital,Adam  Ad Dakhiliyah,Adam,OM,618,22.38,57.53,+968 2400 0000,733422.81,279,9000100124,local_hospital,Ad Dakhiliyah,Adam,30,1978
+530caaa4-7dc3-3b3d-8678-c95d06a3f55e,Aibot-2 Health Center,Thumrait  Dhofar,Thumrait,OM,214,17.68729,54.03182,+968 2400 0000,3848.87,14,9000200067,health_centre,Dhofar,Thumrait,0,2022
+227d01f4-70ea-3b2f-a4e4-ab05064fa064,Al Aflaj Health Center,Al Mudaybi  North Ash Sharqiyah,Al Mudaybi,OM,414,22.54353,58.10953,+968 2400 0000,7893.02,13,9000200222,health_centre,North Ash Sharqiyah,Al Mudaybi,0,1987
+d3746339-bb1c-3b9a-beb1-cf5193079c14,Al Ainin Health Center,Ibri  Ad Dhahirah,Ibri,OM,511,23.25176,56.50059,+968 2400 0000,3575.0,1,9000200250,health_centre,Ad Dhahirah,Ibri,0,2011
+148a83b8-4519-3a41-a926-986d0ea4a606,Al Akhdar Health Center,Ibri  Ad Dhahirah,Ibri,OM,511,23.224,56.51635,+968 2400 0000,22620.95,43,9000200251,health_centre,Ad Dhahirah,Ibri,0,2013
+30870ec8-870c-3280-b1ec-70d24e8f00a8,Al Amrat Health Center,Al Amrat  Muscat,Al Amrat,OM,116,23.50859,58.50647,+968 2400 0000,43232.0,225,9000200016,health_centre,Muscat,Al Amrat,0,1983
+e0c23c07-cf1f-35f6-8c78-2032ed61be12,Al Ansab Health Center,Bawshar  Muscat,Bawshar,OM,112,23.58171,58.38294,+968 2400 0000,28882.94,92,9000200025,health_centre,Muscat,Bawshar,0,2006
+1c5beacb-8ef4-3ad2-bba8-04b654ab0268,Al Ashkharah Health Center,Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,22.02176,59.30988,+968 2400 0000,116059.3,185,9000200213,health_centre,South Ash Sharqiyah,Jaalan Bani Bu Ali,0,1978
+45fc0384-08f3-3920-9053-a39fc517761a,Al Awabi Health Center,Al Awabi  South Al Batinah,Al Awabi,OM,330,23.28476,57.51176,+968 2400 0000,121079.56,207,9000200183,health_centre,South Al Batinah,Al Awabi,0,1976
+b435a8df-ceef-3927-90de-05dc49471eaa,Al Ayjah Health Center,Sur  South Ash Sharqiyah,Sur,OM,411,22.55324,59.54253,+968 2400 0000,104901.76,165,9000200197,health_centre,South Ash Sharqiyah,Sur,0,1974
+a81e0b46-733a-34a6-a529-bc547f50457f,Al Azaiba Health Center,Bawshar  Muscat,Bawshar,OM,112,23.55794,58.41424,+968 2400 0000,24551.59,18,9000200022,health_centre,Muscat,Bawshar,0,2001
+64f64c0d-4f04-3d00-9167-0c42b60e7905,Al Bashaer Health Center,Adam  Ad Dakhiliyah,Adam,OM,618,22.40312,57.52759,+968 2400 0000,2986.0,4,9000200127,health_centre,Ad Dakhiliyah,Adam,0,2019
+8b937097-c9e1-3a39-a59f-b3ba034960b7,Al Bidayah Health Center,As Suwayq  North Al Batinah,As Suwayq,OM,315,23.82629,57.43012,+968 2400 0000,35004.36,68,9000200168,health_centre,North Al Batinah,As Suwayq,0,2002
+0f9479c9-63f5-3531-a85e-027079c2edd6,Al Buraymi Extended Health Center,Al Buraimi  Al Buraimi,Al Buraimi,OM,512,24.26612,55.79618,+968 2400 0000,163595.26,351,9000300100,extended_health_centre,Al Buraimi,Al Buraimi,0,2010
+e8a999e8-4d07-33ae-8ce0-ec40ef60b1f8,Al Buraymi Hospital,Al Buraimi  Al Buraimi,Al Buraimi,OM,512,24.24,55.8,+968 2400 0000,227726.06,268,9000100098,governorate_hospital,Al Buraimi,Al Buraimi,144,1973
+72d383b7-1e1b-398d-8b20-4ac5981c931e,Al Dahareez Health Center,Salalah  Dhofar,Salalah,OM,211,17.01794,54.07171,+968 2400 0000,24181.89,75,9000200053,health_centre,Dhofar,Salalah,0,2010
+10e637d5-838c-3e44-adfe-e594e4373ac2,Al Fayyad Health Center,Al Buraimi  Al Buraimi,Al Buraimi,OM,512,24.23294,55.77147,+968 2400 0000,6605.29,26,9000200101,health_centre,Al Buraimi,Al Buraimi,0,1986
+b669d107-0ea2-3d86-a5ae-3090efdd4b0d,Al Garda Health Center,Al Mudaybi  North Ash Sharqiyah,Al Mudaybi,OM,414,22.54118,58.14224,+968 2400 0000,1100.0,6,9000200225,health_centre,North Ash Sharqiyah,Al Mudaybi,0,2025
+c4d05800-4aaa-345c-8270-66230289e269,Al Ghabah Health Center,Adam  Ad Dakhiliyah,Adam,OM,618,22.353,57.50147,+968 2400 0000,2520.74,5,9000200126,health_centre,Ad Dakhiliyah,Adam,0,2014
+446941d9-0aad-3329-9467-6d08a4c69f88,Al Ghafat Health Center,Bahla  Ad Dakhiliyah,Bahla,OM,612,22.96106,57.28771,+968 2400 0000,75467.66,40,9000200116,health_centre,Ad Dakhiliyah,Bahla,0,1973
+868aa67f-e429-3b4f-89e3-d1aa9f411bc2,Al Ghaynah Health Center,Jaalan Bani Bu Hassan  South Ash Sharqiyah,Jaalan Bani Bu Hassan,OM,421,22.10153,59.35882,+968 2400 0000,597834.83,82,9000200207,health_centre,South Ash Sharqiyah,Jaalan Bani Bu Hassan,0,1986
+3a3d391a-b209-32f0-a4a6-d7c510c2324f,Al Ghubrah Health Center,Bawshar  Muscat,Bawshar,OM,112,23.58335,58.39706,+968 2400 0000,20202.19,101,9000200023,health_centre,Muscat,Bawshar,0,2001
+d15b5061-61c7-385b-a7ce-69d8946fa8c0,Al Ghuwaisah Health Center,Saham  North Al Batinah,Saham,OM,319,24.19094,56.86388,+968 2400 0000,16819.69,17,9000200159,health_centre,North Al Batinah,Saham,0,2012
+31d92c66-2030-3dd6-9254-5b2af345cbeb,Al Hail Health Center,As Seeb  Muscat,As Seeb,OM,111,23.69341,58.16888,+968 2400 0000,25787.2,59,9000200036,health_centre,Muscat,As Seeb,0,2009
+2c9e3224-3e48-3048-b869-04c70b255c27,Al Hajir Health Center,Al Amrat  Muscat,Al Amrat,OM,116,23.52859,58.50624,+968 2400 0000,78953.01,214,9000200018,health_centre,Muscat,Al Amrat,0,2009
+7925d543-0918-3eb2-bb44-bf4d7f2459c8,Al Hamra Health Center,Al Hamra  Ad Dakhiliyah,Al Hamra,OM,616,23.14412,57.30588,+968 2400 0000,101025.11,23,9000200123,health_centre,Ad Dakhiliyah,Al Hamra,0,1973
+4b763e18-dd6f-304d-8213-d42cee720d1e,Al Hawqayn Health Center,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.39488,57.42835,+968 2400 0000,33077.29,97,9000200176,health_centre,South Al Batinah,Ar Rustaq,1,1981
+ba3285c6-16fe-3ded-85ec-df7672e8abb8,Al Jabal Al Akhdar Hospital,Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.90841,57.54494,+968 2400 0000,72626.61,115,9000100113,local_hospital,Ad Dakhiliyah,Nizwa,25,1976
+08057480-b9ae-3d46-ad49-17782fefc161,Al Khaburah Extended Health Center,Al Khaburah  North Al Batinah,Al Khaburah,OM,326,23.96476,57.1,+968 2400 0000,233749.93,380,9000300162,extended_health_centre,North Al Batinah,Al Khaburah,0,1979
+4450b7ce-c8e1-3646-bb01-ce153b196043,Al Khadra Health Center,As Suwayq  North Al Batinah,As Suwayq,OM,315,23.83735,57.45882,+968 2400 0000,58602.47,146,9000200169,health_centre,North Al Batinah,As Suwayq,0,2004
+a560e995-7b91-3731-9f11-6a611179ae90,Al Khaluf Health Center,Mahout  Al Wusta,Mahout,OM,712,20.56471,58.17153,+968 2400 0000,10537.05,12,9000200262,health_centre,Al Wusta,Mahout,1,2008
+1d4c9a5b-4011-3e06-90a5-fb1009c486a4,Al Khawd Health Center,As Seeb  Muscat,As Seeb,OM,111,23.68094,58.20771,+968 2400 0000,185492.89,406,9000200031,health_centre,Muscat,As Seeb,0,1988
+db66a52c-e332-358f-8473-f56fc947f891,Al Khuwayr Dermatology Health Center,Bawshar  Muscat,Bawshar,OM,112,23.58453,58.37941,+968 2400 0000,51056.75,111,9000200024,health_centre,Muscat,Bawshar,0,2002
+4822d06c-f14a-3da6-9430-7f713dc51114,Al Khuwayr North Health Center,Bawshar  Muscat,Bawshar,OM,112,23.54547,58.37212,+968 2400 0000,17800.0,4,9000200026,health_centre,Muscat,Bawshar,0,2015
+671b29d0-4dd3-3b43-b0d9-75eb027f5416,Al Mabeela Health Center,As Seeb  Muscat,As Seeb,OM,111,23.64776,58.20653,+968 2400 0000,25472.32,53,9000200032,health_centre,Muscat,As Seeb,0,1998
+02e41c6a-581e-3fb1-b75f-f5ecad5b13cb,Al Mabeela South Health Center,As Seeb  Muscat,As Seeb,OM,111,23.69694,58.17053,+968 2400 0000,43831.79,142,9000200034,health_centre,Muscat,As Seeb,0,2003
+b35f640d-ef3b-3000-a7ba-a0aaa0b89b78,Al Mamur Health Center,Bahla  Ad Dakhiliyah,Bahla,OM,612,22.94906,57.29641,+968 2400 0000,375.0,3,9000200117,health_centre,Ad Dakhiliyah,Bahla,0,1976
+942c91d7-f057-3e55-a6be-4688687f17d9,Al Mamur Health Center (Adh Dhahirah),Ibri  Ad Dhahirah,Ibri,OM,511,23.19953,56.542,+968 2400 0000,58258.92,155,9000200245,health_centre,Ad Dhahirah,Ibri,0,1982
+fd58ddcf-20e1-3fee-8cf4-bff1d2bf563e,Al Masarra Hospital,Al Amrat  Muscat,Al Amrat,OM,116,23.50082,58.48247,+968 2400 0000,136353.78,47,9000100013,national_hospital,Muscat,Al Amrat,185,1973
+b3b7716d-c29c-37c0-bc56-643acb20e97a,Al Mawaleh Health Center,As Seeb  Muscat,As Seeb,OM,111,23.65812,58.19782,+968 2400 0000,501742.89,143,9000200035,health_centre,Muscat,As Seeb,0,2004
+61accb64-5605-3fb4-8adb-7f927a198765,Al Mawaleh North Health Center,As Seeb  Muscat,As Seeb,OM,111,23.64753,58.16912,+968 2400 0000,44554.8,125,9000200037,health_centre,Muscat,As Seeb,0,2009
+57b87978-cbc3-36a7-ae38-d5d6b6470381,Al Mazari Health Center,Qurayyat  Muscat,Qurayyat,OM,131,23.27494,58.91553,+968 2400 0000,3141.51,23,9000200042,health_centre,Muscat,Qurayyat,0,1984
+874fcae3-b8b9-3c29-b01d-b8e8419fb0fa,Al Mudaybi Health Center,Al Mudaybi  North Ash Sharqiyah,Al Mudaybi,OM,414,22.54235,58.14059,+968 2400 0000,34981.74,49,9000200221,health_centre,North Ash Sharqiyah,Al Mudaybi,0,1978
+e93d8747-d2cd-3b2a-90eb-9281cf717ac6,Al Multaqa Health Center,Sohar  North Al Batinah,Sohar,OM,311,24.35888,56.68394,+968 2400 0000,101237.67,241,9000200146,health_centre,North Al Batinah,Sohar,0,2004
+115ddb3f-d756-383e-b81a-acb0e7c3b111,Al Musanaah Extended Health Center,Al Musanaah  South Al Batinah,Al Musanaah,OM,328,23.75535,57.65235,+968 2400 0000,86441.56,203,9000300192,extended_health_centre,South Al Batinah,Al Musanaah,0,1993
+c5960ae8-2557-3e83-8ad2-acec850275a4,Al Musanaah Health Center,Al Musanaah  South Al Batinah,Al Musanaah,OM,328,23.76218,57.62035,+968 2400 0000,75.0,1,9000200193,health_centre,South Al Batinah,Al Musanaah,0,2007
+c00f6e72-a33a-304f-be39-fcff123a5dd9,Al Qabil Health Center,Al Qabil  North Ash Sharqiyah,Al Qabil,OM,417,22.54094,58.68776,+968 2400 0000,68100.07,149,9000200232,health_centre,North Ash Sharqiyah,Al Qabil,0,1996
+be0d510f-5428-3a94-943f-6213ba5b106e,Al Qaryatayn Health Center,Izki  Ad Dakhiliyah,Izki,OM,614,22.90559,57.77841,+968 2400 0000,181068.23,11,9000200131,health_centre,Ad Dakhiliyah,Izki,0,1987
+8411eea3-f6a9-3eee-b262-a3817873ab2c,Al Shureesa Health Center,As Suwayq  North Al Batinah,As Suwayq,OM,315,23.83288,57.41624,+968 2400 0000,15435.45,24,9000200170,health_centre,North Al Batinah,As Suwayq,0,2007
+471e3176-48d7-3e78-8fff-4b3d394aadbb,Al Tareef Health Center,Sohar  North Al Batinah,Sohar,OM,311,24.36335,56.71829,+968 2400 0000,39790.21,83,9000200149,health_centre,North Al Batinah,Sohar,0,2013
+cbf7b77e-d0b6-3874-8939-ba8bbd294dbf,Al Tharmad Health Center,As Suwayq  North Al Batinah,As Suwayq,OM,315,23.83759,57.44988,+968 2400 0000,675.0,9,9000200171,health_centre,North Al Batinah,As Suwayq,0,2014
+b18f4a73-f526-3268-bfc0-4397cf5d9579,Al Uwaynat Health Center,Sohar  North Al Batinah,Sohar,OM,311,24.33606,56.739,+968 2400 0000,84043.53,191,9000200147,health_centre,North Al Batinah,Sohar,0,2007
+aaebfcfb-071e-3c03-b657-05ff1c2db9f5,Al Wadi Al Kabeer Health Center,Muttrah  Muscat,Muttrah,OM,114,23.623,58.57824,+968 2400 0000,18378.61,2,9000200009,health_centre,Muscat,Muttrah,0,1998
+c3454116-60d2-3c84-8519-d82d99587c23,Al Wattyah Extended Health Center (Obs & Gyn),Muttrah  Muscat,Muttrah,OM,114,23.64253,58.58671,+968 2400 0000,43384.34,135,9000300007,extended_health_centre,Muscat,Muttrah,0,1999
+bf9e1a05-8949-315a-af53-a346a70c2b6f,Al Wattyah Health Center,Muttrah  Muscat,Muttrah,OM,114,23.61876,58.55376,+968 2400 0000,24375.0,5,9000200011,health_centre,Muscat,Muttrah,0,2002
+705a2fcb-16a6-3165-b039-39ba74d2eb2c,Al Zahia Health Center,Adam  Ad Dakhiliyah,Adam,OM,618,22.40265,57.537,+968 2400 0000,28787.14,44,9000200125,health_centre,Ad Dakhiliyah,Adam,0,2011
+52ad7ccd-6d0e-32d6-9fa7-7c5b06f235b5,An Nahdah Health Center,Al Amrat  Muscat,Al Amrat,OM,116,23.51541,58.52929,+968 2400 0000,92274.86,200,9000200017,health_centre,Muscat,Al Amrat,0,2003
+5ffa1d27-fdac-394b-a062-e57620e9af07,An Nahdah Hospital,Muttrah  Muscat,Muttrah,OM,114,23.62229,58.57729,+968 2400 0000,493693.05,308,9000100005,national_hospital,Muscat,Muttrah,157,1972
+1a780808-e741-3ea9-a1f6-12ecc9426669,An Naseem Health Center,Barka  South Al Batinah,Barka,OM,320,23.72241,57.88488,+968 2400 0000,40942.08,66,9000200191,health_centre,South Al Batinah,Barka,0,2011
+c5a592c9-ffb7-3471-b41a-8f377707be97,Ar Rahmah Hospital,Muttrah  Muscat,Muttrah,OM,114,23.64276,58.57706,+968 2400 0000,425.0,5,9000100006,local_hospital,Muscat,Muttrah,24,1970
+3675804f-530b-3a2b-abad-5fc4c312f237,Ar Razi Health Center,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.417,57.40035,+968 2400 0000,75.0,1,9000200178,health_centre,South Al Batinah,Ar Rustaq,0,1995
+17912a5e-15ba-31cc-a6d9-1242c5d84044,Ar Rustaq Extended Health Center,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.38265,57.45212,+968 2400 0000,96317.3,116,9000300175,extended_health_centre,South Al Batinah,Ar Rustaq,0,2007
+17355239-494e-3375-af7b-57ca8c8fca81,Ar Rustaq Health Center,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.36265,57.39965,+968 2400 0000,2742.0,2,9000200180,health_centre,South Al Batinah,Ar Rustaq,0,2012
+50627767-a4a9-34dc-8077-9de7a88c2f99,Ar Rustaq Hospital,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.392,57.425,+968 2400 0000,492456.24,261,9000100172,governorate_hospital,South Al Batinah,Ar Rustaq,217,1972
+1d614e05-6a91-3535-afb1-fbb3532cf50b,Ar Ruways Health Center,Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,22.01376,59.34941,+968 2400 0000,109008.86,168,9000200212,health_centre,South Ash Sharqiyah,Jaalan Bani Bu Ali,1,1976
+60a81940-f724-3c30-9c14-6158aa3e5c4f,As Saadah Health Center,Salalah  Dhofar,Salalah,OM,211,17.02265,54.10347,+968 2400 0000,57398.38,193,9000200050,health_centre,Dhofar,Salalah,0,2005
+c97daf17-8272-38ea-848f-fe1364b4f4b1,As Sawadi Health Center,Barka  South Al Batinah,Barka,OM,320,23.69394,57.86065,+968 2400 0000,70656.98,114,9000200190,health_centre,South Al Batinah,Barka,0,2010
+5e25c368-9517-3796-828d-359a144fcb93,As Seeb Extended Health Center,As Seeb  Muscat,As Seeb,OM,111,23.65176,58.20794,+968 2400 0000,67943.27,138,9000300028,extended_health_centre,Muscat,As Seeb,0,2011
+8e1a6edc-0341-39c5-af8d-62c8f9f462df,As Seeb Health Center,As Seeb  Muscat,As Seeb,OM,111,23.68,58.179,+968 2400 0000,129545.1,230,9000200033,health_centre,Muscat,As Seeb,0,2001
+854ec292-ffff-3c62-9e1a-52f0748563fc,As Sifah Health Center,Muscat  Muscat,Muscat,OM,113,23.60696,58.57655,+968 2400 0000,1725.0,23,9000200003,health_centre,Muscat,Muscat,0,1993
+0e639034-3b75-3a46-a210-4f45ac976bbc,As Siwayh Health Center,Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,22.02882,59.304,+968 2400 0000,40872.8,123,9000200214,health_centre,South Ash Sharqiyah,Jaalan Bani Bu Ali,0,1980
+29583ea9-f9c9-3173-8eee-5bddfdc09aa9,As Sultan Qaboos Hospital,Salalah  Dhofar,Salalah,OM,211,17.023,54.073,+968 2400 0000,2400404.39,803,9000100046,governorate_hospital,Dhofar,Salalah,515,1977
+c8be1956-480d-3def-89c6-ae72c8360ff5,As Sunaynah Health Center,As Sunaynah  Al Buraimi,As Sunaynah,OM,514,23.68824,56.008,+968 2400 0000,47649.01,131,9000200107,health_centre,Al Buraimi,As Sunaynah,0,1985
+af27349a-131a-300f-9591-bc11beb9036e,As Suwayq Extended Health Center,As Suwayq  North Al Batinah,As Suwayq,OM,315,23.85947,57.44518,+968 2400 0000,300046.59,775,9000300165,extended_health_centre,North Al Batinah,As Suwayq,0,1973
+88e3c6db-73ac-334b-98c1-b97ee35a4a4d,Ash Shaadi Health Center,As Seeb  Muscat,As Seeb,OM,111,23.66659,58.16912,+968 2400 0000,321085.53,229,9000200030,health_centre,Muscat,As Seeb,0,1978
+23148ca8-9f14-3e78-a551-9c64919f5336,Asilah Health Center,Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,22.02506,59.30518,+968 2400 0000,44229.83,140,9000200215,health_centre,South Ash Sharqiyah,Jaalan Bani Bu Ali,0,1982
+c8c1a332-2065-36b9-9456-9e9de9d37391,Awqad Health Center,Salalah  Dhofar,Salalah,OM,211,16.99441,54.11759,+968 2400 0000,13536.82,29,9000200051,health_centre,Dhofar,Salalah,0,2005
+dec39501-ec46-3b82-8857-2ca5d5c8fd8c,Bahla Extended Health Center,Bahla  Ad Dakhiliyah,Bahla,OM,612,22.98341,57.29076,+968 2400 0000,266574.14,230,9000300115,extended_health_centre,Ad Dakhiliyah,Bahla,0,2008
+e0afdd4c-9ea2-3ab2-b96c-c2c03dbeb1e8,Bahla Hospital,Bahla  Ad Dakhiliyah,Bahla,OM,612,22.964,57.3,+968 2400 0000,1656608.36,1025,9000100114,wilayat_hospital,Ad Dakhiliyah,Bahla,58,1974
+6dda0be6-19f3-3c05-b1a5-233c33e3f75c,Bamah Health Center,Qurayyat  Muscat,Qurayyat,OM,131,23.24812,58.91506,+968 2400 0000,58238.19,132,9000200044,health_centre,Muscat,Qurayyat,0,1996
+5213f82a-a497-33dd-8d15-41c590dc6479,Barka Extended Health Center,Barka  South Al Batinah,Barka,OM,320,23.67912,57.911,+968 2400 0000,949711.76,655,9000300188,extended_health_centre,South Al Batinah,Barka,0,1993
+a09b823b-37a6-375f-b791-ce3417de59f7,Barka Health Center,Barka  South Al Batinah,Barka,OM,320,23.68406,57.88818,+968 2400 0000,32058.51,76,9000200189,health_centre,South Al Batinah,Barka,0,2008
+91c4bde3-7aca-31bd-97a8-69b6059dd05c,Bawshar Extended Health Center,Bawshar  Muscat,Bawshar,OM,112,23.53559,58.41965,+968 2400 0000,446249.92,230,9000300020,extended_health_centre,Muscat,Bawshar,0,1993
+3e66b09a-2c97-3931-8017-867133e105a3,Bawshar Health Center,Bawshar  Muscat,Bawshar,OM,112,23.549,58.38106,+968 2400 0000,21996.53,46,9000200027,health_centre,Muscat,Bawshar,0,2019
+0e0e4385-72f9-3fcb-8226-53561982bb6d,Bid Bid Health Center,Bidbid  Ad Dakhiliyah,Bidbid,OM,621,23.41447,58.10359,+968 2400 0000,24629.25,45,9000200141,health_centre,Ad Dakhiliyah,Bidbid,0,2009
+be950163-d951-344c-b8bc-dc81d18bd132,Bidiyah Health Center,Bidiyah  North Ash Sharqiyah,Bidiyah,OM,419,22.44494,58.78788,+968 2400 0000,161431.53,12,9000200231,health_centre,North Ash Sharqiyah,Bidiyah,0,2002
+147db486-485b-3fc1-b9e8-5dca49bbce1b,Bidiyah Hospital,Bidiyah  North Ash Sharqiyah,Bidiyah,OM,419,22.46941,58.79424,+968 2400 0000,76706.13,169,9000100229,local_hospital,North Ash Sharqiyah,Bidiyah,24,1980
+877c81fa-6a8a-3b27-bc23-676b06396b45,Bilad Ash Shuhum H.C,Ibri  Ad Dhahirah,Ibri,OM,511,23.25153,56.51141,+968 2400 0000,75.0,1,9000200248,health_centre,Ad Dhahirah,Ibri,0,2002
+fc9a63ab-afdf-3553-a7d9-8ff131c13745,Birkat Al Mawz Health Center,Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.94653,57.55035,+968 2400 0000,12428.05,21,9000200109,health_centre,Ad Dakhiliyah,Nizwa,0,1974
+dff9267a-4a5a-35ff-8b03-f9c8c1a7c8a3,Bisya Health Center,Bahla  Ad Dakhiliyah,Bahla,OM,612,22.94859,57.27712,+968 2400 0000,1050.0,14,9000200118,health_centre,Ad Dakhiliyah,Bahla,0,1988
+43a98464-1f25-3076-80a0-dcdc673266f5,Bithnah Health Center,Thumrait  Dhofar,Thumrait,OM,214,17.644,54.01747,+968 2400 0000,41957.02,102,9000200064,health_centre,Dhofar,Thumrait,1,1992
+2e48d740-8947-3326-a074-7b998b374025,Bukha Hospital,Bukha  Musandam,Bukha,OM,812,26.12412,56.12494,+968 2400 0000,13203.91,52,9000100096,local_hospital,Musandam,Bukha,16,1973
+e5a223e1-6d6b-368f-a0d3-834e6d44861f,Daba Hospital,Daba  Musandam,Daba,OM,813,25.62,56.26,+968 2400 0000,44897.66,98,9000100095,local_hospital,Musandam,Daba,40,1973
+4e5c0229-bb99-3948-8148-9e7b49b4c811,Dank Health Center,Dhank  Ad Dhahirah,Dhank,OM,515,23.53471,56.25635,+968 2400 0000,29248.12,56,9000200256,health_centre,Ad Dhahirah,Dhank,1,1978
+59b9cca2-bd9d-3756-b727-0a8edbdfc24d,Falaj Al Mashayikh Health Center,Jaalan Bani Bu Hassan  South Ash Sharqiyah,Jaalan Bani Bu Hassan,OM,421,22.07965,59.34306,+968 2400 0000,72013.75,125,9000200208,health_centre,South Ash Sharqiyah,Jaalan Bani Bu Hassan,0,1988
+56e326f7-6dc8-38f8-96fc-3ac480b38ba0,Falaj Al Qabail Health Center,Sohar  North Al Batinah,Sohar,OM,311,24.36382,56.70982,+968 2400 0000,160344.6,39,9000200148,health_centre,North Al Batinah,Sohar,0,2012
+0e632e37-59e5-3342-996e-d5e562d6fa35,Firq Health Center,Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.95641,57.53647,+968 2400 0000,2408.71,27,9000200112,health_centre,Ad Dakhiliyah,Nizwa,0,2014
+5f92f63b-3cf5-3550-abfd-dc362dad165b,Hafit Health Center,Al Buraimi  Al Buraimi,Al Buraimi,OM,512,24.25976,55.79382,+968 2400 0000,1011.0,1,9000200102,health_centre,Al Buraimi,Al Buraimi,0,2008
+55ff062b-be19-3735-8b3d-bee729a7dc67,Hafit Health Center (Al Batinah North),Saham  North Al Batinah,Saham,OM,319,24.15965,56.89824,+968 2400 0000,10627.68,39,9000200158,health_centre,North Al Batinah,Saham,0,2007
+3480dea1-c6d5-39c2-9597-edcc2466a653,Hai Al Jamea Health Center,As Seeb  Muscat,As Seeb,OM,111,23.66024,58.17406,+968 2400 0000,177164.66,27,9000200038,health_centre,Muscat,As Seeb,0,2018
+b8e279aa-688e-300d-a2e4-a0d4705f21a1,Hai As Salam Extended Health Center,As Seeb  Muscat,As Seeb,OM,111,23.64894,58.16441,+968 2400 0000,1850.0,4,9000300029,extended_health_centre,Muscat,As Seeb,0,2025
+a102ebbc-5dbf-3512-814a-e1897dc90eb9,Hamra Ad Duru HC,Ibri  Ad Dhahirah,Ibri,OM,511,23.19765,56.52482,+968 2400 0000,3575.0,1,9000200249,health_centre,Ad Dhahirah,Ibri,0,2006
+7e6093ce-665d-379a-aaab-94d59f91cb37,Hijayf Health Center,Salalah  Dhofar,Salalah,OM,211,17.03371,54.11453,+968 2400 0000,71124.11,157,9000200047,health_centre,Dhofar,Salalah,0,1978
+0d4c4ea6-0a32-3a45-ba74-c7f45a33a647,Hijayrmat Health Center,Ibri  Ad Dhahirah,Ibri,OM,511,23.19624,56.52365,+968 2400 0000,258062.73,61,9000200243,health_centre,Ad Dhahirah,Ibri,1,1979
+571b52dd-02c8-3054-89a1-9d436dbeacc1,Ibra Health Center,Ibra  North Ash Sharqiyah,Ibra,OM,413,22.67976,58.53429,+968 2400 0000,43521.03,134,9000200219,health_centre,North Ash Sharqiyah,Ibra,0,2005
+28cd9ed3-6d3a-3d7e-96f7-9e65fab21e69,Ibra Hospital,Ibra  North Ash Sharqiyah,Ibra,OM,413,22.688,58.54,+968 2400 0000,1158610.61,410,9000100218,governorate_hospital,North Ash Sharqiyah,Ibra,190,1973
+b8caf33e-ac28-3c31-844b-f79f3c217137,Ibri Extended Health Center,Ibri  Ad Dhahirah,Ibri,OM,511,23.25106,56.51847,+968 2400 0000,261672.58,500,9000300241,extended_health_centre,Ad Dhahirah,Ibri,0,1976
+9d9ca93b-10b8-3218-9f5e-c0cbe92c286e,Ibri Hospital,Ibri  Ad Dhahirah,Ibri,OM,511,23.23,56.5,+968 2400 0000,912582.19,266,9000100240,governorate_hospital,Ad Dhahirah,Ibri,249,1995
+211b8abe-f62f-3dc8-b58f-6092b31d07d7,Izki Extended Health Center,Izki  Ad Dakhiliyah,Izki,OM,614,22.92441,57.77888,+968 2400 0000,45344.56,88,9000300130,extended_health_centre,Ad Dakhiliyah,Izki,0,2002
+63f59dfc-d0e6-310c-90c5-b225ce2bb883,Izki Hospital,Izki  Ad Dakhiliyah,Izki,OM,614,22.93,57.77,+968 2400 0000,108989.0,67,9000100129,local_hospital,Ad Dakhiliyah,Izki,25,1982
+c9a87c57-d00c-3df4-82a1-07037f131115,Jaalan B Bu Hassan Health Center,Jaalan Bani Bu Hassan  South Ash Sharqiyah,Jaalan Bani Bu Hassan,OM,421,22.10365,59.33318,+968 2400 0000,38967.1,100,9000200209,health_centre,South Ash Sharqiyah,Jaalan Bani Bu Hassan,0,2015
+f6d66d54-ddbc-3174-994f-5090e5f12e87,Jaalan Bani Bu Ali Extended Health Center,Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,22.00341,59.34329,+968 2400 0000,782003.59,242,9000300211,extended_health_centre,South Ash Sharqiyah,Jaalan Bani Bu Ali,0,2004
+1a2bba55-cf6d-39a5-93cd-6b39cfc55798,Jaalan Bani Bu Ali Hospital,Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,22.0,59.33,+968 2400 0000,569314.51,404,9000100210,wilayat_hospital,South Ash Sharqiyah,Jaalan Bani Bu Ali,89,1973
+ff462af6-b59d-3bd0-b3ca-8fd857bea141,Jaalan Bani Bu Hasan Hospital,Jaalan Bani Bu Hassan  South Ash Sharqiyah,Jaalan Bani Bu Hassan,OM,421,22.08176,59.35176,+968 2400 0000,261291.57,429,9000100206,local_hospital,South Ash Sharqiyah,Jaalan Bani Bu Hassan,41,1973
+59547c2a-1be7-37dd-882a-442ee5d8e468,Jabal Al Kaur HC,Bahla  Ad Dakhiliyah,Bahla,OM,612,22.93988,57.28606,+968 2400 0000,32573.39,45,9000200119,health_centre,Ad Dakhiliyah,Bahla,0,1996
+7f4ccd5e-e54e-3a5a-90b3-116874229564,Kahnat Health Center,Ibri  Ad Dhahirah,Ibri,OM,511,23.22871,56.54153,+968 2400 0000,15422.95,57,9000200247,health_centre,Ad Dhahirah,Ibri,0,1995
+49104acb-a124-3874-9177-09becc59c338,Khasab Extended Health Center,Khasab  Musandam,Khasab,OM,811,26.16459,56.25465,+968 2400 0000,143777.42,231,9000300092,extended_health_centre,Musandam,Khasab,0,2006
+1024773d-ec16-38ec-b567-c75de799d219,Khasab Hospital,Khasab  Musandam,Khasab,OM,811,26.18,56.25,+968 2400 0000,161179.43,230,9000100091,governorate_hospital,Musandam,Khasab,102,1973
+91b41e94-428f-3f32-a53d-e453b3129e08,Khawlah Hospital,Muttrah  Muscat,Muttrah,OM,114,23.591,58.53988,+968 2400 0000,1336740.45,432,9000100004,national_hospital,Muscat,Muttrah,501,1974
+daf9f37a-e5d7-321f-9884-07ee98346554,Khuwaymah Health Center,Jaalan Bani Bu Ali  South Ash Sharqiyah,Jaalan Bani Bu Ali,OM,422,22.014,59.35341,+968 2400 0000,530593.06,80,9000200216,health_centre,South Ash Sharqiyah,Jaalan Bani Bu Ali,1,1996
+3745d0b6-a923-3f53-af4f-1b751bce83a4,Kumzar Health Center,Khasab  Musandam,Khasab,OM,811,26.18506,56.24829,+968 2400 0000,91280.91,269,9000200094,health_centre,Musandam,Khasab,1,1985
+528fb233-098f-32cd-ad0a-11b37a35e451,Lima Health Center,Khasab  Musandam,Khasab,OM,811,26.16059,56.24429,+968 2400 0000,23009.86,108,9000200093,health_centre,Musandam,Khasab,1,1981
+e4e4e6c7-bd2c-3239-8ade-1d8077487b41,Liwa Extended Health Center,Liwa  North Al Batinah,Liwa,OM,322,24.52382,56.59365,+968 2400 0000,17852.68,43,9000300152,extended_health_centre,North Al Batinah,Liwa,0,1984
+1058a6b5-36f9-3b8a-9bdf-5ee1e7357ec8,Lizugh Health Center,Samail  Ad Dakhiliyah,Samail,OM,620,23.29276,57.94765,+968 2400 0000,3650.0,2,9000200137,health_centre,Ad Dakhiliyah,Samail,0,2004
+549abfd4-9bef-3082-83a1-59996db39b1c,Mahadah Health Center,Mahdah  Al Buraimi,Mahdah,OM,513,24.354,55.96612,+968 2400 0000,2100.0,28,9000200103,health_centre,Al Buraimi,Mahdah,0,1976
+272770b2-77e7-3b39-bd6b-35638fdce6cb,Manah Health Center,Manah  Ad Dakhiliyah,Manah,OM,615,22.80647,57.62012,+968 2400 0000,55829.94,111,9000200122,health_centre,Ad Dakhiliyah,Manah,0,1973
+72320cc9-91f0-3731-b2c6-1e5fae61d858,Maqniyat Health Center,Ibri  Ad Dhahirah,Ibri,OM,511,23.224,56.50388,+968 2400 0000,4646.49,6,9000200244,health_centre,Ad Dhahirah,Ibri,1,1982
+2ab111ab-0155-3fd3-8f16-661b4c0b0542,Mirbat Hospital,Mirbat  Dhofar,Mirbat,OM,213,16.99,54.69,+968 2400 0000,450.0,4,9000100059,local_hospital,Dhofar,Mirbat,20,1971
+fd835092-f89d-3966-98f3-4da30a381798,Mishayiq Health Center,As Suwayq  North Al Batinah,As Suwayq,OM,315,23.86229,57.41859,+968 2400 0000,1119093.7,149,9000200166,health_centre,North Al Batinah,As Suwayq,0,1986
+5a68227d-56c0-3797-ab1a-fd4fe8f5f29c,Murtafa'at Al Amirat Extended Health Center,Al Amrat  Muscat,Al Amrat,OM,116,23.49706,58.52365,+968 2400 0000,700.0,2,9000300015,extended_health_centre,Muscat,Al Amrat,0,2025
+be384c12-a684-317a-9897-17f5afd87f21,Muscat Health Center,Muscat  Muscat,Muscat,OM,113,23.62814,58.60596,+968 2400 0000,34542.37,122,9000200001,health_centre,Muscat,Muscat,0,1970
+9491e421-8186-3c1a-b10b-f7241eb074c2,Mutrah Health Center,Muttrah  Muscat,Muttrah,OM,114,23.63876,58.57306,+968 2400 0000,29344.61,55,9000200008,health_centre,Muscat,Muttrah,0,1996
+aae4c4c7-54fd-36fe-836d-43191c2085cf,Nakhal Health Center,Nakhal  South Al Batinah,Nakhal,OM,323,23.41365,57.81847,+968 2400 0000,27080.45,62,9000200185,health_centre,South Al Batinah,Nakhal,1,1970
+575874d1-a6db-384d-8d26-a1f4299e8967,Nizwa Extended Health Center,Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.93053,57.51412,+968 2400 0000,105215.96,125,9000300110,extended_health_centre,Ad Dakhiliyah,Nizwa,0,1998
+a92369c1-a72b-329d-b2a3-06227af9f786,Nizwa Hospital,Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.93,57.543,+968 2400 0000,1698928.64,733,9000100108,governorate_hospital,Ad Dakhiliyah,Nizwa,368,1972
+7a56d1f8-027f-3d76-aed9-aaa27860d1bd,Qasabiya Health Center,Al Khaburah  North Al Batinah,Al Khaburah,OM,326,23.98029,57.09576,+968 2400 0000,35918.1,41,9000200164,health_centre,North Al Batinah,Al Khaburah,0,2007
+c3f93bc0-3669-30dc-aa1f-bd4ce8d38bc4,Qayrun Hayriti Health Center,Salalah  Dhofar,Salalah,OM,211,17.013,54.10206,+968 2400 0000,197814.79,130,9000200048,health_centre,Dhofar,Salalah,1,1983
+ddedb652-7018-3ff8-bbca-06b7b3dbabef,Qumayra Health Center,Dhank  Ad Dhahirah,Dhank,OM,515,23.51824,56.25282,+968 2400 0000,23647.0,37,9000200258,health_centre,Ad Dhahirah,Dhank,1,2008
+2d4e3328-10f2-33aa-86b7-1735b2baa7e9,Qurayyat Extended Health Center,Qurayyat  Muscat,Qurayyat,OM,131,23.25212,58.93812,+968 2400 0000,875.0,7,9000300040,extended_health_centre,Muscat,Qurayyat,0,2006
+9a56f4ff-fd62-3af6-9399-d0e30ccbab86,Qurayyat Hospital,Qurayyat  Muscat,Qurayyat,OM,131,23.264,58.915,+968 2400 0000,51990.58,78,9000100039,local_hospital,Muscat,Qurayyat,31,1983
+6137d8a6-7574-33f1-9f44-44cbebd85efd,Rakhyut Hospital,Rakhyut  Dhofar,Rakhyut,OM,215,16.73541,53.394,+968 2400 0000,11225.0,9,9000100060,local_hospital,Dhofar,Rakhyut,18,1985
+e4e1a7f1-ad33-3edf-bd78-8abb5c439828,Ras Al Hadd Health Center,Sur  South Ash Sharqiyah,Sur,OM,411,22.54124,59.51665,+968 2400 0000,85808.71,74,9000200199,health_centre,South Ash Sharqiyah,Sur,1,1982
+7ec6ce36-6fa2-3951-9116-f9f43e00afd7,Royal Hospital,Bawshar  Muscat,Bawshar,OM,112,23.588,58.421,+968 2400 0000,1233300.5,990,9000100019,national_hospital,Muscat,Bawshar,748,1987
+ecd669f0-6aa2-37cb-be69-ebc1679bec62,Sadah Hospital,Sadah  Dhofar,Sadah,OM,220,17.03271,55.048,+968 2400 0000,13884.38,9,9000100087,local_hospital,Dhofar,Sadah,18,1980
+24d57744-15d4-3110-81aa-201cf283bee9,Saham Extended Health Center,Saham  North Al Batinah,Saham,OM,319,24.20012,56.91706,+968 2400 0000,86175.03,313,9000300156,extended_health_centre,North Al Batinah,Saham,0,2006
+ca86f1c7-0b76-362e-96c7-8b459b2b63a5,Saham Hospital,Saham  North Al Batinah,Saham,OM,319,24.174,56.885,+968 2400 0000,80408.16,75,9000100155,wilayat_hospital,North Al Batinah,Saham,55,1983
+b0e6b214-b9df-3490-9d3e-ab17a714b721,Salalah Al Gharbia Health Center,Salalah  Dhofar,Salalah,OM,211,17.02194,54.07806,+968 2400 0000,77583.37,92,9000200054,health_centre,Dhofar,Salalah,0,2011
+fbe31307-201a-3382-b993-4fd977d98919,Salalah Al Jadidah Health Center,Salalah  Dhofar,Salalah,OM,211,17.02924,54.08912,+968 2400 0000,20354.39,67,9000200052,health_centre,Dhofar,Salalah,0,2006
+7fdbcdc4-b291-3196-babf-9b623e4dad5a,Samad Ash Shan Health Center,Al Mudaybi  North Ash Sharqiyah,Al Mudaybi,OM,414,22.58918,58.14529,+968 2400 0000,1700.38,20,9000200224,health_centre,North Ash Sharqiyah,Al Mudaybi,0,2002
+ba5a7d78-3360-386f-8cff-9a4a97a6c7de,Samad Ash Shan Hospital,Al Mudaybi  North Ash Sharqiyah,Al Mudaybi,OM,414,22.55976,58.10976,+968 2400 0000,367398.35,98,9000100220,local_hospital,North Ash Sharqiyah,Al Mudaybi,24,1980
+07325692-5fde-3923-99cc-b4bd8599de25,Samail Extended Health Center,Samail  Ad Dakhiliyah,Samail,OM,620,23.30618,57.96412,+968 2400 0000,131469.37,219,9000300138,extended_health_centre,Ad Dakhiliyah,Samail,0,2005
+f0a851b0-9054-36cf-a6b1-85fe01d9078e,Samail Hospital,Samail  Ad Dakhiliyah,Samail,OM,620,23.3,57.95,+968 2400 0000,967165.65,468,9000100134,wilayat_hospital,Ad Dakhiliyah,Samail,93,1973
+2a50757c-f99e-3fb9-8285-8dc52a67263f,Sarab Health Center,Mahout  Al Wusta,Mahout,OM,712,20.56918,58.16824,+968 2400 0000,2325.0,11,9000200263,health_centre,Al Wusta,Mahout,1,2008
+37f44fbb-35bb-3ca2-a1b1-0e64b414bd97,Sawmara Health Center,Samail  Ad Dakhiliyah,Samail,OM,620,23.321,57.97353,+968 2400 0000,1135562.2,77,9000200139,health_centre,Ad Dakhiliyah,Samail,0,2011
+70624919-29fc-3610-80d7-6043febc79ba,Shahb Asayb Health Center,Rakhyut  Dhofar,Rakhyut,OM,215,16.74529,53.42718,+968 2400 0000,6662.48,34,9000200061,health_centre,Dhofar,Rakhyut,1,1983
+52098606-abda-3963-b6cc-bfc3e2c59138,Shinas Extended Health Center,Shinas  North Al Batinah,Shinas,OM,324,24.74947,56.47618,+968 2400 0000,1509084.14,977,9000300150,extended_health_centre,North Al Batinah,Shinas,8,1979
+9656983a-3697-30ad-b91a-cd0e241f301f,Sinaw Hospital,Sinaw  North Ash Sharqiyah,Sinaw,OM,416,22.5,58.03,+968 2400 0000,347792.23,702,9000100226,wilayat_hospital,North Ash Sharqiyah,Sinaw,89,1973
+9b46eb2d-5e59-3af6-957b-531d93644e46,Siya Health Center,Qurayyat  Muscat,Qurayyat,OM,131,23.25824,58.91341,+968 2400 0000,64993.81,128,9000200041,health_centre,Muscat,Qurayyat,0,1971
+5dac9cfc-d017-3606-836b-9b28d4078fea,Sohar Extended Health Center,Sohar  North Al Batinah,Sohar,OM,311,24.33182,56.68229,+968 2400 0000,629104.74,657,9000300144,extended_health_centre,North Al Batinah,Sohar,0,1997
+7bc4b48f-f37c-3181-81b1-3b54a981ef84,Sohar Hospital,Sohar  North Al Batinah,Sohar,OM,311,24.356,56.73,+968 2400 0000,1510641.77,838,9000100142,governorate_hospital,North Al Batinah,Sohar,469,1973
+0ea100b5-8f6e-32e5-b214-a51ac222e3b7,South Al Azaiba Extended Health Center,Bawshar  Muscat,Bawshar,OM,112,23.53253,58.40576,+968 2400 0000,338640.61,151,9000300021,extended_health_centre,Muscat,Bawshar,0,2013
+4c08105c-a812-3ae3-8668-e9f03b583c2c,Sur Extended Health Center,Sur  South Ash Sharqiyah,Sur,OM,411,22.57182,59.55876,+968 2400 0000,394662.33,814,9000300196,extended_health_centre,South Ash Sharqiyah,Sur,0,2000
+189b48b4-9a85-3702-a779-5607a58b57b0,Sur Hospital,Sur  South Ash Sharqiyah,Sur,OM,411,22.56,59.5,+968 2400 0000,955739.71,302,9000100195,governorate_hospital,South Ash Sharqiyah,Sur,184,1973
+4f11f8aa-92cc-302f-b32c-5b0a71bafbdf,Tanam Health Center,Ibri  Ad Dhahirah,Ibri,OM,511,23.21176,56.52412,+968 2400 0000,80669.26,199,9000200242,health_centre,Ad Dhahirah,Ibri,0,1971
+8a7f6138-2508-36b3-bacb-98842c31eb72,Tanuf Health Center,Nizwa  Ad Dakhiliyah,Nizwa,OM,611,22.95618,57.54659,+968 2400 0000,35959.89,9,9000200111,health_centre,Ad Dakhiliyah,Nizwa,0,2006
+d5855a75-133a-3044-9d2a-0a8e8aa88199,Thumrayt Hospital,Thumrait  Dhofar,Thumrait,OM,214,17.666,54.027,+968 2400 0000,35224.72,60,9000100062,local_hospital,Dhofar,Thumrait,2,1973
+d0bd27fa-d823-3286-8ab6-5b9bf2d5ed14,Titam Health Center,Salalah  Dhofar,Salalah,OM,211,17.04429,54.11876,+968 2400 0000,73480.47,262,9000200049,health_centre,Dhofar,Salalah,1,1985
+01e0feb4-a77a-3701-a4ee-4114181fd47b,Tiwi Health Center,Sur  South Ash Sharqiyah,Sur,OM,411,22.57041,59.53618,+968 2400 0000,78480.08,211,9000200198,health_centre,South Ash Sharqiyah,Sur,0,1981
+1bcd7450-f50a-3073-b60f-231ab6f8d24c,Uwayfiyah HC,Bahla  Ad Dakhiliyah,Bahla,OM,612,22.94529,57.29171,+968 2400 0000,9525.0,7,9000200120,health_centre,Ad Dakhiliyah,Bahla,0,2003
+f04d4bf4-7b70-3e18-855b-be17a5a1ab18,Wadi Ahin Health Center,Sohar  North Al Batinah,Sohar,OM,311,24.33371,56.71712,+968 2400 0000,108019.8,314,9000200145,health_centre,North Al Batinah,Sohar,0,1993
+d1610973-ae90-336a-a8ab-945b3d673ecb,Wadi Al Arbiyin Health Center,Qurayyat  Muscat,Qurayyat,OM,131,23.27682,58.90165,+968 2400 0000,250.0,2,9000200043,health_centre,Muscat,Qurayyat,0,1992
+04f2d4d3-ec85-3b23-843a-bd570efd5202,Wadi Al Ayn Wa Al Hajar HC,Ibri  Ad Dhahirah,Ibri,OM,511,23.25365,56.52129,+968 2400 0000,134023.94,327,9000200246,health_centre,Ad Dhahirah,Ibri,1,1992
+5cf14575-3600-3906-b44c-c24ca7a2df2e,Wadi Al Haymli Hospital,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.36547,57.42271,+968 2400 0000,250.0,2,9000100174,local_hospital,South Al Batinah,Ar Rustaq,10,1986
+2bdc29cb-b159-3b75-9219-49dd7981207f,Wadi Al Jahawir Health Center,As Suwayq  North Al Batinah,As Suwayq,OM,315,23.86206,57.42353,+968 2400 0000,24405.16,54,9000200167,health_centre,North Al Batinah,As Suwayq,0,1992
+2fa76802-1f15-3027-a06c-049f8f1cb780,Wadi Al Jizzi Hospital,Al Buraimi  Al Buraimi,Al Buraimi,OM,512,24.27953,55.81829,+968 2400 0000,71196.08,198,9000100099,local_hospital,Al Buraimi,Al Buraimi,6,1983
+4f00fb07-8968-32d6-9f2f-7f1c97c0383e,Wadi Al Maawil Health Center,Wadi Al Maawil  South Al Batinah,Wadi Al Maawil,OM,327,23.42847,57.788,+968 2400 0000,6712.99,38,9000200187,health_centre,South Al Batinah,Wadi Al Maawil,0,1970
+55f1d3b3-6d42-3aff-885c-e0cccd838b50,Wadi Al Minqul Health Center,Sur  South Ash Sharqiyah,Sur,OM,411,22.55371,59.51406,+968 2400 0000,56240.73,70,9000200201,health_centre,South Ash Sharqiyah,Sur,0,2010
+a093753e-4430-3ef2-9822-9aa294c9cb5c,Wadi As Sahtan Health Center,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.38924,57.42106,+968 2400 0000,62341.83,52,9000200177,health_centre,South Al Batinah,Ar Rustaq,2,1982
+9f752b60-cbc3-31d8-a45a-d661e4cb1ddf,Wadi Bani Auf Health Center,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.39088,57.40529,+968 2400 0000,508896.02,212,9000200179,health_centre,South Al Batinah,Ar Rustaq,1,1999
+1d3cc3ee-4b82-3512-b9e1-244d2d61affa,Wadi Bani Ghafir Hospital,Ar Rustaq  South Al Batinah,Ar Rustaq,OM,329,23.37229,57.41588,+968 2400 0000,75092.29,33,9000100173,local_hospital,South Al Batinah,Ar Rustaq,6,1980
+5d210a3f-6d0d-3295-87ea-8c160473c083,Wadi Bani Jabir Health Center Center,Sur  South Ash Sharqiyah,Sur,OM,411,22.55018,59.55476,+968 2400 0000,46135.61,106,9000200200,health_centre,South Ash Sharqiyah,Sur,1,1989
+74d00293-7010-315a-8567-cc5871a95209,Wadi Bani Kharus Hospital,Al Awabi  South Al Batinah,Al Awabi,OM,330,23.28476,57.52588,+968 2400 0000,12839.0,22,9000100182,local_hospital,South Al Batinah,Al Awabi,17,1987
+86bd5a3e-b9c9-3d96-ae15-776e7cbc4792,Wadi Bani Rawahah Health Center,Samail  Ad Dakhiliyah,Samail,OM,620,23.33206,57.94576,+968 2400 0000,76715.18,223,9000200135,health_centre,Ad Dakhiliyah,Samail,0,1976
+760c4fb4-b998-3aa8-b236-bd372fc78328,Wadi Bani Umar H. C,Saham  North Al Batinah,Saham,OM,319,24.17094,56.90882,+968 2400 0000,33255.65,107,9000200157,health_centre,North Al Batinah,Saham,0,1992
+012a09a5-aed7-364a-a707-60f47b021cb0,Wadi Dama Wa At Taiyin Hospital,Dima Wa At Taiyyin  North Ash Sharqiyah,Dima Wa At Taiyyin,OM,415,22.96729,58.642,+968 2400 0000,5377.39,25,9000100236,local_hospital,North Ash Sharqiyah,Dima Wa At Taiyyin,26,1981
+a52bf142-971a-310a-8739-8f41fe707832,Wadi Hibi Hospital,Sohar  North Al Batinah,Sohar,OM,311,24.34782,56.68865,+968 2400 0000,8288.23,26,9000100143,local_hospital,North Al Batinah,Sohar,18,1993
+611266f2-d91a-3171-9d27-1ca1fdfc851b,Wadi Indam Health Center,Al Mudaybi  North Ash Sharqiyah,Al Mudaybi,OM,414,22.57859,58.13706,+968 2400 0000,28513.86,83,9000200223,health_centre,North Ash Sharqiyah,Al Mudaybi,0,1996
+fd532233-b174-3854-bba9-9b7278c77b98,Wadi Naam Health Center,Al Qabil  North Ash Sharqiyah,Al Qabil,OM,417,22.56141,58.66824,+968 2400 0000,11572.08,21,9000200233,health_centre,North Ash Sharqiyah,Al Qabil,0,2001
+38e86bba-2508-3257-9ff6-3e2063f090f2,Wadi Shafan Health Center,Al Khaburah  North Al Batinah,Al Khaburah,OM,326,24.00029,57.12094,+968 2400 0000,16547.04,33,9000200163,health_centre,North Al Batinah,Al Khaburah,0,1984
+b2fdaadd-f69c-3224-86cd-d31a86bc6788,Yanqul Hospital,Yanqul  Ad Dhahirah,Yanqul,OM,516,23.587,56.539,+968 2400 0000,3300.0,24,9000100253,local_hospital,Ad Dhahirah,Yanqul,12,1976
+c5e740f1-852f-3d09-8446-befba443b68b,Yiti Health Center,Muscat  Muscat,Muscat,OM,113,23.61661,58.61138,+968 2400 0000,51949.74,123,9000200002,health_centre,Muscat,Muscat,0,1985
+1a4323e1-e7a5-3181-8ca4-6aaec31c34ec,[English name not printed; Arabic: Sayh Al Maashi Health Center],Bahla  Ad Dakhiliyah,Bahla,OM,612,22.95235,57.28488,+968 2400 0000,7077.91,4,9000200121,health_centre,Ad Dakhiliyah,Bahla,0,2025

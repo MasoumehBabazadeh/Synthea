@@ -1,33 +1,33 @@
 {
   "reference_date": "2025-12-31",
   "errors": 0,
-  "review": 1247,
+  "review": 651,
   "counts": {
-    "outside_visit_day": 1247
+    "outside_visit_day": 651
   },
   "affected_patients": {
-    "outside_visit_day": 98
+    "outside_visit_day": 92
   },
   "checked": {
     "patients": 200,
     "sdoh": 200,
-    "encounters": 24359,
-    "conditions": 9595,
-    "medications": 8428,
-    "procedures": 64359,
-    "observations": 147394,
-    "immunizations": 4752,
-    "allergies": 329,
-    "devices": 1764,
-    "careplans": 1453,
-    "supplies": 7327,
-    "imaging_studies": 1691,
+    "encounters": 29533,
+    "conditions": 17436,
+    "medications": 4993,
+    "procedures": 32678,
+    "observations": 123092,
+    "immunizations": 4753,
+    "allergies": 332,
+    "devices": 780,
+    "careplans": 676,
+    "supplies": 3289,
+    "imaging_studies": 904,
     "patient_expenses": 5538
   },
   "max_age": 78,
-  "numeric": 129527,
-  "numeric_with_bands": 62965,
-  "hba1c_readings": 868,
+  "numeric": 111180,
+  "numeric_with_bands": 54564,
+  "hba1c_readings": 306,
   "hba1c_below_one_percent": 0,
   "hba1c_patients_flagged": 0,
   "patient_expense_rows": 5538,

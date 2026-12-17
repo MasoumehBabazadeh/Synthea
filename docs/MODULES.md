@@ -7,6 +7,7 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | Module | Base | Action | Kind | States | Condition codes |
 |---|---|---|---|---:|---:|
 | `AIS_From_School_Screening_to_SOSORT_Recommendations.json` | synthea | keep | module | 125 | 1 |
+| `Oman care network` | oman | native | native | — | — |
 | `Oman multidisciplinary care` | oman | native | native | — | — |
 | `acute_myeloid_leukemia.json` | synthea | tune | module | 55 | 4 |
 | `allergic_rhinitis.json` | synthea | keep | module | 28 | 3 |
@@ -15,7 +16,7 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `allergies/drug_allergy_incidence.json` | synthea | keep | submodule | 15 | 0 |
 | `allergies/environmental_allergy_incidence.json` | synthea | keep | submodule | 16 | 0 |
 | `allergies/food_allergy_incidence.json` | synthea | keep | submodule | 18 | 0 |
-| `allergies/immunotherapy.json` | synthea | keep | submodule | 23 | 0 |
+| `allergies/immunotherapy.json` | synthea | tune | submodule | 23 | 0 |
 | `allergies/outgrow_env_allergies.json` | synthea | keep | submodule | 12 | 0 |
 | `allergies/outgrow_food_allergies.json` | synthea | keep | submodule | 15 | 0 |
 | `allergies/severe_allergic_reaction.json` | synthea | keep | submodule | 10 | 1 |
@@ -27,14 +28,14 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `atrial_fibrillation.json` | synthea | oman | module | 14 | 1 |
 | `attention_deficit_disorder.json` | synthea | tune | module | 29 | 1 |
 | `bipolar_disorder.json` | tietai | vendor+oman | module | 31 | 2 |
-| `bone_marrow_transplant.json` | synthea | keep | module | 33 | 4 |
+| `bone_marrow_transplant.json` | synthea | tune | module | 33 | 4 |
 | `breast_cancer.json` | synthea | oman | module | 109 | 1 |
 | `breast_cancer/chemotherapy_breast.json` | synthea | keep | submodule | 18 | 0 |
 | `breast_cancer/hormone_diagnosis.json` | synthea | keep | submodule | 25 | 0 |
 | `breast_cancer/hormonetherapy_breast.json` | synthea | keep | submodule | 26 | 0 |
-| `breast_cancer/surgery_therapy_breast.json` | synthea | keep | submodule | 48 | 0 |
+| `breast_cancer/surgery_therapy_breast.json` | synthea | tune | submodule | 48 | 0 |
 | `breast_cancer/tnm_diagnosis.json` | synthea | keep | submodule | 40 | 0 |
-| `bronchitis.json` | synthea | keep | module | 41 | 1 |
+| `bronchitis.json` | synthea | tune | module | 41 | 1 |
 | `cerebral_palsy.json` | synthea | keep | module | 88 | 16 |
 | `chronic_kidney_disease.json` | synthea | tune | module | 35 | 1 |
 | `cirrhosis.json` | tietai | vendor+oman | module | 39 | 2 |
@@ -74,7 +75,7 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `covid19/treat_blood_clot.json` | synthea | keep | submodule | 11 | 0 |
 | `cystic_fibrosis.json` | synthea | tune | module | 74 | 10 |
 | `dementia.json` | synthea | tune | module | 52 | 3 |
-| `dental_and_oral_examination.json` | synthea | keep | module | 71 | 8 |
+| `dental_and_oral_examination.json` | synthea | tune | module | 72 | 8 |
 | `dentures.json` | synthea | keep | module | 49 | 5 |
 | `dermatitis.json` | synthea | keep | module | 46 | 2 |
 | `dermatitis/early_moderate_eczema_obs.json` | synthea | keep | submodule | 6 | 0 |
@@ -84,10 +85,10 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `dermatitis/moderate_cd_obs.json` | synthea | keep | submodule | 6 | 0 |
 | `dermatitis/severe_cd_obs.json` | synthea | keep | submodule | 6 | 0 |
 | `diabetic_retinopathy_treatment.json` | synthea | keep | module | 39 | 0 |
-| `dialysis.json` | synthea | keep | module | 17 | 0 |
+| `dialysis.json` | synthea | tune | module | 17 | 0 |
 | `dme/wheelchair.json` | synthea | keep | submodule | 7 | 0 |
 | `dme/wheelchair_end.json` | synthea | keep | submodule | 4 | 0 |
-| `ear_infections.json` | synthea | keep | module | 16 | 1 |
+| `ear_infections.json` | synthea | tune | module | 16 | 1 |
 | `encounter/anxiety_screening.json` | synthea | tune | submodule | 14 | 1 |
 | `encounter/depression_screening.json` | synthea | keep | submodule | 17 | 0 |
 | `encounter/fall_risk_screening.json` | synthea | keep | submodule | 12 | 0 |
@@ -101,7 +102,7 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `eye/ophthalmic_progression.json` | synthea | keep | submodule | 29 | 0 |
 | `eye/ophthalmic_tomography.json` | synthea | keep | submodule | 4 | 0 |
 | `eye/visual_acuity.json` | synthea | keep | submodule | 5 | 0 |
-| `female_reproduction.json` | synthea | keep | module | 12 | 0 |
+| `female_reproduction.json` | synthea | tune | module | 20 | 0 |
 | `fibromyalgia.json` | synthea | keep | module | 25 | 1 |
 | `food_allergies.json` | synthea | keep | module | 14 | 0 |
 | `gallstones.json` | synthea | keep | module | 65 | 2 |
@@ -116,9 +117,9 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `heart/avrr/antithrombotic.json` | synthea | keep | submodule | 7 | 0 |
 | `heart/avrr/avrr_referral.json` | synthea | keep | submodule | 37 | 0 |
 | `heart/avrr/intraop_meds_blood.json` | synthea | keep | submodule | 7 | 0 |
-| `heart/avrr/outcomes.json` | synthea | keep | submodule | 32 | 7 |
+| `heart/avrr/outcomes.json` | synthea | tune | submodule | 32 | 7 |
 | `heart/avrr/preoperative.json` | synthea | keep | submodule | 34 | 0 |
-| `heart/avrr/savrr_operation.json` | synthea | keep | submodule | 25 | 2 |
+| `heart/avrr/savrr_operation.json` | synthea | tune | submodule | 25 | 2 |
 | `heart/avrr/savrr_postop.json` | synthea | keep | submodule | 45 | 0 |
 | `heart/avrr/sequence.json` | synthea | keep | submodule | 26 | 0 |
 | `heart/cabg/cabg_referral.json` | synthea | keep | submodule | 34 | 1 |
@@ -151,9 +152,9 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `heart/stemi_fibrinolytic.json` | synthea | keep | submodule | 5 | 0 |
 | `heart/stemi_pathway.json` | synthea | keep | submodule | 21 | 1 |
 | `heart/tavr/alt_access.json` | synthea | keep | submodule | 9 | 0 |
-| `heart/tavr/operation.json` | synthea | keep | submodule | 15 | 1 |
+| `heart/tavr/operation.json` | synthea | tune | submodule | 15 | 1 |
 | `heart/tavr/operative_status.json` | synthea | keep | submodule | 13 | 0 |
-| `heart/tavr/outcomes.json` | synthea | keep | submodule | 29 | 6 |
+| `heart/tavr/outcomes.json` | synthea | tune | submodule | 29 | 6 |
 | `heart/tavr/postop.json` | synthea | keep | submodule | 50 | 0 |
 | `heart/vhd_risks.json` | synthea | keep | submodule | 10 | 0 |
 | `hepatitis_b.json` | tietai | vendor+oman | module | 31 | 2 |
@@ -182,7 +183,7 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `inflammatory_bowel_disease.json` | tietai | vendor+oman | module | 34 | 2 |
 | `injuries.json` | synthea | tune | module | 200 | 40 |
 | `injuries/broken_jaw.json` | synthea | keep | submodule | 36 | 4 |
-| `kidney_transplant.json` | synthea | keep | module | 59 | 3 |
+| `kidney_transplant.json` | synthea | tune | module | 60 | 3 |
 | `lung_cancer.json` | synthea | tune | module | 100 | 11 |
 | `lung_cancer/lung_cancer_probabilities.json` | synthea | keep | submodule | 10 | 0 |
 | `lupus.json` | synthea | keep | module | 24 | 1 |
@@ -216,7 +217,7 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `oman_autism.json` | oman | new | module | 21 | 1 |
 | `oman_beta_thalassemia.json` | oman | new | module | 29 | 2 |
 | `oman_bladder_cancer.json` | oman | new | module | 40 | 1 |
-| `oman_body_weight.json` | oman | new | module | 10 | 0 |
+| `oman_body_weight.json` | oman | new | module | 12 | 0 |
 | `oman_brain_cancer.json` | oman | new | module | 54 | 1 |
 | `oman_celiac_disease.json` | oman | new | module | 27 | 1 |
 | `oman_cervical_cancer.json` | oman | new | module | 33 | 1 |
@@ -233,10 +234,13 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `oman_lymphoma_nhl.json` | oman | new | module | 53 | 1 |
 | `oman_masld.json` | oman | new | module | 29 | 1 |
 | `oman_multiple_myeloma.json` | oman | new | module | 41 | 1 |
+| `oman_outpatient_course.json` | oman | new | module | 32 | 0 |
+| `oman_outpatient_morbidity.json` | oman | new | module | 807 | 82 |
 | `oman_ovarian_cancer.json` | oman | new | module | 37 | 1 |
 | `oman_pancreatic_cancer.json` | oman | new | module | 40 | 1 |
 | `oman_pcos.json` | oman | new | module | 21 | 1 |
 | `oman_sickle_cell.json` | oman | new | module | 56 | 3 |
+| `oman_specialist_referral.json` | oman | new | module | 13 | 0 |
 | `oman_stomach_cancer.json` | oman | new | module | 42 | 1 |
 | `oman_thyroid_cancer.json` | oman | new | module | 51 | 1 |
 | `oman_type1_diabetes.json` | oman | new | module | 31 | 1 |
@@ -261,7 +265,7 @@ States and distinct condition codes describe the JSON definitions. They do not c
 | `spina_bifida.json` | synthea | keep | module | 62 | 12 |
 | `stable_ischemic_heart_disease.json` | synthea | oman | module | 20 | 1 |
 | `stroke.json` | synthea | oman | module | 13 | 1 |
-| `surgery/general_anesthesia.json` | synthea | keep | submodule | 33 | 0 |
+| `surgery/general_anesthesia.json` | synthea | tune | submodule | 33 | 0 |
 | `total_joint_replacement.json` | synthea | keep | module | 31 | 1 |
 | `total_joint_replacement/functional_status_assessments.json` | synthea | keep | submodule | 19 | 0 |
 | `trigger_bone_marrow_transplant.json` | synthea | keep | module | 11 | 2 |

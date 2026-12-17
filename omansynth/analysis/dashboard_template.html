@@ -861,8 +861,8 @@ function renderCare(c) {
   const compare = [
     ["Outpatient visits per person", c.n ? c.opd/c.n : null, t.visits, "From " + c.start + " · wellness, ambulatory and outpatient visits"],
     ["Attendance (%)", done+missed ? 100*done/(done+missed) : null, t.attendance, "Full history · completed ÷ completed and missed attempts"],
-    ["Nurses per doctor", r.gp+r.specialists ? r.nurses/(r.gp+r.specialists) : null, t.nurses_per_doctor, "Network roster · all nursing roles"],
-    ["GPs per specialist", r.specialists ? r.gp/r.specialists : null, t.gp_per_specialist, "Network roster · specialist count includes consultants"]
+    ["Nurses per doctor", r.gp+r.specialists ? r.nurses/(r.gp+r.specialists) : null, t.nurses_per_doctor, "Network roster · primary care, outpatient and renal nurses. Ward nurses are not simulated. Small cohorts keep one post per clinic, which lowers this ratio"],
+    ["GPs per specialist", r.specialists ? r.gp/r.specialists : null, t.gp_per_specialist, "Network roster · MOH posts scaled to the cohort, at least one per clinic"]
   ];
   $("#ctRefs").innerHTML = "<table><thead><tr><th>Measure</th><th>Simulation</th><th>Reference</th><th>Difference</th><th>Scope</th></tr></thead><tbody>"
     + compare.map(([label,x,target,note])=>"<tr><td>"+label+"</td><td><b>"+(x==null?"–":x.toFixed(2))+"</b></td><td>"

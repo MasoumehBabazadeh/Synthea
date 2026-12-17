@@ -1,0 +1,11 @@
+{
+  "reference_year": "2025",
+  "share_mismatch_pp": {
+    "clinic_type": 2.35,
+    "institution": 3.31,
+    "specialist_mix": 19.36
+  },
+  "outpatient_clinic_visits_per_person": 5.24,
+  "report_visits_per_omani": 5.1,
+  "report": "examples/sample_200_patients/validation/care_delivery.csv"
+}

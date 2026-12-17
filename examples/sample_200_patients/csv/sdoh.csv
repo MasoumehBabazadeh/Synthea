@@ -17,7 +17,7 @@ PATIENT,NATIONALITY,GOVERNORATE,WILAYAT,SEX,MODEL_INCOME,MODEL_EDUCATION,EDUCATI
 "982750f4-569b-5949-196b-60699bdda3fb","omani","North Al Batinah","Sohar","M","51919","bs_degree","","","Middle","false","false","false","false","false",2025-12-31,73
 "35b353dd-402b-571a-d67a-af0a104d0854","omani","Al Buraimi","Al Buraimi","F","9161","","","","Low","false","false","false","","false",2025-12-31,4
 "d3727ff2-5d7b-347f-d78c-edc4323cf890","omani","Muscat","As Seeb","F","56736","hs_degree","secondary","500_999_omr","Middle","false","false","false","false","false",2025-12-31,44
-"2c167999-289d-95fa-5c27-7d8b8d35348c","omani","Ad Dhahirah","Ibri","F","28811","hs_degree","secondary","unknown","Middle","false","false","false","false","false",2025-12-31,45
+"2c167999-289d-95fa-5c27-7d8b8d35348c","omani","Ad Dhahirah","Ibri","F","28811","hs_degree","secondary","unknown","Middle","false","false","false","true","false",2025-12-31,45
 "9661a432-4630-2cd9-142c-386845fae837","omani","North Ash Sharqiyah","Ibra","M","22146","","","","Middle","false","false","false","","false",2025-12-31,9
 "c053e996-a4c4-6c02-e2b6-284227156c67","omani","North Al Batinah","Shinas","M","51905","bs_degree","bachelors_plus","200_499_omr","High","false","false","false","false","false",2025-12-31,54
 "922fb35e-148d-9e82-7e65-bfa05e3b3515","omani","Muscat","Muttrah","F","57818","","","","Middle","false","false","false","","false",2025-12-31,16
@@ -37,14 +37,14 @@ PATIENT,NATIONALITY,GOVERNORATE,WILAYAT,SEX,MODEL_INCOME,MODEL_EDUCATION,EDUCATI
 "5e7ebf2c-22ec-a89b-53ab-38edddd81be9","omani","South Ash Sharqiyah","Jaalan Bani Bu Hassan","F","36201","hs_degree","","","Low","false","false","true","false","false",2025-12-31,78
 "5c39a9da-6fb0-3cbb-0181-add875529d46","omani","North Al Batinah","As Suwayq","F","10909","","","","Middle","false","false","false","","false",2025-12-31,4
 "6f45f2e9-a617-570a-8867-dec1260088bb","omani","Muscat","Qurayyat","F","41535","hs_degree","secondary","200_499_omr","Middle","false","false","true","false","false",2025-12-31,42
-"7512bbb4-b22b-0979-6edc-389e16607ac7","omani","Ad Dhahirah","Ibri","M","20756","hs_degree","secondary","under_200","Middle","false","false","false","true","false",2025-12-31,58
+"43d6be95-67a6-00fe-31e7-67cdac7674b8","omani","Ad Dhahirah","Ibri","M","20756","hs_degree","secondary","under_200","Middle","false","false","false","false","false",2025-12-31,58
 "79021b82-f370-50bb-c5a1-7333816d683f","omani","North Al Batinah","Saham","M","41107","","","","Low","false","false","false","","false",2025-12-31,8
 "7811dc30-8c86-8164-6c33-6b6f464745ef","omani","Muscat","As Seeb","F","36798","","","","Middle","false","false","false","","false",2025-12-31,4
 "d3cb6736-0991-40ed-a220-7c714aba4c37","omani","Muscat","Al Amrat","M","130944","hs_degree","secondary","1000_plus","Middle","false","false","false","false","false",2025-12-31,31
 "26aa011e-0d75-d1a3-3c5a-560a9450cc9d","omani","North Al Batinah","Al Khaburah","F","13688","bs_degree","bachelors_plus","under_200","Middle","false","false","false","false","false",2025-12-31,28
 "d57841fa-c9e2-a3d1-0e78-09bdbe4eed66","omani","North Ash Sharqiyah","Al Mudaybi","F","68053","hs_degree","secondary","500_999_omr","Middle","false","false","false","false","false",2025-12-31,40
 "75d6a35c-c2e1-5b9f-e7f8-6a5b05af8fc8","omani","Ad Dakhiliyah","Adam","F","37790","hs_degree","secondary","200_499_omr","Middle","false","false","false","false","false",2025-12-31,48
-"70495a2c-0f9d-499b-9db7-809900414d6d","omani","Musandam","Khasab","M","157143","hs_degree","secondary","1000_plus","Middle","false","false","false","false","false",2025-12-31,53
+"47d390c6-a1a2-1a80-dd1d-9722c7b24159","omani","Musandam","Khasab","M","157143","hs_degree","secondary","1000_plus","Middle","false","false","false","false","false",2025-12-31,53
 "322ab5c6-5846-ac1e-38cc-48b8cb441e20","omani","Al Buraimi","Al Buraimi","M","96457","","","","Middle","false","false","false","","false",2025-12-31,9
 "2de4dd0d-f665-8a2e-4c6b-997735e14ace","omani","Ad Dakhiliyah","Al Hamra","M","21658","hs_degree","secondary","under_200","Middle","false","false","false","false","false",2025-12-31,36
 "dd9da64b-7b38-4f91-e75d-b1268dde60d4","omani","Ad Dakhiliyah","Manah","F","29873","bs_degree","bachelors_plus","200_499_omr","High","false","false","false","false","false",2025-12-31,39
@@ -57,7 +57,7 @@ PATIENT,NATIONALITY,GOVERNORATE,WILAYAT,SEX,MODEL_INCOME,MODEL_EDUCATION,EDUCATI
 "5efaa97c-4a6c-5f10-2c9c-8ffdefa57893","omani","Ad Dakhiliyah","Nizwa","F","16129","hs_degree","secondary","under_200","Middle","false","false","false","false","false",2025-12-31,41
 "df2f3ddb-2760-b3c7-40be-f2fbee474089","omani","Ad Dakhiliyah","Al Hamra","M","49324","some_college","diploma","200_499_omr","Middle","false","false","false","false","false",2025-12-31,22
 "ce44621f-406f-233d-11a3-22cdc96f9aec","omani","Muscat","As Seeb","F","38542","less_than_hs","elementary","unknown","Low","false","false","false","false","false",2025-12-31,54
-"9dc02e0c-624b-81c6-4648-829d5074bf90","omani","South Ash Sharqiyah","Sur","M","14026","bs_degree","bachelors_plus","unknown","Middle","false","false","false","false","false",2025-12-31,53
+"9dc02e0c-624b-81c6-4648-829d5074bf90","omani","South Ash Sharqiyah","Sur","M","14026","bs_degree","bachelors_plus","unknown","Middle","false","false","false","true","false",2025-12-31,53
 "5fd603dd-1d6a-62be-0862-67ff6e3978b5","omani","Dhofar","Salalah","M","4053","","","","High","false","false","false","","false",2025-12-31,3
 "b27ee48d-2590-6e78-ee68-28a31a2b37e1","omani","Dhofar","Salalah","M","16520","","","","Low","false","false","false","","false",2025-12-31,6
 "e89af71d-4aa4-2237-e71d-6fa8e4b5af09","omani","Muscat","As Seeb","F","20622","less_than_hs","primary","under_200","Middle","false","false","false","false","false",2025-12-31,60
@@ -77,7 +77,7 @@ PATIENT,NATIONALITY,GOVERNORATE,WILAYAT,SEX,MODEL_INCOME,MODEL_EDUCATION,EDUCATI
 "6550f07d-78c7-bd66-5faa-a6aa4604e490","omani","South Ash Sharqiyah","Jaalan Bani Bu Ali","F","16493","bs_degree","bachelors_plus","under_200","Middle","false","false","false","false","false",2025-12-31,41
 "f0af24ba-22df-a2a6-ca80-9814fb6febff","omani","Ad Dakhiliyah","Samail","F","11814","less_than_hs","primary","under_200","Middle","false","false","false","false","false",2025-12-31,40
 "6275db11-d13f-3576-ca29-c3f6247ac2dc","omani","Muscat","Bawshar","M","74220","less_than_hs","","","Middle","false","false","true","false","false",2025-12-31,65
-"ecfa6870-222d-fe07-6005-0c2172ee55de","omani","Dhofar","Salalah","F","22311","hs_degree","secondary","under_200","Middle","false","false","false","false","false",2025-12-31,47
+"a56f7570-fa42-cebe-bded-330118a4268c","omani","Dhofar","Salalah","F","22311","hs_degree","secondary","under_200","Middle","false","false","false","false","false",2025-12-31,47
 "c53d3c4b-b3b9-3303-5a5b-ee949726f4ca","omani","Ad Dakhiliyah","Nizwa","M","35652","","","","Middle","false","false","false","","false",2025-12-31,7
 "e4dffd18-650e-d1a9-f0bb-df102547605e","omani","Muscat","As Seeb","F","36029","","","","Middle","false","false","false","","false",2025-12-31,3
 "994d6249-48af-8064-c677-0fb58b1b59a8","omani","Ad Dhahirah","Ibri","F","190799","hs_degree","secondary","1000_plus","Middle","false","false","false","false","false",2025-12-31,50
@@ -85,17 +85,17 @@ PATIENT,NATIONALITY,GOVERNORATE,WILAYAT,SEX,MODEL_INCOME,MODEL_EDUCATION,EDUCATI
 "13bbd9ac-5c42-f173-5411-4e30e7da9e8d","omani","Dhofar","Salalah","F","12354","hs_degree","secondary","under_200","Middle","false","false","false","false","false",2025-12-31,19
 "c66e4f6a-5dd7-04e6-a6c2-b9f4122446d2","omani","South Ash Sharqiyah","Jaalan Bani Bu Ali","F","22153","hs_degree","secondary","under_200","Low","false","false","false","false","false",2025-12-31,38
 "4760e5e7-fa82-b084-95cb-bb4564d42496","omani","Al Buraimi","As Sunaynah","M","33559","hs_degree","secondary","200_499_omr","Middle","true","false","false","false","false",2025-12-31,32
-"e632520a-2e4f-3419-c0f1-1f7b89f11d9c","omani","North Ash Sharqiyah","Al Mudaybi","F","138280","bs_degree","bachelors_plus","1000_plus","High","false","false","false","true","false",2025-12-31,21
+"e632520a-2e4f-3419-c0f1-1f7b89f11d9c","omani","North Ash Sharqiyah","Al Mudaybi","F","138280","bs_degree","bachelors_plus","1000_plus","High","false","false","false","false","false",2025-12-31,21
 "5fb3b9bc-eba6-e693-4e05-6bd91dbea56b","omani","South Al Batinah","Barka","F","46761","","","","Middle","false","false","false","","false",2025-12-31,5
 "6e6a4d89-4709-5549-d696-94a38122b047","omani","Dhofar","Salalah","F","27257","hs_degree","secondary","200_499_omr","Middle","false","false","false","false","false",2025-12-31,30
 "55133401-cd51-32bc-3046-82cb0a11d3da","omani","South Al Batinah","Barka","F","25783","hs_degree","secondary","200_499_omr","Middle","false","false","false","false","false",2025-12-31,36
-"c040b505-2c02-591f-a8f8-5e3a68f2d612","omani","North Al Batinah","Shinas","M","41063","less_than_hs","","","Low","false","false","false","false","false",2025-12-31,76
-"715724a5-2018-a4ef-8f62-42ec13f9c91d","omani","Muscat","Al Amrat","F","62618","hs_degree","secondary","500_999_omr","Middle","false","true","false","true","false",2025-12-31,19
+"893bb517-4fc2-323c-80df-b2ecde5f8a13","omani","North Al Batinah","Shinas","M","41063","less_than_hs","","","Low","false","false","false","false","false",2025-12-31,76
+"715724a5-2018-a4ef-8f62-42ec13f9c91d","omani","Muscat","Al Amrat","F","62618","hs_degree","secondary","500_999_omr","Middle","false","true","false","false","false",2025-12-31,19
 "18b101ed-6582-7193-5a1a-cac8e8de151c","omani","South Al Batinah","Ar Rustaq","F","18203","some_college","diploma","under_200","Middle","false","false","false","false","false",2025-12-31,38
 "bec25def-e2ce-2fe3-4022-747293bc775e","omani","Muscat","As Seeb","M","36845","","","","Middle","false","false","false","","false",2025-12-31,15
 "2bbd76b7-e9a4-0597-7752-c228b9ffe6c1","omani","Muscat","Muttrah","F","193916","less_than_hs","primary","1000_plus","Middle","false","false","false","false","false",2025-12-31,19
 "ce2e160d-4a41-c64a-859f-2653d0ec39ad","omani","Dhofar","Salalah","M","44062","","","","Middle","false","false","false","","false",2025-12-31,2
-"23c94034-f050-04d5-c5a3-2d42bf3ccc7f","omani","North Al Batinah","Sohar","F","45554","some_college","diploma","200_499_omr","High","false","true","false","true","false",2025-12-31,30
+"23c94034-f050-04d5-c5a3-2d42bf3ccc7f","omani","North Al Batinah","Sohar","F","45554","some_college","diploma","200_499_omr","High","false","true","false","false","false",2025-12-31,30
 "17cb5ccc-4c1f-9747-f535-e57cd464679d","omani","Muscat","Al Amrat","F","28218","hs_degree","secondary","200_499_omr","Low","false","false","false","false","false",2025-12-31,30
 "06eb6dda-a918-928f-76cf-6bf370cf2014","omani","North Al Batinah","Shinas","F","34927","","","","Middle","false","false","false","","false",2025-12-31,3
 "8c5fa9a2-4100-1e1c-1287-7effbfe0c0d2","omani","North Al Batinah","As Suwayq","M","40171","","","","Middle","false","false","false","","false",2025-12-31,14
@@ -114,11 +114,11 @@ PATIENT,NATIONALITY,GOVERNORATE,WILAYAT,SEX,MODEL_INCOME,MODEL_EDUCATION,EDUCATI
 "96a88082-137f-80a2-5283-862ed9b56be9","omani","Ad Dakhiliyah","Manah","M","70153","some_college","diploma","500_999_omr","Middle","false","false","false","false","false",2025-12-31,43
 "e5280b6f-e37f-bb0b-15b2-2c6ceaffcd4a","omani","North Al Batinah","Saham","M","24819","hs_degree","secondary","unknown","Middle","false","false","false","false","false",2025-12-31,38
 "a060ad2b-a93a-a1a6-b3ae-e187655ab0a3","omani","Ad Dhahirah","Dhank","F","18016","","","","Middle","false","false","false","","false",2025-12-31,12
-"61f0d3ca-b4c9-52e3-eef6-e52d42080cdd","omani","North Al Batinah","As Suwayq","F","29507","hs_degree","secondary","200_499_omr","Middle","false","false","false","true","false",2025-12-31,55
-"e18a84ec-68fc-a22f-2fdc-3a93962df8e5","omani","North Al Batinah","Sohar","F","40969","hs_degree","secondary","unknown","Middle","false","false","false","false","false",2025-12-31,31
+"61f0d3ca-b4c9-52e3-eef6-e52d42080cdd","omani","North Al Batinah","As Suwayq","F","29507","hs_degree","secondary","200_499_omr","Middle","false","false","false","false","false",2025-12-31,55
+"2d258d86-e3a3-d7aa-53aa-88c50d390a05","omani","North Al Batinah","Sohar","F","40969","hs_degree","secondary","unknown","Middle","false","false","false","false","false",2025-12-31,31
 "d56d5655-2596-9bf6-4d4a-f62aa25c944a","omani","Musandam","Daba","F","25163","","","","Middle","true","false","false","","false",2025-12-31,14
-"429c0ce7-01f1-b23c-fe3c-0a1d24bc3cb9","omani","Musandam","Khasab","M","92364","less_than_hs","","","Middle","false","false","false","false","false",2025-12-31,73
-"78763121-c5e1-2ef1-4218-2dcdfca9eca4","omani","North Al Batinah","Shinas","F","120832","some_college","diploma","1000_plus","High","false","false","false","false","false",2025-12-31,53
+"97edb67c-ea6a-4d17-51ae-83f8980035ac","omani","Musandam","Khasab","M","92364","less_than_hs","","","Middle","false","false","false","false","false",2025-12-31,73
+"f6551cf2-a3ff-3194-689c-5f8b162050a1","omani","North Al Batinah","Shinas","F","120832","some_college","diploma","1000_plus","High","false","false","false","false","false",2025-12-31,53
 "65c4ede4-d442-1e7d-3106-30668bda826d","omani","Dhofar","Salalah","M","17368","less_than_hs","primary","under_200","Low","false","false","false","false","false",2025-12-31,21
 "92d32bde-6f58-766d-1ecc-bd45d93ec272","omani","North Ash Sharqiyah","Al Mudaybi","F","27006","","","","Middle","false","false","true","","false",2025-12-31,1
 "421719bf-f1bd-7712-6a4a-8dd749f47a7e","omani","North Al Batinah","Shinas","F","50742","hs_degree","secondary","200_499_omr","Middle","false","false","false","false","false",2025-12-31,40
@@ -138,8 +138,8 @@ PATIENT,NATIONALITY,GOVERNORATE,WILAYAT,SEX,MODEL_INCOME,MODEL_EDUCATION,EDUCATI
 "dce20b69-20f0-bd7e-98ef-7d74b7d74b77","omani","North Al Batinah","Shinas","M","20111","","","","Middle","false","false","false","","false",2025-12-31,3
 "b274b53d-66eb-0cfe-9d2c-0da7e3d0aa26","omani","North Ash Sharqiyah","Ibra","M","55499","hs_degree","secondary","200_499_omr","Middle","false","false","false","false","false",2025-12-31,22
 "28fe5454-0301-961c-85a0-b1f787314069","omani","Muscat","Qurayyat","M","6304","less_than_hs","elementary","unknown","Middle","false","false","false","false","false",2025-12-31,25
-"ccd0ca16-850b-a065-117f-86a663f91bcd","omani","Musandam","Khasab","F","35094","less_than_hs","primary","unknown","Middle","false","false","false","true","false",2025-12-31,37
-"b9b70ff7-6ecb-a8df-d07f-a6cc89ab5849","omani","North Al Batinah","Sohar","F","108471","less_than_hs","","","Middle","false","false","false","true","false",2025-12-31,18
+"ccd0ca16-850b-a065-117f-86a663f91bcd","omani","Musandam","Khasab","F","35094","less_than_hs","primary","unknown","Middle","false","false","false","false","false",2025-12-31,37
+"b9b70ff7-6ecb-a8df-d07f-a6cc89ab5849","omani","North Al Batinah","Sohar","F","108471","less_than_hs","","","Middle","false","false","false","false","false",2025-12-31,18
 "cb7ce8c8-c3cb-6ad3-c64d-747e64fa9a5f","omani","Al Buraimi","Al Buraimi","F","34158","less_than_hs","elementary","200_499_omr","Middle","false","false","false","false","false",2025-12-31,25
 "d2bfeab4-a47f-4b25-61ce-03bfb275a4b1","omani","North Al Batinah","Sohar","M","72507","hs_degree","secondary","500_999_omr","Middle","false","false","false","false","false",2025-12-31,37
 "d9ac2d36-6c6a-b179-31c1-6545f16148b9","omani","South Ash Sharqiyah","Sur","M","31594","","","","High","false","false","true","","false",2025-12-31,2
@@ -156,10 +156,10 @@ PATIENT,NATIONALITY,GOVERNORATE,WILAYAT,SEX,MODEL_INCOME,MODEL_EDUCATION,EDUCATI
 "03e733d5-721a-3740-11f3-dc05fc74c8ed","omani","North Ash Sharqiyah","Sinaw","F","17047","","","","Middle","false","false","false","","false",2025-12-31,5
 "1a578c2a-84e6-3705-622a-333ff6951ed9","omani","Muscat","Bawshar","F","53722","bs_degree","bachelors_plus","unknown","High","false","false","false","false","false",2025-12-31,39
 "1a965d90-6476-30d5-4ae6-a8ace70d483b","omani","Dhofar","Salalah","M","641094","","","","Middle","false","false","false","","false",2025-12-31,14
-"2c588417-7537-a68c-7c2d-e1a45847fcc9","omani","North Al Batinah","Sohar","F","76819","less_than_hs","elementary","500_999_omr","Middle","false","false","false","false","false",2025-12-31,46
+"e8f61ccb-c555-e0e9-ac5f-af4b351f7a78","omani","North Al Batinah","Sohar","F","76819","less_than_hs","elementary","500_999_omr","Middle","false","false","false","false","false",2025-12-31,46
 "e5cb5486-2f65-3a5b-92c4-68d9ab8cc401","omani","South Al Batinah","Al Awabi","M","83164","hs_degree","secondary","500_999_omr","High","true","false","false","false","false",2025-12-31,22
 "6b3a4e2a-af8e-8780-e943-8fb27c617120","omani","North Al Batinah","Saham","M","28914","","","","Low","false","false","false","","false",2025-12-31,3
-"d8f31ad7-7113-4bdb-e0f1-da0134f8c6c6","omani","North Ash Sharqiyah","Al Qabil","F","131870","bs_degree","bachelors_plus","1000_plus","High","false","false","false","false","false",2025-12-31,50
+"d8f31ad7-7113-4bdb-e0f1-da0134f8c6c6","omani","North Ash Sharqiyah","Al Qabil","F","131870","bs_degree","bachelors_plus","1000_plus","High","false","false","false","true","false",2025-12-31,50
 "56258afc-7573-5e2b-fad0-b5cfe5f2c87d","omani","North Al Batinah","Sohar","F","12791","hs_degree","secondary","unknown","Low","false","false","false","false","false",2025-12-31,20
 "6c56f201-20c5-05fc-0fdd-c613ce93b885","omani","North Al Batinah","As Suwayq","F","72779","","","","High","false","false","true","","false",2025-12-31,6
 "0d6a874a-279a-257b-e1be-561449de44f0","omani","South Ash Sharqiyah","Jaalan Bani Bu Hassan","M","55349","","","","Middle","false","false","false","","false",2025-12-31,4
@@ -171,23 +171,23 @@ PATIENT,NATIONALITY,GOVERNORATE,WILAYAT,SEX,MODEL_INCOME,MODEL_EDUCATION,EDUCATI
 "b60f1445-f7ca-9cd4-fc14-259c1b85fe6e","omani","Muscat","As Seeb","M","888594","hs_degree","secondary","1000_plus","Middle","false","false","false","false","false",2025-12-31,23
 "ad27f9cb-0e01-7165-32e1-7c652d095bd3","omani","South Al Batinah","Barka","M","16416","","","","Middle","false","false","false","","false",2025-12-31,6
 "d9e261ae-4435-9c50-78d9-1a8ad8f4f62c","omani","North Al Batinah","Al Khaburah","M","50592","bs_degree","bachelors_plus","200_499_omr","High","false","false","false","true","false",2025-12-31,39
-"c8c9fa57-570a-1e91-4580-5c54d5353085","omani","Dhofar","Thumrait","F","19927","hs_degree","secondary","under_200","Low","true","false","false","false","false",2025-12-31,44
+"fc2946e2-bc6d-be66-7932-88e4f8642695","omani","Dhofar","Thumrait","F","19927","hs_degree","secondary","under_200","Low","false","false","false","false","false",2025-12-31,44
 "4a3660b4-9af6-5fbb-5d47-895d40fac0ce","omani","Al Buraimi","As Sunaynah","M","27489","","","","Middle","true","false","false","","false",2025-12-31,5
-"6b15946c-f277-cdfc-f070-8f611a0466b3","omani","Dhofar","Salalah","M","115019","some_college","diploma","1000_plus","High","false","false","false","false","false",2025-12-31,34
+"5e96a8ce-3fd5-436d-08e7-8ab4378893fb","omani","Dhofar","Salalah","M","115019","some_college","diploma","1000_plus","High","false","false","false","false","false",2025-12-31,34
 "815e3b61-03d7-899b-96b2-7515cc447b0b","omani","South Al Batinah","Ar Rustaq","F","36804","hs_degree","secondary","200_499_omr","Middle","false","false","false","false","false",2025-12-31,22
 "48cfee32-4afc-3239-160b-2b213f115fff","omani","North Al Batinah","As Suwayq","F","42750","","","","Middle","false","false","false","","false",2025-12-31,2
 "f99a18f9-5481-e403-28ee-dc15270732c9","omani","Muscat","Bawshar","F","20184","","","","Middle","false","false","false","","false",2025-12-31,16
 "92683f03-a77a-0f78-b618-266ad9a301be","omani","Muscat","Muscat","F","23778","","","","Low","false","false","false","","false",2025-12-31,8
-"1f5e460e-a26c-0249-60be-12108a34dfcb","omani","Muscat","Qurayyat","M","5434","bs_degree","bachelors_plus","under_200","Middle","false","false","false","false","false",2025-12-31,39
+"1f5e460e-a26c-0249-60be-12108a34dfcb","omani","Muscat","Qurayyat","M","5434","bs_degree","bachelors_plus","under_200","Middle","false","false","false","true","false",2025-12-31,39
 "6f422ce6-7bc6-2cc2-1e30-1bb279eb8a09","omani","Muscat","As Seeb","M","130976","bs_degree","bachelors_plus","1000_plus","Middle","false","false","false","false","false",2025-12-31,26
-"8c9658c1-37b5-c9fc-2510-1190835eca52","omani","Ad Dakhiliyah","Al Hamra","F","119930","bs_degree","","","High","false","false","false","false","false",2025-12-31,70
-"93a4ee80-d2b8-bcd8-9bce-7033afe2df53","omani","Ad Dakhiliyah","Bahla","M","35641","hs_degree","secondary","200_499_omr","Middle","false","false","false","false","false",2025-12-31,48
+"fae632bc-6d95-c7c6-2b2f-5c1c653e14d5","omani","Ad Dakhiliyah","Al Hamra","F","119930","bs_degree","","","High","false","false","false","false","false",2025-12-31,70
+"c225ced6-f004-c5cf-1e10-7e0494a35cb5","omani","Ad Dakhiliyah","Bahla","M","35641","hs_degree","secondary","200_499_omr","Middle","true","false","false","false","false",2025-12-31,48
 "ba3fd53a-437f-1714-8ec7-11cd21f031de","omani","South Ash Sharqiyah","Jaalan Bani Bu Hassan","M","51840","","","","Middle","false","false","false","","false",2025-12-31,2
 "989701a8-74fe-34f8-49dd-6a2973370b2e","omani","Muscat","As Seeb","F","38662","","","","Middle","false","false","false","","false",2025-12-31,12
 "d16c167f-1b87-ef6b-b3a0-d0c591c19404","omani","Dhofar","Salalah","F","20083","less_than_hs","elementary","under_200","Middle","false","false","false","false","false",2025-12-31,20
 "e23e4bbc-f14e-ef73-79be-585c23adddde","omani","North Ash Sharqiyah","Ibra","F","25198","","","","Middle","false","false","false","","false",2025-12-31,7
 "5f717f67-cedb-f96c-dc1f-c8f27c346dd8","omani","North Al Batinah","Saham","F","18618","","","","Middle","false","false","false","","false",2025-12-31,3
-"a5775c52-8ae5-e37c-3539-7113903ec772","omani","Muscat","Muscat","M","34077","bs_degree","bachelors_plus","unknown","Middle","false","false","false","false","false",2025-12-31,47
+"b54a15e7-83d7-1fcc-3a8e-9fa64bb9f068","omani","Muscat","Muscat","M","34077","bs_degree","bachelors_plus","unknown","Middle","false","false","false","false","false",2025-12-31,47
 "d71037ea-9732-2a09-8948-91e12c044979","omani","Ad Dakhiliyah","Adam","M","79541","hs_degree","","","Middle","false","false","false","true","false",2025-12-31,18
 "18cbb615-420a-8641-133c-af71cbb769be","omani","Muscat","Bawshar","F","85633","","","","High","false","false","false","","false",2025-12-31,0
 "e9cefaa0-33c4-ddf2-e2b1-c4b328fe71cf","omani","South Ash Sharqiyah","Sur","F","44742","","","","Middle","false","false","false","","false",2025-12-31,17

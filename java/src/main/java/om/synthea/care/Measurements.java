@@ -57,6 +57,15 @@ final class Measurements extends Module {
     }
     previous = target;
     last = time;
+    // The engine draws HDL of its most severe diabetes stratum uniformly from 0 to 10 mg/dL,
+    // and a draw near zero is exported as 0.0. Map that stratum to 1-10 mg/dL (the lower
+    // limit of the measurement check) and keep LDL = total - HDL - triglycerides / 5.
+    double hdl = p.getVitalSign(VitalSign.HDL, time);
+    if (hdl < 10) {
+      double mapped = 1 + 0.9 * hdl;
+      p.setVitalSign(VitalSign.LDL, p.getVitalSign(VitalSign.LDL, time) - (mapped - hdl));
+      p.setVitalSign(VitalSign.HDL, mapped);
+    }
     // Reject incompatible independent lipid draws. Keep HDL and triglycerides,
     // resample total from the engine's Gaussian stratum on a separate stream.
     if (p.getVitalSign(VitalSign.LDL, time) < 0.1) {

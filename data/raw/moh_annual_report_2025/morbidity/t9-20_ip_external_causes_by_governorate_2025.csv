@@ -1,0 +1,361 @@
+table_no,pdf_page,report_page,year,setting,sex,external_cause,row_type,governorate,measure,value
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,National Total,count,3688
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Al Wusta,count,50
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Adh Dhahirah,count,250
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Ash Sharqiyah North,count,445
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Ash Sharqiyah South,count,273
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Al Batinah South,count,492
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Al Batinah North,count,538
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Ad Dakhliyah,count,437
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Al Buraymi,count,141
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Musandam,count,31
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Dhofar,count,410
+9-20,469,9-44,2025,inpatient,Both,Road traffic accidents,cause,Muscat,count,621
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,National Total,count,17
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Adh Dhahirah,count,0
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Ash Sharqiyah North,count,0
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Ash Sharqiyah South,count,7
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Al Batinah South,count,0
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Al Batinah North,count,0
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Ad Dakhliyah,count,0
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Musandam,count,6
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Dhofar,count,0
+9-20,469,9-44,2025,inpatient,Both,Water transport accidents,cause,Muscat,count,4
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,National Total,count,8
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Adh Dhahirah,count,0
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Ash Sharqiyah North,count,0
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Ash Sharqiyah South,count,0
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Al Batinah South,count,2
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Al Batinah North,count,0
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Ad Dakhliyah,count,2
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Dhofar,count,1
+9-20,469,9-44,2025,inpatient,Both,Other transport accidents,cause,Muscat,count,3
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,National Total,count,2649
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Al Wusta,count,11
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Adh Dhahirah,count,296
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Ash Sharqiyah North,count,331
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Ash Sharqiyah South,count,182
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Al Batinah South,count,342
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Al Batinah North,count,306
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Ad Dakhliyah,count,111
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Al Buraymi,count,50
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Musandam,count,33
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Dhofar,count,94
+9-20,469,9-44,2025,inpatient,Both,Falls from same level surface,cause,Muscat,count,893
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,National Total,count,31
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Adh Dhahirah,count,4
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Ash Sharqiyah North,count,3
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Ash Sharqiyah South,count,1
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Al Batinah South,count,3
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Al Batinah North,count,3
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Ad Dakhliyah,count,0
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Al Buraymi,count,4
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Musandam,count,2
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Dhofar,count,1
+9-20,469,9-44,2025,inpatient,Both,Falls from ladder & scaffolding,cause,Muscat,count,10
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,National Total,count,64
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Adh Dhahirah,count,3
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Ash Sharqiyah North,count,9
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Ash Sharqiyah South,count,2
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Al Batinah South,count,11
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Al Batinah North,count,12
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Ad Dakhliyah,count,13
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Al Buraymi,count,3
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Musandam,count,1
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Dhofar,count,1
+9-20,469,9-44,2025,inpatient,Both,Falls from tree & cliff,cause,Muscat,count,9
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,National Total,count,1147
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Al Wusta,count,1
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Adh Dhahirah,count,55
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Ash Sharqiyah North,count,179
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Ash Sharqiyah South,count,79
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Al Batinah South,count,128
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Al Batinah North,count,127
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Ad Dakhliyah,count,65
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Al Buraymi,count,28
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Musandam,count,8
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Dhofar,count,132
+9-20,469,9-44,2025,inpatient,Both,Falls from different level - Others,cause,Muscat,count,345
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,National Total,count,966
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Al Wusta,count,1
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Adh Dhahirah,count,14
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Ash Sharqiyah North,count,27
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Ash Sharqiyah South,count,267
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Al Batinah South,count,237
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Al Batinah North,count,207
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Ad Dakhliyah,count,124
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Al Buraymi,count,5
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Musandam,count,3
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Dhofar,count,25
+9-20,469,9-44,2025,inpatient,Both,Unspecified Falls,cause,Muscat,count,56
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,National Total,count,2432
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Al Wusta,count,14
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Adh Dhahirah,count,84
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Ash Sharqiyah North,count,155
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Ash Sharqiyah South,count,105
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Al Batinah South,count,286
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Al Batinah North,count,545
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Ad Dakhliyah,count,173
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Al Buraymi,count,16
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Musandam,count,9
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Dhofar,count,72
+9-20,469,9-44,2025,inpatient,Both,Exposure to mechanical forces (inanimate/animate),cause,Muscat,count,973
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,National Total,count,40
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Adh Dhahirah,count,5
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Ash Sharqiyah North,count,3
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Ash Sharqiyah South,count,5
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Al Batinah South,count,6
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Al Batinah North,count,9
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Ad Dakhliyah,count,5
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Dhofar,count,1
+9-20,469,9-44,2025,inpatient,Both,Accidental Drowning/Submersion,cause,Muscat,count,6
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,National Total,count,52
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Adh Dhahirah,count,6
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Ash Sharqiyah North,count,2
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Ash Sharqiyah South,count,5
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Al Batinah South,count,1
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Al Batinah North,count,2
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Ad Dakhliyah,count,1
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Dhofar,count,1
+9-20,469,9-44,2025,inpatient,Both,Other accidental threats to breathing,cause,Muscat,count,34
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,National Total,count,36
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Al Wusta,count,2
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Adh Dhahirah,count,2
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Ash Sharqiyah North,count,3
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Ash Sharqiyah South,count,3
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Al Batinah South,count,5
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Al Batinah North,count,5
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Ad Dakhliyah,count,5
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Al Buraymi,count,1
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Dhofar,count,4
+9-20,469,9-44,2025,inpatient,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Muscat,count,6
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,National Total,count,188
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Al Wusta,count,1
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Adh Dhahirah,count,11
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Ash Sharqiyah North,count,0
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Ash Sharqiyah South,count,12
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Al Batinah South,count,15
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Al Batinah North,count,32
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Ad Dakhliyah,count,29
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Al Buraymi,count,5
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Musandam,count,3
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Dhofar,count,10
+9-20,469,9-44,2025,inpatient,Both,"Exposure to smoke, fire and flames",cause,Muscat,count,70
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,National Total,count,427
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Al Wusta,count,4
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Adh Dhahirah,count,17
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Ash Sharqiyah North,count,24
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Ash Sharqiyah South,count,21
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Al Batinah South,count,42
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Al Batinah North,count,47
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Ad Dakhliyah,count,88
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Al Buraymi,count,8
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Musandam,count,2
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Dhofar,count,25
+9-20,469,9-44,2025,inpatient,Both,Contact with heat and hot substances,cause,Muscat,count,149
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,National Total,count,282
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Al Wusta,count,3
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Adh Dhahirah,count,20
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Ash Sharqiyah North,count,45
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Ash Sharqiyah South,count,27
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Al Batinah South,count,30
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Al Batinah North,count,91
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Ad Dakhliyah,count,34
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Al Buraymi,count,8
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Musandam,count,3
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Dhofar,count,5
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous snakes & lizards,cause,Muscat,count,16
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,National Total,count,40
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Al Wusta,count,5
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Adh Dhahirah,count,3
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Ash Sharqiyah North,count,6
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Ash Sharqiyah South,count,15
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Al Batinah South,count,1
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Al Batinah North,count,3
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Ad Dakhliyah,count,4
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Dhofar,count,2
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous spiders & scorpions,cause,Muscat,count,1
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,National Total,count,8
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Adh Dhahirah,count,0
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Ash Sharqiyah North,count,1
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Ash Sharqiyah South,count,1
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Al Batinah South,count,3
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Al Batinah North,count,1
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Ad Dakhliyah,count,1
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Dhofar,count,1
+9-20,469,9-44,2025,inpatient,Both,"Contact with hornets, bees & wasps & millipedes",cause,Muscat,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,National Total,count,6
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Adh Dhahirah,count,1
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Ash Sharqiyah North,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Ash Sharqiyah South,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Al Batinah South,count,3
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Al Batinah North,count,2
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Ad Dakhliyah,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Dhofar,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with other specified venomous arthropods,cause,Muscat,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,National Total,count,44
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Adh Dhahirah,count,5
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Ash Sharqiyah North,count,3
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Ash Sharqiyah South,count,4
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Al Batinah South,count,17
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Al Batinah North,count,5
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Ad Dakhliyah,count,3
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Al Buraymi,count,1
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Musandam,count,1
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Dhofar,count,3
+9-20,469,9-44,2025,inpatient,Both,Contact with venomous marine animals & plants,cause,Muscat,count,2
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,National Total,count,10
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Adh Dhahirah,count,3
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Ash Sharqiyah North,count,0
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Ash Sharqiyah South,count,0
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Al Batinah South,count,0
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Al Batinah North,count,0
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Ad Dakhliyah,count,0
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Musandam,count,4
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Dhofar,count,0
+9-20,469,9-44,2025,inpatient,Both,Exposure to forces of nature,cause,Muscat,count,3
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,National Total,count,324
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Al Wusta,count,1
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Adh Dhahirah,count,7
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Ash Sharqiyah North,count,9
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Ash Sharqiyah South,count,41
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Al Batinah South,count,37
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Al Batinah North,count,54
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Ad Dakhliyah,count,54
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Al Buraymi,count,25
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Musandam,count,2
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Dhofar,count,5
+9-20,469,9-44,2025,inpatient,Both,Accidental poisoning by and exposure to noxious substances,cause,Muscat,count,89
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,National Total,count,190
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Al Wusta,count,1
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Adh Dhahirah,count,5
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Ash Sharqiyah North,count,3
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Ash Sharqiyah South,count,2
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Al Batinah South,count,1
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Al Batinah North,count,44
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Ad Dakhliyah,count,60
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Al Buraymi,count,3
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Musandam,count,1
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Dhofar,count,6
+9-20,469,9-44,2025,inpatient,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Muscat,count,64
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,National Total,count,96
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Adh Dhahirah,count,3
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Ash Sharqiyah North,count,4
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Ash Sharqiyah South,count,0
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Al Batinah South,count,2
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Al Batinah North,count,17
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Ad Dakhliyah,count,2
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Al Buraymi,count,2
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Dhofar,count,3
+9-20,469,9-44,2025,inpatient,Both,Intentional self harm,cause,Muscat,count,63
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,National Total,count,99
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Adh Dhahirah,count,2
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Ash Sharqiyah North,count,5
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Ash Sharqiyah South,count,11
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Al Batinah South,count,10
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Al Batinah North,count,20
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Ad Dakhliyah,count,4
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Al Buraymi,count,6
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Musandam,count,2
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Dhofar,count,7
+9-20,469,9-44,2025,inpatient,Both,Assault,cause,Muscat,count,32
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,National Total,count,343
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Al Wusta,count,3
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Adh Dhahirah,count,8
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Ash Sharqiyah North,count,74
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Ash Sharqiyah South,count,13
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Al Batinah South,count,10
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Al Batinah North,count,99
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Ad Dakhliyah,count,3
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Al Buraymi,count,9
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Musandam,count,1
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Dhofar,count,12
+9-20,469,9-44,2025,inpatient,Both,Event of undetermined intent,cause,Muscat,count,111
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,National Total,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Adh Dhahirah,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Ash Sharqiyah North,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Ash Sharqiyah South,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Al Batinah South,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Al Batinah North,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Ad Dakhliyah,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Dhofar,count,0
+9-20,469,9-44,2025,inpatient,Both,Legal intervention and operations of war,cause,Muscat,count,0
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,National Total,count,980
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Al Wusta,count,4
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Adh Dhahirah,count,6
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Ash Sharqiyah North,count,4
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Ash Sharqiyah South,count,39
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Al Batinah South,count,78
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Al Batinah North,count,28
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Ad Dakhliyah,count,14
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Al Buraymi,count,2
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Musandam,count,1
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Dhofar,count,14
+9-20,469,9-44,2025,inpatient,Both,Complications of medical and surgical care,cause,Muscat,count,790
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,National Total,count,137
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Adh Dhahirah,count,3
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Ash Sharqiyah North,count,2
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Ash Sharqiyah South,count,8
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Al Batinah South,count,1
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Al Batinah North,count,23
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Ad Dakhliyah,count,5
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Dhofar,count,70
+9-20,469,9-44,2025,inpatient,Both,Sequelae of external causes of morbidity and mortality,cause,Muscat,count,25
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,National Total,count,11
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Al Wusta,count,0
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Adh Dhahirah,count,0
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Ash Sharqiyah North,count,0
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Ash Sharqiyah South,count,0
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Al Batinah South,count,2
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Al Batinah North,count,6
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Ad Dakhliyah,count,0
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Al Buraymi,count,0
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Musandam,count,0
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Dhofar,count,0
+9-20,469,9-44,2025,inpatient,Both,Supplementary factors related to causes of morbidity and mortality classified elsewhere,cause,Muscat,count,3
+9-20,469,9-44,2025,inpatient,Both,Total,total,National Total,count,14315
+9-20,469,9-44,2025,inpatient,Both,Total,total,Al Wusta,count,101
+9-20,469,9-44,2025,inpatient,Both,Total,total,Adh Dhahirah,count,813
+9-20,469,9-44,2025,inpatient,Both,Total,total,Ash Sharqiyah North,count,1337
+9-20,469,9-44,2025,inpatient,Both,Total,total,Ash Sharqiyah South,count,1123
+9-20,469,9-44,2025,inpatient,Both,Total,total,Al Batinah South,count,1765
+9-20,469,9-44,2025,inpatient,Both,Total,total,Al Batinah North,count,2226
+9-20,469,9-44,2025,inpatient,Both,Total,total,Ad Dakhliyah,count,1237
+9-20,469,9-44,2025,inpatient,Both,Total,total,Al Buraymi,count,317
+9-20,469,9-44,2025,inpatient,Both,Total,total,Musandam,count,113
+9-20,469,9-44,2025,inpatient,Both,Total,total,Dhofar,count,905
+9-20,469,9-44,2025,inpatient,Both,Total,total,Muscat,count,4378

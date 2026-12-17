@@ -1,0 +1,44 @@
+table_no,pdf_page,report_page,year,age_group,rank,condition,row_type,measure,value,pct_of_age_group_total
+9-34,491,9-66,2025,<7 days (early neonates),1,"Disorders related to short gestation and low birth weight, not elsewhere classified",cause,deaths_count,72,28.3
+9-34,491,9-66,2025,<7 days (early neonates),2,Congenital Anomalies & Malformations,cause,deaths_count,66,26.0
+9-34,491,9-66,2025,<7 days (early neonates),3,Respiratory distress of newborn,cause,deaths_count,27,10.6
+9-34,491,9-66,2025,<7 days (early neonates),4,Chromosomal Abnormalities,cause,deaths_count,20,7.9
+9-34,491,9-66,2025,<7 days (early neonates),5,Other disorders Orginating in the Perinatal Period,cause,deaths_count,7,2.8
+9-34,491,9-66,2025,<7 days (early neonates),6,Infections Specific to the Perinatal Period,cause,deaths_count,4,1.6
+9-34,491,9-66,2025,<7 days (early neonates),,Age group total (all causes),total,deaths_count,254,
+9-34,491,9-66,2025,7 days-<1 year,1,Congenital Anomalies & Malformations,cause,deaths_count,41,21.9
+9-34,491,9-66,2025,7 days-<1 year,2,"Disorders related to short gestation and low birth weight, not elsewhere classified",cause,deaths_count,31,16.6
+9-34,491,9-66,2025,7 days-<1 year,3,Respiratory Distress Syndrome Of Newborn,cause,deaths_count,22,11.8
+9-34,491,9-66,2025,7 days-<1 year,4,Pneumonia,cause,deaths_count,17,9.1
+9-34,491,9-66,2025,7 days-<1 year,5,Infections Specific to the Perinatal Period,cause,deaths_count,11,5.9
+9-34,491,9-66,2025,7 days-<1 year,,Age group total (all causes),total,deaths_count,187,
+9-34,491,9-66,2025,1-4 years,1,Cardiovascular Diseases,cause,deaths_count,11,21.6
+9-34,491,9-66,2025,1-4 years,2,Pneumonia,cause,deaths_count,6,11.8
+9-34,491,9-66,2025,1-4 years,3,Neoplasm,cause,deaths_count,5,9.8
+9-34,491,9-66,2025,1-4 years,4,Septicaemia,cause,deaths_count,2,3.9
+9-34,491,9-66,2025,1-4 years,5,CHROMOSOMAL ABNORMALITIES,cause,deaths_count,1,2.0
+9-34,491,9-66,2025,1-4 years,,Age group total (all causes),total,deaths_count,51,
+9-34,492,9-67,2025,5-19 years,1,Pneumonia,cause,deaths_count,19,17.0
+9-34,492,9-67,2025,5-19 years,2,Cardiovascular Diseases,cause,deaths_count,15,13.4
+9-34,492,9-67,2025,5-19 years,3,Congenital Anomalies & Malformations,cause,deaths_count,8,7.1
+9-34,492,9-67,2025,5-19 years,4,All injures,cause,deaths_count,7,6.3
+9-34,492,9-67,2025,5-19 years,5,Neoplasm,cause,deaths_count,4,3.6
+9-34,492,9-67,2025,5-19 years,,Age group total (all causes),total,deaths_count,112,
+9-34,492,9-67,2025,20-59 years,1,Neoplasm,cause,deaths_count,147,16.9
+9-34,492,9-67,2025,20-59 years,2,Cardiovascular Diseases,cause,deaths_count,99,11.4
+9-34,492,9-67,2025,20-59 years,3,Other Heart Diseases,cause,deaths_count,86,9.9
+9-34,492,9-67,2025,20-59 years,4,Septicaemia,cause,deaths_count,68,7.8
+9-34,492,9-67,2025,20-59 years,5,Influenza & Pneumonia,cause,deaths_count,38,4.4
+9-34,492,9-67,2025,20-59 years,6,All injures & poisoning,cause,deaths_count,36,4.1
+9-34,492,9-67,2025,20-59 years,7,Ischaemic Heart Diseases,cause,deaths_count,34,3.9
+9-34,492,9-67,2025,20-59 years,8,Acute Respiratory Infection,cause,deaths_count,34,3.9
+9-34,492,9-67,2025,20-59 years,,Age group total (all causes),total,deaths_count,870,
+9-34,492,9-67,2025,60 years & above,1,Septicaemia,cause,deaths_count,477,18.3
+9-34,492,9-67,2025,60 years & above,2,Influenza & Pneumonia,cause,deaths_count,340,13.0
+9-34,492,9-67,2025,60 years & above,3,Cardiovascular Diseases,cause,deaths_count,209,8.0
+9-34,492,9-67,2025,60 years & above,4,Other Heart Diseases,cause,deaths_count,192,7.4
+9-34,492,9-67,2025,60 years & above,5,Acute Respiratory Infection,cause,deaths_count,180,6.9
+9-34,492,9-67,2025,60 years & above,6,Neoplasm,cause,deaths_count,165,6.3
+9-34,492,9-67,2025,60 years & above,7,Ischaemic Heart Diseases,cause,deaths_count,141,5.4
+9-34,492,9-67,2025,60 years & above,8,Cardiac Arrest,cause,deaths_count,108,4.1
+9-34,492,9-67,2025,60 years & above,,Age group total (all causes),total,deaths_count,2607,

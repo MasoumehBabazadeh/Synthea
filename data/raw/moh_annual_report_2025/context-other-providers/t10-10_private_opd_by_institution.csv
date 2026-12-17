@@ -1,0 +1,215 @@
+table_no,pdf_page,report_page,year,nationality_block,age_group_or_row,institution_type,sex,value,unit
+10-10,523,10-18,2025,Omani,Children < 5 Yrs,Other Clinic,Male,6197,visits
+10-10,523,10-18,2025,Omani,Children < 5 Yrs,Other Clinic,Female,5453.16,visits
+10-10,523,10-18,2025,Omani,Children < 5 Yrs,Dental Clinic,Male,2389.64,visits
+10-10,523,10-18,2025,Omani,Children < 5 Yrs,Dental Clinic,Female,1962.36,visits
+10-10,523,10-18,2025,Omani,Children < 5 Yrs,Polyclinic & Special Clinics,Male,41486,visits
+10-10,523,10-18,2025,Omani,Children < 5 Yrs,Polyclinic & Special Clinics,Female,39380,visits
+10-10,523,10-18,2025,Omani,Children < 5 Yrs,Hospitals,Male,50033,visits
+10-10,523,10-18,2025,Omani,Children < 5 Yrs,Hospitals,Female,37895,visits
+10-10,523,10-18,2025,Omani,Children < 5 Yrs,Total,Both,184796,visits
+10-10,523,10-18,2025,Omani,Children < 5 Yrs,Average No. of Visits/day,Both,506,visits_per_day
+10-10,523,10-18,2025,Omani,From 5 to 14 Yrs,Other Clinic,Male,10208,visits
+10-10,523,10-18,2025,Omani,From 5 to 14 Yrs,Other Clinic,Female,9100.75,visits
+10-10,523,10-18,2025,Omani,From 5 to 14 Yrs,Dental Clinic,Male,11732.3,visits
+10-10,523,10-18,2025,Omani,From 5 to 14 Yrs,Dental Clinic,Female,10360.7,visits
+10-10,523,10-18,2025,Omani,From 5 to 14 Yrs,Polyclinic & Special Clinics,Male,72963.4,visits
+10-10,523,10-18,2025,Omani,From 5 to 14 Yrs,Polyclinic & Special Clinics,Female,65825.6,visits
+10-10,523,10-18,2025,Omani,From 5 to 14 Yrs,Hospitals,Male,76821,visits
+10-10,523,10-18,2025,Omani,From 5 to 14 Yrs,Hospitals,Female,60442,visits
+10-10,523,10-18,2025,Omani,From 5 to 14 Yrs,Total,Both,317454,visits
+10-10,523,10-18,2025,Omani,From 5 to 14 Yrs,Average No. of Visits/day,Both,870,visits_per_day
+10-10,523,10-18,2025,Omani,From 15-59 Years,Other Clinic,Male,63929,visits
+10-10,523,10-18,2025,Omani,From 15-59 Years,Other Clinic,Female,66602,visits
+10-10,523,10-18,2025,Omani,From 15-59 Years,Dental Clinic,Male,38545,visits
+10-10,523,10-18,2025,Omani,From 15-59 Years,Dental Clinic,Female,36970,visits
+10-10,523,10-18,2025,Omani,From 15-59 Years,Polyclinic & Special Clinics,Male,366652.5,visits
+10-10,523,10-18,2025,Omani,From 15-59 Years,Polyclinic & Special Clinics,Female,380375,visits
+10-10,523,10-18,2025,Omani,From 15-59 Years,Hospitals,Male,331239,visits
+10-10,523,10-18,2025,Omani,From 15-59 Years,Hospitals,Female,240821,visits
+10-10,523,10-18,2025,Omani,From 15-59 Years,Total,Both,1525133,visits
+10-10,523,10-18,2025,Omani,From 15-59 Years,Average No. of Visits/day,Both,4178,visits_per_day
+10-10,523,10-18,2025,Omani,60 Years & Above,Other Clinic,Male,17242,visits
+10-10,523,10-18,2025,Omani,60 Years & Above,Other Clinic,Female,15715,visits
+10-10,523,10-18,2025,Omani,60 Years & Above,Dental Clinic,Male,10104,visits
+10-10,523,10-18,2025,Omani,60 Years & Above,Dental Clinic,Female,7194,visits
+10-10,523,10-18,2025,Omani,60 Years & Above,Polyclinic & Special Clinics,Male,79792,visits
+10-10,523,10-18,2025,Omani,60 Years & Above,Polyclinic & Special Clinics,Female,86647,visits
+10-10,523,10-18,2025,Omani,60 Years & Above,Hospitals,Male,158775,visits
+10-10,523,10-18,2025,Omani,60 Years & Above,Hospitals,Female,129957,visits
+10-10,523,10-18,2025,Omani,60 Years & Above,Total,Both,505426,visits
+10-10,523,10-18,2025,Omani,60 Years & Above,Average No. of Visits/day,Both,1385,visits_per_day
+10-10,523,10-18,2025,Omani,Omani Total,Other Clinic,Male,97576,visits
+10-10,523,10-18,2025,Omani,Omani Total,Other Clinic,Female,96871,visits
+10-10,523,10-18,2025,Omani,Omani Total,Dental Clinic,Male,62771,visits
+10-10,523,10-18,2025,Omani,Omani Total,Dental Clinic,Female,56487,visits
+10-10,523,10-18,2025,Omani,Omani Total,Polyclinic & Special Clinics,Male,560894,visits
+10-10,523,10-18,2025,Omani,Omani Total,Polyclinic & Special Clinics,Female,572227,visits
+10-10,523,10-18,2025,Omani,Omani Total,Hospitals,Male,616868,visits
+10-10,523,10-18,2025,Omani,Omani Total,Hospitals,Female,469115,visits
+10-10,523,10-18,2025,Omani,Omani Total,Total,Both,2532809,visits
+10-10,523,10-18,2025,Omani,Omani Total,Average No. of Visits/day,Both,6939,visits_per_day
+10-10,523,10-18,2025,Omani,% of Omani to total,Other Clinic,Male,42,pct
+10-10,523,10-18,2025,Omani,% of Omani to total,Other Clinic,Female,69,pct
+10-10,523,10-18,2025,Omani,% of Omani to total,Dental Clinic,Male,74,pct
+10-10,523,10-18,2025,Omani,% of Omani to total,Dental Clinic,Female,82,pct
+10-10,523,10-18,2025,Omani,% of Omani to total,Polyclinic & Special Clinics,Male,47,pct
+10-10,523,10-18,2025,Omani,% of Omani to total,Polyclinic & Special Clinics,Female,64,pct
+10-10,523,10-18,2025,Omani,% of Omani to total,Hospitals,Male,43,pct
+10-10,523,10-18,2025,Omani,% of Omani to total,Hospitals,Female,52,pct
+10-10,523,10-18,2025,Omani,% of Omani to total,Total,Both,52,pct
+10-10,523,10-18,2025,Non-Omani,Children < 5 Yrs,Other Clinic,Male,2106,visits
+10-10,523,10-18,2025,Non-Omani,Children < 5 Yrs,Other Clinic,Female,1917.5,visits
+10-10,523,10-18,2025,Non-Omani,Children < 5 Yrs,Dental Clinic,Male,517.5,visits
+10-10,523,10-18,2025,Non-Omani,Children < 5 Yrs,Dental Clinic,Female,263.5,visits
+10-10,523,10-18,2025,Non-Omani,Children < 5 Yrs,Polyclinic & Special Clinics,Male,27203.5,visits
+10-10,523,10-18,2025,Non-Omani,Children < 5 Yrs,Polyclinic & Special Clinics,Female,18698.5,visits
+10-10,523,10-18,2025,Non-Omani,Children < 5 Yrs,Hospitals,Male,45687,visits
+10-10,523,10-18,2025,Non-Omani,Children < 5 Yrs,Hospitals,Female,26144,visits
+10-10,523,10-18,2025,Non-Omani,Children < 5 Yrs,Total,Both,122538,visits
+10-10,523,10-18,2025,Non-Omani,Children < 5 Yrs,Average No. of Visits/day,Both,336,visits_per_day
+10-10,523,10-18,2025,Non-Omani,From 5 to 14 Yrs,Other Clinic,Male,7681,visits
+10-10,523,10-18,2025,Non-Omani,From 5 to 14 Yrs,Other Clinic,Female,6624.5,visits
+10-10,523,10-18,2025,Non-Omani,From 5 to 14 Yrs,Dental Clinic,Male,2396.25,visits
+10-10,523,10-18,2025,Non-Omani,From 5 to 14 Yrs,Dental Clinic,Female,1617.75,visits
+10-10,523,10-18,2025,Non-Omani,From 5 to 14 Yrs,Polyclinic & Special Clinics,Male,48372.75,visits
+10-10,523,10-18,2025,Non-Omani,From 5 to 14 Yrs,Polyclinic & Special Clinics,Female,38451.3,visits
+10-10,523,10-18,2025,Non-Omani,From 5 to 14 Yrs,Hospitals,Male,51588,visits
+10-10,523,10-18,2025,Non-Omani,From 5 to 14 Yrs,Hospitals,Female,32729,visits
+10-10,523,10-18,2025,Non-Omani,From 5 to 14 Yrs,Total,Both,189461,visits
+10-10,523,10-18,2025,Non-Omani,From 5 to 14 Yrs,Average No. of Visits/day,Both,519,visits_per_day
+10-10,523,10-18,2025,Non-Omani,From 15-59 Years,Other Clinic,Male,112112,visits
+10-10,523,10-18,2025,Non-Omani,From 15-59 Years,Other Clinic,Female,27156,visits
+10-10,523,10-18,2025,Non-Omani,From 15-59 Years,Dental Clinic,Male,16534,visits
+10-10,523,10-18,2025,Non-Omani,From 15-59 Years,Dental Clinic,Female,9211,visits
+10-10,523,10-18,2025,Non-Omani,From 15-59 Years,Polyclinic & Special Clinics,Male,465706,visits
+10-10,523,10-18,2025,Non-Omani,From 15-59 Years,Polyclinic & Special Clinics,Female,205926,visits
+10-10,523,10-18,2025,Non-Omani,From 15-59 Years,Hospitals,Male,458605,visits
+10-10,523,10-18,2025,Non-Omani,From 15-59 Years,Hospitals,Female,223820,visits
+10-10,523,10-18,2025,Non-Omani,From 15-59 Years,Total,Both,1519070,visits
+10-10,523,10-18,2025,Non-Omani,From 15-59 Years,Average No. of Visits/day,Both,4162,visits_per_day
+10-10,523,10-18,2025,Non-Omani,60 Years & Above,Other Clinic,Male,12054,visits
+10-10,523,10-18,2025,Non-Omani,60 Years & Above,Other Clinic,Female,7881,visits
+10-10,523,10-18,2025,Non-Omani,60 Years & Above,Dental Clinic,Male,2578,visits
+10-10,523,10-18,2025,Non-Omani,60 Years & Above,Dental Clinic,Female,1212,visits
+10-10,523,10-18,2025,Non-Omani,60 Years & Above,Polyclinic & Special Clinics,Male,81510.5,visits
+10-10,523,10-18,2025,Non-Omani,60 Years & Above,Polyclinic & Special Clinics,Female,52533.5,visits
+10-10,523,10-18,2025,Non-Omani,60 Years & Above,Hospitals,Male,247315,visits
+10-10,523,10-18,2025,Non-Omani,60 Years & Above,Hospitals,Female,142859,visits
+10-10,523,10-18,2025,Non-Omani,60 Years & Above,Total,Both,547943,visits
+10-10,523,10-18,2025,Non-Omani,60 Years & Above,Average No. of Visits/day,Both,1501,visits_per_day
+10-10,523,10-18,2025,Non-Omani,Non-Omani Total,Other Clinic,Male,133953,visits
+10-10,523,10-18,2025,Non-Omani,Non-Omani Total,Other Clinic,Female,43579,visits
+10-10,523,10-18,2025,Non-Omani,Non-Omani Total,Dental Clinic,Male,22026,visits
+10-10,523,10-18,2025,Non-Omani,Non-Omani Total,Dental Clinic,Female,12304,visits
+10-10,523,10-18,2025,Non-Omani,Non-Omani Total,Polyclinic & Special Clinics,Male,622793,visits
+10-10,523,10-18,2025,Non-Omani,Non-Omani Total,Polyclinic & Special Clinics,Female,315609,visits
+10-10,523,10-18,2025,Non-Omani,Non-Omani Total,Hospitals,Male,803195,visits
+10-10,523,10-18,2025,Non-Omani,Non-Omani Total,Hospitals,Female,425552,visits
+10-10,523,10-18,2025,Non-Omani,Non-Omani Total,Total,Both,2379011,visits
+10-10,523,10-18,2025,Non-Omani,Non-Omani Total,Average No. of Visits/day,Both,6518,visits_per_day
+10-10,523,10-18,2025,Non-Omani,% of Non-Omani to total,Other Clinic,Male,0.57855819,pct
+10-10,523,10-18,2025,Non-Omani,% of Non-Omani to total,Other Clinic,Female,31,pct
+10-10,523,10-18,2025,Non-Omani,% of Non-Omani to total,Dental Clinic,Male,26,pct
+10-10,523,10-18,2025,Non-Omani,% of Non-Omani to total,Dental Clinic,Female,18,pct
+10-10,523,10-18,2025,Non-Omani,% of Non-Omani to total,Polyclinic & Special Clinics,Male,53,pct
+10-10,523,10-18,2025,Non-Omani,% of Non-Omani to total,Polyclinic & Special Clinics,Female,36,pct
+10-10,523,10-18,2025,Non-Omani,% of Non-Omani to total,Hospitals,Male,57,pct
+10-10,523,10-18,2025,Non-Omani,% of Non-Omani to total,Hospitals,Female,48,pct
+10-10,523,10-18,2025,Non-Omani,% of Non-Omani to total,Total,Both,48,pct
+10-10,523,10-18,2025,Non-Omani,% of Non-Omani to total,Average No. of Visits/day,Both,48,pct
+10-10,523,10-18,2025,Total,Children < 5 Yrs,Other Clinic,Male,8303,visits
+10-10,523,10-18,2025,Total,Children < 5 Yrs,Other Clinic,Female,7371,visits
+10-10,523,10-18,2025,Total,Children < 5 Yrs,Dental Clinic,Male,2907,visits
+10-10,523,10-18,2025,Total,Children < 5 Yrs,Dental Clinic,Female,2226,visits
+10-10,523,10-18,2025,Total,Children < 5 Yrs,Polyclinic & Special Clinics,Male,68690,visits
+10-10,523,10-18,2025,Total,Children < 5 Yrs,Polyclinic & Special Clinics,Female,58079,visits
+10-10,523,10-18,2025,Total,Children < 5 Yrs,Hospitals,Male,95720,visits
+10-10,523,10-18,2025,Total,Children < 5 Yrs,Hospitals,Female,64039,visits
+10-10,523,10-18,2025,Total,Children < 5 Yrs,Total,Both,307334,visits
+10-10,523,10-18,2025,Total,Children < 5 Yrs,Average No. of Visits/day,Both,842,visits_per_day
+10-10,523,10-18,2025,Total,From 5 to 14 Yrs,Other Clinic,Male,17889,visits
+10-10,523,10-18,2025,Total,From 5 to 14 Yrs,Other Clinic,Female,15725,visits
+10-10,523,10-18,2025,Total,From 5 to 14 Yrs,Dental Clinic,Male,14129,visits
+10-10,523,10-18,2025,Total,From 5 to 14 Yrs,Dental Clinic,Female,11978,visits
+10-10,523,10-18,2025,Total,From 5 to 14 Yrs,Polyclinic & Special Clinics,Male,121336,visits
+10-10,523,10-18,2025,Total,From 5 to 14 Yrs,Polyclinic & Special Clinics,Female,104277,visits
+10-10,523,10-18,2025,Total,From 5 to 14 Yrs,Hospitals,Male,128409,visits
+10-10,523,10-18,2025,Total,From 5 to 14 Yrs,Hospitals,Female,93171,visits
+10-10,523,10-18,2025,Total,From 5 to 14 Yrs,Total,Both,506914,visits
+10-10,523,10-18,2025,Total,From 5 to 14 Yrs,Average No. of Visits/day,Both,1389,visits_per_day
+10-10,523,10-18,2025,Total,From 15-59 Years,Other Clinic,Male,176041,visits
+10-10,523,10-18,2025,Total,From 15-59 Years,Other Clinic,Female,93758,visits
+10-10,523,10-18,2025,Total,From 15-59 Years,Dental Clinic,Male,55079,visits
+10-10,523,10-18,2025,Total,From 15-59 Years,Dental Clinic,Female,46181,visits
+10-10,523,10-18,2025,Total,From 15-59 Years,Polyclinic & Special Clinics,Male,832359,visits
+10-10,523,10-18,2025,Total,From 15-59 Years,Polyclinic & Special Clinics,Female,586301,visits
+10-10,523,10-18,2025,Total,From 15-59 Years,Hospitals,Male,789844,visits
+10-10,523,10-18,2025,Total,From 15-59 Years,Hospitals,Female,464641,visits
+10-10,523,10-18,2025,Total,From 15-59 Years,Total,Both,3044203,visits
+10-10,523,10-18,2025,Total,From 15-59 Years,Average No. of Visits/day,Both,8340,visits_per_day
+10-10,523,10-18,2025,Total,60 Years & Above,Other Clinic,Male,29296,visits
+10-10,523,10-18,2025,Total,60 Years & Above,Other Clinic,Female,23596,visits
+10-10,523,10-18,2025,Total,60 Years & Above,Dental Clinic,Male,12682,visits
+10-10,523,10-18,2025,Total,60 Years & Above,Dental Clinic,Female,8406,visits
+10-10,523,10-18,2025,Total,60 Years & Above,Polyclinic & Special Clinics,Male,161303,visits
+10-10,523,10-18,2025,Total,60 Years & Above,Polyclinic & Special Clinics,Female,139181,visits
+10-10,523,10-18,2025,Total,60 Years & Above,Hospitals,Male,406090,visits
+10-10,523,10-18,2025,Total,60 Years & Above,Hospitals,Female,272816,visits
+10-10,523,10-18,2025,Total,60 Years & Above,Total,Both,1053369,visits
+10-10,523,10-18,2025,Total,60 Years & Above,Average No. of Visits/day,Both,2886,visits_per_day
+10-10,523,10-18,2025,Total,All persons Total,Other Clinic,Male,231529,visits
+10-10,523,10-18,2025,Total,All persons Total,Other Clinic,Female,140450,visits
+10-10,523,10-18,2025,Total,All persons Total,Dental Clinic,Male,84797,visits
+10-10,523,10-18,2025,Total,All persons Total,Dental Clinic,Female,68791,visits
+10-10,523,10-18,2025,Total,All persons Total,Polyclinic & Special Clinics,Male,1183687,visits
+10-10,523,10-18,2025,Total,All persons Total,Polyclinic & Special Clinics,Female,887836,visits
+10-10,523,10-18,2025,Total,All persons Total,Hospitals,Male,1420063,visits
+10-10,523,10-18,2025,Total,All persons Total,Hospitals,Female,894667,visits
+10-10,523,10-18,2025,Total,All persons Total,Total,Both,4911820,visits
+10-10,523,10-18,2025,Total,All persons Total,Average No. of Visits/day,Both,13457,visits_per_day
+10-10,523,10-18,2025,Average visits per day,Children < 5 Yrs,Other Clinic,Male,23,visits_per_day
+10-10,523,10-18,2025,Average visits per day,Children < 5 Yrs,Other Clinic,Female,20,visits_per_day
+10-10,523,10-18,2025,Average visits per day,Children < 5 Yrs,Dental Clinic,Male,8,visits_per_day
+10-10,523,10-18,2025,Average visits per day,Children < 5 Yrs,Dental Clinic,Female,6,visits_per_day
+10-10,523,10-18,2025,Average visits per day,Children < 5 Yrs,Polyclinic & Special Clinics,Male,188,visits_per_day
+10-10,523,10-18,2025,Average visits per day,Children < 5 Yrs,Polyclinic & Special Clinics,Female,159,visits_per_day
+10-10,523,10-18,2025,Average visits per day,Children < 5 Yrs,Hospitals,Male,262,visits_per_day
+10-10,523,10-18,2025,Average visits per day,Children < 5 Yrs,Hospitals,Female,175,visits_per_day
+10-10,523,10-18,2025,Average visits per day,Children < 5 Yrs,Total,Both,842,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 5 to 14 Yrs,Other Clinic,Male,49,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 5 to 14 Yrs,Other Clinic,Female,43,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 5 to 14 Yrs,Dental Clinic,Male,39,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 5 to 14 Yrs,Dental Clinic,Female,33,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 5 to 14 Yrs,Polyclinic & Special Clinics,Male,332,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 5 to 14 Yrs,Polyclinic & Special Clinics,Female,285,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 5 to 14 Yrs,Hospitals,Male,351,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 5 to 14 Yrs,Hospitals,Female,255,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 5 to 14 Yrs,Total,Both,1389,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 15-59 Years,Other Clinic,Male,481,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 15-59 Years,Other Clinic,Female,256,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 15-59 Years,Dental Clinic,Male,150,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 15-59 Years,Dental Clinic,Female,126,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 15-59 Years,Polyclinic & Special Clinics,Male,2274,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 15-59 Years,Polyclinic & Special Clinics,Female,1602,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 15-59 Years,Hospitals,Male,2158,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 15-59 Years,Hospitals,Female,1270,visits_per_day
+10-10,523,10-18,2025,Average visits per day,From 15-59 Years,Total,Both,8340,visits_per_day
+10-10,523,10-18,2025,Average visits per day,60 Years & Above,Other Clinic,Male,80,visits_per_day
+10-10,523,10-18,2025,Average visits per day,60 Years & Above,Other Clinic,Female,64,visits_per_day
+10-10,523,10-18,2025,Average visits per day,60 Years & Above,Dental Clinic,Male,35,visits_per_day
+10-10,523,10-18,2025,Average visits per day,60 Years & Above,Dental Clinic,Female,23,visits_per_day
+10-10,523,10-18,2025,Average visits per day,60 Years & Above,Polyclinic & Special Clinics,Male,441,visits_per_day
+10-10,523,10-18,2025,Average visits per day,60 Years & Above,Polyclinic & Special Clinics,Female,380,visits_per_day
+10-10,523,10-18,2025,Average visits per day,60 Years & Above,Hospitals,Male,1110,visits_per_day
+10-10,523,10-18,2025,Average visits per day,60 Years & Above,Hospitals,Female,745,visits_per_day
+10-10,523,10-18,2025,Average visits per day,60 Years & Above,Total,Both,2886,visits_per_day
+10-10,523,10-18,2025,Average visits per day,All Persons,Other Clinic,Male,633,visits_per_day
+10-10,523,10-18,2025,Average visits per day,All Persons,Other Clinic,Female,384,visits_per_day
+10-10,523,10-18,2025,Average visits per day,All Persons,Dental Clinic,Male,232,visits_per_day
+10-10,523,10-18,2025,Average visits per day,All Persons,Dental Clinic,Female,188,visits_per_day
+10-10,523,10-18,2025,Average visits per day,All Persons,Polyclinic & Special Clinics,Male,3234,visits_per_day
+10-10,523,10-18,2025,Average visits per day,All Persons,Polyclinic & Special Clinics,Female,2426,visits_per_day
+10-10,523,10-18,2025,Average visits per day,All Persons,Hospitals,Male,3880,visits_per_day
+10-10,523,10-18,2025,Average visits per day,All Persons,Hospitals,Female,2444,visits_per_day
+10-10,523,10-18,2025,Average visits per day,All Persons,Total,Both,13457,visits_per_day

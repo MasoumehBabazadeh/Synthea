@@ -189,62 +189,63 @@ PROVIDER_HEADER = ["provider_num", "npi", "name", "address", "city", "state", "z
 
 
 def write_providers(root: Path) -> None:
+    """MOH institutions of the Annual Health Report 2025 (Tables 3-3 to 3-13).
+
+    Hospitals of every level go to the engine as hospitals, health centres as primary
+    care and extended health centres (polyclinics) as urgent care.  The engine only uses
+    these files to open an encounter; the care network then sends each encounter to the
+    clinic that owns it (see build/network.py and om.synthea.care.Network).
+    """
+    from .network import load_facilities
     prov = root / "providers"
     prov.mkdir(parents=True, exist_ok=True)
     wil = {r["wilayat"]: r for r in _read_csv(DATA_REF / "wilayats.csv")}
-    hosp = _read_csv(DATA_REF / "moh_hospitals.csv")
 
     def row(num, name, w, lat, lon, ptype, emergency, beds=""):
         return [num, f"9{num:09d}", name, f"{w['wilayat']}, {w['governorate']}", w["wilayat"],
                 STATE_ABBR, w["postal_code"], "", lat, lon, "+968 2400 0000", ptype, "",
                 str(emergency).lower(), "", "", "", beds, ""]
 
-    with open(prov / "hospitals.csv", "w", newline="") as f:
-        w = csv.writer(f)
-        w.writerow(PROVIDER_HEADER)
-        for i, h in enumerate(hosp, start=1):
-            w.writerow(row(100000 + i, h["name"], wil[h["wilayat"]], h["lat"], h["lon"],
-                           "00-09", True, h["beds"]))
-    # one health centre per wilayat (+ an extra one in large wilayats) = primary care
-    pc_rows, uc_rows = [], []
-    k = 0
-    for name, w_ in wil.items():
-        n_centres = 1 + int(float(w_["weight_in_governorate"]) >= 0.25)
-        for j in range(n_centres):
-            k += 1
-            lat = float(w_["lat"]) + 0.01 * j
-            lon = float(w_["lon"]) + 0.01 * j
-            suffix = "" if j == 0 else f" {j + 1}"
-            pc_rows.append(row(200000 + k, f"{name} Health Centre{suffix}", w_, lat, lon,
-                               "00-04", False))
-        if float(w_["weight_in_governorate"]) >= 0.15:
-            uc_rows.append(row(300000 + k, f"{name} Extended Health Centre (Polyclinic)", w_,
-                               float(w_["lat"]) - 0.01, float(w_["lon"]) - 0.01, "12-70", True))
-    for fname, rows in (("primary_care_facilities.csv", pc_rows),
-                        ("urgent_care_facilities.csv", uc_rows)):
-        with open(prov / fname, "w", newline="") as f:
-            w = csv.writer(f)
-            w.writerow(PROVIDER_HEADER)
-            w.writerows(rows)
-    # Specialised long-term services are delivered by MOH hospitals in Oman;
-    # reuse tertiary hospitals for dialysis / rehab / hospice / home health.
-    tertiary = [h for h in hosp if h["level"] == "tertiary"]
+    files = {"hospitals.csv": [], "primary_care_facilities.csv": [], "urgent_care_facilities.csv": []}
+    referral = []
+    for i, f in enumerate(load_facilities(), start=1):
+        w = wil[f["wilayat"]]
+        if f["level"] == "health_centre":
+            files["primary_care_facilities.csv"].append(
+                row(200000 + i, f["name"], w, f["lat"], f["lon"], "00-04", False))
+        elif f["level"] == "extended_health_centre":
+            files["urgent_care_facilities.csv"].append(
+                row(300000 + i, f["name"], w, f["lat"], f["lon"], "12-70", True))
+        else:
+            files["hospitals.csv"].append(
+                row(100000 + i, f["name"], w, f["lat"], f["lon"], "00-09", True, f["beds"] or ""))
+            if f["level"] in ("national_hospital", "governorate_hospital"):
+                referral.append((f, w))
+    for fname, rows in files.items():
+        with open(prov / fname, "w", newline="") as fh:
+            w_ = csv.writer(fh)
+            w_.writerow(PROVIDER_HEADER)
+            w_.writerows(rows)
+    # The engine needs a provider for dialysis, rehabilitation, hospice, home health and
+    # long-term encounters before it will open one.  These placeholders stand at the
+    # referral hospitals; no exported encounter keeps them (the care network reassigns
+    # every encounter to a real MOH clinic and unused organisations are dropped).
     for fname, offset in (("dialysis.csv", 400000), ("rehab.csv", 500000),
                           ("hospice.csv", 600000), ("home_health_agencies.csv", 700000),
                           ("nursing.csv", 800000), ("longterm.csv", 900000)):
-        with open(prov / fname, "w", newline="") as f:
-            w = csv.writer(f)
-            w.writerow(PROVIDER_HEADER)
-            for i, h in enumerate(tertiary, start=1):
+        with open(prov / fname, "w", newline="") as fh:
+            w_ = csv.writer(fh)
+            w_.writerow(PROVIDER_HEADER)
+            for i, (f, w) in enumerate(referral, start=1):
                 label = fname.replace(".csv", "").replace("_", " ").title()
-                w.writerow(row(offset + i, f"{h['name']} - {label} Unit", wil[h["wilayat"]],
-                               h["lat"], h["lon"], "00-09", False))
+                w_.writerow(row(offset + i, f"{f['name']} - {label} Unit", w,
+                                f["lat"], f["lon"], "00-09", False))
     # US-only facility types -> empty files
     for fname in ("va_facilities.csv", "ihs_facilities.csv", "ihs_centers.csv",
                   "primary_care_facilities_children.csv", "primary_care_facilities_women.csv",
                   "ambulatory_surgical_center.csv"):
-        with open(prov / fname, "w", newline="") as f:
-            csv.writer(f).writerow(PROVIDER_HEADER)
+        with open(prov / fname, "w", newline="") as fh:
+            csv.writer(fh).writerow(PROVIDER_HEADER)
 
 
 def write_payers(root: Path) -> None:

@@ -1,0 +1,145 @@
+table_no,pdf_page,report_page,year,scope,governorate,measure,value
+3-2,74,3-5,2025,MOH institutions only,Muscat,total_health_institutions,45
+3-2,74,3-5,2025,MOH institutions only,Muscat,total_extended_health_and_health_centres,38
+3-2,74,3-5,2025,MOH institutions only,Muscat,health_centres_without_beds,31
+3-2,74,3-5,2025,MOH institutions only,Muscat,health_centres_with_beds_no_of_beds,0
+3-2,74,3-5,2025,MOH institutions only,Muscat,health_centres_with_beds_no_of_hc,0
+3-2,74,3-5,2025,MOH institutions only,Muscat,extended_health_centres,7
+3-2,74,3-5,2025,MOH institutions only,Muscat,population_per_hospital_bed,844
+3-2,74,3-5,2025,MOH institutions only,Muscat,hospital_beds,1816
+3-2,74,3-5,2025,MOH institutions only,Muscat,total_hospitals,7
+3-2,74,3-5,2025,MOH institutions only,Muscat,local_hospitals,2
+3-2,74,3-5,2025,MOH institutions only,Muscat,wilayat_hospitals,0
+3-2,74,3-5,2025,MOH institutions only,Muscat,governorate_hospitals,5
+3-2,74,3-5,2025,MOH institutions only,Dhofar,total_health_institutions,45
+3-2,74,3-5,2025,MOH institutions only,Dhofar,total_extended_health_and_health_centres,34
+3-2,74,3-5,2025,MOH institutions only,Dhofar,health_centres_without_beds,17
+3-2,74,3-5,2025,MOH institutions only,Dhofar,health_centres_with_beds_no_of_beds,18
+3-2,74,3-5,2025,MOH institutions only,Dhofar,health_centres_with_beds_no_of_hc,17
+3-2,74,3-5,2025,MOH institutions only,Dhofar,extended_health_centres,0
+3-2,74,3-5,2025,MOH institutions only,Dhofar,population_per_hospital_bed,778
+3-2,74,3-5,2025,MOH institutions only,Dhofar,hospital_beds,685
+3-2,74,3-5,2025,MOH institutions only,Dhofar,total_hospitals,11
+3-2,74,3-5,2025,MOH institutions only,Dhofar,local_hospitals,9
+3-2,74,3-5,2025,MOH institutions only,Dhofar,wilayat_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Dhofar,governorate_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Musandam,total_health_institutions,7
+3-2,74,3-5,2025,MOH institutions only,Musandam,total_extended_health_and_health_centres,4
+3-2,74,3-5,2025,MOH institutions only,Musandam,health_centres_without_beds,0
+3-2,74,3-5,2025,MOH institutions only,Musandam,health_centres_with_beds_no_of_beds,6
+3-2,74,3-5,2025,MOH institutions only,Musandam,health_centres_with_beds_no_of_hc,3
+3-2,74,3-5,2025,MOH institutions only,Musandam,extended_health_centres,1
+3-2,74,3-5,2025,MOH institutions only,Musandam,population_per_hospital_bed,355
+3-2,74,3-5,2025,MOH institutions only,Musandam,hospital_beds,158
+3-2,74,3-5,2025,MOH institutions only,Musandam,total_hospitals,3
+3-2,74,3-5,2025,MOH institutions only,Musandam,local_hospitals,2
+3-2,74,3-5,2025,MOH institutions only,Musandam,wilayat_hospitals,0
+3-2,74,3-5,2025,MOH institutions only,Musandam,governorate_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,total_health_institutions,10
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,total_extended_health_and_health_centres,8
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,health_centres_without_beds,6
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,health_centres_with_beds_no_of_beds,1
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,health_centres_with_beds_no_of_hc,1
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,extended_health_centres,1
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,population_per_hospital_bed,903
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,hospital_beds,150
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,total_hospitals,2
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,local_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,wilayat_hospitals,0
+3-2,74,3-5,2025,MOH institutions only,Al Buraymi,governorate_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,total_health_institutions,34
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,total_extended_health_and_health_centres,28
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,health_centres_without_beds,24
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,health_centres_with_beds_no_of_beds,0
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,health_centres_with_beds_no_of_hc,0
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,extended_health_centres,4
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,population_per_hospital_bed,952
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,hospital_beds,599
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,total_hospitals,6
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,local_hospitals,3
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,wilayat_hospitals,2
+3-2,74,3-5,2025,MOH institutions only,Ad Dakhliyah,governorate_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,total_health_institutions,30
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,total_extended_health_and_health_centres,25
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,health_centres_without_beds,19
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,health_centres_with_beds_no_of_beds,0
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,health_centres_with_beds_no_of_hc,0
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,extended_health_centres,6
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,population_per_hospital_bed,1680
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,hospital_beds,560
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,total_hospitals,5
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,local_hospitals,3
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,wilayat_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Al Batinah North,governorate_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,total_health_institutions,23
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,total_extended_health_and_health_centres,18
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,health_centres_without_beds,11
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,health_centres_with_beds_no_of_beds,5
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,health_centres_with_beds_no_of_hc,4
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,extended_health_centres,3
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,population_per_hospital_bed,2288
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,hospital_beds,256
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,total_hospitals,5
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,local_hospitals,4
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,wilayat_hospitals,0
+3-2,74,3-5,2025,MOH institutions only,Al Batinah South,governorate_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,total_health_institutions,23
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,total_extended_health_and_health_centres,19
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,health_centres_without_beds,12
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,health_centres_with_beds_no_of_beds,5
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,health_centres_with_beds_no_of_hc,5
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,extended_health_centres,2
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,population_per_hospital_bed,1059
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,hospital_beds,354
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,total_hospitals,4
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,local_hospitals,2
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,wilayat_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah South,governorate_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,total_health_institutions,22
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,total_extended_health_and_health_centres,16
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,health_centres_without_beds,15
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,health_centres_with_beds_no_of_beds,2
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,health_centres_with_beds_no_of_hc,1
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,extended_health_centres,0
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,population_per_hospital_bed,877
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,hospital_beds,370
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,total_hospitals,6
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,local_hospitals,4
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,wilayat_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Ash Sharqiyah North,governorate_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,total_health_institutions,19
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,total_extended_health_and_health_centres,17
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,health_centres_without_beds,10
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,health_centres_with_beds_no_of_beds,6
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,health_centres_with_beds_no_of_hc,6
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,extended_health_centres,1
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,population_per_hospital_bed,946
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,hospital_beds,261
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,total_hospitals,2
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,local_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,wilayat_hospitals,0
+3-2,74,3-5,2025,MOH institutions only,Adh Dhahirah,governorate_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,total_health_institutions,15
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,total_extended_health_and_health_centres,12
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,health_centres_without_beds,4
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,health_centres_with_beds_no_of_beds,9
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,health_centres_with_beds_no_of_hc,8
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,extended_health_centres,0
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,population_per_hospital_bed,800
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,hospital_beds,80
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,total_hospitals,3
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,local_hospitals,2
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,wilayat_hospitals,0
+3-2,74,3-5,2025,MOH institutions only,Al Wusta,governorate_hospitals,1
+3-2,74,3-5,2025,MOH institutions only,Total,total_health_institutions,273
+3-2,74,3-5,2025,MOH institutions only,Total,total_extended_health_and_health_centres,219
+3-2,74,3-5,2025,MOH institutions only,Total,health_centres_without_beds,149
+3-2,74,3-5,2025,MOH institutions only,Total,health_centres_with_beds_no_of_beds,52
+3-2,74,3-5,2025,MOH institutions only,Total,health_centres_with_beds_no_of_hc,45
+3-2,74,3-5,2025,MOH institutions only,Total,extended_health_centres,25
+3-2,74,3-5,2025,MOH institutions only,Total,population_per_hospital_bed,1013
+3-2,74,3-5,2025,MOH institutions only,Total,hospital_beds,5289
+3-2,74,3-5,2025,MOH institutions only,Total,total_hospitals,54
+3-2,74,3-5,2025,MOH institutions only,Total,local_hospitals,33
+3-2,74,3-5,2025,MOH institutions only,Total,wilayat_hospitals,6
+3-2,74,3-5,2025,MOH institutions only,Total,governorate_hospitals,15

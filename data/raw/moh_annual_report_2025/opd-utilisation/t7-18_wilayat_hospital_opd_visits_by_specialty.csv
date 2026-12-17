@@ -1,0 +1,127 @@
+table_no,pdf_page,report_page,year,hospital,specialty,measure,value,value_raw,note
+7-18,241,7-34,2025,All wilayat hospitals,GP / A & E / Casualty,visits,431286,"431,286",
+7-18,241,7-34,2025,As Suwaiq,GP / A & E / Casualty,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Al Mazyunah,GP / A & E / Casualty,visits,96546,"96,546",
+7-18,241,7-34,2025,Samail,GP / A & E / Casualty,visits,118414,"118,414",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,GP / A & E / Casualty,visits,41819,41819,
+7-18,241,7-34,2025,Sinaw,GP / A & E / Casualty,visits,129513,"129,513",
+7-18,241,7-34,2025,Bahla,GP / A & E / Casualty,visits,44994,"44,994",
+7-18,241,7-34,2025,All wilayat hospitals,General Medicine Clinics,visits,45923,"45,923",
+7-18,241,7-34,2025,As Suwaiq,General Medicine Clinics,visits,281,281,
+7-18,241,7-34,2025,Al Mazyunah,General Medicine Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Samail,General Medicine Clinics,visits,20472,"20,472",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,General Medicine Clinics,visits,698,698,
+7-18,241,7-34,2025,Sinaw,General Medicine Clinics,visits,23607,"23,607",
+7-18,241,7-34,2025,Bahla,General Medicine Clinics,visits,865,865,
+7-18,241,7-34,2025,All wilayat hospitals,Dermatology Clinics,visits,22956,"22,956",
+7-18,241,7-34,2025,As Suwaiq,Dermatology Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Al Mazyunah,Dermatology Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Samail,Dermatology Clinics,visits,9202,"9,202",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Dermatology Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Sinaw,Dermatology Clinics,visits,13754,"13,754",
+7-18,241,7-34,2025,Bahla,Dermatology Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,All wilayat hospitals,Psychiatric Clinics,visits,4284,"4,284",
+7-18,241,7-34,2025,As Suwaiq,Psychiatric Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Al Mazyunah,Psychiatric Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Samail,Psychiatric Clinics,visits,2131,"2,131",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Psychiatric Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Sinaw,Psychiatric Clinics,visits,1679,"1,679",
+7-18,241,7-34,2025,Bahla,Psychiatric Clinics,visits,474,474,
+7-18,241,7-34,2025,All wilayat hospitals,General Surgery Clinics,visits,32669,"32,669",
+7-18,241,7-34,2025,As Suwaiq,General Surgery Clinics,visits,148,148,
+7-18,241,7-34,2025,Al Mazyunah,General Surgery Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Samail,General Surgery Clinics,visits,9403,"9,403",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,General Surgery Clinics,visits,14806,14806,
+7-18,241,7-34,2025,Sinaw,General Surgery Clinics,visits,8168,"8,168",
+7-18,241,7-34,2025,Bahla,General Surgery Clinics,visits,144,144,
+7-18,241,7-34,2025,All wilayat hospitals,Orthopaedic Clinics,visits,27089,"27,089",
+7-18,241,7-34,2025,As Suwaiq,Orthopaedic Clinics,visits,178,178,
+7-18,241,7-34,2025,Al Mazyunah,Orthopaedic Clinics,visits,218,218,
+7-18,241,7-34,2025,Samail,Orthopaedic Clinics,visits,10076,"10,076",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Orthopaedic Clinics,visits,16617,"16,617",
+7-18,241,7-34,2025,Sinaw,Orthopaedic Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Bahla,Orthopaedic Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,All wilayat hospitals,Ophthalmology Clinics,visits,18813,"18,813",
+7-18,241,7-34,2025,As Suwaiq,Ophthalmology Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Al Mazyunah,Ophthalmology Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Samail,Ophthalmology Clinics,visits,9691,"9,691",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Ophthalmology Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Sinaw,Ophthalmology Clinics,visits,9122,"9,122",
+7-18,241,7-34,2025,Bahla,Ophthalmology Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,All wilayat hospitals,ENT Clinics,visits,16266,"16,266",
+7-18,241,7-34,2025,As Suwaiq,ENT Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Al Mazyunah,ENT Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Samail,ENT Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,ENT Clinics,visits,5035,5035,
+7-18,241,7-34,2025,Sinaw,ENT Clinics,visits,11231,"11,231",
+7-18,241,7-34,2025,Bahla,ENT Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,All wilayat hospitals,Gynaecology,visits,15632,"15,632",
+7-18,241,7-34,2025,As Suwaiq,Gynaecology,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Al Mazyunah,Gynaecology,visits,1006,"1,006",
+7-18,241,7-34,2025,Samail,Gynaecology,visits,3867,"3,867",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Gynaecology,visits,3097,3097,
+7-18,241,7-34,2025,Sinaw,Gynaecology,visits,6072,"6,072",
+7-18,241,7-34,2025,Bahla,Gynaecology,visits,1590,1590,
+7-18,241,7-34,2025,All wilayat hospitals,Ante- & Post-Natal Care C.,visits,16000,"16,000",
+7-18,241,7-34,2025,As Suwaiq,Ante- & Post-Natal Care C.,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Al Mazyunah,Ante- & Post-Natal Care C.,visits,690,690,
+7-18,241,7-34,2025,Samail,Ante- & Post-Natal Care C.,visits,4466,"4,466",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Ante- & Post-Natal Care C.,visits,3097,3097,
+7-18,241,7-34,2025,Sinaw,Ante- & Post-Natal Care C.,visits,6154,"6,154",
+7-18,241,7-34,2025,Bahla,Ante- & Post-Natal Care C.,visits,1593,1593,
+7-18,241,7-34,2025,All wilayat hospitals,Birth Spacing Clinics,visits,1723,"1,723",
+7-18,241,7-34,2025,As Suwaiq,Birth Spacing Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Al Mazyunah,Birth Spacing Clinics,visits,231,231,
+7-18,241,7-34,2025,Samail,Birth Spacing Clinics,visits,1171,"1,171",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Birth Spacing Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Sinaw,Birth Spacing Clinics,visits,321,321,
+7-18,241,7-34,2025,Bahla,Birth Spacing Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,All wilayat hospitals,"Child Health, Immunization & Paediatric Clinics",visits,31391,"31,391",
+7-18,241,7-34,2025,As Suwaiq,"Child Health, Immunization & Paediatric Clinics",visits,186,186,
+7-18,241,7-34,2025,Al Mazyunah,"Child Health, Immunization & Paediatric Clinics",visits,147,147,
+7-18,241,7-34,2025,Samail,"Child Health, Immunization & Paediatric Clinics",visits,22708,"22,708",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,"Child Health, Immunization & Paediatric Clinics",visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Sinaw,"Child Health, Immunization & Paediatric Clinics",visits,7779,"7,779",
+7-18,241,7-34,2025,Bahla,"Child Health, Immunization & Paediatric Clinics",visits,571,571,
+7-18,241,7-34,2025,All wilayat hospitals,Nephrology,visits,2652,"2,652",
+7-18,241,7-34,2025,As Suwaiq,Nephrology,visits,142,142,
+7-18,241,7-34,2025,Al Mazyunah,Nephrology,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Samail,Nephrology,visits,1424,"1,424",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Nephrology,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Sinaw,Nephrology,visits,1086,"1,086",
+7-18,241,7-34,2025,Bahla,Nephrology,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,All wilayat hospitals,Dental Clinics,visits,17027,"17,027",
+7-18,241,7-34,2025,As Suwaiq,Dental Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Al Mazyunah,Dental Clinics,visits,2759,"2,759",
+7-18,241,7-34,2025,Samail,Dental Clinics,visits,6120,"6,120",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Dental Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,Sinaw,Dental Clinics,visits,8148,"8,148",
+7-18,241,7-34,2025,Bahla,Dental Clinics,visits,,,cell blank in report (no clinic / no visits reported)
+7-18,241,7-34,2025,All wilayat hospitals,Total Visits,visits,683711,"683,711",
+7-18,241,7-34,2025,As Suwaiq,Total Visits,visits,935,935,
+7-18,241,7-34,2025,Al Mazyunah,Total Visits,visits,101597,"101,597",
+7-18,241,7-34,2025,Samail,Total Visits,visits,219145,"219,145",
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Total Visits,visits,85169,"85,169",
+7-18,241,7-34,2025,Sinaw,Total Visits,visits,226634,"226,634",
+7-18,241,7-34,2025,Bahla,Total Visits,visits,50231,"50,231",
+7-18,241,7-34,2025,All wilayat hospitals,Average Daily Visits,avg_daily_visits,1868,"1,868",
+7-18,241,7-34,2025,As Suwaiq,Average Daily Visits,avg_daily_visits,3,3,
+7-18,241,7-34,2025,Al Mazyunah,Average Daily Visits,avg_daily_visits,278,278,
+7-18,241,7-34,2025,Samail,Average Daily Visits,avg_daily_visits,599,599,
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Average Daily Visits,avg_daily_visits,233,233,
+7-18,241,7-34,2025,Sinaw,Average Daily Visits,avg_daily_visits,619,619,
+7-18,241,7-34,2025,Bahla,Average Daily Visits,avg_daily_visits,137,137,
+7-18,241,7-34,2025,All wilayat hospitals,Average daily visits - Weekdays,avg_daily_visits,2260,"2,260",
+7-18,241,7-34,2025,As Suwaiq,Average daily visits - Weekdays,avg_daily_visits,4,4,
+7-18,241,7-34,2025,Al Mazyunah,Average daily visits - Weekdays,avg_daily_visits,320,320,
+7-18,241,7-34,2025,Samail,Average daily visits - Weekdays,avg_daily_visits,745,745,
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Average daily visits - Weekdays,avg_daily_visits,272,272,
+7-18,241,7-34,2025,Sinaw,Average daily visits - Weekdays,avg_daily_visits,778,778,
+7-18,241,7-34,2025,Bahla,Average daily visits - Weekdays,avg_daily_visits,135,135,
+7-18,241,7-34,2025,All wilayat hospitals,Average daily visits - Official Holidays,avg_daily_visits,1022,"1,022",
+7-18,241,7-34,2025,As Suwaiq,Average daily visits - Official Holidays,avg_daily_visits,0,0,
+7-18,241,7-34,2025,Al Mazyunah,Average daily visits - Official Holidays,avg_daily_visits,188,188,
+7-18,241,7-34,2025,Samail,Average daily visits - Official Holidays,avg_daily_visits,286,286,
+7-18,241,7-34,2025,Jaalan Bani Bu Ali,Average daily visits - Official Holidays,avg_daily_visits,149,149,
+7-18,241,7-34,2025,Sinaw,Average daily visits - Official Holidays,avg_daily_visits,281,281,
+7-18,241,7-34,2025,Bahla,Average daily visits - Official Holidays,avg_daily_visits,141,141,

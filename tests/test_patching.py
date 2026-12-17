@@ -41,3 +41,24 @@ def test_validate_rejects_dangling_transition():
 
 def test_disabled_module_is_valid():
     validate_module(disabled_module("x.json", "reason"))
+
+
+def test_normal_durations_get_a_lower_bound():
+    """A normally distributed duration cannot be drawn below zero (a procedure ending before it starts)."""
+    from omansynth.build.patching import bound_durations
+    module = {"states": {
+        "Wide": {"type": "Procedure", "unit": "minutes",
+                 "distribution": {"kind": "GAUSSIAN", "parameters": {"mean": 62.4, "standardDeviation": 28.0}}},
+        "Narrow": {"type": "Delay", "unit": "days",
+                   "distribution": {"kind": "GAUSSIAN", "parameters": {"mean": 100, "standardDeviation": 5}}},
+        "Bounded": {"type": "Delay", "unit": "hours",
+                    "distribution": {"kind": "GAUSSIAN", "parameters": {"mean": 3, "standardDeviation": 2, "min": 1}}},
+        "Score": {"type": "Observation", "unit": "{T-score}",
+                  "distribution": {"kind": "GAUSSIAN", "parameters": {"mean": -1, "standardDeviation": 1}}},
+        "Flat": {"type": "Delay", "unit": "days",
+                 "distribution": {"kind": "UNIFORM", "parameters": {"low": 1, "high": 3}}}}}
+    assert bound_durations(module) == ["Wide"]
+    assert module["states"]["Wide"]["distribution"]["parameters"]["min"] == 15.6
+    assert "min" not in module["states"]["Narrow"]["distribution"]["parameters"]
+    assert module["states"]["Bounded"]["distribution"]["parameters"]["min"] == 1
+    assert bound_durations(module) == []

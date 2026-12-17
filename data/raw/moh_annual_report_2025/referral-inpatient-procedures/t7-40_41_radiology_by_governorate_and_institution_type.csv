@@ -1,0 +1,157 @@
+table_no,pdf_page,report_page,year,coverage,dimension,unit,measure,value
+7-40,282,7-75,2025,MOH,governorate,Muscat,procedures_per_1000_population,347
+7-40,282,7-75,2025,MOH,governorate,Muscat,pct_of_national_total,24.8
+7-40,282,7-75,2025,MOH,governorate,Muscat,total_procedures,531718
+7-40,282,7-75,2025,MOH,governorate,Muscat,others,67411
+7-40,282,7-75,2025,MOH,governorate,Muscat,operation_theatre_and_mobile,55958
+7-40,282,7-75,2025,MOH,governorate,Muscat,ultrasonographic,57787
+7-40,282,7-75,2025,MOH,governorate,Muscat,special_non_contrast,65178
+7-40,282,7-75,2025,MOH,governorate,Muscat,special_contrast,36427
+7-40,282,7-75,2025,MOH,governorate,Muscat,plain_xray,248957
+7-40,282,7-75,2025,MOH,governorate,Dhofar,procedures_per_1000_population,393
+7-40,282,7-75,2025,MOH,governorate,Dhofar,pct_of_national_total,9.8
+7-40,282,7-75,2025,MOH,governorate,Dhofar,total_procedures,209534
+7-40,282,7-75,2025,MOH,governorate,Dhofar,others,12235
+7-40,282,7-75,2025,MOH,governorate,Dhofar,operation_theatre_and_mobile,15477
+7-40,282,7-75,2025,MOH,governorate,Dhofar,ultrasonographic,19464
+7-40,282,7-75,2025,MOH,governorate,Dhofar,special_non_contrast,17460
+7-40,282,7-75,2025,MOH,governorate,Dhofar,special_contrast,7090
+7-40,282,7-75,2025,MOH,governorate,Dhofar,plain_xray,137808
+7-40,282,7-75,2025,MOH,governorate,Musandam,procedures_per_1000_population,463
+7-40,282,7-75,2025,MOH,governorate,Musandam,pct_of_national_total,1.2
+7-40,282,7-75,2025,MOH,governorate,Musandam,total_procedures,25960
+7-40,282,7-75,2025,MOH,governorate,Musandam,others,1264
+7-40,282,7-75,2025,MOH,governorate,Musandam,operation_theatre_and_mobile,0
+7-40,282,7-75,2025,MOH,governorate,Musandam,ultrasonographic,5403
+7-40,282,7-75,2025,MOH,governorate,Musandam,special_non_contrast,995
+7-40,282,7-75,2025,MOH,governorate,Musandam,special_contrast,205
+7-40,282,7-75,2025,MOH,governorate,Musandam,plain_xray,18093
+7-40,282,7-75,2025,MOH,governorate,Al Buraymi,procedures_per_1000_population,450
+7-40,282,7-75,2025,MOH,governorate,Al Buraymi,pct_of_national_total,2.8
+7-40,282,7-75,2025,MOH,governorate,Al Buraymi,total_procedures,60905
+7-40,282,7-75,2025,MOH,governorate,Al Buraymi,others,8714
+7-40,282,7-75,2025,MOH,governorate,Al Buraymi,operation_theatre_and_mobile,2207
+7-40,282,7-75,2025,MOH,governorate,Al Buraymi,ultrasonographic,7416
+7-40,282,7-75,2025,MOH,governorate,Al Buraymi,special_non_contrast,5556
+7-40,282,7-75,2025,MOH,governorate,Al Buraymi,special_contrast,1326
+7-40,282,7-75,2025,MOH,governorate,Al Buraymi,plain_xray,35686
+7-40,282,7-75,2025,MOH,governorate,Ad Dakhliyah,procedures_per_1000_population,520
+7-40,282,7-75,2025,MOH,governorate,Ad Dakhliyah,pct_of_national_total,13.8
+7-40,282,7-75,2025,MOH,governorate,Ad Dakhliyah,total_procedures,296355
+7-40,282,7-75,2025,MOH,governorate,Ad Dakhliyah,others,40163
+7-40,282,7-75,2025,MOH,governorate,Ad Dakhliyah,operation_theatre_and_mobile,11668
+7-40,282,7-75,2025,MOH,governorate,Ad Dakhliyah,ultrasonographic,31207
+7-40,282,7-75,2025,MOH,governorate,Ad Dakhliyah,special_non_contrast,12724
+7-40,282,7-75,2025,MOH,governorate,Ad Dakhliyah,special_contrast,4181
+7-40,282,7-75,2025,MOH,governorate,Ad Dakhliyah,plain_xray,196412
+7-40,282,7-75,2025,MOH,governorate,North Al Batinah,procedures_per_1000_population,400
+7-40,282,7-75,2025,MOH,governorate,North Al Batinah,pct_of_national_total,17.5
+7-40,282,7-75,2025,MOH,governorate,North Al Batinah,total_procedures,375828
+7-40,282,7-75,2025,MOH,governorate,North Al Batinah,others,45804
+7-40,282,7-75,2025,MOH,governorate,North Al Batinah,operation_theatre_and_mobile,1961
+7-40,282,7-75,2025,MOH,governorate,North Al Batinah,ultrasonographic,41665
+7-40,282,7-75,2025,MOH,governorate,North Al Batinah,special_non_contrast,22043
+7-40,282,7-75,2025,MOH,governorate,North Al Batinah,special_contrast,6600
+7-40,282,7-75,2025,MOH,governorate,North Al Batinah,plain_xray,257755
+7-40,282,7-75,2025,MOH,governorate,South Al Batinah,procedures_per_1000_population,339
+7-40,282,7-75,2025,MOH,governorate,South Al Batinah,pct_of_national_total,9.3
+7-40,282,7-75,2025,MOH,governorate,South Al Batinah,total_procedures,198835
+7-40,282,7-75,2025,MOH,governorate,South Al Batinah,others,32483
+7-40,282,7-75,2025,MOH,governorate,South Al Batinah,operation_theatre_and_mobile,6197
+7-40,282,7-75,2025,MOH,governorate,South Al Batinah,ultrasonographic,20215
+7-40,282,7-75,2025,MOH,governorate,South Al Batinah,special_non_contrast,9104
+7-40,282,7-75,2025,MOH,governorate,South Al Batinah,special_contrast,2501
+7-40,282,7-75,2025,MOH,governorate,South Al Batinah,plain_xray,128335
+7-40,282,7-75,2025,MOH,governorate,South Ash Sharqiyah,procedures_per_1000_population,438
+7-40,282,7-75,2025,MOH,governorate,South Ash Sharqiyah,pct_of_national_total,7.6
+7-40,282,7-75,2025,MOH,governorate,South Ash Sharqiyah,total_procedures,164061
+7-40,282,7-75,2025,MOH,governorate,South Ash Sharqiyah,others,10946
+7-40,282,7-75,2025,MOH,governorate,South Ash Sharqiyah,operation_theatre_and_mobile,4403
+7-40,282,7-75,2025,MOH,governorate,South Ash Sharqiyah,ultrasonographic,16682
+7-40,282,7-75,2025,MOH,governorate,South Ash Sharqiyah,special_non_contrast,13392
+7-40,282,7-75,2025,MOH,governorate,South Ash Sharqiyah,special_contrast,3472
+7-40,282,7-75,2025,MOH,governorate,South Ash Sharqiyah,plain_xray,115166
+7-40,282,7-75,2025,MOH,governorate,North Ash Sharqiyah,procedures_per_1000_population,501
+7-40,282,7-75,2025,MOH,governorate,North Ash Sharqiyah,pct_of_national_total,7.5
+7-40,282,7-75,2025,MOH,governorate,North Ash Sharqiyah,total_procedures,160715
+7-40,282,7-75,2025,MOH,governorate,North Ash Sharqiyah,others,9615
+7-40,282,7-75,2025,MOH,governorate,North Ash Sharqiyah,operation_theatre_and_mobile,4764
+7-40,282,7-75,2025,MOH,governorate,North Ash Sharqiyah,ultrasonographic,25993
+7-40,282,7-75,2025,MOH,governorate,North Ash Sharqiyah,special_non_contrast,9363
+7-40,282,7-75,2025,MOH,governorate,North Ash Sharqiyah,special_contrast,2262
+7-40,282,7-75,2025,MOH,governorate,North Ash Sharqiyah,plain_xray,108718
+7-40,282,7-75,2025,MOH,governorate,Ad Dhahirah,procedures_per_1000_population,413
+7-40,282,7-75,2025,MOH,governorate,Ad Dhahirah,pct_of_national_total,4.8
+7-40,282,7-75,2025,MOH,governorate,Ad Dhahirah,total_procedures,101912
+7-40,282,7-75,2025,MOH,governorate,Ad Dhahirah,others,8850
+7-40,282,7-75,2025,MOH,governorate,Ad Dhahirah,operation_theatre_and_mobile,1923
+7-40,282,7-75,2025,MOH,governorate,Ad Dhahirah,ultrasonographic,14662
+7-40,282,7-75,2025,MOH,governorate,Ad Dhahirah,special_non_contrast,9187
+7-40,282,7-75,2025,MOH,governorate,Ad Dhahirah,special_contrast,1787
+7-40,282,7-75,2025,MOH,governorate,Ad Dhahirah,plain_xray,65503
+7-40,282,7-75,2025,MOH,governorate,Al Wusta,procedures_per_1000_population,305
+7-40,282,7-75,2025,MOH,governorate,Al Wusta,pct_of_national_total,0.9
+7-40,282,7-75,2025,MOH,governorate,Al Wusta,total_procedures,19525
+7-40,282,7-75,2025,MOH,governorate,Al Wusta,others,713
+7-40,282,7-75,2025,MOH,governorate,Al Wusta,operation_theatre_and_mobile,60
+7-40,282,7-75,2025,MOH,governorate,Al Wusta,ultrasonographic,2058
+7-40,282,7-75,2025,MOH,governorate,Al Wusta,special_non_contrast,1010
+7-40,282,7-75,2025,MOH,governorate,Al Wusta,special_contrast,49
+7-40,282,7-75,2025,MOH,governorate,Al Wusta,plain_xray,15635
+7-40,282,7-75,2025,MOH,governorate,National Total,procedures_per_1000_population,400
+7-40,282,7-75,2025,MOH,governorate,National Total,pct_of_national_total,100
+7-40,282,7-75,2025,MOH,governorate,National Total,total_procedures,2145348
+7-40,282,7-75,2025,MOH,governorate,National Total,others,238198
+7-40,282,7-75,2025,MOH,governorate,National Total,operation_theatre_and_mobile,104618
+7-40,282,7-75,2025,MOH,governorate,National Total,ultrasonographic,242552
+7-40,282,7-75,2025,MOH,governorate,National Total,special_non_contrast,166012
+7-40,282,7-75,2025,MOH,governorate,National Total,special_contrast,65900
+7-40,282,7-75,2025,MOH,governorate,National Total,plain_xray,1328068
+7-41,284,7-77,2025,MOH,institution_type,Governorates Hospitals,pct_of_total,58.6
+7-41,284,7-77,2025,MOH,institution_type,Governorates Hospitals,total_procedures,1256240
+7-41,284,7-77,2025,MOH,institution_type,Governorates Hospitals,others,111999
+7-41,284,7-77,2025,MOH,institution_type,Governorates Hospitals,operation_theatre_and_mobile,101520
+7-41,284,7-77,2025,MOH,institution_type,Governorates Hospitals,ultrasonographic,178713
+7-41,284,7-77,2025,MOH,institution_type,Governorates Hospitals,special_non_contrast,153959
+7-41,284,7-77,2025,MOH,institution_type,Governorates Hospitals,special_contrast,64785
+7-41,284,7-77,2025,MOH,institution_type,Governorates Hospitals,plain_xray,645264
+7-41,284,7-77,2025,MOH,institution_type,Wilayat Hospitals,pct_of_total,7.1
+7-41,284,7-77,2025,MOH,institution_type,Wilayat Hospitals,total_procedures,152050
+7-41,284,7-77,2025,MOH,institution_type,Wilayat Hospitals,others,5716
+7-41,284,7-77,2025,MOH,institution_type,Wilayat Hospitals,operation_theatre_and_mobile,2275
+7-41,284,7-77,2025,MOH,institution_type,Wilayat Hospitals,ultrasonographic,23414
+7-41,284,7-77,2025,MOH,institution_type,Wilayat Hospitals,special_non_contrast,5457
+7-41,284,7-77,2025,MOH,institution_type,Wilayat Hospitals,special_contrast,1088
+7-41,284,7-77,2025,MOH,institution_type,Wilayat Hospitals,plain_xray,114100
+7-41,284,7-77,2025,MOH,institution_type,Local Hospitals,pct_of_total,6.7
+7-41,284,7-77,2025,MOH,institution_type,Local Hospitals,total_procedures,143668
+7-41,284,7-77,2025,MOH,institution_type,Local Hospitals,others,17084
+7-41,284,7-77,2025,MOH,institution_type,Local Hospitals,operation_theatre_and_mobile,823
+7-41,284,7-77,2025,MOH,institution_type,Local Hospitals,ultrasonographic,2389
+7-41,284,7-77,2025,MOH,institution_type,Local Hospitals,special_non_contrast,489
+7-41,284,7-77,2025,MOH,institution_type,Local Hospitals,special_contrast,27
+7-41,284,7-77,2025,MOH,institution_type,Local Hospitals,plain_xray,122856
+7-41,284,7-77,2025,MOH,institution_type,Extended Health Centres,pct_of_total,19.7
+7-41,284,7-77,2025,MOH,institution_type,Extended Health Centres,total_procedures,421736
+7-41,284,7-77,2025,MOH,institution_type,Extended Health Centres,others,80826
+7-41,284,7-77,2025,MOH,institution_type,Extended Health Centres,operation_theatre_and_mobile,0
+7-41,284,7-77,2025,MOH,institution_type,Extended Health Centres,ultrasonographic,38036
+7-41,284,7-77,2025,MOH,institution_type,Extended Health Centres,special_non_contrast,4319
+7-41,284,7-77,2025,MOH,institution_type,Extended Health Centres,special_contrast,0
+7-41,284,7-77,2025,MOH,institution_type,Extended Health Centres,plain_xray,298555
+7-41,284,7-77,2025,MOH,institution_type,Health Centres,pct_of_total,8.0
+7-41,284,7-77,2025,MOH,institution_type,Health Centres,total_procedures,171654
+7-41,284,7-77,2025,MOH,institution_type,Health Centres,others,22573
+7-41,284,7-77,2025,MOH,institution_type,Health Centres,operation_theatre_and_mobile,0
+7-41,284,7-77,2025,MOH,institution_type,Health Centres,ultrasonographic,0
+7-41,284,7-77,2025,MOH,institution_type,Health Centres,special_non_contrast,1788
+7-41,284,7-77,2025,MOH,institution_type,Health Centres,special_contrast,0
+7-41,284,7-77,2025,MOH,institution_type,Health Centres,plain_xray,147293
+7-41,284,7-77,2025,MOH,institution_type,Total,pct_of_total,100
+7-41,284,7-77,2025,MOH,institution_type,Total,total_procedures,2145348
+7-41,284,7-77,2025,MOH,institution_type,Total,others,238198
+7-41,284,7-77,2025,MOH,institution_type,Total,operation_theatre_and_mobile,104618
+7-41,284,7-77,2025,MOH,institution_type,Total,ultrasonographic,242552
+7-41,284,7-77,2025,MOH,institution_type,Total,special_non_contrast,166012
+7-41,284,7-77,2025,MOH,institution_type,Total,special_contrast,65900
+7-41,284,7-77,2025,MOH,institution_type,Total,plain_xray,1328068

@@ -1,0 +1,76 @@
+table_no,table_title,pdf_page,report_page,year,provider_scope,nationality_scope,row_group,row_label,column,value,unit,note
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2021,National Cancer Registry (all providers),Omani only,,Frequency,2021,2318,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2020,National Cancer Registry (all providers),Omani only,,Frequency,2020,2109,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2019,National Cancer Registry (all providers),Omani only,,Frequency,2019,2271,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2018,National Cancer Registry (all providers),Omani only,,Frequency,2018,2071,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2017,National Cancer Registry (all providers),Omani only,,Frequency,2017,1995,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2016,National Cancer Registry (all providers),Omani only,,Frequency,2016,1947,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2015,National Cancer Registry (all providers),Omani only,,Frequency,2015,1758,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2014,National Cancer Registry (all providers),Omani only,,Frequency,2014,1564,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2013,National Cancer Registry (all providers),Omani only,,Frequency,2013,1445,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2012,National Cancer Registry (all providers),Omani only,,Frequency,2012,1320,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2011,National Cancer Registry (all providers),Omani only,,Frequency,2011,1357,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2010,National Cancer Registry (all providers),Omani only,,Frequency,2010,1070,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2009,National Cancer Registry (all providers),Omani only,,Frequency,2009,1029,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2008,National Cancer Registry (all providers),Omani only,,Frequency,2008,967,count,
+8-51,"Updated cancer cases over the years 2007-2021 (Omani), based on the 2021 report",401,8-102,2007,National Cancer Registry (all providers),Omani only,,Frequency,2007,939,count,
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Breast,Frequency,408,count,rank 1
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Breast,Percentage,16.75,percent,rank 1
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Thyroid,Frequency,262,count,rank 2
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Thyroid,Percentage,11.25,percent,rank 2
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Colorectal,Frequency,214,count,rank 3
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Colorectal,Percentage,10.2,percent,rank 3
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Non-Hodgkin lymphoma,Frequency,145,count,rank 4
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Non-Hodgkin lymphoma,Percentage,5.55,percent,rank 4
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Leukaemia,Frequency,124,count,rank 5
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Leukaemia,Percentage,5.41,percent,rank 5
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,"Brain, nervous system",Frequency,124,count,rank 6
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,"Brain, nervous system",Percentage,4.45,percent,rank 6
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Liver,Frequency,91,count,rank 7
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Liver,Percentage,4.36,percent,rank 7
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Stomach,Frequency,86,count,rank 8
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Stomach,Percentage,3.93,percent,rank 8
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Prostate,Frequency,77,count,rank 9
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Prostate,Percentage,3.64,percent,rank 9
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Head and Neck,Frequency,74,count,rank 10
+8-52,Ten Most Common Cancers among Omanis (Males & Females) 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Both sexes,Head and Neck,Percentage,3.26,percent,rank 10
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Colorectal,Frequency,121,count,rank 1
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Colorectal,Percentage,12.17,percent,rank 1
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Non-Hodgkin lymphoma,Frequency,79,count,rank 2
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Non-Hodgkin lymphoma,Percentage,7.95,percent,rank 2
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Prostate,Frequency,77,count,rank 3
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Prostate,Percentage,7.75,percent,rank 3
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Thyroid,Frequency,66,count,rank 4
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Thyroid,Percentage,6.64,percent,rank 4
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Leukemia,Frequency,65,count,rank 5
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Leukemia,Percentage,6.54,percent,rank 5
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Liver,Frequency,60,count,rank 6
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Liver,Percentage,6.04,percent,rank 6
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,"Brain, nervous system",Frequency,60,count,rank 7
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,"Brain, nervous system",Percentage,6.04,percent,rank 7
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Stomach,Frequency,48,count,rank 8
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Stomach,Percentage,4.83,percent,rank 8
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Head and neck,Frequency,47,count,rank 9
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Head and neck,Percentage,4.73,percent,rank 9
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Bladder,Frequency,46,count,rank 10
+8-53,Ten Most Common Cancer among Omani Male 2021,402,8-103,2021,National Cancer Registry (all providers),Omani only,Male,Bladder,Percentage,4.63,percent,rank 10
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Breast,Frequency,393,count,rank 1
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Breast,Percentage,29.68,percent,rank 1
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Thyroid,Frequency,196,count,rank 2
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Thyroid,Percentage,14.8,percent,rank 2
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Colorectal,Frequency,93,count,rank 3
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Colorectal,Percentage,7.02,percent,rank 3
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Non-Hodgkin lymphoma,Frequency,66,count,rank 4
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Non-Hodgkin lymphoma,Percentage,4.98,percent,rank 4
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,"Brain, nervous system",Frequency,64,count,rank 5
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,"Brain, nervous system",Percentage,4.83,percent,rank 5
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Leukaemia,Frequency,59,count,rank 6
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Leukaemia,Percentage,4.46,percent,rank 6
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Uterus,Frequency,47,count,rank 7
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Uterus,Percentage,3.55,percent,rank 7
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Ovary,Frequency,43,count,rank 8
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Ovary,Percentage,3.25,percent,rank 8
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Cervix uteri,Frequency,41,count,rank 9
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Cervix uteri,Percentage,3.1,percent,rank 9
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Stomach,Frequency,38,count,rank 10
+8-54,Ten Most Common Cancers among Omani Females 2021,403,8-104,2021,National Cancer Registry (all providers),Omani only,Female,Stomach,Percentage,2.87,percent,rank 10

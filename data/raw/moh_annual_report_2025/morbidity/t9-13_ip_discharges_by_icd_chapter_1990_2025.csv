@@ -1,0 +1,267 @@
+table_no,pdf_page,report_page,year,sex,icd10_chapter,disease_group,row_type,measure,value
+9-13,450,9-25,2025,Male,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,4028
+9-13,450,9-25,2025,Female,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,3358
+9-13,450,9-25,2025,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,7386
+9-13,450,9-25,2024,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,7386
+9-13,450,9-25,2023,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,8220
+9-13,450,9-25,2022,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,10440
+9-13,450,9-25,2021,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,17901
+9-13,450,9-25,2020,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,11723
+9-13,450,9-25,2015,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,13440
+9-13,450,9-25,2010,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,16939
+9-13,450,9-25,2005,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,12902
+9-13,450,9-25,2000,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,17928
+9-13,450,9-25,1995,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,16914
+9-13,450,9-25,1990,Both,I,Certain Infectious and Parasitic Diseases,icd_chapter,discharges_incl_deaths_count,20651
+9-13,450,9-25,2025,Male,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,2258
+9-13,450,9-25,2025,Female,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,3494
+9-13,450,9-25,2025,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,5752
+9-13,450,9-25,2024,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,5752
+9-13,450,9-25,2023,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,7181
+9-13,450,9-25,2022,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,6545
+9-13,450,9-25,2021,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,6106
+9-13,450,9-25,2020,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,4342
+9-13,450,9-25,2015,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,5015
+9-13,450,9-25,2010,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,3351
+9-13,450,9-25,2005,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,3382
+9-13,450,9-25,2000,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,2915
+9-13,450,9-25,1995,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,2220
+9-13,450,9-25,1990,Both,II,Neoplasm,icd_chapter,discharges_incl_deaths_count,2110
+9-13,450,9-25,2025,Male,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,13680
+9-13,450,9-25,2025,Female,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,7513
+9-13,450,9-25,2025,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,21193
+9-13,450,9-25,2024,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,21193
+9-13,450,9-25,2023,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,18842
+9-13,450,9-25,2022,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,16782
+9-13,450,9-25,2021,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,15557
+9-13,450,9-25,2020,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,13306
+9-13,450,9-25,2015,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,10472
+9-13,450,9-25,2010,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,7125
+9-13,450,9-25,2005,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,5223
+9-13,450,9-25,2000,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,5229
+9-13,450,9-25,1995,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,4050
+9-13,450,9-25,1990,Both,III,Disease of Blood & Blood Forming Organs,icd_chapter,discharges_incl_deaths_count,3832
+9-13,450,9-25,2025,Male,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,3186
+9-13,450,9-25,2025,Female,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,4079
+9-13,450,9-25,2025,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,7265
+9-13,450,9-25,2024,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,7265
+9-13,450,9-25,2023,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,6487
+9-13,450,9-25,2022,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,6092
+9-13,450,9-25,2021,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,5622
+9-13,450,9-25,2020,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,4171
+9-13,450,9-25,2015,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,6282
+9-13,450,9-25,2010,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,6199
+9-13,450,9-25,2005,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,5600
+9-13,450,9-25,2000,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,5018
+9-13,450,9-25,1995,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,4898
+9-13,450,9-25,1990,Both,IV,"Endocrine, Nutritional, Metabolic & Immunity Disorders & Certain Disorders Involving the Immune Mechanism",icd_chapter,discharges_incl_deaths_count,3026
+9-13,450,9-25,2025,Male,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,1350
+9-13,450,9-25,2025,Female,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,637
+9-13,450,9-25,2025,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,1987
+9-13,450,9-25,2024,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,1987
+9-13,450,9-25,2023,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,2473
+9-13,450,9-25,2022,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,2545
+9-13,450,9-25,2021,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,2561
+9-13,450,9-25,2020,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,1860
+9-13,450,9-25,2015,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,2374
+9-13,450,9-25,2010,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,1581
+9-13,450,9-25,2005,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,1588
+9-13,450,9-25,2000,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,1797
+9-13,450,9-25,1995,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,1674
+9-13,450,9-25,1990,Both,V,Mental & Behavioral Disorders,icd_chapter,discharges_incl_deaths_count,1327
+9-13,450,9-25,2025,Male,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,5352
+9-13,450,9-25,2025,Female,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,5487
+9-13,450,9-25,2025,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,10839
+9-13,450,9-25,2024,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,10839
+9-13,450,9-25,2023,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,10780
+9-13,450,9-25,2022,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,9687
+9-13,450,9-25,2021,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,7254
+9-13,450,9-25,2020,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,5798
+9-13,450,9-25,2015,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,10593
+9-13,450,9-25,2010,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,9062
+9-13,450,9-25,2005,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,7838
+9-13,450,9-25,2000,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,9346
+9-13,450,9-25,1995,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,7132
+9-13,450,9-25,1990,Both,VI-VIII,Diseases of the Nervous System & Sense Organs,icd_chapter,discharges_incl_deaths_count,5877
+9-13,450,9-25,2025,Male,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,11181
+9-13,450,9-25,2025,Female,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,7342
+9-13,450,9-25,2025,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,18523
+9-13,450,9-25,2024,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,18523
+9-13,450,9-25,2023,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,17811
+9-13,450,9-25,2022,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,17043
+9-13,450,9-25,2021,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,14829
+9-13,450,9-25,2020,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,12672
+9-13,450,9-25,2015,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,17922
+9-13,450,9-25,2010,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,15671
+9-13,450,9-25,2005,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,15024
+9-13,450,9-25,2000,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,14954
+9-13,450,9-25,1995,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,13804
+9-13,450,9-25,1990,Both,IX,Diseases of the Circulatory System,icd_chapter,discharges_incl_deaths_count,9439
+9-13,450,9-25,2025,Male,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,19696
+9-13,450,9-25,2025,Female,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,17889
+9-13,450,9-25,2025,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,37585
+9-13,450,9-25,2024,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,37585
+9-13,450,9-25,2023,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,34770
+9-13,450,9-25,2022,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,32215
+9-13,450,9-25,2021,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,20965
+9-13,450,9-25,2020,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,15643
+9-13,450,9-25,2015,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,43452
+9-13,450,9-25,2010,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,35039
+9-13,450,9-25,2005,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,29191
+9-13,450,9-25,2000,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,34038
+9-13,450,9-25,1995,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,34245
+9-13,450,9-25,1990,Both,X,Diseases of the Respiratory System,icd_chapter,discharges_incl_deaths_count,23137
+9-13,450,9-25,2025,Male,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,9164
+9-13,450,9-25,2025,Female,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,8326
+9-13,450,9-25,2025,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,17490
+9-13,450,9-25,2024,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,17490
+9-13,450,9-25,2023,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,18194
+9-13,450,9-25,2022,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,17100
+9-13,450,9-25,2021,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,13469
+9-13,450,9-25,2020,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,10797
+9-13,450,9-25,2015,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,18174
+9-13,450,9-25,2010,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,13655
+9-13,450,9-25,2005,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,13244
+9-13,450,9-25,2000,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,20868
+9-13,450,9-25,1995,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,13722
+9-13,450,9-25,1990,Both,XI,Diseases of the Digestive System,icd_chapter,discharges_incl_deaths_count,9764
+9-13,450,9-25,2025,Male,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,2073
+9-13,450,9-25,2025,Female,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,1696
+9-13,450,9-25,2025,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,3769
+9-13,450,9-25,2024,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,3769
+9-13,450,9-25,2023,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,3867
+9-13,450,9-25,2022,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,3672
+9-13,450,9-25,2021,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,2908
+9-13,450,9-25,2020,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,2676
+9-13,450,9-25,2015,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,4444
+9-13,450,9-25,2010,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,3727
+9-13,450,9-25,2005,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,3331
+9-13,450,9-25,2000,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,3020
+9-13,450,9-25,1995,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,4527
+9-13,450,9-25,1990,Both,XII,Diseases of the Skin & Subcutaneous Tissue,icd_chapter,discharges_incl_deaths_count,4548
+9-13,450,9-25,2025,Male,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,5223
+9-13,450,9-25,2025,Female,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,3912
+9-13,450,9-25,2025,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,9135
+9-13,450,9-25,2024,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,9135
+9-13,450,9-25,2023,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,7023
+9-13,450,9-25,2022,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,6272
+9-13,450,9-25,2021,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,4088
+9-13,450,9-25,2020,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,2901
+9-13,450,9-25,2015,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,6614
+9-13,450,9-25,2010,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,4655
+9-13,450,9-25,2005,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,4153
+9-13,450,9-25,2000,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,4105
+9-13,450,9-25,1995,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,3601
+9-13,450,9-25,1990,Both,XIII,Diseases of the Musculoskeletal System & Connective Tissues,icd_chapter,discharges_incl_deaths_count,3009
+9-13,450,9-25,2025,Male,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,6623
+9-13,450,9-25,2025,Female,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,8926
+9-13,450,9-25,2025,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,15549
+9-13,450,9-25,2024,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,15549
+9-13,450,9-25,2023,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,15002
+9-13,450,9-25,2022,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,13731
+9-13,450,9-25,2021,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,10915
+9-13,450,9-25,2020,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,8818
+9-13,450,9-25,2015,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,12447
+9-13,450,9-25,2010,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,9535
+9-13,450,9-25,2005,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,9466
+9-13,450,9-25,2000,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,11340
+9-13,450,9-25,1995,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,10893
+9-13,450,9-25,1990,Both,XIV,Diseases of the Genitourinary System,icd_chapter,discharges_incl_deaths_count,8618
+9-13,450,9-25,2025,Male,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,
+9-13,450,9-25,2025,Female,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,28105
+9-13,450,9-25,2025,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,28105
+9-13,450,9-25,2024,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,28105
+9-13,450,9-25,2023,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,29980
+9-13,450,9-25,2022,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,30448
+9-13,450,9-25,2021,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,30496
+9-13,450,9-25,2020,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,35977
+9-13,450,9-25,2015,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,41241
+9-13,450,9-25,2010,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,33814
+9-13,450,9-25,2005,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,24369
+9-13,450,9-25,2000,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,24117
+9-13,450,9-25,1995,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,20500
+9-13,450,9-25,1990,Both,XV,"Pregnancy, Child-Birth & the Puerperium",icd_chapter,discharges_incl_deaths_count,17138
+9-13,450,9-25,2025,Male,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,5398
+9-13,450,9-25,2025,Female,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,4488
+9-13,450,9-25,2025,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,9886
+9-13,450,9-25,2024,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,9886
+9-13,450,9-25,2023,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,8736
+9-13,450,9-25,2022,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,9135
+9-13,450,9-25,2021,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,9874
+9-13,450,9-25,2020,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,8049
+9-13,450,9-25,2015,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,10896
+9-13,450,9-25,2010,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,6825
+9-13,450,9-25,2005,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,5001
+9-13,450,9-25,2000,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,5595
+9-13,450,9-25,1995,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,5337
+9-13,450,9-25,1990,Both,XVI,Certain Conditions Originating in the Perinatal Period,icd_chapter,discharges_incl_deaths_count,3797
+9-13,450,9-25,2025,Male,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,3008
+9-13,450,9-25,2025,Female,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,1805
+9-13,450,9-25,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,4813
+9-13,450,9-25,2024,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,4813
+9-13,450,9-25,2023,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,4995
+9-13,450,9-25,2022,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,4894
+9-13,450,9-25,2021,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,3736
+9-13,450,9-25,2020,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,2778
+9-13,450,9-25,2015,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,4798
+9-13,450,9-25,2010,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,3495
+9-13,450,9-25,2005,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,2654
+9-13,450,9-25,2000,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,2775
+9-13,450,9-25,1995,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,1946
+9-13,450,9-25,1990,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",icd_chapter,discharges_incl_deaths_count,1574
+9-13,450,9-25,2025,Male,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,12000
+9-13,450,9-25,2025,Female,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,11341
+9-13,450,9-25,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,23341
+9-13,450,9-25,2024,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,23341
+9-13,450,9-25,2023,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,22390
+9-13,450,9-25,2022,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,21187
+9-13,450,9-25,2021,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,16507
+9-13,450,9-25,2020,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,13886
+9-13,450,9-25,2015,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,28819
+9-13,450,9-25,2010,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,16778
+9-13,450,9-25,2005,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,11783
+9-13,450,9-25,2000,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,10160
+9-13,450,9-25,1995,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,13039
+9-13,450,9-25,1990,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",icd_chapter,discharges_incl_deaths_count,8392
+9-13,450,9-25,2025,Male,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,8949
+9-13,450,9-25,2025,Female,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,4193
+9-13,450,9-25,2025,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,13142
+9-13,450,9-25,2024,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,13142
+9-13,450,9-25,2023,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,12557
+9-13,450,9-25,2022,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,12617
+9-13,450,9-25,2021,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,9179
+9-13,450,9-25,2020,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,9157
+9-13,450,9-25,2015,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,14531
+9-13,450,9-25,2010,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,19936
+9-13,450,9-25,2005,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,17835
+9-13,450,9-25,2000,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,19168
+9-13,450,9-25,1995,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,19959
+9-13,450,9-25,1990,Both,"XIX (printed ""IX"")","Injuries, Poisoning & Certain other Consequences of External Causes",icd_chapter,discharges_incl_deaths_count,14165
+9-13,450,9-25,2025,Male,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,18368
+9-13,450,9-25,2025,Female,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,18776
+9-13,450,9-25,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,37144
+9-13,450,9-25,2024,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,38281
+9-13,450,9-25,2023,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,30197
+9-13,450,9-25,2022,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,29900
+9-13,450,9-25,2021,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,25391
+9-13,450,9-25,2020,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,19318
+9-13,450,9-25,2015,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,26470
+9-13,450,9-25,2010,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,21727
+9-13,450,9-25,2005,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,14715
+9-13,450,9-25,2000,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,8010
+9-13,450,9-25,1995,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,3387
+9-13,450,9-25,1990,Both,XXI,Factors Influencing Health Status & Contact with Health Services,icd_chapter,discharges_incl_deaths_count,1851
+9-13,450,9-25,2025,Male,,Total Discharges#,total,discharges_incl_deaths_count,131537
+9-13,450,9-25,2025,Female,,Total Discharges#,total,discharges_incl_deaths_count,182266
+9-13,450,9-25,2025,Both,,Total Discharges#,total,discharges_incl_deaths_count,313803
+9-13,450,9-25,2024,Both,,Total Discharges#,total,discharges_incl_deaths_count,306320
+9-13,450,9-25,2023,Both,,Total Discharges#,total,discharges_incl_deaths_count,302198
+9-13,450,9-25,2022,Both,,Total Discharges#,total,discharges_incl_deaths_count,294619
+9-13,450,9-25,2021,Both,,Total Discharges#,total,discharges_incl_deaths_count,267902
+9-13,450,9-25,2020,Both,,Total Discharges#,total,discharges_incl_deaths_count,256612
+9-13,450,9-25,2015,Both,,Total Discharges#,total,discharges_incl_deaths_count,326467
+9-13,450,9-25,2010,Both,,Total Discharges#,total,discharges_incl_deaths_count,267996
+9-13,450,9-25,2005,Both,,Total Discharges#,total,discharges_incl_deaths_count,219849
+9-13,450,9-25,2000,Both,,Total Discharges#,total,discharges_incl_deaths_count,225868
+9-13,450,9-25,1995,Both,,Total Discharges#,total,discharges_incl_deaths_count,220846
+9-13,450,9-25,1990,Both,,Total Discharges#,total,discharges_incl_deaths_count,183201

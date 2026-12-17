@@ -1,0 +1,853 @@
+table_no,pdf_page,report_page,year,coverage,governorate,hospital_or_total,row_type,hospital_level_inferred,measure,value
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,day_care_beds,71
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,day_care_patients,17961
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,bed_turnover_rate,62
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,turnover_interval_days,2
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,mean_length_of_stay_days,4.5
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,total_patient_days,211673
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,bed_occupancy_pct,74.1
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,avg_inpatients_per_day,554
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,discharges_total,46675
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,discharges_female,28065
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,discharges_male,18610
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Royal Hospital,hospital,Tertiary Care,bed_capacity,748
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,day_care_beds,46
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,day_care_patients,10568
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,bed_turnover_rate,44
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,turnover_interval_days,2.9
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,mean_length_of_stay_days,5.1
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,total_patient_days,112350
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,bed_occupancy_pct,65.7
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,avg_inpatients_per_day,329
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,discharges_total,21924
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,discharges_female,13402
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,discharges_male,8522
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Khawlah Hospital,hospital,Tertiary Care,bed_capacity,501
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,day_care_beds,12
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,day_care_patients,2052
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,bed_turnover_rate,63
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,turnover_interval_days,2.4
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,mean_length_of_stay_days,2.8
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,total_patient_days,27732
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,bed_occupancy_pct,58.7
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,avg_inpatients_per_day,92
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,discharges_total,9960
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,discharges_female,4874
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,discharges_male,5086
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),An Nahdah Hospital,hospital,Tertiary Care,bed_capacity,157
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,day_care_beds,
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,day_care_patients,
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,bed_turnover_rate,8
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,turnover_interval_days,17.4
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,mean_length_of_stay_days,43.3
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,total_patient_days,62062
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,bed_occupancy_pct,63.1
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,avg_inpatients_per_day,117
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,discharges_total,1433
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,discharges_female,432
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,discharges_male,1001
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Al Masarra Hospital,hospital,Tertiary Care,bed_capacity,185
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,day_care_beds,
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,day_care_patients,
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,bed_turnover_rate,2
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,turnover_interval_days,134.2
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,mean_length_of_stay_days,13.9
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,total_patient_days,5596
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,bed_occupancy_pct,12.8
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,avg_inpatients_per_day,22
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,discharges_total,403
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,discharges_female,1
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,discharges_male,402
+7-25,256,7-49,2025,MOH,Muscat (national tertiary hospitals printed above the Muscat Governorate heading),Muscat Taafi Center,hospital,Tertiary Care,bed_capacity,170
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,bed_turnover_rate,5
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,turnover_interval_days,54.2
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,mean_length_of_stay_days,17.4
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,total_patient_days,2146
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,bed_occupancy_pct,23.9
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,avg_inpatients_per_day,6
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,discharges_total,123
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,discharges_female,47
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,discharges_male,76
+7-25,256,7-49,2025,MOH,Muscat Governorate,Ar Rahma Hospital,hospital,Local,bed_capacity,24
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,bed_turnover_rate,26
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,turnover_interval_days,10.1
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,mean_length_of_stay_days,3.2
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,total_patient_days,2631
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,bed_occupancy_pct,27.3
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,avg_inpatients_per_day,8
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,discharges_total,818
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,discharges_female,433
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,discharges_male,385
+7-25,256,7-49,2025,MOH,Muscat Governorate,Qurayyat Hospital,hospital,Local,bed_capacity,31
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,day_care_beds,0
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,day_care_patients,0
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,bed_turnover_rate,17
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,turnover_interval_days,15.8
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,mean_length_of_stay_days,5.1
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,total_patient_days,4777
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,bed_occupancy_pct,25.8
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,avg_inpatients_per_day,14
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,discharges_total,941
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,discharges_female,480
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,discharges_male,461
+7-25,256,7-49,2025,MOH,Muscat Governorate,Total,governorate_total,,bed_capacity,55
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,day_care_beds,17
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,day_care_patients,5300
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,bed_turnover_rate,52
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,turnover_interval_days,2.4
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,mean_length_of_stay_days,4.5
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,total_patient_days,121104
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,bed_occupancy_pct,65.6
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,avg_inpatients_per_day,338
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,discharges_total,26835
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,discharges_female,15922
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,discharges_male,10913
+7-25,256,7-49,2025,MOH,Dhofar Governorate,As Sultan Qaboos Hospital,hospital,Regional Referral,bed_capacity,515
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,bed_turnover_rate,11
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,turnover_interval_days,30.7
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,mean_length_of_stay_days,2.1
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,total_patient_days,326
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,bed_occupancy_pct,8.8
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,avg_inpatients_per_day,1
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,discharges_total,152
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,discharges_female,81
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,discharges_male,71
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Madinat Al Haq Hospital,hospital,Local,bed_capacity,14
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,bed_turnover_rate,13
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,turnover_interval_days,24.1
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,mean_length_of_stay_days,2.3
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,total_patient_days,556
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,bed_occupancy_pct,11.2
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,avg_inpatients_per_day,2
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,discharges_total,242
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,discharges_female,116
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,discharges_male,126
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Sadh Hospital,hospital,Local,bed_capacity,18
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,bed_turnover_rate,8
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,turnover_interval_days,43.9
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,mean_length_of_stay_days,4.1
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,total_patient_days,548
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,bed_occupancy_pct,9.8
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,avg_inpatients_per_day,2
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,discharges_total,135
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,discharges_female,74
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,discharges_male,61
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Rakhyut Hospital,hospital,Local,bed_capacity,18
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,bed_turnover_rate,6
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,turnover_interval_days,60.6
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,mean_length_of_stay_days,2.5
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,total_patient_days,187
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,bed_occupancy_pct,5.5
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,avg_inpatients_per_day,1
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,discharges_total,74
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,discharges_female,39
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,discharges_male,35
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Tawi Atayr Hospital,hospital,Local,bed_capacity,13
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,bed_turnover_rate,23
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,turnover_interval_days,12.3
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,mean_length_of_stay_days,2.8
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,total_patient_days,1605
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,bed_occupancy_pct,23.7
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,avg_inpatients_per_day,6
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,discharges_total,568
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,discharges_female,330
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,discharges_male,238
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Taqah Hospital,hospital,Local,bed_capacity,25
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,bed_turnover_rate,24
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,turnover_interval_days,10.8
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,mean_length_of_stay_days,3.7
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,total_patient_days,1733
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,bed_occupancy_pct,29.7
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,avg_inpatients_per_day,6
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,discharges_total,474
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,discharges_female,229
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,discharges_male,245
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Mirbat Hospital,hospital,Local,bed_capacity,20
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,bed_turnover_rate,7
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,turnover_interval_days,49.0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,mean_length_of_stay_days,2.3
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,total_patient_days,262
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,bed_occupancy_pct,6.0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,avg_inpatients_per_day,1
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,discharges_total,112
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,discharges_female,58
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,discharges_male,54
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Shalim Hospital,hospital,Local,bed_capacity,16
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,day_care_beds,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,day_care_patients,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,bed_turnover_rate,31
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,turnover_interval_days,8.5
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,mean_length_of_stay_days,2.4
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,total_patient_days,2664
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,bed_occupancy_pct,27.2
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,avg_inpatients_per_day,10
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,discharges_total,1126
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,discharges_female,594
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,discharges_male,532
+7-25,256,7-49,2025,MOH,Dhofar Governorate,AL MAZYUNAH HOSPITAL,hospital,Wilayat,bed_capacity,36
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,bed_turnover_rate,15
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,turnover_interval_days,16.1
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,mean_length_of_stay_days,19.1
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,total_patient_days,554
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,bed_occupancy_pct,36.2
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,avg_inpatients_per_day,1
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,discharges_total,29
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,discharges_female,27
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,discharges_male,2
+7-25,256,7-49,2025,MOH,Dhofar Governorate,THUMRAYT HOSPITAL,hospital,Local,bed_capacity,2
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,bed_turnover_rate,0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,turnover_interval_days,0.0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,mean_length_of_stay_days,0.0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,total_patient_days,0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,bed_occupancy_pct,0.0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,avg_inpatients_per_day,0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,discharges_total,0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,discharges_female,0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,discharges_male,0
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Muqshin Hospital,hospital,Local,bed_capacity,8
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,day_care_beds,17
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,day_care_patients,5300
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,bed_turnover_rate,43
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,turnover_interval_days,3.9
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,mean_length_of_stay_days,4.4
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,total_patient_days,129539
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,bed_occupancy_pct,53.5
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,avg_inpatients_per_day,367
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,discharges_total,29747
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,discharges_female,17470
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,discharges_male,12277
+7-25,256,7-49,2025,MOH,Dhofar Governorate,Total,governorate_total,,bed_capacity,685
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,day_care_beds,0
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,day_care_patients,145
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,bed_turnover_rate,27
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,turnover_interval_days,10.2
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,mean_length_of_stay_days,2.7
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,total_patient_days,7543
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,bed_occupancy_pct,24.4
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,avg_inpatients_per_day,25
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,discharges_total,2758
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,discharges_female,1346
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,discharges_male,1412
+7-25,256,7-49,2025,MOH,Musandam Governorate,Khasab Hospital,hospital,Regional Referral,bed_capacity,102
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,bed_turnover_rate,11
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,turnover_interval_days,29.5
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,mean_length_of_stay_days,1.7
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,total_patient_days,800
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,bed_occupancy_pct,7.4
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,avg_inpatients_per_day,3
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,discharges_total,459
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,discharges_female,179
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,discharges_male,280
+7-25,256,7-49,2025,MOH,Musandam Governorate,Daba Hospital,hospital,Local,bed_capacity,40
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,bed_turnover_rate,5
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,turnover_interval_days,72.2
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,mean_length_of_stay_days,1.8
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,total_patient_days,143
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,bed_occupancy_pct,3.6
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,avg_inpatients_per_day,1
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,discharges_total,78
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,discharges_female,35
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,discharges_male,43
+7-25,256,7-49,2025,MOH,Musandam Governorate,Bukha Hospital,hospital,Local,bed_capacity,16
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,day_care_beds,0
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,day_care_patients,145
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,bed_turnover_rate,21
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,turnover_interval_days,14.4
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,mean_length_of_stay_days,2.6
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,total_patient_days,8486
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,bed_occupancy_pct,18.0
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,avg_inpatients_per_day,28
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,discharges_total,3295
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,discharges_female,1560
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,discharges_male,1735
+7-25,256,7-49,2025,MOH,Musandam Governorate,Total,governorate_total,,bed_capacity,158
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,day_care_beds,3
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,day_care_patients,2821
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,bed_turnover_rate,56
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,turnover_interval_days,3.6
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,mean_length_of_stay_days,2.7
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,total_patient_days,21374
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,bed_occupancy_pct,45.2
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,avg_inpatients_per_day,65
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,discharges_total,8034
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,discharges_female,4676
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,discharges_male,3358
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Al Buraymi Hospital,hospital,Regional Referral,bed_capacity,144
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,day_care_beds,
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,day_care_patients,
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,bed_turnover_rate,0
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,turnover_interval_days,0.0
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,mean_length_of_stay_days,0.0
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,total_patient_days,0
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,bed_occupancy_pct,0.0
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,avg_inpatients_per_day,0
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,discharges_total,0
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,discharges_female,0
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,discharges_male,0
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Wadi Jizzi Hospital,hospital,Local,bed_capacity,6
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,day_care_beds,3
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,day_care_patients,2821
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,bed_turnover_rate,54
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,turnover_interval_days,3.9
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,mean_length_of_stay_days,2.7
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,total_patient_days,21374
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,bed_occupancy_pct,43.4
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,avg_inpatients_per_day,65
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,discharges_total,8034
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,discharges_female,4676
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,discharges_male,3358
+7-25,256,7-49,2025,MOH,Al Buraymi Governorate,Total,governorate_total,,bed_capacity,150
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,day_care_beds,20
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,day_care_patients,3488
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,bed_turnover_rate,72
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,turnover_interval_days,2.4
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,mean_length_of_stay_days,3.0
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,total_patient_days,79455
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,bed_occupancy_pct,53.4
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,avg_inpatients_per_day,196
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,discharges_total,26580
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,discharges_female,15569
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,discharges_male,11011
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Nizwa Hospital,hospital,Regional Referral,bed_capacity,368
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,day_care_beds,
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,day_care_patients,
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,bed_turnover_rate,55
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,turnover_interval_days,4.4
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,mean_length_of_stay_days,2.0
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,total_patient_days,10383
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,bed_occupancy_pct,33.5
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,avg_inpatients_per_day,31
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,discharges_total,5147
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,discharges_female,3324
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,discharges_male,1823
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Samail Hospital,hospital,Wilayat,bed_capacity,93
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,day_care_beds,
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,day_care_patients,323
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,bed_turnover_rate,73
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,turnover_interval_days,2.5
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,mean_length_of_stay_days,1.9
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,total_patient_days,8024
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,bed_occupancy_pct,50.3
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,avg_inpatients_per_day,29
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,discharges_total,4216
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,discharges_female,2377
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,discharges_male,1839
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Bahla Hospital,hospital,Wilayat,bed_capacity,58
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,bed_turnover_rate,108
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,turnover_interval_days,1.0
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,mean_length_of_stay_days,1.6
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,total_patient_days,5289
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,bed_occupancy_pct,70.9
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,avg_inpatients_per_day,21
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,discharges_total,3230
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,discharges_female,1697
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,discharges_male,1533
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Adam Hospital,hospital,Local,bed_capacity,30
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,bed_turnover_rate,71
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,turnover_interval_days,2.1
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,mean_length_of_stay_days,2.2
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,total_patient_days,3848
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,bed_occupancy_pct,58.5
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,avg_inpatients_per_day,15
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,discharges_total,1787
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,discharges_female,1195
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,discharges_male,592
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Izki Hospital,hospital,Local,bed_capacity,25
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,bed_turnover_rate,15
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,turnover_interval_days,22.1
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,mean_length_of_stay_days,2.0
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,total_patient_days,726
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,bed_occupancy_pct,11.3
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,avg_inpatients_per_day,3
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,discharges_total,367
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,discharges_female,196
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,discharges_male,171
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Al Jabal Al Akhdar Hospital,hospital,Local,bed_capacity,25
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,day_care_beds,20
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,day_care_patients,3811
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,bed_turnover_rate,69
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,turnover_interval_days,2.7
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,mean_length_of_stay_days,2.6
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,total_patient_days,107725
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,bed_occupancy_pct,49.3
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,avg_inpatients_per_day,295
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,discharges_total,41327
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,discharges_female,24358
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,discharges_male,16969
+7-25,257,7-50,2025,MOH,Ad Dakhliyah Governorate,Total,governorate_total,,bed_capacity,599
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,day_care_beds,32
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,day_care_patients,16056
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,bed_turnover_rate,79
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,turnover_interval_days,1.1
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,mean_length_of_stay_days,3.6
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,total_patient_days,133192
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,bed_occupancy_pct,77.3
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,avg_inpatients_per_day,362
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,discharges_total,37016
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,discharges_female,23153
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,discharges_male,13863
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Sohar Hospital,hospital,Regional Referral,bed_capacity,469
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,day_care_beds,
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,day_care_patients,
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,bed_turnover_rate,39
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,turnover_interval_days,7.5
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,mean_length_of_stay_days,1.8
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,total_patient_days,3822
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,bed_occupancy_pct,20.5
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,avg_inpatients_per_day,11
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,discharges_total,2131
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,discharges_female,1555
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,discharges_male,576
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Saham Hospital,hospital,Wilayat,bed_capacity,55
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,bed_turnover_rate,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,turnover_interval_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,mean_length_of_stay_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,total_patient_days,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,bed_occupancy_pct,0.0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,avg_inpatients_per_day,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,discharges_total,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,discharges_female,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,discharges_male,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Al Hawasinah Hospital,hospital,Local,bed_capacity,9
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,bed_turnover_rate,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,turnover_interval_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,mean_length_of_stay_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,total_patient_days,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,bed_occupancy_pct,0.0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,avg_inpatients_per_day,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,discharges_total,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,discharges_female,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,discharges_male,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi As Sarami Hospital,hospital,Local,bed_capacity,9
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,bed_turnover_rate,13
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,turnover_interval_days,25.1
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,mean_length_of_stay_days,2.0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,total_patient_days,448
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,bed_occupancy_pct,13.2
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,avg_inpatients_per_day,2
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,discharges_total,227
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,discharges_female,102
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,discharges_male,125
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Wadi Hibi Hospital,hospital,Local,bed_capacity,18
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,day_care_beds,
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,day_care_patients,
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,bed_turnover_rate,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,turnover_interval_days,-1.8
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,mean_length_of_stay_days,1.0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,total_patient_days,46
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,bed_occupancy_pct,0.0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,avg_inpatients_per_day,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,discharges_total,46
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,discharges_female,44
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,discharges_male,2
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,As Suwaiq Hospital,hospital,Wilayat,bed_capacity,0
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,day_care_beds,32
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,day_care_patients,16056
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,bed_turnover_rate,70
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,turnover_interval_days,1.7
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,mean_length_of_stay_days,3.5
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,total_patient_days,137508
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,bed_occupancy_pct,67.2
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,avg_inpatients_per_day,376
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,discharges_total,39420
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,discharges_female,24810
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,discharges_male,14564
+7-25,257,7-50,2025,MOH,Al Batinah North Governorate,Total,governorate_total,,bed_capacity,560
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,day_care_beds,11
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,day_care_patients,1973
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,bed_turnover_rate,107
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,turnover_interval_days,0.6
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,mean_length_of_stay_days,2.6
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,total_patient_days,60439
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,bed_occupancy_pct,82.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,avg_inpatients_per_day,178
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,discharges_total,23120
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,discharges_female,14352
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,discharges_male,8768
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Al Rustaq Hospital,hospital,Regional Referral,bed_capacity,217
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,bed_turnover_rate,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,turnover_interval_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,mean_length_of_stay_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,total_patient_days,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,bed_occupancy_pct,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,avg_inpatients_per_day,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,discharges_total,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,discharges_female,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,discharges_male,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Ghafir Hospital,hospital,Local,bed_capacity,6
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,bed_turnover_rate,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,turnover_interval_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,mean_length_of_stay_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,total_patient_days,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,bed_occupancy_pct,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,avg_inpatients_per_day,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,discharges_total,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,discharges_female,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,discharges_male,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Bani Kharus Hospital,hospital,Local,bed_capacity,17
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,bed_turnover_rate,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,turnover_interval_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,mean_length_of_stay_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,total_patient_days,14
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,bed_occupancy_pct,0.7
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,avg_inpatients_per_day,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,discharges_total,1
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,discharges_female,1
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,discharges_male,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Mistal Hospital,hospital,Local,bed_capacity,6
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,bed_turnover_rate,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,turnover_interval_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,mean_length_of_stay_days,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,total_patient_days,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,bed_occupancy_pct,0.0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,avg_inpatients_per_day,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,discharges_total,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,discharges_female,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,discharges_male,0
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Wadi Al Haymli Hospital,hospital,Local,bed_capacity,10
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,day_care_beds,11
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,day_care_patients,1973
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,bed_turnover_rate,90
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,turnover_interval_days,1.2
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,mean_length_of_stay_days,2.6
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,total_patient_days,60453
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,bed_occupancy_pct,69.6
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,avg_inpatients_per_day,178
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,discharges_total,23121
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,discharges_female,14353
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,discharges_male,8768
+7-25,257,7-50,2025,MOH,Al Batinah South Governorate,Total,governorate_total,,bed_capacity,256
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,day_care_beds,24
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,day_care_patients,2959
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,bed_turnover_rate,62
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,turnover_interval_days,2.2
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,mean_length_of_stay_days,3.1
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,total_patient_days,35121
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,bed_occupancy_pct,62.6
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,avg_inpatients_per_day,115
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,discharges_total,11341
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,discharges_female,7714
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,discharges_male,3627
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Sur Hospital,hospital,Regional Referral,bed_capacity,184
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,day_care_beds,
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,day_care_patients,
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,bed_turnover_rate,104
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,turnover_interval_days,0.5
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,mean_length_of_stay_days,2.6
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,total_patient_days,23827
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,bed_occupancy_pct,84.3
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,avg_inpatients_per_day,75
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,discharges_total,9281
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,discharges_female,5105
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,discharges_male,4176
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Ali Hospital,hospital,Wilayat,bed_capacity,89
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,bed_turnover_rate,78
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,turnover_interval_days,1.9
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,mean_length_of_stay_days,2.2
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,total_patient_days,6858
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,bed_occupancy_pct,60.5
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,avg_inpatients_per_day,25
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,discharges_total,3178
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,discharges_female,1903
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,discharges_male,1275
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Jaalan Bani Bu Hasan Hospital,hospital,Local,bed_capacity,41
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,day_care_beds,
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,day_care_patients,
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,bed_turnover_rate,32
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,turnover_interval_days,7.9
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,mean_length_of_stay_days,2.6
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,total_patient_days,3344
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,bed_occupancy_pct,30.3
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,avg_inpatients_per_day,12
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,discharges_total,1284
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,discharges_female,706
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,discharges_male,578
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Masirah Hospital,hospital,Local,bed_capacity,40
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,day_care_beds,24
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,day_care_patients,2959
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,bed_turnover_rate,71
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,turnover_interval_days,1.8
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,mean_length_of_stay_days,2.8
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,total_patient_days,69150
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,bed_occupancy_pct,64.2
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,avg_inpatients_per_day,227
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,discharges_total,25084
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,discharges_female,15428
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,discharges_male,9656
+7-25,257,7-50,2025,MOH,Ash Sharqiyah South Governorate,Total,governorate_total,,bed_capacity,354
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,day_care_beds,0
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,day_care_patients,859
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,bed_turnover_rate,131
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,turnover_interval_days,0.5
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,mean_length_of_stay_days,2.2
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,total_patient_days,53834
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,bed_occupancy_pct,80.6
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,avg_inpatients_per_day,153
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,discharges_total,24972
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,discharges_female,10321
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,discharges_male,14651
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Ibra Hospital,hospital,Regional Referral,bed_capacity,190
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,day_care_beds,
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,day_care_patients,
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,bed_turnover_rate,87
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,turnover_interval_days,1.4
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,mean_length_of_stay_days,2.0
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,total_patient_days,15313
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,bed_occupancy_pct,65.8
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,avg_inpatients_per_day,59
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,discharges_total,7721
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,discharges_female,4663
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,discharges_male,3058
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Sinaw Hospital,hospital,Wilayat,bed_capacity,89
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,day_care_beds,
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,day_care_patients,
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,bed_turnover_rate,71
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,turnover_interval_days,3.0
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,mean_length_of_stay_days,1.4
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,total_patient_days,2634
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,bed_occupancy_pct,42.7
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,avg_inpatients_per_day,11
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,discharges_total,1840
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,discharges_female,973
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,discharges_male,867
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Dima Wa Al Taiyyin Hospital,hospital,Local,bed_capacity,26
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,day_care_beds,
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,day_care_patients,
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,bed_turnover_rate,34
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,turnover_interval_days,8.3
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,mean_length_of_stay_days,2.7
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,total_patient_days,2157
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,bed_occupancy_pct,23.2
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,avg_inpatients_per_day,6
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,discharges_total,806
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,discharges_female,448
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,discharges_male,358
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Bidiyah Hospital,hospital,Local,bed_capacity,24
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,day_care_beds,
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,day_care_patients,
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,bed_turnover_rate,28
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,turnover_interval_days,10.5
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,mean_length_of_stay_days,1.9
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,total_patient_days,1249
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,bed_occupancy_pct,19.7
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,avg_inpatients_per_day,5
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,discharges_total,668
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,discharges_female,338
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,discharges_male,330
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Samad Ash Shaan Hospital,hospital,Local,bed_capacity,24
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,day_care_beds,
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,day_care_patients,
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,bed_turnover_rate,16
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,turnover_interval_days,20.4
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,mean_length_of_stay_days,1.2
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,total_patient_days,333
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,bed_occupancy_pct,8.7
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,avg_inpatients_per_day,1
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,discharges_total,277
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,discharges_female,142
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,discharges_male,135
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Wadi Bani Khalid Hospital,hospital,Local,bed_capacity,17
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,day_care_beds,0
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,day_care_patients,859
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,bed_turnover_rate,98
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,turnover_interval_days,1.4
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,mean_length_of_stay_days,2.1
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,total_patient_days,75520
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,bed_occupancy_pct,63.4
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,avg_inpatients_per_day,235
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,discharges_total,36284
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,discharges_female,16885
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,discharges_male,19399
+7-25,258,7-51,2025,MOH,Ash Sharqiyah North Governorate,Total,governorate_total,,bed_capacity,370
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,day_care_beds,12
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,day_care_patients,3126
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,bed_turnover_rate,76
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,turnover_interval_days,2.1
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,mean_length_of_stay_days,2.7
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,total_patient_days,50396
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,bed_occupancy_pct,56.0
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,avg_inpatients_per_day,140
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,discharges_total,18991
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,discharges_female,11315
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,discharges_male,7676
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Ibri Hospital,hospital,Regional Referral,bed_capacity,249
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,day_care_beds,
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,day_care_patients,
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,bed_turnover_rate,37
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,turnover_interval_days,7.6
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,mean_length_of_stay_days,2.9
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,total_patient_days,1256
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,bed_occupancy_pct,23.7
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,avg_inpatients_per_day,3
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,discharges_total,440
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,discharges_female,260
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,discharges_male,180
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Yanqul Hospital,hospital,Local,bed_capacity,12
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,day_care_beds,12
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,day_care_patients,3126
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,bed_turnover_rate,74
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,turnover_interval_days,2.2
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,mean_length_of_stay_days,2.7
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,total_patient_days,51652
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,bed_occupancy_pct,54.5
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,avg_inpatients_per_day,142
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,discharges_total,19431
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,discharges_female,11575
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,discharges_male,7856
+7-25,258,7-51,2025,MOH,Adh Dhahirah Governorate,Total,governorate_total,,bed_capacity,261
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,day_care_beds,0
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,day_care_patients,2
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,bed_turnover_rate,54
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,turnover_interval_days,3.3
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,mean_length_of_stay_days,2.6
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,total_patient_days,5647
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,bed_occupancy_pct,51.5
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,avg_inpatients_per_day,21
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,discharges_total,2148
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,discharges_female,948
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,discharges_male,1200
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Hayma Hospital,hospital,Regional Referral,bed_capacity,40
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,day_care_beds,
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,day_care_patients,
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,bed_turnover_rate,84
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,turnover_interval_days,1.6
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,mean_length_of_stay_days,1.9
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,total_patient_days,2717
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,bed_occupancy_pct,63.4
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,avg_inpatients_per_day,11
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,discharges_total,1436
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,discharges_female,741
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,discharges_male,695
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Ad Duqm Hospital,hospital,Local,bed_capacity,17
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,day_care_beds,
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,day_care_patients,
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,bed_turnover_rate,82
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,turnover_interval_days,1.0
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,mean_length_of_stay_days,2.5
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,total_patient_days,4716
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,bed_occupancy_pct,76.8
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,avg_inpatients_per_day,18
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,discharges_total,1892
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,discharges_female,944
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,discharges_male,948
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,Al Jazer,hospital,Local,bed_capacity,23
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,day_care_beds,0
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,day_care_patients,2
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,bed_turnover_rate,68
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,turnover_interval_days,2.1
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,mean_length_of_stay_days,2.4
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,total_patient_days,13080
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,bed_occupancy_pct,61.3
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,avg_inpatients_per_day,49
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,discharges_total,5476
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,discharges_female,2633
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,discharges_male,2843
+7-25,258,7-51,2025,MOH,Al Wusta Governorate,"Total (printed as ""Regional Total"")",governorate_total,,bed_capacity,80
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,day_care_beds,129
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,day_care_patients,30581
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,bed_turnover_rate,46
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,turnover_interval_days,2.2
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,mean_length_of_stay_days,5.2
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,total_patient_days,419413
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,bed_occupancy_pct,70.1
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,avg_inpatients_per_day,1115
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,discharges_total,80395
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,discharges_female,46774
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,discharges_male,33621
+7-25,258,7-51,2025,MOH,,Tertiary Care Hospitals,level_total,,bed_capacity,1761
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,day_care_beds,119
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,day_care_patients,36729
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,bed_turnover_rate,73
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,turnover_interval_days,1.8
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,mean_length_of_stay_days,3.1
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,total_patient_days,568105
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,bed_occupancy_pct,64.3
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,avg_inpatients_per_day,1593
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,discharges_total,181795
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,discharges_female,105316
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,discharges_male,76479
+7-25,258,7-51,2025,MOH,,Regional Referral Hospital,level_total,,bed_capacity,2478
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,day_care_beds,
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,day_care_patients,323
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,bed_turnover_rate,71
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,turnover_interval_days,2.1
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,mean_length_of_stay_days,2.2
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,total_patient_days,64079
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,bed_occupancy_pct,56.1
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,avg_inpatients_per_day,215
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,discharges_total,29668
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,discharges_female,17662
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,discharges_male,12006
+7-25,258,7-51,2025,MOH,,Wilayat Hospital,level_total,,bed_capacity,420
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,day_care_beds,
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,day_care_patients,
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,bed_turnover_rate,33
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,turnover_interval_days,8.6
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,mean_length_of_stay_days,2.3
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,total_patient_days,47080
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,bed_occupancy_pct,25.7
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,avg_inpatients_per_day,169
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,discharges_total,20697
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,discharges_female,11294
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,discharges_male,9403
+7-25,258,7-51,2025,MOH,,Local Hospital,level_total,,bed_capacity,630
+7-25,258,7-51,2025,MOH,,National,national_total,,day_care_beds,248
+7-25,258,7-51,2025,MOH,,National,national_total,,day_care_patients,67633
+7-25,258,7-51,2025,MOH,,National,national_total,,bed_turnover_rate,59
+7-25,258,7-51,2025,MOH,,National,national_total,,turnover_interval_days,2.4
+7-25,258,7-51,2025,MOH,,National,national_total,,mean_length_of_stay_days,3.5
+7-25,258,7-51,2025,MOH,,National,national_total,,total_patient_days,1098677
+7-25,258,7-51,2025,MOH,,National,national_total,,bed_occupancy_pct,60.5
+7-25,258,7-51,2025,MOH,,National,national_total,,avg_inpatients_per_day,3092
+7-25,258,7-51,2025,MOH,,National,national_total,,discharges_total,312555
+7-25,258,7-51,2025,MOH,,National,national_total,,discharges_female,181046
+7-25,258,7-51,2025,MOH,,National,national_total,,discharges_male,131509
+7-25,258,7-51,2025,MOH,,National,national_total,,bed_capacity,5289

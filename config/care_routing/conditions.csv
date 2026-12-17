@@ -1,0 +1,445 @@
+code,display,service,phc_management,chronic,category,note
+1003755004,Allergy to Hevea brasiliensis latex protein (finding),general_medicine,mostly,false,disease,"No allergy/immunology service in vocabulary; alt dermatology. Lifelong status, no ongoing care team."
+102263004,Eggs (edible) (substance),general_medicine,mostly,false,other,Allergen substance used as food-allergy encounter reason; no allergy/immunology service in vocabulary; mostly paediatric (auto-routed).
+103697008,Patient referral for dental care (procedure),dental,always,false,other,Referral code used as encounter reason.
+10509002,Acute bronchitis (disorder),gp,always,false,disease,
+108631000119101,History of autologous bone marrow transplant (situation),haematology,specialist,true,procedure_status,
+10939881000119105,Unhealthy alcohol drinking behavior (finding),addiction,mostly,false,risk_or_screening_finding,AUDIT-C screening finding; brief intervention in PHC; alt psychiatry/gp.
+109570002,Primary dental caries (disorder),dental,always,false,dental,
+109838007,Overlapping malignant neoplasm of colon (disorder),oncology,specialist,true,disease,
+109989006,Multiple myeloma (disorder),haematology,specialist,true,disease,"Alt oncology; chosen haematology (plasma-cell neoplasm, BMT pathway)."
+110030002,Concussion injury of brain (disorder),emergency,specialist,false,injury,Module uses this code for the generic and severe concussion ED visit; alt neurosurgery.
+110359009,Intellectual disability (disorder),psychiatry,shared,true,disease,Emitted by cerebral_palsy; alt paediatrics (developmental) / neurology.
+111287006,Tricuspid valve regurgitation (disorder),cardiology,specialist,true,disease,
+1121000119107,Chronic neck pain (finding),orthopaedics,mostly,true,symptom,Alt physiotherapy / gp; no pain clinic in vocabulary.
+11218009,Infection caused by Pseudomonas aeruginosa (disorder),pulmonology,specialist,false,disease,CF airway infection; alt infectious_disease.
+1149222004,Overdose (disorder),emergency,specialist,false,injury,Opioid overdose (poisoning); alt addiction for follow-up.
+11625007,Torus mandibularis (disorder),dental,always,false,dental,Pre-denture finding; alt maxillofacial if surgically reduced.
+1163220007,Pressure injury stage II (disorder),plastic_surgery,mostly,false,disease,Stage II is nurse/GP wound care; alt general_surgery.
+118599009,Hodgkin's disease (disorder),oncology,specialist,true,disease,Alt haematology.
+118601006,Non-Hodgkin's lymphoma (clinical) (disorder),oncology,specialist,true,disease,Alt haematology.
+119481000119105,History of aortic valve repair (situation),cardiology,specialist,true,procedure_status,Follow-up owner cardiology; alt cardiothoracic_surgery.
+120991000119102,History of undergoing in utero procedure while a fetus (situation),neurosurgery,specialist,false,procedure_status,Fetal myelomeningocele repair history (spina_bifida); alt paediatric_surgery / none.
+1231000119100,History of aortic valve replacement (situation),cardiology,specialist,true,procedure_status,Follow-up owner cardiology; alt cardiothoracic_surgery.
+124171000119105,Chronic intractable migraine without aura (disorder),neurology,specialist,true,disease,
+1255252008,Resorption of alveolar process due to dental trauma (disorder),dental,mostly,false,dental,Denture/prosthodontic pathway; alt maxillofacial.
+125601008,Injury of knee (disorder),orthopaedics,specialist,false,injury,Module follows with orthopaedic admission and knee surgery.
+125605004,Fracture of bone (disorder),orthopaedics,specialist,false,injury,
+127013003,Disorder of kidney due to diabetes mellitus (disorder),nephrology,shared,true,disease,Alt diabetes_endocrine.
+127040003,Sickle cell-hemoglobin SS disease (disorder),haematology,specialist,true,disease,
+127294003,Traumatic or nontraumatic brain injury (disorder),neurosurgery,specialist,true,injury,Module uses it for permanent brain damage after severe concussion; alt neurology for long-term follow-up.
+128188000,Cerebral palsy (disorder),neurology,specialist,true,disease,Adult owner; under-13s auto-routed to paediatrics.
+128302006,Chronic hepatitis C (disorder),gastroenterology,specialist,true,disease,Hepatology; alt infectious_disease.
+128613002,Seizure disorder (disorder),neurology,shared,true,disease,
+1290882004,History of seizure (situation),neurology,shared,false,procedure_status,History status preceding epilepsy diagnosis.
+129574000,Postoperative myocardial infarction (disorder),cardiology,specialist,true,disease,Acute post-cardiac-surgery event; chronic=true for long-term secondary prevention; alt cardiothoracic_surgery.
+129721000119106,Acute renal failure on dialysis (disorder),nephrology,specialist,false,disease,Alt dialysis.
+132281000119108,Acute deep venous thrombosis (disorder),general_medicine,specialist,false,disease,Alt haematology / vascular_surgery.
+13746004,Bipolar disorder (disorder),psychiatry,specialist,true,disease,
+13920009,Hepatic encephalopathy,gastroenterology,specialist,false,disease,Episodic complication of cirrhosis (the chronic condition).
+14760008,Constipation (finding),gp,always,false,symptom,In cerebral_palsy context may be long-standing; alt gastroenterology.
+1501000119109,Proliferative diabetic retinopathy due to type II diabetes mellitus,ophthalmology,specialist,true,disease,
+152621000119105,History of allotransplantation of bone marrow (situation),haematology,specialist,true,procedure_status,
+153351000119102,History of peripheral stem cell transplant (situation),haematology,specialist,true,procedure_status,
+1551000119108,Nonproliferative diabetic retinopathy due to type II diabetes mellitus,ophthalmology,shared,true,disease,
+156073000,Complete miscarriage (disorder),obgyn,specialist,false,pregnancy,
+156370009,Psoriatic arthritis (disorder),rheumatology,specialist,true,disease,
+157141000119108,Proteinuria due to type 2 diabetes mellitus (disorder),nephrology,mostly,true,disease,Alt diabetes_endocrine (albuminuria usually handled in diabetes clinic/PHC).
+15724005,Fracture of vertebral column without spinal cord injury (disorder),orthopaedics,specialist,false,injury,Alt neurosurgery (module records neurosurgical admission).
+157265008,Dislocation of hip joint (disorder),orthopaedics,specialist,false,injury,Neuromuscular hip displacement in cerebral_palsy rather than trauma.
+15802004,Dystonia (disorder),neurology,specialist,true,disease,
+160968000,Risk activity involvement (finding),gp,always,false,risk_or_screening_finding,Substance-use screening finding; alt none.
+16114001,Fracture of ankle (disorder),orthopaedics,specialist,false,injury,
+161621004,History of upper limb amputation (situation),orthopaedics,shared,true,procedure_status,Alt physiotherapy (prosthetics/rehab) / vascular_surgery.
+161622006,History of lower limb amputation (situation),orthopaedics,shared,true,procedure_status,Diabetic amputation; alt vascular_surgery / physiotherapy.
+161665007,History of renal transplant (situation),nephrology,specialist,true,procedure_status,Post-transplant follow-up by nephrology; alt transplant.
+161679004,History of artificial joint (situation),orthopaedics,mostly,false,procedure_status,
+161744009,Past pregnancy history of miscarriage (situation),obgyn,mostly,false,procedure_status,Obstetric history; alt antenatal; category alt pregnancy.
+162573006,Suspected lung cancer (situation),pulmonology,specialist,false,risk_or_screening_finding,Diagnostic work-up; alt oncology.
+162864005,Body mass index 30+ - obesity (finding),diabetes_endocrine,always,true,disease,reviewed: managed in the primary care NCD clinic; specialist clinic only through a pathway
+16402000,Sickle cell trait (disorder),haematology,always,false,risk_or_screening_finding,"Carrier state, counselling only; alt genetics."
+171131006,Meningocele (disorder),neurosurgery,specialist,true,disease,Alt paediatric_surgery.
+1734006,Fracture of vertebral column with spinal cord injury (disorder),neurosurgery,specialist,true,injury,chronic=true for cord-injury rehabilitation although module ends the acute code; alt orthopaedics.
+183996000,Sterilization requested (situation),birth_spacing,mostly,false,other,Request handled in birth-spacing clinic; procedure by obgyn (tubal ligation) or urology (vasectomy).
+185086009,Chronic obstructive bronchitis (disorder),pulmonology,shared,true,disease,
+1871000124103,Transition from acute care to home-health care (finding),gp,always,false,other,Home-health encounter reason; assumed PHC community nursing; alt none.
+18718003,Gingival disease (disorder),dental,always,false,dental,
+190905008,Cystic fibrosis (disorder),pulmonology,specialist,true,disease,Adult owner; under-13s auto-routed to paediatrics.
+19169002,Miscarriage in first trimester (disorder),obgyn,specialist,false,pregnancy,
+192127007,Child attention deficit disorder (disorder),psychiatry,specialist,true,disease,Child psychiatry; alt paediatrics.
+195662009,Acute viral pharyngitis (disorder),gp,always,false,disease,
+195967001,Asthma (disorder),pulmonology,mostly,true,disease,
+196416002,Impacted molars (disorder),dental,specialist,false,dental,Surgical extraction in hospital dental/oral surgery; alt maxillofacial.
+197321007,Steatosis of liver (disorder),gastroenterology,mostly,true,disease,
+197927001,Recurrent urinary tract infection (disorder),urology,mostly,true,disease,Alt nephrology; chronic=true is marginal.
+198992004,Eclampsia in pregnancy (disorder),obgyn,specialist,false,pregnancy,
+19943007,Cirrhosis of liver (disorder),gastroenterology,specialist,true,disease,
+200936003,Lupus erythematosus (disorder),rheumatology,specialist,true,disease,
+201834006,"Localized, primary osteoarthritis of the hand (disorder)",orthopaedics,mostly,true,disease,Alt rheumatology / hand_surgery; orthopaedics is the MOH-listed clinic.
+203082005,Fibromyalgia (disorder),rheumatology,shared,true,disease,
+203646004,Adolescent idiopathic scoliosis (disorder),orthopaedics,specialist,true,disease,
+204949001,Renal dysplasia (disorder),nephrology,specialist,true,disease,
+206523001,Meconium ileus (disorder),paediatric_surgery,specialist,false,disease,Inherently neonatal; alt neonatal.
+213150003,Kidney transplant failure and rejection (disorder),nephrology,specialist,true,disease,Alt transplant; nephrology is the MOH-listed clinic.
+21897009,Generalized anxiety disorder (disorder),psychiatry,shared,true,disease,
+221360009,Spasticity (finding),neurology,specialist,true,symptom,Cerebral_palsy context; alt physiotherapy.
+22253000,Pain (finding),gp,always,false,symptom,Non-specific pain in cerebral_palsy; alt neurology.
+22298006,Myocardial infarction (disorder),cardiology,specialist,true,disease,Acute event; chronic=true for long-term secondary prevention.
+225444004,At risk for suicide (finding),psychiatry,specialist,false,risk_or_screening_finding,
+230265002,Familial Alzheimer's disease of early onset (disorder),neurology,specialist,true,disease,Alt psychiatry (old-age) / general_medicine.
+230690007,Cerebrovascular accident (disorder),neurology,specialist,true,disease,Acute event; chronic=true for post-stroke care; alt general_medicine.
+230745008,Hydrocephalus (disorder),neurosurgery,specialist,true,disease,
+232353008,Perennial allergic rhinitis with seasonal variation (disorder),ent,mostly,true,disease,
+233604007,Pneumonia (disorder),general_medicine,shared,false,disease,"Mild CAP treated in PHC, admissions under general medicine; alt pulmonology."
+233678006,Childhood asthma (disorder),pulmonology,mostly,true,disease,"Code persists into adulthood in the asthma module, so adult owner used; under-13s auto-routed to paediatrics."
+234466008,Acquired coagulation disorder (disorder),haematology,specialist,false,disease,COVID coagulopathy recorded on ICU admission; alt critical_care.
+235595009,Gastroesophageal reflux disease (disorder),gastroenterology,mostly,true,disease,
+235919008,Gallbladder calculus (disorder),general_surgery,specialist,false,disease,
+236077008,Protracted diarrhea (finding),gastroenterology,shared,false,symptom,Colorectal-cancer presenting symptom.
+237602007,Metabolic syndrome X (disorder),diabetes_endocrine,always,true,disease,reviewed: managed in the primary care NCD clinic; specialist clinic only through a pathway
+239720000,Tear of meniscus of knee (disorder),orthopaedics,specialist,false,injury,
+239872002,Osteoarthritis of hip (disorder),orthopaedics,mostly,true,disease,
+239873007,Osteoarthritis of knee (disorder),orthopaedics,mostly,true,disease,
+24079001,Atopic dermatitis (disorder),dermatology,mostly,true,disease,
+241929008,Acute allergic reaction (disorder),emergency,specialist,false,disease,Severe allergic reaction module (anaphylaxis-type presentation).
+246677007,Passive conjunctival congestion (finding),gp,always,false,symptom,COVID symptom; alt ophthalmology.
+24700007,Multiple sclerosis (disorder),neurology,specialist,true,disease,
+248595008,Sputum finding (finding),gp,always,false,symptom,
+249497008,Vomiting symptom (finding),gp,always,false,symptom,
+25064002,Headache (finding),gp,always,false,symptom,
+254632001,Small cell carcinoma of lung (disorder),oncology,specialist,true,disease,
+254637007,Non-small cell lung cancer (disorder),oncology,specialist,true,disease,
+254837009,Malignant neoplasm of breast (disorder),oncology,specialist,true,disease,
+256355007,Glycine max (substance),general_medicine,mostly,false,other,Allergen substance used as food-allergy encounter reason; no allergy/immunology service in vocabulary; mostly paediatric (auto-routed).
+25675004,Patient transfer to skilled nursing facility (procedure),general_medicine,specialist,false,other,"SNF transfer reason; no SNF equivalent in MOH, assumed long-stay medical care; alt physiotherapy / none."
+262521009,Traumatic injury of spinal cord and/or vertebral column (disorder),neurosurgery,specialist,false,injury,Generic acute spinal injury ED code; alt orthopaedics.
+262574004,Bullet wound (disorder),general_surgery,specialist,false,injury,Alt emergency.
+263102004,Fracture subluxation of wrist (disorder),orthopaedics,specialist,false,injury,Alt hand_surgery.
+263172003,Fracture of mandible (disorder),maxillofacial,specialist,false,injury,
+267020005,History of tubal ligation (situation),obgyn,always,false,procedure_status,No ongoing care; alt birth_spacing / none.
+267036007,Dyspnea (finding),gp,mostly,false,symptom,COVID symptom; alt pulmonology.
+267060006,Diarrhea symptom (finding),gp,always,false,symptom,
+267064002,Retention of urine (disorder),urology,shared,false,disease,Likely neurogenic bladder in cerebral_palsy.
+267102003,Sore throat (finding),gp,always,false,symptom,
+267253006,Fetus with chromosomal abnormality (disorder),obgyn,specialist,false,pregnancy,Alt genetics.
+268547008,Screening for malignant neoplasm of breast (procedure),radiology,specialist,false,risk_or_screening_finding,Screening mammography visit; alt gp (PHC breast screening) / general_surgery.
+26929004,Alzheimer's disease (disorder),neurology,shared,true,disease,Alt psychiatry (old-age) / general_medicine.
+271737000,Anemia (disorder),general_medicine,mostly,false,disease,Unspecified anaemia; alt haematology; may be chronic depending on cause.
+271825005,Respiratory distress (finding),general_medicine,specialist,false,symptom,COVID inpatient finding; alt pulmonology / critical_care.
+274531002,Abnormal findings diagnostic imaging heart+coronary circulat (finding),cardiology,specialist,false,risk_or_screening_finding,CABG referral trigger.
+275408006,Postoperative renal failure (disorder),nephrology,specialist,false,disease,
+275978004,Screening for malignant neoplasm of colon (procedure),gastroenterology,specialist,false,risk_or_screening_finding,Screening colonoscopy visit; alt general_surgery.
+278365007,Anticoagulant-induced bleeding (disorder),cardiology,specialist,false,disease,Post-valve-surgery anticoagulation complication; alt haematology / general_medicine.
+278558000,Dental filling lost (finding),dental,always,false,dental,
+278588009,Fractured dental filling (finding),dental,always,false,dental,
+278598003,Leaking dental filling (finding),dental,always,false,dental,
+278602001,Loose dental filling (finding),dental,always,false,dental,
+278860009,Chronic low back pain (finding),orthopaedics,mostly,true,symptom,Alt physiotherapy / gp; no pain clinic in vocabulary.
+27942005,Shock (disorder),cardiology,specialist,false,disease,Cardiogenic shock in CHF module; alt critical_care.
+283371005,Laceration of forearm (disorder),emergency,mostly,false,injury,Minor trauma; sutured in health centre or A&E.
+283385000,Laceration of thigh (disorder),emergency,mostly,false,injury,Minor trauma; sutured in health centre or A&E.
+283545005,Gunshot wound (disorder),general_surgery,specialist,false,injury,Alt emergency.
+284549007,Laceration of hand (disorder),emergency,mostly,false,injury,Minor trauma; alt hand_surgery if tendon/nerve involved.
+284551006,Laceration of foot (disorder),emergency,mostly,false,injury,Minor trauma; sutured in health centre or A&E.
+287182007,Attempted suicide by suffocation,psychiatry,specialist,false,injury,ED visit then psychiatric evaluation/follow-up; alt emergency.
+287185009,Attempted suicide by cutting or stabbing,psychiatry,specialist,false,injury,ED visit then psychiatric evaluation/follow-up; alt emergency.
+287191006,Suicide by suffocation,none,specialist,false,injury,Completed suicide; only an autopsy encounter (not an MOH clinical service); alt emergency.
+287193009,Suicide using firearm (event),none,specialist,false,injury,Completed suicide; only an autopsy encounter (not an MOH clinical service); alt emergency.
+288959006,Unable to swallow saliva (finding),neurology,shared,true,symptom,Drooling/dysphagia in cerebral_palsy; alt ent.
+298382003,Scoliosis deformity of spine (disorder),orthopaedics,specialist,true,disease,
+302297009,Congenital deformity of foot (disorder),orthopaedics,specialist,true,disease,
+302870006,Hypertriglyceridemia (disorder),diabetes_endocrine,always,true,disease,reviewed: managed in the primary care NCD clinic; specialist clinic only through a pathway
+307426000,Acute infective cystitis (disorder),gp,always,false,disease,
+307731004,Injury of tendon of the rotator cuff of shoulder (disorder),orthopaedics,shared,false,injury,Alt physiotherapy.
+30832001,Rupture of patellar tendon (disorder),orthopaedics,specialist,false,injury,
+312157006,Infectious mediastinitis (disorder),cardiothoracic_surgery,specialist,false,disease,Post-sternotomy complication; alt infectious_disease.
+312608009,Laceration - injury (disorder),emergency,mostly,false,injury,Minor trauma; sutured in health centre or A&E.
+314529007,Medication review due (situation),gp,always,false,other,"Medication reconciliation trigger, not a health problem; alt none."
+33737001,Fracture of rib (disorder),emergency,specialist,false,injury,No clear owning specialty for simple rib fracture; alt general_surgery / cardiothoracic_surgery / orthopaedics.
+34000006,Crohn's disease (disorder),gastroenterology,specialist,true,disease,
+34713006,Vitamin D deficiency (disorder),gp,always,false,disease,Alt diabetes_endocrine.
+359817006,Closed fracture of hip (disorder),orthopaedics,specialist,false,injury,
+35999006,Blighted ovum (disorder),obgyn,specialist,false,pregnancy,
+361055000,Misuses drugs (finding),addiction,shared,false,risk_or_screening_finding,Screening finding; alt psychiatry.
+363349007,Malignant neoplasm of stomach (disorder),oncology,specialist,true,disease,
+363354003,Malignant neoplasm of cervix uteri (disorder),oncology,specialist,true,disease,Alt obgyn (gynae-oncology).
+363406005,Malignant neoplasm of colon (disorder),oncology,specialist,true,disease,
+363418001,Malignant tumor of pancreas (disorder),oncology,specialist,true,disease,
+363443007,Malignant neoplasm of ovary (disorder),oncology,specialist,true,disease,Alt obgyn (gynae-oncology).
+363478007,Malignant neoplasm of thyroid gland (disorder),oncology,specialist,true,disease,Alt diabetes_endocrine / general_surgery.
+363518003,Malignant tumor of kidney (disorder),oncology,specialist,true,disease,Alt urology.
+367498001,Seasonal allergic rhinitis (disorder),ent,mostly,true,disease,
+368581000119106,Neuropathy due to type 2 diabetes mellitus (disorder),diabetes_endocrine,shared,true,disease,Alt neurology.
+36955009,Loss of taste (finding),gp,always,false,symptom,
+36971009,Sinusitis (disorder),gp,always,false,disease,
+370143000,Major depressive disorder (disorder),psychiatry,shared,true,disease,
+370247008,Facial laceration (disorder),emergency,mostly,false,injury,Minor trauma; alt plastic_surgery.
+3718001,Cow's milk (substance),general_medicine,mostly,false,other,Allergen substance used as food-allergy encounter reason; no allergy/immunology service in vocabulary; mostly paediatric (auto-routed).
+37320007,Loss of teeth (disorder),dental,mostly,false,dental,Denture/prosthodontic pathway.
+373587001,Chiari malformation type II (disorder),neurosurgery,specialist,true,disease,
+37796009,Migraine (disorder),neurology,mostly,true,disease,
+37849005,Congenital uterine anomaly (disorder),obgyn,specialist,false,disease,"Structural anomaly, risk factor in pregnancy module; alt fertility."
+38102005,Cholecystectomy (procedure),general_surgery,specialist,false,other,Procedure code used as encounter reason.
+384709000,Sprain (morphologic abnormality),gp,always,false,injury,Alt orthopaedics / emergency.
+386661006,Fever (finding),gp,always,false,symptom,
+389087006,Hypoxemia (disorder),general_medicine,specialist,false,disease,COVID inpatient finding; alt pulmonology / critical_care.
+389095005,Contraception care (regime/therapy),birth_spacing,always,false,other,
+396331005,Celiac disease (disorder),gastroenterology,shared,true,disease,
+398152000,Poor muscle tone (finding),neurology,shared,true,symptom,Cerebral_palsy context; alt physiotherapy / paediatrics.
+398254007,Pre-eclampsia (disorder),obgyn,specialist,false,pregnancy,
+39848009,Whiplash injury to neck (disorder),gp,always,false,injury,soft-tissue neck injury: GP + physio; alt orthopaedics/emergency (ED visit routed automatically)
+39898005,Sleep disorder (disorder),pulmonology,shared,true,disease,working diagnosis in sleep_apnea module and reason for all its follow-ups; alt ent/neurology
+399068003,Malignant tumor of prostate (disorder),oncology,specialist,true,disease,alt urology (localised disease is urology-led)
+399211009,History of myocardial infarction (situation),cardiology,shared,true,procedure_status,history-of status; secondary prevention follow-up
+399261000,History of coronary artery bypass grafting (situation),cardiology,shared,true,procedure_status,post-CABG follow-up is cardiology; alt cardiothoracic_surgery
+399326009,Malignant neoplasm of urinary bladder (disorder),urology,specialist,true,disease,"most bladder cancer is non-muscle-invasive, cystoscopic surveillance by urology; alt oncology"
+40055000,Chronic sinusitis (disorder),ent,mostly,true,disease,
+40095003,Injury of kidney (disorder),nephrology,specialist,false,disease,"acute kidney injury as COVID-19 outcome, not trauma; alt urology if read as trauma"
+401303003,Acute ST segment elevation myocardial infarction (disorder),cardiology,specialist,false,disease,
+401314000,Acute non-ST segment elevation myocardial infarction (disorder),cardiology,specialist,false,disease,
+40275004,Contact dermatitis (disorder),dermatology,referral,false,disease,usually GP-treated; alt gp/always
+403190006,Epidermal burn of skin (disorder),gp,always,false,injury,first-degree burn; alt emergency/plastic_surgery
+403191005,Partial thickness burn (disorder),plastic_surgery,shared,false,injury,"small burns dressed in PHC, deeper/larger ones go to burns unit; alt specialist"
+403192003,Full thickness burn (disorder),plastic_surgery,specialist,false,injury,
+406602003,Infection caused by Staphylococcus aureus (disorder),pulmonology,specialist,false,disease,airway infection in cystic fibrosis; alt infectious_disease
+408512008,Body mass index 40+ - severely obese (finding),diabetes_endocrine,always,true,disease,reviewed: managed in the primary care NCD clinic; specialist clinic only through a pathway
+408856003,Autistic disorder (disorder),psychiatry,specialist,true,disease,child psychiatry; alt paediatrics (developmental) - under-13s are routed to paediatrics anyway
+409089005,Febrile neutropenia (disorder),haematology,specialist,false,disease,complication of AML chemotherapy; alt oncology
+41040004,Complete trisomy 21 syndrome (disorder),genetics,shared,true,disease,"uncertain: children followed by paediatrics (automatic), adults by GP/general_medicine; genetics owns diagnosis and counselling"
+412071004,Wheat (substance),general_medicine,mostly,true,disease,food allergen substance code used as allergy record; no allergy/immunology service in vocabulary; alt dermatology/paediatrics
+414545008,Ischemic heart disease (disorder),cardiology,shared,true,disease,
+414564002,Kyphosis deformity of spine (disorder),orthopaedics,specialist,true,disease,spinal deformity in spina bifida; alt neurosurgery
+414667000,Meningomyelocele (disorder),neurosurgery,specialist,true,disease,alt paediatric_surgery/paediatrics
+417357006,Sickling disorder due to hemoglobin S (disorder),haematology,specialist,true,disease,sickle-beta thalassaemia in oman_sickle_cell
+422587007,Nausea (finding),gp,always,false,symptom,
+422968005,"Non-small cell carcinoma of lung, TNM stage 3 (disorder)",oncology,specialist,true,disease,alt pulmonology
+423121009,"Non-small cell carcinoma of lung, TNM stage 4 (disorder)",oncology,specialist,true,disease,alt pulmonology/palliative_care
+424132000,"Non-small cell carcinoma of lung, TNM stage 1 (disorder)",oncology,specialist,true,disease,alt cardiothoracic_surgery (resection)
+425048006,"Non-small cell carcinoma of lung, TNM stage 2 (disorder)",oncology,specialist,true,disease,alt cardiothoracic_surgery (resection)
+427089005,Diabetes mellitus due to cystic fibrosis (disorder),diabetes_endocrine,specialist,true,disease,
+427419006,Transformed migraine (disorder),neurology,shared,true,disease,chronic migraine
+427898007,Infection of tooth (disorder),dental,always,false,dental,
+428061005,Malignant neoplasm of brain (disorder),oncology,specialist,true,disease,alt neurosurgery (surgical phase)
+428251008,History of appendectomy (situation),general_surgery,always,false,procedure_status,"status only, no ongoing care"
+428915008,Toxoplasma gondii antibody detected (finding),infectious_disease,specialist,false,risk_or_screening_finding,HIV baseline serology
+429280009,History of amputation of foot (situation),orthopaedics,shared,true,procedure_status,diabetic amputation; alt vascular_surgery/general_surgery/physiotherapy
+431855005,Chronic kidney disease stage 1 (disorder),nephrology,mostly,true,disease,
+431856006,Chronic kidney disease stage 2 (disorder),nephrology,mostly,true,disease,
+431857002,Chronic kidney disease stage 4 (disorder),nephrology,specialist,true,disease,
+433144002,Chronic kidney disease stage 3 (disorder),nephrology,shared,true,disease,
+43724002,Chill (finding),gp,always,false,symptom,
+43878008,Streptococcal sore throat (disorder),gp,always,false,disease,ent only if recurrent
+44054006,Diabetes mellitus type 2 (disorder),diabetes_endocrine,mostly,true,disease,
+442571000124108,Tree nut (substance),general_medicine,mostly,true,disease,food allergen substance code used as allergy record; no allergy/immunology service in vocabulary; alt dermatology/paediatrics
+44301001,Suicide (event),none,specialist,false,other,"death event recorded at the module autopsy encounter, not a care service; alt psychiatry/emergency; phc_management not meaningful"
+443165006,Osteoporotic fracture of bone (disorder),orthopaedics,specialist,false,injury,
+444448004,Injury of medial collateral ligament of knee (disorder),orthopaedics,specialist,false,injury,often conservative (brace + physio) but orthopaedic-led
+444470001,Injury of anterior cruciate ligament (disorder),orthopaedics,specialist,false,injury,
+44465007,Sprain of ankle (disorder),gp,always,false,injury,minor sprain; alt orthopaedics/emergency (ED visit routed automatically)
+444814009,Viral sinusitis (disorder),gp,always,false,disease,
+446096008,Perennial allergic rhinitis (disorder),ent,mostly,true,disease,alt general_medicine (allergy)
+448417001,Sepsis caused by Staphylococcus aureus (disorder),general_medicine,specialist,false,disease,alt critical_care/infectious_disease; CF context could argue pulmonology
+448813005,Sepsis caused by Pseudomonas (disorder),general_medicine,specialist,false,disease,alt critical_care/infectious_disease; CF context could argue pulmonology
+4557003,Preinfarction syndrome (disorder),cardiology,specialist,false,disease,unstable angina
+45595009,Laparoscopic cholecystectomy (procedure),general_surgery,specialist,false,procedure_status,procedure code used as reason for post-operative check-up
+45816000,Pyelonephritis (disorder),general_medicine,shared,false,disease,"mild cases GP-treated, febrile/complicated admitted under medicine; alt urology/nephrology"
+46177005,End-stage renal disease (disorder),nephrology,specialist,true,disease,alt dialysis (the service that sees the patient most often)
+46635009,Diabetes mellitus type 1 (disorder),diabetes_endocrine,specialist,true,disease,
+46752004,Torus palatinus (disorder),dental,specialist,false,dental,pre-prosthetic surgical removal in hospital dental/oral surgery clinic; alt maxillofacial
+47200007,High risk pregnancy (finding),obgyn,specialist,false,pregnancy,
+47318007,Drug-induced neutropenia (disorder),haematology,specialist,false,disease,AML chemotherapy complication; alt oncology
+47693006,Rupture of appendix (disorder),general_surgery,specialist,false,disease,
+48333001,Burn injury (morphologic abnormality),plastic_surgery,shared,false,injury,generic burn code (severity given by sibling codes); alt emergency
+48724000,Mitral valve regurgitation (disorder),cardiology,specialist,true,disease,
+49049000,Parkinson's disease (disorder),neurology,specialist,true,disease,
+49436004,Atrial fibrillation (disorder),cardiology,shared,true,disease,
+49727002,Cough (finding),gp,always,false,symptom,
+49915006,Tricuspid valve stenosis (disorder),cardiology,specialist,true,disease,
+53827007,Excessive salivation (disorder),neurology,specialist,true,symptom,sialorrhoea in cerebral palsy; alt ent (surgical management)
+55822004,Hyperlipidemia (disorder),general_medicine,mostly,true,disease,alt diabetes_endocrine/cardiology
+56018004,Wheezing (finding),gp,always,false,symptom,alt pulmonology
+5602001,Opioid abuse,addiction,specialist,true,disease,
+56786000,Pulmonic valve stenosis (disorder),cardiology,specialist,true,disease,
+5758002,Bacteremia (finding),infectious_disease,specialist,false,disease,occurs during AML inpatient chemotherapy; alt haematology
+57676002,Joint pain,gp,always,false,symptom,
+58150001,Fracture of clavicle (disorder),orthopaedics,specialist,false,injury,
+59621000,Essential hypertension (disorder),general_medicine,mostly,true,disease,PHC referrals go to the general medicine clinic; alt cardiology
+60234000,Aortic valve regurgitation (disorder),cardiology,specialist,true,disease,
+60573004,Aortic valve stenosis (disorder),cardiology,specialist,true,disease,
+6072007,Bleeding from anus (disorder),general_surgery,shared,false,symptom,rectal bleeding work-up; alt gastroenterology (colonoscopy)
+609328004,Allergic disposition (finding),general_medicine,always,false,disease,"reviewed: a recorded disposition, not a condition under care; no allergy service in the MOH tables"
+609496007,Complication occurring during pregnancy (disorder),obgyn,specialist,false,pregnancy,
+60951000119105,Blindness due to type 2 diabetes mellitus (disorder),ophthalmology,specialist,true,disease,
+61804006,Alveolitis of jaw (disorder),dental,always,false,dental,
+61977001,Chronic type B viral hepatitis (disorder),gastroenterology,specialist,true,disease,hepatology; alt infectious_disease
+62106007,Concussion with no loss of consciousness (disorder),gp,always,false,injury,"acute assessment in A&E (automatic for emergency class), GP follow-up; alt emergency"
+62403005,Glucose-6-phosphate dehydrogenase deficiency anemia (disorder),haematology,mostly,false,disease,lifelong enzyme deficiency but no scheduled care (avoidance advice); haematology only for haemolytic crises
+62479008,Acquired immune deficiency syndrome (disorder),infectious_disease,specialist,true,disease,
+62564004,Concussion with loss of consciousness (disorder),neurosurgery,specialist,false,injury,"reviewed: loss of consciousness: neurosurgical review, not general practice"
+62718007,Dribbling from mouth (finding),neurology,specialist,true,symptom,drooling in cerebral palsy; alt ent
+64766004,Ulcerative colitis (disorder),gastroenterology,specialist,true,disease,
+64859006,Osteoporosis (disorder),general_medicine,mostly,true,disease,reviewed: general medical clinic; alt rheumatology / orthopaedics
+6525002,Dependent drug abuse (disorder),addiction,specialist,true,disease,
+65275009,Acute cholecystitis (disorder),general_surgery,specialist,false,disease,
+65363002,Otitis media (disorder),gp,always,false,disease,ent if recurrent/chronic
+65710008,Acute respiratory failure (disorder),critical_care,specialist,false,disease,alt pulmonology/general_medicine
+65959000,Homozygous beta thalassemia (disorder),haematology,specialist,true,disease,
+65966004,Fracture of forearm (disorder),orthopaedics,specialist,false,injury,
+66383009,Gingivitis (disorder),dental,always,false,dental,
+66857006,Hemoptysis (finding),pulmonology,shared,false,symptom,COVID-19 symptom; alt gp
+67782005,Acute respiratory distress syndrome (disorder),critical_care,specialist,false,disease,
+67787004,Tongue tie (disorder),dental,specialist,false,dental,frenectomy before dentures (oral surgery); alt ent/maxillofacial
+67811000119102,"Primary small cell malignant neoplasm of lung, TNM stage 1 (disorder)",oncology,specialist,true,disease,alt pulmonology
+67821000119109,"Primary small cell malignant neoplasm of lung, TNM stage 2 (disorder)",oncology,specialist,true,disease,alt pulmonology
+67831000119107,"Primary small cell malignant neoplasm of lung, TNM stage 3 (disorder)",oncology,specialist,true,disease,alt pulmonology
+67841000119103,"Primary small cell malignant neoplasm of lung, TNM stage 4 (disorder)",oncology,specialist,true,disease,alt pulmonology/palliative_care
+68235000,Nasal congestion (finding),gp,always,false,symptom,
+68496003,Polyp of colon (disorder),gastroenterology,specialist,false,disease,colonoscopic polypectomy + interval surveillance; alt general_surgery
+68566005,Urinary tract infectious disease (disorder),gp,always,false,disease,generic UTI code; only emitted by spina_bifida (neurogenic bladder) where urology would own it
+68913001,Alpha thalassemia (disorder),haematology,mostly,false,disease,"code shared by alpha-thal trait (majority, no ongoing care) and HbH disease (would be specialist/chronic) in oman_alpha_thalassemia"
+68962001,Muscle pain (finding),gp,always,false,symptom,
+698303004,Awaiting transplantation of bone marrow (situation),haematology,specialist,true,procedure_status,BMT is a haematology service; alt transplant
+698306007,Awaiting transplantation of kidney (situation),transplant,specialist,true,procedure_status,waiting-list status; alt nephrology
+698423002,History of disarticulation at wrist (situation),orthopaedics,shared,true,procedure_status,alt hand_surgery/physiotherapy
+698754002,Chronic paralysis due to lesion of spinal cord (disorder),neurosurgery,specialist,true,disease,spinal cord injury; long-term care is rehabilitation (no rehab medicine in vocabulary); alt physiotherapy/orthopaedics
+69878008,Polycystic ovaries (disorder),obgyn,shared,true,disease,alt diabetes_endocrine
+698819004,Postoperative sepsis (disorder),critical_care,specialist,false,disease,post-CABG complication; alt cardiothoracic_surgery
+69896004,Rheumatoid arthritis (disorder),rheumatology,specialist,true,disease,
+706870000,Acute pulmonary embolism (disorder),general_medicine,specialist,false,disease,alt pulmonology/haematology (anticoagulation)
+70704007,Sprain of wrist (disorder),gp,always,false,injury,minor sprain; alt orthopaedics/emergency (ED visit routed automatically)
+707418001,Male infertility due to cystic fibrosis (disorder),fertility,specialist,true,disease,alt urology
+707577004,Female infertility due to cystic fibrosis (disorder),fertility,specialist,true,disease,alt obgyn
+713197008,Recurrent rectal polyp (disorder),gastroenterology,specialist,false,disease,alt general_surgery
+714628002,Prediabetes (finding),diabetes_endocrine,always,true,risk_or_screening_finding,reviewed: managed in the primary care NCD clinic; specialist clinic only through a pathway
+72892002,Normal pregnancy (finding),antenatal,mostly,false,pregnancy,PHC antenatal clinic with obstetric review and hospital delivery; alt obgyn
+73430006,Sleep apnea (disorder),pulmonology,shared,true,disease,alt ent
+735029006,Shellfish (substance),general_medicine,mostly,true,disease,food allergen substance code used as allergy record; no allergy/immunology service in vocabulary; alt dermatology/paediatrics
+735971005,Fish (substance),general_medicine,mostly,true,disease,food allergen substance code used as allergy record; no allergy/immunology service in vocabulary; alt dermatology/paediatrics
+74400008,Appendicitis (disorder),general_surgery,specialist,false,disease,
+75498004,Acute bacterial sinusitis (disorder),gp,always,false,disease,ent if complicated
+762952008,Peanut (substance),general_medicine,mostly,true,disease,food allergen substance code used as allergy record; no allergy/immunology service in vocabulary; alt dermatology/paediatrics
+76571007,Septic shock (disorder),critical_care,specialist,false,disease,
+76916001,Spina bifida occulta (disorder),neurosurgery,mostly,false,disease,"usually incidental, no ongoing care; alt gp"
+770349000,Sepsis caused by virus (disorder),general_medicine,specialist,false,disease,alt critical_care/infectious_disease
+78275009,Obstructive sleep apnea syndrome (disorder),pulmonology,shared,true,disease,alt ent
+79586000,Tubal pregnancy (disorder),obgyn,specialist,false,pregnancy,
+79619009,Mitral valve stenosis (disorder),cardiology,specialist,true,disease,
+80394007,Hyperglycemia (disorder),diabetes_endocrine,mostly,false,risk_or_screening_finding,pre-diagnostic finding in metabolic_syndrome_care
+80583007,Severe anxiety (panic) (finding),psychiatry,shared,false,risk_or_screening_finding,"GAD-7 screening result, opened and closed at each screen; alt category disease / chronic true"
+81629009,Traumatic dislocation of temporomandibular joint (disorder),maxillofacial,specialist,false,injury,
+82423001,Chronic pain (finding),general_medicine,mostly,true,symptom,uncertain: no pain-medicine service in vocabulary; alt gp/rheumatology/orthopaedics
+83664006,Idiopathic atrophic hypothyroidism (disorder),general_medicine,mostly,true,disease,reviewed: general medical clinic outside the tertiary endocrine centre
+840539006,Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder),general_medicine,mostly,false,disease,reviewed: infectious disease exists at two hospitals only; ward and clinic care is general medicine
+840544004,Suspected disease caused by Severe acute respiratory coronavirus 2 (situation),gp,always,false,risk_or_screening_finding,"suspected case, triage/testing in PHC"
+84114007,Heart failure (disorder),cardiology,specialist,true,disease,
+84229001,Fatigue (finding),gp,always,false,symptom,
+84494001,Open-angle glaucoma (disorder),ophthalmology,specialist,true,disease,
+84757009,Epilepsy (disorder),neurology,shared,true,disease,
+85116003,Miscarriage in second trimester (disorder),obgyn,specialist,false,pregnancy,
+86175003,Injury of heart (disorder),cardiology,specialist,false,disease,"myocardial injury as COVID-19 outcome, not trauma"
+86406008,Human immunodeficiency virus infection (disorder),infectious_disease,specialist,true,disease,
+86715000,Beta thalassemia minor (disorder),haematology,mostly,false,disease,"carrier state, no ongoing care (counselling / premarital screening); alt genetics"
+86849004,Suicidal poisoning (disorder),psychiatry,specialist,false,injury,follow-up of self-harm is psychiatric; acute ED care is routed automatically; alt emergency
+87433001,Pulmonary emphysema (disorder),pulmonology,shared,true,disease,alt general_medicine
+87522002,Iron deficiency anemia (disorder),general_medicine,mostly,true,disease,general medicine is the listed MOH clinic; alt haematology
+87628006,Bacterial infectious disease (disorder),infectious_disease,specialist,false,disease,secondary bacterial infection in admitted COVID-19; alt general_medicine
+876882001,Died in hospice (finding),palliative_care,specialist,false,other,death event
+88805009,Chronic congestive heart failure (disorder),cardiology,specialist,true,disease,
+9014002,Psoriasis (disorder),dermatology,shared,true,disease,
+90460009,Injury of neck (disorder),gp,always,false,injury,used for whiplash in injuries module; alt orthopaedics/emergency
+90560007,Gout,rheumatology,mostly,true,disease,alt general_medicine
+90781000119102,Microalbuminuria due to type 2 diabetes mellitus (disorder),diabetes_endocrine,mostly,true,disease,early diabetic kidney disease managed with the diabetes; alt nephrology (as CKD stages)
+91302008,Sepsis (disorder),general_medicine,specialist,false,disease,alt critical_care/infectious_disease
+91434003,Pulmonic valve regurgitation (disorder),cardiology,specialist,true,disease,
+91857003,Acute lymphoid leukemia (disorder),haematology,specialist,true,disease,alt oncology
+91861009,Acute myeloid leukemia (disorder),haematology,specialist,true,disease,alt oncology
+93143009,"Leukemia, disease (disorder)",haematology,specialist,true,disease,alt oncology
+9340000,"Bipolar I disorder, single manic episode",psychiatry,specialist,true,disease,
+93761005,Primary malignant neoplasm of colon (disorder),oncology,specialist,true,disease,alt general_surgery (resection)
+93870000,Malignant neoplasm of liver (disorder),oncology,specialist,true,disease,alt gastroenterology (hepatology)
+94222008,Secondary malignant neoplasm of bone,oncology,specialist,true,disease,
+94260004,Metastatic malignant neoplasm to colon (disorder),oncology,specialist,true,disease,
+95417003,Primary fibromyalgia syndrome (disorder),rheumatology,shared,true,disease,
+97331000119101,Macular edema and retinopathy due to type 2 diabetes mellitus (disorder),ophthalmology,specialist,true,disease,
+D50.9,"Iron deficiency anemia, unspecified",general_medicine,mostly,true,disease,general medicine is the listed MOH clinic; alt haematology
+D55.0,Glucose-6-phosphate dehydrogenase deficiency anemia (disorder),haematology,mostly,false,disease,lifelong enzyme deficiency but no scheduled care (avoidance advice); haematology only for haemolytic crises
+D56.0,Alpha thalassemia (disorder),haematology,mostly,false,disease,"code shared by alpha-thal trait (majority, no ongoing care) and HbH disease (would be specialist/chronic) in oman_alpha_thalassemia"
+D56.1,Homozygous beta thalassemia (disorder),haematology,specialist,true,disease,
+D56.3,Beta thalassemia minor (disorder),haematology,mostly,false,disease,"carrier state, no ongoing care (counselling / premarital screening); alt genetics"
+D57.1,Sickle cell-hemoglobin SS disease (disorder),haematology,specialist,true,disease,
+D57.3,Sickle cell trait (disorder),haematology,mostly,false,risk_or_screening_finding,"carrier state, no ongoing care (counselling / premarital screening); alt genetics"
+D57.40,Sickling disorder due to hemoglobin S (disorder),haematology,specialist,true,disease,sickle-beta thalassaemia in oman_sickle_cell
+E10.9,Type 1 diabetes mellitus without complications,diabetes_endocrine,specialist,true,disease,
+E55.9,"Vitamin D deficiency, unspecified",gp,always,false,disease,replacement course in PHC; alt diabetes_endocrine
+E78.5,"Hyperlipidemia, unspecified",general_medicine,mostly,true,disease,alt diabetes_endocrine/cardiology
+K76.0,"Fatty (change of) liver, not elsewhere classified",gastroenterology,mostly,true,disease,hepatology
+54150009,Upper respiratory infection (disorder),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+82272006,Common cold (disorder),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+17741008,Acute tonsillitis (disorder),ent,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+45913009,Laryngitis (disorder),ent,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+61582004,Allergic rhinitis (disorder),ent,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+249366005,Bleeding from nose (finding),ent,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+3135009,Otitis externa (disorder),ent,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+18070006,Impacted cerumen (disorder),ent,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+15188001,Hearing loss (disorder),ent,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+301354004,Pain of ear (finding),ent,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+60862001,Tinnitus (finding),ent,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+41446000,Blepharitis (disorder),ophthalmology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+1482004,Cyst of meibomian gland (disorder),ophthalmology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+39021009,Disorder of refraction (disorder),ophthalmology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+57190000,Myopia (disorder),ophthalmology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+9826008,Conjunctivitis (disorder),ophthalmology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+473460002,Allergic conjunctivitis (disorder),ophthalmology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+162290004,Dry eyes (finding),ophthalmology,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+41652007,Pain in eye (finding),ophthalmology,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+21522001,Abdominal pain (finding),general_surgery,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+162031009,Indigestion (finding),general_medicine,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+4556007,Gastritis (disorder),general_medicine,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+70153002,Hemorrhoids (disorder),general_surgery,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+10743008,Irritable bowel syndrome (disorder),general_medicine,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+396232000,Inguinal hernia (disorder),general_surgery,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+29857009,Chest pain (finding),general_medicine,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+80313002,Palpitations (finding),general_medicine,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+45326000,Pain of shoulder region (finding),orthopaedics,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+279039007,Low back pain (disorder),orthopaedics,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+81680005,Neck pain (finding),orthopaedics,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+90834002,Pain in limb (finding),orthopaedics,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+34840004,Tendinitis (disorder),orthopaedics,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+48694002,Anxiety (finding),psychiatry,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+193462001,Insomnia (disorder),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+49650001,Dysuria (finding),gp,always,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+95570007,Kidney stone (disorder),urology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+30800001,Vaginitis (disorder),obgyn,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+198130006,Female pelvic inflammatory disease (disorder),obgyn,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+266599000,Dysmenorrhea (disorder),obgyn,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+80182007,Irregular periods (finding),obgyn,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+386692008,Menorrhagia (finding),obgyn,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+14302001,Amenorrhea (finding),obgyn,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+53430007,Pain of breast (finding),general_surgery,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+89164003,Breast lump (finding),general_surgery,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+47382004,Dermatophytosis (disorder),dermatology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+128045006,Cellulitis (disorder),general_surgery,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+48277006,Impetigo (disorder),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+418290006,Itching (finding),dermatology,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+126485001,Urticaria (disorder),dermatology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+88616000,Acne vulgaris (disorder),dermatology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+56317004,Alopecia (disorder),dermatology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+271807003,Eruption of skin (disorder),dermatology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+276433004,Insect bite - wound (disorder),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+34014006,Viral disease (disorder),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+25374005,Inflammation of stomach and intestine (disorder),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+38907003,Varicella (disorder),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+404640003,Dizziness (finding),general_medicine,referral,false,symptom,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+422400008,Vomiting (disorder),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+9991008,Abdominal colic (finding),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+91487003,Diaper rash (disorder),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+62315008,Diarrhea (finding),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+76742009,Postmenopausal bleeding (finding),obgyn,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+396347007,Umbilical hernia (disorder),general_surgery,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+71906005,Paronychia (disorder),dermatology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+78164000,Feeding problem (finding),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+79890006,Loss of appetite (finding),gp,always,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+50563003,Seborrheic dermatitis (disorder),dermatology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+41256004,Presbyopia (disorder),ophthalmology,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+399153001,Vertigo (finding),ent,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption
+271939006,Vaginal discharge (finding),obgyn,referral,false,disease,outpatient morbidity module (report Tables 9-3/9-4); routing is a model assumption

@@ -1,0 +1,604 @@
+table_no,pdf_page,report_page,year,governorate,hospital,row_type,sex,measure,value,value_as_printed
+9-33,487,9-62,2025,Muscat,Royal Hospital,hospital,Both,death_rate_pct_of_discharges,1.8,1.8%
+9-33,487,9-62,2025,Muscat,Royal Hospital,hospital,Female,death_rate_pct_of_discharges,1.4,1.4%
+9-33,487,9-62,2025,Muscat,Royal Hospital,hospital,Male,death_rate_pct_of_discharges,2.3,2.3%
+9-33,487,9-62,2025,Muscat,Royal Hospital,hospital,Both,deaths_count,841,841
+9-33,487,9-62,2025,Muscat,Royal Hospital,hospital,Female,deaths_count,406,406
+9-33,487,9-62,2025,Muscat,Royal Hospital,hospital,Male,deaths_count,435,435
+9-33,487,9-62,2025,Muscat,Royal Hospital,hospital,Both,discharges_incl_deaths_count,46675,"46,675"
+9-33,487,9-62,2025,Muscat,Royal Hospital,hospital,Female,discharges_incl_deaths_count,28065,"28,065"
+9-33,487,9-62,2025,Muscat,Royal Hospital,hospital,Male,discharges_incl_deaths_count,18610,"18,610"
+9-33,487,9-62,2025,Muscat,Khawlah Hospital,hospital,Both,death_rate_pct_of_discharges,1.0,1.0%
+9-33,487,9-62,2025,Muscat,Khawlah Hospital,hospital,Female,death_rate_pct_of_discharges,0.6,0.6%
+9-33,487,9-62,2025,Muscat,Khawlah Hospital,hospital,Male,death_rate_pct_of_discharges,1.6,1.6%
+9-33,487,9-62,2025,Muscat,Khawlah Hospital,hospital,Both,deaths_count,215,215
+9-33,487,9-62,2025,Muscat,Khawlah Hospital,hospital,Female,deaths_count,78,78
+9-33,487,9-62,2025,Muscat,Khawlah Hospital,hospital,Male,deaths_count,137,137
+9-33,487,9-62,2025,Muscat,Khawlah Hospital,hospital,Both,discharges_incl_deaths_count,21924,"21,924"
+9-33,487,9-62,2025,Muscat,Khawlah Hospital,hospital,Female,discharges_incl_deaths_count,13402,"13,402"
+9-33,487,9-62,2025,Muscat,Khawlah Hospital,hospital,Male,discharges_incl_deaths_count,8522,"8,522"
+9-33,487,9-62,2025,Muscat,An Nahdha Hospital,hospital,Both,death_rate_pct_of_discharges,1.1,1.1%
+9-33,487,9-62,2025,Muscat,An Nahdha Hospital,hospital,Female,death_rate_pct_of_discharges,1.3,1.3%
+9-33,487,9-62,2025,Muscat,An Nahdha Hospital,hospital,Male,death_rate_pct_of_discharges,1.0,1.0%
+9-33,487,9-62,2025,Muscat,An Nahdha Hospital,hospital,Both,deaths_count,112,112
+9-33,487,9-62,2025,Muscat,An Nahdha Hospital,hospital,Female,deaths_count,62,62
+9-33,487,9-62,2025,Muscat,An Nahdha Hospital,hospital,Male,deaths_count,50,50
+9-33,487,9-62,2025,Muscat,An Nahdha Hospital,hospital,Both,discharges_incl_deaths_count,9960,"9,960"
+9-33,487,9-62,2025,Muscat,An Nahdha Hospital,hospital,Female,discharges_incl_deaths_count,4874,"4,874"
+9-33,487,9-62,2025,Muscat,An Nahdha Hospital,hospital,Male,discharges_incl_deaths_count,5086,"5,086"
+9-33,487,9-62,2025,Muscat,Al Masarra Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Muscat,Al Masarra Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Muscat,Al Masarra Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Muscat,Al Masarra Hospital,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Muscat,Al Masarra Hospital,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Muscat,Al Masarra Hospital,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Muscat,Al Masarra Hospital,hospital,Both,discharges_incl_deaths_count,1433,1433
+9-33,487,9-62,2025,Muscat,Al Masarra Hospital,hospital,Female,discharges_incl_deaths_count,432,432
+9-33,487,9-62,2025,Muscat,Al Masarra Hospital,hospital,Male,discharges_incl_deaths_count,1001,"1,001"
+9-33,487,9-62,2025,Muscat,Muscat Taafi Center,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Muscat,Muscat Taafi Center,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Muscat,Muscat Taafi Center,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Muscat,Muscat Taafi Center,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Muscat,Muscat Taafi Center,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Muscat,Muscat Taafi Center,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Muscat,Muscat Taafi Center,hospital,Both,discharges_incl_deaths_count,403,403
+9-33,487,9-62,2025,Muscat,Muscat Taafi Center,hospital,Female,discharges_incl_deaths_count,1,1
+9-33,487,9-62,2025,Muscat,Muscat Taafi Center,hospital,Male,discharges_incl_deaths_count,402,402
+9-33,487,9-62,2025,Muscat,Ar Rahmah Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Muscat,Ar Rahmah Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Muscat,Ar Rahmah Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Muscat,Ar Rahmah Hospital,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Muscat,Ar Rahmah Hospital,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Muscat,Ar Rahmah Hospital,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Muscat,Ar Rahmah Hospital,hospital,Both,discharges_incl_deaths_count,123,123
+9-33,487,9-62,2025,Muscat,Ar Rahmah Hospital,hospital,Female,discharges_incl_deaths_count,47,47
+9-33,487,9-62,2025,Muscat,Ar Rahmah Hospital,hospital,Male,discharges_incl_deaths_count,76,76
+9-33,487,9-62,2025,Muscat,Qurayyat Hospital,hospital,Both,death_rate_pct_of_discharges,1.8,1.8%
+9-33,487,9-62,2025,Muscat,Qurayyat Hospital,hospital,Female,death_rate_pct_of_discharges,1.4,1.4%
+9-33,487,9-62,2025,Muscat,Qurayyat Hospital,hospital,Male,death_rate_pct_of_discharges,2.3,2.3%
+9-33,487,9-62,2025,Muscat,Qurayyat Hospital,hospital,Both,deaths_count,15,15
+9-33,487,9-62,2025,Muscat,Qurayyat Hospital,hospital,Female,deaths_count,6,6
+9-33,487,9-62,2025,Muscat,Qurayyat Hospital,hospital,Male,deaths_count,9,9
+9-33,487,9-62,2025,Muscat,Qurayyat Hospital,hospital,Both,discharges_incl_deaths_count,818,818
+9-33,487,9-62,2025,Muscat,Qurayyat Hospital,hospital,Female,discharges_incl_deaths_count,433,433
+9-33,487,9-62,2025,Muscat,Qurayyat Hospital,hospital,Male,discharges_incl_deaths_count,385,385
+9-33,487,9-62,2025,Muscat,Total (without Royal & Khoula Hospitals),total,Both,death_rate_pct_of_discharges,1.0,1.0%
+9-33,487,9-62,2025,Muscat,Total (without Royal & Khoula Hospitals),total,Female,death_rate_pct_of_discharges,1.2,1.2%
+9-33,487,9-62,2025,Muscat,Total (without Royal & Khoula Hospitals),total,Male,death_rate_pct_of_discharges,0.8,0.8%
+9-33,487,9-62,2025,Muscat,Total (without Royal & Khoula Hospitals),total,Both,deaths_count,127,127
+9-33,487,9-62,2025,Muscat,Total (without Royal & Khoula Hospitals),total,Female,deaths_count,68,68
+9-33,487,9-62,2025,Muscat,Total (without Royal & Khoula Hospitals),total,Male,deaths_count,59,59
+9-33,487,9-62,2025,Muscat,Total (without Royal & Khoula Hospitals),total,Both,discharges_incl_deaths_count,12737,"12,737"
+9-33,487,9-62,2025,Muscat,Total (without Royal & Khoula Hospitals),total,Female,discharges_incl_deaths_count,5787,"5,787"
+9-33,487,9-62,2025,Muscat,Total (without Royal & Khoula Hospitals),total,Male,discharges_incl_deaths_count,6950,"6,950"
+9-33,487,9-62,2025,Dhofar,As Sultan Qaboos H.,hospital,Both,death_rate_pct_of_discharges,1.8,1.8%
+9-33,487,9-62,2025,Dhofar,As Sultan Qaboos H.,hospital,Female,death_rate_pct_of_discharges,1.3,1.3%
+9-33,487,9-62,2025,Dhofar,As Sultan Qaboos H.,hospital,Male,death_rate_pct_of_discharges,2.6,2.6%
+9-33,487,9-62,2025,Dhofar,As Sultan Qaboos H.,hospital,Both,deaths_count,490,490
+9-33,487,9-62,2025,Dhofar,As Sultan Qaboos H.,hospital,Female,deaths_count,206,206
+9-33,487,9-62,2025,Dhofar,As Sultan Qaboos H.,hospital,Male,deaths_count,284,284
+9-33,487,9-62,2025,Dhofar,As Sultan Qaboos H.,hospital,Both,discharges_incl_deaths_count,26835,"26,835"
+9-33,487,9-62,2025,Dhofar,As Sultan Qaboos H.,hospital,Female,discharges_incl_deaths_count,15922,"15,922"
+9-33,487,9-62,2025,Dhofar,As Sultan Qaboos H.,hospital,Male,discharges_incl_deaths_count,10913,"10,913"
+9-33,487,9-62,2025,Dhofar,Madinat Al Haq H.,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Madinat Al Haq H.,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Madinat Al Haq H.,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Madinat Al Haq H.,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Madinat Al Haq H.,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Madinat Al Haq H.,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Madinat Al Haq H.,hospital,Both,discharges_incl_deaths_count,152,152
+9-33,487,9-62,2025,Dhofar,Madinat Al Haq H.,hospital,Female,discharges_incl_deaths_count,81,81
+9-33,487,9-62,2025,Dhofar,Madinat Al Haq H.,hospital,Male,discharges_incl_deaths_count,71,71
+9-33,487,9-62,2025,Dhofar,Sadh Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Sadh Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Sadh Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Sadh Hospital,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Sadh Hospital,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Sadh Hospital,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Sadh Hospital,hospital,Both,discharges_incl_deaths_count,242,242
+9-33,487,9-62,2025,Dhofar,Sadh Hospital,hospital,Female,discharges_incl_deaths_count,116,116
+9-33,487,9-62,2025,Dhofar,Sadh Hospital,hospital,Male,discharges_incl_deaths_count,126,126
+9-33,487,9-62,2025,Dhofar,Rakhyut Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Rakhyut Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Rakhyut Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Rakhyut Hospital,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Rakhyut Hospital,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Rakhyut Hospital,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Rakhyut Hospital,hospital,Both,discharges_incl_deaths_count,135,135
+9-33,487,9-62,2025,Dhofar,Rakhyut Hospital,hospital,Female,discharges_incl_deaths_count,74,74
+9-33,487,9-62,2025,Dhofar,Rakhyut Hospital,hospital,Male,discharges_incl_deaths_count,61,61
+9-33,487,9-62,2025,Dhofar,Tawi Attair Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Tawi Attair Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Tawi Attair Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Tawi Attair Hospital,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Tawi Attair Hospital,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Tawi Attair Hospital,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Tawi Attair Hospital,hospital,Both,discharges_incl_deaths_count,74,74
+9-33,487,9-62,2025,Dhofar,Tawi Attair Hospital,hospital,Female,discharges_incl_deaths_count,39,39
+9-33,487,9-62,2025,Dhofar,Tawi Attair Hospital,hospital,Male,discharges_incl_deaths_count,35,35
+9-33,487,9-62,2025,Dhofar,Taqah Hospital,hospital,Both,death_rate_pct_of_discharges,0.4,0.4%
+9-33,487,9-62,2025,Dhofar,Taqah Hospital,hospital,Female,death_rate_pct_of_discharges,0.3,0.3%
+9-33,487,9-62,2025,Dhofar,Taqah Hospital,hospital,Male,death_rate_pct_of_discharges,0.4,0.4%
+9-33,487,9-62,2025,Dhofar,Taqah Hospital,hospital,Both,deaths_count,2,2
+9-33,487,9-62,2025,Dhofar,Taqah Hospital,hospital,Female,deaths_count,1,1
+9-33,487,9-62,2025,Dhofar,Taqah Hospital,hospital,Male,deaths_count,1,1
+9-33,487,9-62,2025,Dhofar,Taqah Hospital,hospital,Both,discharges_incl_deaths_count,568,568
+9-33,487,9-62,2025,Dhofar,Taqah Hospital,hospital,Female,discharges_incl_deaths_count,330,330
+9-33,487,9-62,2025,Dhofar,Taqah Hospital,hospital,Male,discharges_incl_deaths_count,238,238
+9-33,487,9-62,2025,Dhofar,Mirbat Hospital,hospital,Both,death_rate_pct_of_discharges,0.2,0.2%
+9-33,487,9-62,2025,Dhofar,Mirbat Hospital,hospital,Female,death_rate_pct_of_discharges,0.4,0.4%
+9-33,487,9-62,2025,Dhofar,Mirbat Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Mirbat Hospital,hospital,Both,deaths_count,1,1
+9-33,487,9-62,2025,Dhofar,Mirbat Hospital,hospital,Female,deaths_count,1,1
+9-33,487,9-62,2025,Dhofar,Mirbat Hospital,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Mirbat Hospital,hospital,Both,discharges_incl_deaths_count,474,474
+9-33,487,9-62,2025,Dhofar,Mirbat Hospital,hospital,Female,discharges_incl_deaths_count,229,229
+9-33,487,9-62,2025,Dhofar,Mirbat Hospital,hospital,Male,discharges_incl_deaths_count,245,245
+9-33,487,9-62,2025,Dhofar,Shalim Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Shalim Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Shalim Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Shalim Hospital,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Shalim Hospital,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Shalim Hospital,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Shalim Hospital,hospital,Both,discharges_incl_deaths_count,112,112
+9-33,487,9-62,2025,Dhofar,Shalim Hospital,hospital,Female,discharges_incl_deaths_count,58,58
+9-33,487,9-62,2025,Dhofar,Shalim Hospital,hospital,Male,discharges_incl_deaths_count,54,54
+9-33,487,9-62,2025,Dhofar,Al Mazyunah Hospital,hospital,Both,death_rate_pct_of_discharges,0.3,0.3%
+9-33,487,9-62,2025,Dhofar,Al Mazyunah Hospital,hospital,Female,death_rate_pct_of_discharges,0.2,0.2%
+9-33,487,9-62,2025,Dhofar,Al Mazyunah Hospital,hospital,Male,death_rate_pct_of_discharges,0.4,0.4%
+9-33,487,9-62,2025,Dhofar,Al Mazyunah Hospital,hospital,Both,deaths_count,3,3
+9-33,487,9-62,2025,Dhofar,Al Mazyunah Hospital,hospital,Female,deaths_count,1,1
+9-33,487,9-62,2025,Dhofar,Al Mazyunah Hospital,hospital,Male,deaths_count,2,2
+9-33,487,9-62,2025,Dhofar,Al Mazyunah Hospital,hospital,Both,discharges_incl_deaths_count,1126,"1,126"
+9-33,487,9-62,2025,Dhofar,Al Mazyunah Hospital,hospital,Female,discharges_incl_deaths_count,594,594
+9-33,487,9-62,2025,Dhofar,Al Mazyunah Hospital,hospital,Male,discharges_incl_deaths_count,532,532
+9-33,487,9-62,2025,Dhofar,Thumrayt Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Thumrayt Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Thumrayt Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Dhofar,Thumrayt Hospital,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Thumrayt Hospital,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Thumrayt Hospital,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Thumrayt Hospital,hospital,Both,discharges_incl_deaths_count,29,29
+9-33,487,9-62,2025,Dhofar,Thumrayt Hospital,hospital,Female,discharges_incl_deaths_count,27,27
+9-33,487,9-62,2025,Dhofar,Thumrayt Hospital,hospital,Male,discharges_incl_deaths_count,2,2
+9-33,487,9-62,2025,Dhofar,Muqshin Hospital,hospital,Both,death_rate_pct_of_discharges,,
+9-33,487,9-62,2025,Dhofar,Muqshin Hospital,hospital,Female,death_rate_pct_of_discharges,,
+9-33,487,9-62,2025,Dhofar,Muqshin Hospital,hospital,Male,death_rate_pct_of_discharges,,
+9-33,487,9-62,2025,Dhofar,Muqshin Hospital,hospital,Both,deaths_count,,
+9-33,487,9-62,2025,Dhofar,Muqshin Hospital,hospital,Female,deaths_count,,
+9-33,487,9-62,2025,Dhofar,Muqshin Hospital,hospital,Male,deaths_count,,
+9-33,487,9-62,2025,Dhofar,Muqshin Hospital,hospital,Both,discharges_incl_deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Muqshin Hospital,hospital,Female,discharges_incl_deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Muqshin Hospital,hospital,Male,discharges_incl_deaths_count,0,0
+9-33,487,9-62,2025,Dhofar,Total,total,Both,death_rate_pct_of_discharges,1.7,1.7%
+9-33,487,9-62,2025,Dhofar,Total,total,Female,death_rate_pct_of_discharges,1.2,1.2%
+9-33,487,9-62,2025,Dhofar,Total,total,Male,death_rate_pct_of_discharges,2.3,2.3%
+9-33,487,9-62,2025,Dhofar,Total,total,Both,deaths_count,496,496
+9-33,487,9-62,2025,Dhofar,Total,total,Female,deaths_count,209,209
+9-33,487,9-62,2025,Dhofar,Total,total,Male,deaths_count,287,287
+9-33,487,9-62,2025,Dhofar,Total,total,Both,discharges_incl_deaths_count,29747,"29,747"
+9-33,487,9-62,2025,Dhofar,Total,total,Female,discharges_incl_deaths_count,17470,"17,470"
+9-33,487,9-62,2025,Dhofar,Total,total,Male,discharges_incl_deaths_count,12277,"12,277"
+9-33,487,9-62,2025,Musandam,Khasab Hospital,hospital,Both,death_rate_pct_of_discharges,1.6,1.6%
+9-33,487,9-62,2025,Musandam,Khasab Hospital,hospital,Female,death_rate_pct_of_discharges,1.1,1.1%
+9-33,487,9-62,2025,Musandam,Khasab Hospital,hospital,Male,death_rate_pct_of_discharges,2.1,2.1%
+9-33,487,9-62,2025,Musandam,Khasab Hospital,hospital,Both,deaths_count,44,44
+9-33,487,9-62,2025,Musandam,Khasab Hospital,hospital,Female,deaths_count,15,15
+9-33,487,9-62,2025,Musandam,Khasab Hospital,hospital,Male,deaths_count,29,29
+9-33,487,9-62,2025,Musandam,Khasab Hospital,hospital,Both,discharges_incl_deaths_count,2758,"2,758"
+9-33,487,9-62,2025,Musandam,Khasab Hospital,hospital,Female,discharges_incl_deaths_count,1346,"1,346"
+9-33,487,9-62,2025,Musandam,Khasab Hospital,hospital,Male,discharges_incl_deaths_count,1412,"1,412"
+9-33,487,9-62,2025,Musandam,Daba Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Musandam,Daba Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Musandam,Daba Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Musandam,Daba Hospital,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Musandam,Daba Hospital,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Musandam,Daba Hospital,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Musandam,Daba Hospital,hospital,Both,discharges_incl_deaths_count,459,459
+9-33,487,9-62,2025,Musandam,Daba Hospital,hospital,Female,discharges_incl_deaths_count,179,179
+9-33,487,9-62,2025,Musandam,Daba Hospital,hospital,Male,discharges_incl_deaths_count,280,280
+9-33,487,9-62,2025,Musandam,Bukha Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Musandam,Bukha Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Musandam,Bukha Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,487,9-62,2025,Musandam,Bukha Hospital,hospital,Both,deaths_count,0,0
+9-33,487,9-62,2025,Musandam,Bukha Hospital,hospital,Female,deaths_count,0,0
+9-33,487,9-62,2025,Musandam,Bukha Hospital,hospital,Male,deaths_count,0,0
+9-33,487,9-62,2025,Musandam,Bukha Hospital,hospital,Both,discharges_incl_deaths_count,78,78
+9-33,487,9-62,2025,Musandam,Bukha Hospital,hospital,Female,discharges_incl_deaths_count,35,35
+9-33,487,9-62,2025,Musandam,Bukha Hospital,hospital,Male,discharges_incl_deaths_count,43,43
+9-33,487,9-62,2025,Musandam,Total,total,Both,death_rate_pct_of_discharges,1.3,1.3%
+9-33,487,9-62,2025,Musandam,Total,total,Female,death_rate_pct_of_discharges,1.0,1.0%
+9-33,487,9-62,2025,Musandam,Total,total,Male,death_rate_pct_of_discharges,1.7,1.7%
+9-33,487,9-62,2025,Musandam,Total,total,Both,deaths_count,44,44
+9-33,487,9-62,2025,Musandam,Total,total,Female,deaths_count,15,15
+9-33,487,9-62,2025,Musandam,Total,total,Male,deaths_count,29,29
+9-33,487,9-62,2025,Musandam,Total,total,Both,discharges_incl_deaths_count,3295,"3,295"
+9-33,487,9-62,2025,Musandam,Total,total,Female,discharges_incl_deaths_count,1560,"1,560"
+9-33,487,9-62,2025,Musandam,Total,total,Male,discharges_incl_deaths_count,1735,"1,735"
+9-33,488,9-63,2025,Al Buraymi,Al Buraymi Hospital,hospital,Both,death_rate_pct_of_discharges,0.7,0.7%
+9-33,488,9-63,2025,Al Buraymi,Al Buraymi Hospital,hospital,Female,death_rate_pct_of_discharges,0.4,0.4%
+9-33,488,9-63,2025,Al Buraymi,Al Buraymi Hospital,hospital,Male,death_rate_pct_of_discharges,1.1,1.1%
+9-33,488,9-63,2025,Al Buraymi,Al Buraymi Hospital,hospital,Both,deaths_count,56,56
+9-33,488,9-63,2025,Al Buraymi,Al Buraymi Hospital,hospital,Female,deaths_count,19,19
+9-33,488,9-63,2025,Al Buraymi,Al Buraymi Hospital,hospital,Male,deaths_count,37,37
+9-33,488,9-63,2025,Al Buraymi,Al Buraymi Hospital,hospital,Both,discharges_incl_deaths_count,8034,"8,034"
+9-33,488,9-63,2025,Al Buraymi,Al Buraymi Hospital,hospital,Female,discharges_incl_deaths_count,4676,"4,676"
+9-33,488,9-63,2025,Al Buraymi,Al Buraymi Hospital,hospital,Male,discharges_incl_deaths_count,3358,"3,358"
+9-33,488,9-63,2025,Al Buraymi,Wadi Jizzi Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Buraymi,Wadi Jizzi Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Buraymi,Wadi Jizzi Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Buraymi,Wadi Jizzi Hospital,hospital,Both,deaths_count,0,0
+9-33,488,9-63,2025,Al Buraymi,Wadi Jizzi Hospital,hospital,Female,deaths_count,0,0
+9-33,488,9-63,2025,Al Buraymi,Wadi Jizzi Hospital,hospital,Male,deaths_count,0,0
+9-33,488,9-63,2025,Al Buraymi,Wadi Jizzi Hospital,hospital,Both,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Buraymi,Wadi Jizzi Hospital,hospital,Female,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Buraymi,Wadi Jizzi Hospital,hospital,Male,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Buraymi,Total,total,Both,death_rate_pct_of_discharges,0.7,0.7%
+9-33,488,9-63,2025,Al Buraymi,Total,total,Female,death_rate_pct_of_discharges,0.4,0.4%
+9-33,488,9-63,2025,Al Buraymi,Total,total,Male,death_rate_pct_of_discharges,1.1,1.1%
+9-33,488,9-63,2025,Al Buraymi,Total,total,Both,deaths_count,56,56
+9-33,488,9-63,2025,Al Buraymi,Total,total,Female,deaths_count,19,19
+9-33,488,9-63,2025,Al Buraymi,Total,total,Male,deaths_count,37,37
+9-33,488,9-63,2025,Al Buraymi,Total,total,Both,discharges_incl_deaths_count,8034,"8,034"
+9-33,488,9-63,2025,Al Buraymi,Total,total,Female,discharges_incl_deaths_count,4676,"4,676"
+9-33,488,9-63,2025,Al Buraymi,Total,total,Male,discharges_incl_deaths_count,3358,"3,358"
+9-33,488,9-63,2025,Ad Dakhliyah,Nizwa Hospital,hospital,Both,death_rate_pct_of_discharges,1.4,1.4%
+9-33,488,9-63,2025,Ad Dakhliyah,Nizwa Hospital,hospital,Female,death_rate_pct_of_discharges,1.0,1.0%
+9-33,488,9-63,2025,Ad Dakhliyah,Nizwa Hospital,hospital,Male,death_rate_pct_of_discharges,1.9,1.9%
+9-33,488,9-63,2025,Ad Dakhliyah,Nizwa Hospital,hospital,Both,deaths_count,368,368
+9-33,488,9-63,2025,Ad Dakhliyah,Nizwa Hospital,hospital,Female,deaths_count,159,159
+9-33,488,9-63,2025,Ad Dakhliyah,Nizwa Hospital,hospital,Male,deaths_count,209,209
+9-33,488,9-63,2025,Ad Dakhliyah,Nizwa Hospital,hospital,Both,discharges_incl_deaths_count,26580,"26,580"
+9-33,488,9-63,2025,Ad Dakhliyah,Nizwa Hospital,hospital,Female,discharges_incl_deaths_count,15569,"15,569"
+9-33,488,9-63,2025,Ad Dakhliyah,Nizwa Hospital,hospital,Male,discharges_incl_deaths_count,11011,"11,011"
+9-33,488,9-63,2025,Ad Dakhliyah,Samail Hospital,hospital,Both,death_rate_pct_of_discharges,1.0,1.0%
+9-33,488,9-63,2025,Ad Dakhliyah,Samail Hospital,hospital,Female,death_rate_pct_of_discharges,0.9,0.9%
+9-33,488,9-63,2025,Ad Dakhliyah,Samail Hospital,hospital,Male,death_rate_pct_of_discharges,1.1,1.1%
+9-33,488,9-63,2025,Ad Dakhliyah,Samail Hospital,hospital,Both,deaths_count,50,50
+9-33,488,9-63,2025,Ad Dakhliyah,Samail Hospital,hospital,Female,deaths_count,30,30
+9-33,488,9-63,2025,Ad Dakhliyah,Samail Hospital,hospital,Male,deaths_count,20,20
+9-33,488,9-63,2025,Ad Dakhliyah,Samail Hospital,hospital,Both,discharges_incl_deaths_count,5147,"5,147"
+9-33,488,9-63,2025,Ad Dakhliyah,Samail Hospital,hospital,Female,discharges_incl_deaths_count,3324,"3,324"
+9-33,488,9-63,2025,Ad Dakhliyah,Samail Hospital,hospital,Male,discharges_incl_deaths_count,1823,"1,823"
+9-33,488,9-63,2025,Ad Dakhliyah,Bahla Hospital,hospital,Both,death_rate_pct_of_discharges,0.7,0.7%
+9-33,488,9-63,2025,Ad Dakhliyah,Bahla Hospital,hospital,Female,death_rate_pct_of_discharges,0.6,0.6%
+9-33,488,9-63,2025,Ad Dakhliyah,Bahla Hospital,hospital,Male,death_rate_pct_of_discharges,0.8,0.8%
+9-33,488,9-63,2025,Ad Dakhliyah,Bahla Hospital,hospital,Both,deaths_count,29,29
+9-33,488,9-63,2025,Ad Dakhliyah,Bahla Hospital,hospital,Female,deaths_count,14,14
+9-33,488,9-63,2025,Ad Dakhliyah,Bahla Hospital,hospital,Male,deaths_count,15,15
+9-33,488,9-63,2025,Ad Dakhliyah,Bahla Hospital,hospital,Both,discharges_incl_deaths_count,4216,"4,216"
+9-33,488,9-63,2025,Ad Dakhliyah,Bahla Hospital,hospital,Female,discharges_incl_deaths_count,2377,"2,377"
+9-33,488,9-63,2025,Ad Dakhliyah,Bahla Hospital,hospital,Male,discharges_incl_deaths_count,1839,"1,839"
+9-33,488,9-63,2025,Ad Dakhliyah,Adam Hospital,hospital,Both,death_rate_pct_of_discharges,0.1,0.1%
+9-33,488,9-63,2025,Ad Dakhliyah,Adam Hospital,hospital,Female,death_rate_pct_of_discharges,0.2,0.2%
+9-33,488,9-63,2025,Ad Dakhliyah,Adam Hospital,hospital,Male,death_rate_pct_of_discharges,0.1,0.1%
+9-33,488,9-63,2025,Ad Dakhliyah,Adam Hospital,hospital,Both,deaths_count,4,4
+9-33,488,9-63,2025,Ad Dakhliyah,Adam Hospital,hospital,Female,deaths_count,3,3
+9-33,488,9-63,2025,Ad Dakhliyah,Adam Hospital,hospital,Male,deaths_count,1,1
+9-33,488,9-63,2025,Ad Dakhliyah,Adam Hospital,hospital,Both,discharges_incl_deaths_count,3230,"3,230"
+9-33,488,9-63,2025,Ad Dakhliyah,Adam Hospital,hospital,Female,discharges_incl_deaths_count,1697,"1,697"
+9-33,488,9-63,2025,Ad Dakhliyah,Adam Hospital,hospital,Male,discharges_incl_deaths_count,1533,1533
+9-33,488,9-63,2025,Ad Dakhliyah,Izki Hospital,hospital,Both,death_rate_pct_of_discharges,0.8,0.8%
+9-33,488,9-63,2025,Ad Dakhliyah,Izki Hospital,hospital,Female,death_rate_pct_of_discharges,0.5,0.5%
+9-33,488,9-63,2025,Ad Dakhliyah,Izki Hospital,hospital,Male,death_rate_pct_of_discharges,1.4,1.4%
+9-33,488,9-63,2025,Ad Dakhliyah,Izki Hospital,hospital,Both,deaths_count,14,14
+9-33,488,9-63,2025,Ad Dakhliyah,Izki Hospital,hospital,Female,deaths_count,6,6
+9-33,488,9-63,2025,Ad Dakhliyah,Izki Hospital,hospital,Male,deaths_count,8,8
+9-33,488,9-63,2025,Ad Dakhliyah,Izki Hospital,hospital,Both,discharges_incl_deaths_count,1787,"1,787"
+9-33,488,9-63,2025,Ad Dakhliyah,Izki Hospital,hospital,Female,discharges_incl_deaths_count,1195,"1,195"
+9-33,488,9-63,2025,Ad Dakhliyah,Izki Hospital,hospital,Male,discharges_incl_deaths_count,592,592
+9-33,488,9-63,2025,Ad Dakhliyah,Al Jabal Al Akhdar H.,hospital,Both,death_rate_pct_of_discharges,0.3,0.3%
+9-33,488,9-63,2025,Ad Dakhliyah,Al Jabal Al Akhdar H.,hospital,Female,death_rate_pct_of_discharges,0.5,0.5%
+9-33,488,9-63,2025,Ad Dakhliyah,Al Jabal Al Akhdar H.,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Ad Dakhliyah,Al Jabal Al Akhdar H.,hospital,Both,deaths_count,1,1
+9-33,488,9-63,2025,Ad Dakhliyah,Al Jabal Al Akhdar H.,hospital,Female,deaths_count,1,1
+9-33,488,9-63,2025,Ad Dakhliyah,Al Jabal Al Akhdar H.,hospital,Male,deaths_count,0,0
+9-33,488,9-63,2025,Ad Dakhliyah,Al Jabal Al Akhdar H.,hospital,Both,discharges_incl_deaths_count,367,367
+9-33,488,9-63,2025,Ad Dakhliyah,Al Jabal Al Akhdar H.,hospital,Female,discharges_incl_deaths_count,196,196
+9-33,488,9-63,2025,Ad Dakhliyah,Al Jabal Al Akhdar H.,hospital,Male,discharges_incl_deaths_count,171,171
+9-33,488,9-63,2025,Ad Dakhliyah,Total,total,Both,death_rate_pct_of_discharges,1.1,1.1%
+9-33,488,9-63,2025,Ad Dakhliyah,Total,total,Female,death_rate_pct_of_discharges,0.9,0.9%
+9-33,488,9-63,2025,Ad Dakhliyah,Total,total,Male,death_rate_pct_of_discharges,1.5,1.5%
+9-33,488,9-63,2025,Ad Dakhliyah,Total,total,Both,deaths_count,466,466
+9-33,488,9-63,2025,Ad Dakhliyah,Total,total,Female,deaths_count,213,213
+9-33,488,9-63,2025,Ad Dakhliyah,Total,total,Male,deaths_count,253,253
+9-33,488,9-63,2025,Ad Dakhliyah,Total,total,Both,discharges_incl_deaths_count,41327,"41,327"
+9-33,488,9-63,2025,Ad Dakhliyah,Total,total,Female,discharges_incl_deaths_count,24358,"24,358"
+9-33,488,9-63,2025,Ad Dakhliyah,Total,total,Male,discharges_incl_deaths_count,16969,"16,969"
+9-33,488,9-63,2025,Al Batinah North,Sohar Hospital,hospital,Both,death_rate_pct_of_discharges,1.8,1.8%
+9-33,488,9-63,2025,Al Batinah North,Sohar Hospital,hospital,Female,death_rate_pct_of_discharges,1.3,1.3%
+9-33,488,9-63,2025,Al Batinah North,Sohar Hospital,hospital,Male,death_rate_pct_of_discharges,2.7,2.7%
+9-33,488,9-63,2025,Al Batinah North,Sohar Hospital,hospital,Both,deaths_count,672,672
+9-33,488,9-63,2025,Al Batinah North,Sohar Hospital,hospital,Female,deaths_count,297,297
+9-33,488,9-63,2025,Al Batinah North,Sohar Hospital,hospital,Male,deaths_count,375,375
+9-33,488,9-63,2025,Al Batinah North,Sohar Hospital,hospital,Both,discharges_incl_deaths_count,37016,"37,016"
+9-33,488,9-63,2025,Al Batinah North,Sohar Hospital,hospital,Female,discharges_incl_deaths_count,23153,"23,153"
+9-33,488,9-63,2025,Al Batinah North,Sohar Hospital,hospital,Male,discharges_incl_deaths_count,13863,"13,863"
+9-33,488,9-63,2025,Al Batinah North,Saham Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Saham Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Saham Hospital,hospital,Male,death_rate_pct_of_discharges,0.2,0.2%
+9-33,488,9-63,2025,Al Batinah North,Saham Hospital,hospital,Both,deaths_count,1,1
+9-33,488,9-63,2025,Al Batinah North,Saham Hospital,hospital,Female,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Saham Hospital,hospital,Male,deaths_count,1,1
+9-33,488,9-63,2025,Al Batinah North,Saham Hospital,hospital,Both,discharges_incl_deaths_count,2131,"2,131"
+9-33,488,9-63,2025,Al Batinah North,Saham Hospital,hospital,Female,discharges_incl_deaths_count,1555,"1,555"
+9-33,488,9-63,2025,Al Batinah North,Saham Hospital,hospital,Male,discharges_incl_deaths_count,576,576
+9-33,488,9-63,2025,Al Batinah North,Wadi Al Hawasinah H.,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Wadi Al Hawasinah H.,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Wadi Al Hawasinah H.,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Wadi Al Hawasinah H.,hospital,Both,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi Al Hawasinah H.,hospital,Female,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi Al Hawasinah H.,hospital,Male,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi Al Hawasinah H.,hospital,Both,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi Al Hawasinah H.,hospital,Female,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi Al Hawasinah H.,hospital,Male,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi As Sarami H.,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Wadi As Sarami H.,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Wadi As Sarami H.,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Wadi As Sarami H.,hospital,Both,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi As Sarami H.,hospital,Female,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi As Sarami H.,hospital,Male,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi As Sarami H.,hospital,Both,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi As Sarami H.,hospital,Female,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi As Sarami H.,hospital,Male,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi Hibi Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Wadi Hibi Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Wadi Hibi Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,Wadi Hibi Hospital,hospital,Both,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi Hibi Hospital,hospital,Female,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi Hibi Hospital,hospital,Male,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,Wadi Hibi Hospital,hospital,Both,discharges_incl_deaths_count,227,227
+9-33,488,9-63,2025,Al Batinah North,Wadi Hibi Hospital,hospital,Female,discharges_incl_deaths_count,102,102
+9-33,488,9-63,2025,Al Batinah North,Wadi Hibi Hospital,hospital,Male,discharges_incl_deaths_count,125,125
+9-33,488,9-63,2025,Al Batinah North,As Suwaiq Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,As Suwaiq Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,As Suwaiq Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah North,As Suwaiq Hospital,hospital,Both,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,As Suwaiq Hospital,hospital,Female,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,As Suwaiq Hospital,hospital,Male,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah North,As Suwaiq Hospital,hospital,Both,discharges_incl_deaths_count,46,46
+9-33,488,9-63,2025,Al Batinah North,As Suwaiq Hospital,hospital,Female,discharges_incl_deaths_count,44,44
+9-33,488,9-63,2025,Al Batinah North,As Suwaiq Hospital,hospital,Male,discharges_incl_deaths_count,2,2
+9-33,488,9-63,2025,Al Batinah North,Total,total,Both,death_rate_pct_of_discharges,1.7,1.7%
+9-33,488,9-63,2025,Al Batinah North,Total,total,Female,death_rate_pct_of_discharges,1.2,1.2%
+9-33,488,9-63,2025,Al Batinah North,Total,total,Male,death_rate_pct_of_discharges,2.6,2.6%
+9-33,488,9-63,2025,Al Batinah North,Total,total,Both,deaths_count,673,673
+9-33,488,9-63,2025,Al Batinah North,Total,total,Female,deaths_count,297,297
+9-33,488,9-63,2025,Al Batinah North,Total,total,Male,deaths_count,376,376
+9-33,488,9-63,2025,Al Batinah North,Total,total,Both,discharges_incl_deaths_count,39420,"39,420"
+9-33,488,9-63,2025,Al Batinah North,Total,total,Female,discharges_incl_deaths_count,24810,"24,810"
+9-33,488,9-63,2025,Al Batinah North,Total,total,Male,discharges_incl_deaths_count,14564,"14,564"
+9-33,488,9-63,2025,Al Batinah South,Ar Rustaq Hospital,hospital,Both,death_rate_pct_of_discharges,1.4,1.4%
+9-33,488,9-63,2025,Al Batinah South,Ar Rustaq Hospital,hospital,Female,death_rate_pct_of_discharges,0.9,0.9%
+9-33,488,9-63,2025,Al Batinah South,Ar Rustaq Hospital,hospital,Male,death_rate_pct_of_discharges,2.1,2.1%
+9-33,488,9-63,2025,Al Batinah South,Ar Rustaq Hospital,hospital,Both,deaths_count,316,316
+9-33,488,9-63,2025,Al Batinah South,Ar Rustaq Hospital,hospital,Female,deaths_count,136,136
+9-33,488,9-63,2025,Al Batinah South,Ar Rustaq Hospital,hospital,Male,deaths_count,180,180
+9-33,488,9-63,2025,Al Batinah South,Ar Rustaq Hospital,hospital,Both,discharges_incl_deaths_count,23120,"23,120"
+9-33,488,9-63,2025,Al Batinah South,Ar Rustaq Hospital,hospital,Female,discharges_incl_deaths_count,14352,"14,352"
+9-33,488,9-63,2025,Al Batinah South,Ar Rustaq Hospital,hospital,Male,discharges_incl_deaths_count,8768,"8,768"
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Ghafir H.,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Ghafir H.,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Ghafir H.,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Ghafir H.,hospital,Both,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Ghafir H.,hospital,Female,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Ghafir H.,hospital,Male,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Ghafir H.,hospital,Both,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Ghafir H.,hospital,Female,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Ghafir H.,hospital,Male,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Kharus H.,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Kharus H.,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Kharus H.,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Kharus H.,hospital,Both,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Kharus H.,hospital,Female,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Kharus H.,hospital,Male,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Kharus H.,hospital,Both,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Kharus H.,hospital,Female,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Bani Kharus H.,hospital,Male,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Mistal Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Mistal Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Mistal Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Mistal Hospital,hospital,Both,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Mistal Hospital,hospital,Female,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Mistal Hospital,hospital,Male,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Mistal Hospital,hospital,Both,discharges_incl_deaths_count,1,1
+9-33,488,9-63,2025,Al Batinah South,Wadi Mistal Hospital,hospital,Female,discharges_incl_deaths_count,1,1
+9-33,488,9-63,2025,Al Batinah South,Wadi Mistal Hospital,hospital,Male,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Al Haymli Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Al Haymli Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Al Haymli Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,488,9-63,2025,Al Batinah South,Wadi Al Haymli Hospital,hospital,Both,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Al Haymli Hospital,hospital,Female,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Al Haymli Hospital,hospital,Male,deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Al Haymli Hospital,hospital,Both,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Al Haymli Hospital,hospital,Female,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Wadi Al Haymli Hospital,hospital,Male,discharges_incl_deaths_count,0,0
+9-33,488,9-63,2025,Al Batinah South,Total,total,Both,death_rate_pct_of_discharges,1.4,1.4%
+9-33,488,9-63,2025,Al Batinah South,Total,total,Female,death_rate_pct_of_discharges,0.9,0.9%
+9-33,488,9-63,2025,Al Batinah South,Total,total,Male,death_rate_pct_of_discharges,2.1,2.1%
+9-33,488,9-63,2025,Al Batinah South,Total,total,Both,deaths_count,316,316
+9-33,488,9-63,2025,Al Batinah South,Total,total,Female,deaths_count,136,136
+9-33,488,9-63,2025,Al Batinah South,Total,total,Male,deaths_count,180,180
+9-33,488,9-63,2025,Al Batinah South,Total,total,Both,discharges_incl_deaths_count,23121,"23,121"
+9-33,488,9-63,2025,Al Batinah South,Total,total,Female,discharges_incl_deaths_count,14353,"14,353"
+9-33,488,9-63,2025,Al Batinah South,Total,total,Male,discharges_incl_deaths_count,8768,"8,768"
+9-33,489,9-64,2025,Ash Sharqiyah South,Sur Hospital,hospital,Both,death_rate_pct_of_discharges,1.8,1.8%
+9-33,489,9-64,2025,Ash Sharqiyah South,Sur Hospital,hospital,Female,death_rate_pct_of_discharges,1.2,1.2%
+9-33,489,9-64,2025,Ash Sharqiyah South,Sur Hospital,hospital,Male,death_rate_pct_of_discharges,3.0,3.0%
+9-33,489,9-64,2025,Ash Sharqiyah South,Sur Hospital,hospital,Both,deaths_count,200,200
+9-33,489,9-64,2025,Ash Sharqiyah South,Sur Hospital,hospital,Female,deaths_count,91,91
+9-33,489,9-64,2025,Ash Sharqiyah South,Sur Hospital,hospital,Male,deaths_count,109,109
+9-33,489,9-64,2025,Ash Sharqiyah South,Sur Hospital,hospital,Both,discharges_incl_deaths_count,11341,"11,341"
+9-33,489,9-64,2025,Ash Sharqiyah South,Sur Hospital,hospital,Female,discharges_incl_deaths_count,7714,"7,714"
+9-33,489,9-64,2025,Ash Sharqiyah South,Sur Hospital,hospital,Male,discharges_incl_deaths_count,3627,"3,627"
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Ali H.,hospital,Both,death_rate_pct_of_discharges,0.5,0.5%
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Ali H.,hospital,Female,death_rate_pct_of_discharges,0.5,0.5%
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Ali H.,hospital,Male,death_rate_pct_of_discharges,0.4,0.4%
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Ali H.,hospital,Both,deaths_count,45,45
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Ali H.,hospital,Female,deaths_count,27,27
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Ali H.,hospital,Male,deaths_count,18,18
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Ali H.,hospital,Both,discharges_incl_deaths_count,9281,"9,281"
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Ali H.,hospital,Female,discharges_incl_deaths_count,5105,"5,105"
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Ali H.,hospital,Male,discharges_incl_deaths_count,4176,"4,176"
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Hassan H.,hospital,Both,death_rate_pct_of_discharges,0.8,0.8%
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Hassan H.,hospital,Female,death_rate_pct_of_discharges,0.6,0.6%
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Hassan H.,hospital,Male,death_rate_pct_of_discharges,1.0,1.0%
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Hassan H.,hospital,Both,deaths_count,24,24
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Hassan H.,hospital,Female,deaths_count,11,11
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Hassan H.,hospital,Male,deaths_count,13,13
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Hassan H.,hospital,Both,discharges_incl_deaths_count,3178,"3,178"
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Hassan H.,hospital,Female,discharges_incl_deaths_count,1903,"1,903"
+9-33,489,9-64,2025,Ash Sharqiyah South,Jaalan Bani Bu Hassan H.,hospital,Male,discharges_incl_deaths_count,1275,1275
+9-33,489,9-64,2025,Ash Sharqiyah South,Masirah Hospital,hospital,Both,death_rate_pct_of_discharges,0.8,0.8%
+9-33,489,9-64,2025,Ash Sharqiyah South,Masirah Hospital,hospital,Female,death_rate_pct_of_discharges,0.6,0.6%
+9-33,489,9-64,2025,Ash Sharqiyah South,Masirah Hospital,hospital,Male,death_rate_pct_of_discharges,1.0,1.0%
+9-33,489,9-64,2025,Ash Sharqiyah South,Masirah Hospital,hospital,Both,deaths_count,10,10
+9-33,489,9-64,2025,Ash Sharqiyah South,Masirah Hospital,hospital,Female,deaths_count,4,4
+9-33,489,9-64,2025,Ash Sharqiyah South,Masirah Hospital,hospital,Male,deaths_count,6,6
+9-33,489,9-64,2025,Ash Sharqiyah South,Masirah Hospital,hospital,Both,discharges_incl_deaths_count,1284,"1,284"
+9-33,489,9-64,2025,Ash Sharqiyah South,Masirah Hospital,hospital,Female,discharges_incl_deaths_count,706,706
+9-33,489,9-64,2025,Ash Sharqiyah South,Masirah Hospital,hospital,Male,discharges_incl_deaths_count,578,578
+9-33,489,9-64,2025,Ash Sharqiyah South,Total,total,Both,death_rate_pct_of_discharges,1.1,1.1%
+9-33,489,9-64,2025,Ash Sharqiyah South,Total,total,Female,death_rate_pct_of_discharges,0.9,0.9%
+9-33,489,9-64,2025,Ash Sharqiyah South,Total,total,Male,death_rate_pct_of_discharges,1.5,1.5%
+9-33,489,9-64,2025,Ash Sharqiyah South,Total,total,Both,deaths_count,279,279
+9-33,489,9-64,2025,Ash Sharqiyah South,Total,total,Female,deaths_count,133,133
+9-33,489,9-64,2025,Ash Sharqiyah South,Total,total,Male,deaths_count,146,146
+9-33,489,9-64,2025,Ash Sharqiyah South,Total,total,Both,discharges_incl_deaths_count,25084,"25,084"
+9-33,489,9-64,2025,Ash Sharqiyah South,Total,total,Female,discharges_incl_deaths_count,15428,"15,428"
+9-33,489,9-64,2025,Ash Sharqiyah South,Total,total,Male,discharges_incl_deaths_count,9656,"9,656"
+9-33,489,9-64,2025,Ash Sharqiyah North,Ibra Hospital,hospital,Both,death_rate_pct_of_discharges,0.9,0.9%
+9-33,489,9-64,2025,Ash Sharqiyah North,Ibra Hospital,hospital,Female,death_rate_pct_of_discharges,0.9,0.9%
+9-33,489,9-64,2025,Ash Sharqiyah North,Ibra Hospital,hospital,Male,death_rate_pct_of_discharges,0.8,0.8%
+9-33,489,9-64,2025,Ash Sharqiyah North,Ibra Hospital,hospital,Both,deaths_count,214,214
+9-33,489,9-64,2025,Ash Sharqiyah North,Ibra Hospital,hospital,Female,deaths_count,95,95
+9-33,489,9-64,2025,Ash Sharqiyah North,Ibra Hospital,hospital,Male,deaths_count,119,119
+9-33,489,9-64,2025,Ash Sharqiyah North,Ibra Hospital,hospital,Both,discharges_incl_deaths_count,24972,"24,972"
+9-33,489,9-64,2025,Ash Sharqiyah North,Ibra Hospital,hospital,Female,discharges_incl_deaths_count,10321,"10,321"
+9-33,489,9-64,2025,Ash Sharqiyah North,Ibra Hospital,hospital,Male,discharges_incl_deaths_count,14651,"14,651"
+9-33,489,9-64,2025,Ash Sharqiyah North,Sinaw Hospital,hospital,Both,death_rate_pct_of_discharges,0.8,0.8%
+9-33,489,9-64,2025,Ash Sharqiyah North,Sinaw Hospital,hospital,Female,death_rate_pct_of_discharges,0.4,0.4%
+9-33,489,9-64,2025,Ash Sharqiyah North,Sinaw Hospital,hospital,Male,death_rate_pct_of_discharges,1.3,1.3%
+9-33,489,9-64,2025,Ash Sharqiyah North,Sinaw Hospital,hospital,Both,deaths_count,59,59
+9-33,489,9-64,2025,Ash Sharqiyah North,Sinaw Hospital,hospital,Female,deaths_count,18,18
+9-33,489,9-64,2025,Ash Sharqiyah North,Sinaw Hospital,hospital,Male,deaths_count,41,41
+9-33,489,9-64,2025,Ash Sharqiyah North,Sinaw Hospital,hospital,Both,discharges_incl_deaths_count,7721,"7,721"
+9-33,489,9-64,2025,Ash Sharqiyah North,Sinaw Hospital,hospital,Female,discharges_incl_deaths_count,4663,"4,663"
+9-33,489,9-64,2025,Ash Sharqiyah North,Sinaw Hospital,hospital,Male,discharges_incl_deaths_count,3058,"3,058"
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Dima Wa Al Taiyyin H.,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Dima Wa Al Taiyyin H.,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Dima Wa Al Taiyyin H.,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Dima Wa Al Taiyyin H.,hospital,Both,deaths_count,0,0
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Dima Wa Al Taiyyin H.,hospital,Female,deaths_count,0,0
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Dima Wa Al Taiyyin H.,hospital,Male,deaths_count,0,0
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Dima Wa Al Taiyyin H.,hospital,Both,discharges_incl_deaths_count,1840,"1,840"
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Dima Wa Al Taiyyin H.,hospital,Female,discharges_incl_deaths_count,973,973
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Dima Wa Al Taiyyin H.,hospital,Male,discharges_incl_deaths_count,867,867
+9-33,489,9-64,2025,Ash Sharqiyah North,Bidiyah Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Ash Sharqiyah North,Bidiyah Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Ash Sharqiyah North,Bidiyah Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Ash Sharqiyah North,Bidiyah Hospital,hospital,Both,deaths_count,0,0
+9-33,489,9-64,2025,Ash Sharqiyah North,Bidiyah Hospital,hospital,Female,deaths_count,0,0
+9-33,489,9-64,2025,Ash Sharqiyah North,Bidiyah Hospital,hospital,Male,deaths_count,0,0
+9-33,489,9-64,2025,Ash Sharqiyah North,Bidiyah Hospital,hospital,Both,discharges_incl_deaths_count,806,806
+9-33,489,9-64,2025,Ash Sharqiyah North,Bidiyah Hospital,hospital,Female,discharges_incl_deaths_count,448,448
+9-33,489,9-64,2025,Ash Sharqiyah North,Bidiyah Hospital,hospital,Male,discharges_incl_deaths_count,358,358
+9-33,489,9-64,2025,Ash Sharqiyah North,Samad Ash Shan H.,hospital,Both,death_rate_pct_of_discharges,0.1,0.1%
+9-33,489,9-64,2025,Ash Sharqiyah North,Samad Ash Shan H.,hospital,Female,death_rate_pct_of_discharges,0.3,0.3%
+9-33,489,9-64,2025,Ash Sharqiyah North,Samad Ash Shan H.,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Ash Sharqiyah North,Samad Ash Shan H.,hospital,Both,deaths_count,1,1
+9-33,489,9-64,2025,Ash Sharqiyah North,Samad Ash Shan H.,hospital,Female,deaths_count,1,1
+9-33,489,9-64,2025,Ash Sharqiyah North,Samad Ash Shan H.,hospital,Male,deaths_count,0,0
+9-33,489,9-64,2025,Ash Sharqiyah North,Samad Ash Shan H.,hospital,Both,discharges_incl_deaths_count,668,668
+9-33,489,9-64,2025,Ash Sharqiyah North,Samad Ash Shan H.,hospital,Female,discharges_incl_deaths_count,338,338
+9-33,489,9-64,2025,Ash Sharqiyah North,Samad Ash Shan H.,hospital,Male,discharges_incl_deaths_count,330,330
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Bani Khalid H.,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Bani Khalid H.,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Bani Khalid H.,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Bani Khalid H.,hospital,Both,deaths_count,0,0
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Bani Khalid H.,hospital,Female,deaths_count,0,0
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Bani Khalid H.,hospital,Male,deaths_count,0,0
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Bani Khalid H.,hospital,Both,discharges_incl_deaths_count,277,277
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Bani Khalid H.,hospital,Female,discharges_incl_deaths_count,142,142
+9-33,489,9-64,2025,Ash Sharqiyah North,Wadi Bani Khalid H.,hospital,Male,discharges_incl_deaths_count,135,135
+9-33,489,9-64,2025,Ash Sharqiyah North,Total,total,Both,death_rate_pct_of_discharges,0.8,0.8%
+9-33,489,9-64,2025,Ash Sharqiyah North,Total,total,Female,death_rate_pct_of_discharges,0.7,0.7%
+9-33,489,9-64,2025,Ash Sharqiyah North,Total,total,Male,death_rate_pct_of_discharges,0.8,0.8%
+9-33,489,9-64,2025,Ash Sharqiyah North,Total,total,Both,deaths_count,274,274
+9-33,489,9-64,2025,Ash Sharqiyah North,Total,total,Female,deaths_count,114,114
+9-33,489,9-64,2025,Ash Sharqiyah North,Total,total,Male,deaths_count,160,160
+9-33,489,9-64,2025,Ash Sharqiyah North,Total,total,Both,discharges_incl_deaths_count,36284,"36,284"
+9-33,489,9-64,2025,Ash Sharqiyah North,Total,total,Female,discharges_incl_deaths_count,16885,"16,885"
+9-33,489,9-64,2025,Ash Sharqiyah North,Total,total,Male,discharges_incl_deaths_count,19399,"19,399"
+9-33,489,9-64,2025,Adh Dhahirah,Ibri Hospital,hospital,Both,death_rate_pct_of_discharges,1.1,1.1%
+9-33,489,9-64,2025,Adh Dhahirah,Ibri Hospital,hospital,Female,death_rate_pct_of_discharges,0.8,0.8%
+9-33,489,9-64,2025,Adh Dhahirah,Ibri Hospital,hospital,Male,death_rate_pct_of_discharges,1.4,1.4%
+9-33,489,9-64,2025,Adh Dhahirah,Ibri Hospital,hospital,Both,deaths_count,201,201
+9-33,489,9-64,2025,Adh Dhahirah,Ibri Hospital,hospital,Female,deaths_count,95,95
+9-33,489,9-64,2025,Adh Dhahirah,Ibri Hospital,hospital,Male,deaths_count,106,106
+9-33,489,9-64,2025,Adh Dhahirah,Ibri Hospital,hospital,Both,discharges_incl_deaths_count,18991,"18,991"
+9-33,489,9-64,2025,Adh Dhahirah,Ibri Hospital,hospital,Female,discharges_incl_deaths_count,11315,"11,315"
+9-33,489,9-64,2025,Adh Dhahirah,Ibri Hospital,hospital,Male,discharges_incl_deaths_count,7676,"7,676"
+9-33,489,9-64,2025,Adh Dhahirah,Yanqul Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Adh Dhahirah,Yanqul Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Adh Dhahirah,Yanqul Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Adh Dhahirah,Yanqul Hospital,hospital,Both,deaths_count,0,0
+9-33,489,9-64,2025,Adh Dhahirah,Yanqul Hospital,hospital,Female,deaths_count,0,0
+9-33,489,9-64,2025,Adh Dhahirah,Yanqul Hospital,hospital,Male,deaths_count,0,0
+9-33,489,9-64,2025,Adh Dhahirah,Yanqul Hospital,hospital,Both,discharges_incl_deaths_count,440,440
+9-33,489,9-64,2025,Adh Dhahirah,Yanqul Hospital,hospital,Female,discharges_incl_deaths_count,260,260
+9-33,489,9-64,2025,Adh Dhahirah,Yanqul Hospital,hospital,Male,discharges_incl_deaths_count,180,180
+9-33,489,9-64,2025,Adh Dhahirah,Total,total,Both,death_rate_pct_of_discharges,1.0,1.0%
+9-33,489,9-64,2025,Adh Dhahirah,Total,total,Female,death_rate_pct_of_discharges,0.8,0.8%
+9-33,489,9-64,2025,Adh Dhahirah,Total,total,Male,death_rate_pct_of_discharges,1.3,1.3%
+9-33,489,9-64,2025,Adh Dhahirah,Total,total,Both,deaths_count,201,201
+9-33,489,9-64,2025,Adh Dhahirah,Total,total,Female,deaths_count,95,95
+9-33,489,9-64,2025,Adh Dhahirah,Total,total,Male,deaths_count,106,106
+9-33,489,9-64,2025,Adh Dhahirah,Total,total,Both,discharges_incl_deaths_count,19431,"19,431"
+9-33,489,9-64,2025,Adh Dhahirah,Total,total,Female,discharges_incl_deaths_count,11575,"11,575"
+9-33,489,9-64,2025,Adh Dhahirah,Total,total,Male,discharges_incl_deaths_count,7856,"7,856"
+9-33,489,9-64,2025,Al Wusta,Hayma Hospital,hospital,Both,death_rate_pct_of_discharges,0.1,0.1%
+9-33,489,9-64,2025,Al Wusta,Hayma Hospital,hospital,Female,death_rate_pct_of_discharges,0.1,0.1%
+9-33,489,9-64,2025,Al Wusta,Hayma Hospital,hospital,Male,death_rate_pct_of_discharges,0.2,0.2%
+9-33,489,9-64,2025,Al Wusta,Hayma Hospital,hospital,Both,deaths_count,3,3
+9-33,489,9-64,2025,Al Wusta,Hayma Hospital,hospital,Female,deaths_count,1,1
+9-33,489,9-64,2025,Al Wusta,Hayma Hospital,hospital,Male,deaths_count,2,2
+9-33,489,9-64,2025,Al Wusta,Hayma Hospital,hospital,Both,discharges_incl_deaths_count,2148,"2,148"
+9-33,489,9-64,2025,Al Wusta,Hayma Hospital,hospital,Female,discharges_incl_deaths_count,948,948
+9-33,489,9-64,2025,Al Wusta,Hayma Hospital,hospital,Male,discharges_incl_deaths_count,1200,"1,200"
+9-33,489,9-64,2025,Al Wusta,Ad Duqm Hospital,hospital,Both,death_rate_pct_of_discharges,0.1,0.1%
+9-33,489,9-64,2025,Al Wusta,Ad Duqm Hospital,hospital,Female,death_rate_pct_of_discharges,0.1,0.1%
+9-33,489,9-64,2025,Al Wusta,Ad Duqm Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Al Wusta,Ad Duqm Hospital,hospital,Both,deaths_count,1,1
+9-33,489,9-64,2025,Al Wusta,Ad Duqm Hospital,hospital,Female,deaths_count,1,1
+9-33,489,9-64,2025,Al Wusta,Ad Duqm Hospital,hospital,Male,deaths_count,0,0
+9-33,489,9-64,2025,Al Wusta,Ad Duqm Hospital,hospital,Both,discharges_incl_deaths_count,1436,1436
+9-33,489,9-64,2025,Al Wusta,Ad Duqm Hospital,hospital,Female,discharges_incl_deaths_count,741,741
+9-33,489,9-64,2025,Al Wusta,Ad Duqm Hospital,hospital,Male,discharges_incl_deaths_count,695,695
+9-33,489,9-64,2025,Al Wusta,Al Gazer Hospital,hospital,Both,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Al Wusta,Al Gazer Hospital,hospital,Female,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Al Wusta,Al Gazer Hospital,hospital,Male,death_rate_pct_of_discharges,0.0,0.0%
+9-33,489,9-64,2025,Al Wusta,Al Gazer Hospital,hospital,Both,deaths_count,0,0
+9-33,489,9-64,2025,Al Wusta,Al Gazer Hospital,hospital,Female,deaths_count,0,0
+9-33,489,9-64,2025,Al Wusta,Al Gazer Hospital,hospital,Male,deaths_count,0,0
+9-33,489,9-64,2025,Al Wusta,Al Gazer Hospital,hospital,Both,discharges_incl_deaths_count,1892,1892
+9-33,489,9-64,2025,Al Wusta,Al Gazer Hospital,hospital,Female,discharges_incl_deaths_count,944,944
+9-33,489,9-64,2025,Al Wusta,Al Gazer Hospital,hospital,Male,discharges_incl_deaths_count,948,948
+9-33,489,9-64,2025,Al Wusta,Total,total,Both,death_rate_pct_of_discharges,0.1,0.1%
+9-33,489,9-64,2025,Al Wusta,Total,total,Female,death_rate_pct_of_discharges,0.1,0.1%
+9-33,489,9-64,2025,Al Wusta,Total,total,Male,death_rate_pct_of_discharges,0.1,0.1%
+9-33,489,9-64,2025,Al Wusta,Total,total,Both,deaths_count,4,4
+9-33,489,9-64,2025,Al Wusta,Total,total,Female,deaths_count,2,2
+9-33,489,9-64,2025,Al Wusta,Total,total,Male,deaths_count,2,2
+9-33,489,9-64,2025,Al Wusta,Total,total,Both,discharges_incl_deaths_count,5476,"5,476"
+9-33,489,9-64,2025,Al Wusta,Total,total,Female,discharges_incl_deaths_count,2633,"2,633"
+9-33,489,9-64,2025,Al Wusta,Total,total,Male,discharges_incl_deaths_count,2843,"2,843"
+9-33,489,9-64,2025,National,National Total,total,Both,death_rate_pct_of_discharges,1.3,1.3%
+9-33,489,9-64,2025,National,National Total,total,Female,death_rate_pct_of_discharges,1.0,1.0%
+9-33,489,9-64,2025,National,National Total,total,Male,death_rate_pct_of_discharges,1.7,1.7%
+9-33,489,9-64,2025,National,National Total,total,Both,deaths_count,3992,"3,992"
+9-33,489,9-64,2025,National,National Total,total,Female,deaths_count,1785,"1,785"
+9-33,489,9-64,2025,National,National Total,total,Male,deaths_count,2207,"2,207"
+9-33,489,9-64,2025,National,National Total,total,Both,discharges_incl_deaths_count,312555,"312,555"
+9-33,489,9-64,2025,National,National Total,total,Female,discharges_incl_deaths_count,181002,"181,002"
+9-33,489,9-64,2025,National,National Total,total,Male,discharges_incl_deaths_count,131507,"131,507"

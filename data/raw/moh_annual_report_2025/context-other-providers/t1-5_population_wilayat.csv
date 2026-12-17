@@ -1,0 +1,226 @@
+table_no,pdf_page,report_page,governorate,wilayat,measure,value
+1-5,48,1-11,Musandam,Khasab,total,36247
+1-5,48,1-11,Musandam,Khasab,expatriate,13774
+1-5,48,1-11,Musandam,Khasab,omani,22473
+1-5,48,1-11,Musandam,Daba,total,11356
+1-5,48,1-11,Musandam,Daba,expatriate,4056
+1-5,48,1-11,Musandam,Daba,omani,7300
+1-5,48,1-11,Musandam,Bukha,total,4161
+1-5,48,1-11,Musandam,Bukha,expatriate,1001
+1-5,48,1-11,Musandam,Bukha,omani,3160
+1-5,48,1-11,Musandam,Madha,total,4238
+1-5,48,1-11,Musandam,Madha,expatriate,562
+1-5,48,1-11,Musandam,Madha,omani,3676
+1-5,48,1-11,Musandam,Total,total,56002
+1-5,48,1-11,Musandam,Total,expatriate,19393
+1-5,48,1-11,Musandam,Total,omani,36609
+1-5,48,1-11,Muscat,Muscat,total,45167
+1-5,48,1-11,Muscat,Muscat,expatriate,23281
+1-5,48,1-11,Muscat,Muscat,omani,21886
+1-5,48,1-11,Muscat,Muttrah,total,225926
+1-5,48,1-11,Muscat,Muttrah,expatriate,183101
+1-5,48,1-11,Muscat,Muttrah,omani,42825
+1-5,48,1-11,Muscat,Al Amrat,total,156507
+1-5,48,1-11,Muscat,Al Amrat,expatriate,58846
+1-5,48,1-11,Muscat,Al Amrat,omani,97661
+1-5,48,1-11,Muscat,Bawshar,total,445240
+1-5,48,1-11,Muscat,Bawshar,expatriate,347527
+1-5,48,1-11,Muscat,Bawshar,omani,97713
+1-5,48,1-11,Muscat,As Seeb,total,594155
+1-5,48,1-11,Muscat,As Seeb,expatriate,309810
+1-5,48,1-11,Muscat,As Seeb,omani,284345
+1-5,48,1-11,Muscat,Qurayyat,total,65491
+1-5,48,1-11,Muscat,Qurayyat,expatriate,13745
+1-5,48,1-11,Muscat,Qurayyat,omani,51746
+1-5,48,1-11,Muscat,Total,total,1532486
+1-5,48,1-11,Muscat,Total,expatriate,936310
+1-5,48,1-11,Muscat,Total,omani,596176
+1-5,48,1-11,Al Buraymi,Al Buraymi,total,123459
+1-5,48,1-11,Al Buraymi,Al Buraymi,expatriate,55287
+1-5,48,1-11,Al Buraymi,Al Buraymi,omani,68172
+1-5,48,1-11,Al Buraymi,Mahadah,total,10787
+1-5,48,1-11,Al Buraymi,Mahadah,expatriate,2386
+1-5,48,1-11,Al Buraymi,Mahadah,omani,8401
+1-5,48,1-11,Al Buraymi,As Sunaynah,total,1263
+1-5,48,1-11,Al Buraymi,As Sunaynah,expatriate,633
+1-5,48,1-11,Al Buraymi,As Sunaynah,omani,630
+1-5,48,1-11,Al Buraymi,Total,total,135509
+1-5,48,1-11,Al Buraymi,Total,expatriate,58306
+1-5,48,1-11,Al Buraymi,Total,omani,77203
+1-5,48,1-11,Dhofar,Salalah,total,430294
+1-5,48,1-11,Dhofar,Salalah,expatriate,261201
+1-5,48,1-11,Dhofar,Salalah,omani,169093
+1-5,48,1-11,Dhofar,Taqah,total,25841
+1-5,48,1-11,Dhofar,Taqah,expatriate,4748
+1-5,48,1-11,Dhofar,Taqah,omani,21093
+1-5,48,1-11,Dhofar,Mirbat,total,19097
+1-5,48,1-11,Dhofar,Mirbat,expatriate,4437
+1-5,48,1-11,Dhofar,Mirbat,omani,14660
+1-5,48,1-11,Dhofar,Rakhyut,total,5398
+1-5,48,1-11,Dhofar,Rakhyut,expatriate,653
+1-5,48,1-11,Dhofar,Rakhyut,omani,4745
+1-5,48,1-11,Dhofar,Thumrayt,total,19893
+1-5,48,1-11,Dhofar,Thumrayt,expatriate,8688
+1-5,48,1-11,Dhofar,Thumrayt,omani,11205
+1-5,48,1-11,Dhofar,Dalkut,total,3505
+1-5,48,1-11,Dhofar,Dalkut,expatriate,469
+1-5,48,1-11,Dhofar,Dalkut,omani,3036
+1-5,48,1-11,Dhofar,Al Mazyunah,total,11883
+1-5,48,1-11,Dhofar,Al Mazyunah,expatriate,2230
+1-5,48,1-11,Dhofar,Al Mazyunah,omani,9653
+1-5,48,1-11,Dhofar,Muqshin,total,852
+1-5,48,1-11,Dhofar,Muqshin,expatriate,217
+1-5,48,1-11,Dhofar,Muqshin,omani,635
+1-5,48,1-11,Dhofar,Shalim Wa Juzur Al Hallaniyat,total,9721
+1-5,48,1-11,Dhofar,Shalim Wa Juzur Al Hallaniyat,expatriate,5132
+1-5,48,1-11,Dhofar,Shalim Wa Juzur Al Hallaniyat,omani,4589
+1-5,48,1-11,Dhofar,Sadah,total,6413
+1-5,48,1-11,Dhofar,Sadah,expatriate,798
+1-5,48,1-11,Dhofar,Sadah,omani,5615
+1-5,48,1-11,Dhofar,Total,total,532897
+1-5,48,1-11,Dhofar,Total,expatriate,288573
+1-5,48,1-11,Dhofar,Total,omani,244324
+1-5,48,1-11,Ad Dakhliyah,Nizwa,total,148746
+1-5,48,1-11,Ad Dakhliyah,Nizwa,expatriate,56961
+1-5,48,1-11,Ad Dakhliyah,Nizwa,omani,91785
+1-5,48,1-11,Ad Dakhliyah,Bahla,total,103066
+1-5,48,1-11,Ad Dakhliyah,Bahla,expatriate,23508
+1-5,48,1-11,Ad Dakhliyah,Bahla,omani,79558
+1-5,48,1-11,Ad Dakhliyah,Manah,total,26772
+1-5,48,1-11,Ad Dakhliyah,Manah,expatriate,6075
+1-5,48,1-11,Ad Dakhliyah,Manah,omani,20697
+1-5,48,1-11,Ad Dakhliyah,Al Hamra,total,32869
+1-5,48,1-11,Ad Dakhliyah,Al Hamra,expatriate,5124
+1-5,48,1-11,Ad Dakhliyah,Al Hamra,omani,27745
+1-5,48,1-11,Ad Dakhliyah,Adam,total,33098
+1-5,48,1-11,Ad Dakhliyah,Adam,expatriate,11304
+1-5,48,1-11,Ad Dakhliyah,Adam,omani,21794
+1-5,48,1-11,Ad Dakhliyah,Izki,total,72291
+1-5,48,1-11,Ad Dakhliyah,Izki,expatriate,18763
+1-5,48,1-11,Ad Dakhliyah,Izki,omani,53528
+1-5,48,1-11,Ad Dakhliyah,Samail,total,95795
+1-5,48,1-11,Ad Dakhliyah,Samail,expatriate,24167
+1-5,48,1-11,Ad Dakhliyah,Samail,omani,71628
+1-5,48,1-11,Ad Dakhliyah,Bidbid,total,45051
+1-5,48,1-11,Ad Dakhliyah,Bidbid,expatriate,12076
+1-5,48,1-11,Ad Dakhliyah,Bidbid,omani,32975
+1-5,48,1-11,Ad Dakhliyah,Al Jabal Al Akhder,total,12581
+1-5,48,1-11,Ad Dakhliyah,Al Jabal Al Akhder,expatriate,1476
+1-5,48,1-11,Ad Dakhliyah,Al Jabal Al Akhder,omani,11105
+1-5,48,1-11,Ad Dakhliyah,Total,total,570269
+1-5,48,1-11,Ad Dakhliyah,Total,expatriate,159454
+1-5,48,1-11,Ad Dakhliyah,Total,omani,410815
+1-5,49,1-12,Ash Sharqiyah North,Ibra,total,57398
+1-5,49,1-12,Ash Sharqiyah North,Ibra,expatriate,24189
+1-5,49,1-12,Ash Sharqiyah North,Ibra,omani,33209
+1-5,49,1-12,Ash Sharqiyah North,Al Mudaybi,total,98498
+1-5,49,1-12,Ash Sharqiyah North,Al Mudaybi,expatriate,28400
+1-5,49,1-12,Ash Sharqiyah North,Al Mudaybi,omani,70098
+1-5,49,1-12,Ash Sharqiyah North,Bidiyah,total,52517
+1-5,49,1-12,Ash Sharqiyah North,Bidiyah,expatriate,23193
+1-5,49,1-12,Ash Sharqiyah North,Bidiyah,omani,29324
+1-5,49,1-12,Ash Sharqiyah North,AlQabel,total,29211
+1-5,49,1-12,Ash Sharqiyah North,AlQabel,expatriate,7862
+1-5,49,1-12,Ash Sharqiyah North,AlQabel,omani,21349
+1-5,49,1-12,Ash Sharqiyah North,Wadi Bani Khalid,total,14603
+1-5,49,1-12,Ash Sharqiyah North,Wadi Bani Khalid,expatriate,1928
+1-5,49,1-12,Ash Sharqiyah North,Wadi Bani Khalid,omani,12675
+1-5,49,1-12,Ash Sharqiyah North,Dama Wa At Taiyyin,total,31647
+1-5,49,1-12,Ash Sharqiyah North,Dama Wa At Taiyyin,expatriate,4552
+1-5,49,1-12,Ash Sharqiyah North,Dama Wa At Taiyyin,omani,27095
+1-5,49,1-12,Ash Sharqiyah North,Sinaw,total,37171
+1-5,49,1-12,Ash Sharqiyah North,Sinaw,expatriate,14700
+1-5,49,1-12,Ash Sharqiyah North,Sinaw,omani,22471
+1-5,49,1-12,Ash Sharqiyah North,Total,total,321045
+1-5,49,1-12,Ash Sharqiyah North,Total,expatriate,104824
+1-5,49,1-12,Ash Sharqiyah North,Total,omani,216221
+1-5,49,1-12,Al Batinah North,Sohar,total,293446
+1-5,49,1-12,Al Batinah North,Sohar,expatriate,147673
+1-5,49,1-12,Al Batinah North,Sohar,omani,145773
+1-5,49,1-12,Al Batinah North,Shinas,total,94063
+1-5,49,1-12,Al Batinah North,Shinas,expatriate,21129
+1-5,49,1-12,Al Batinah North,Shinas,omani,72934
+1-5,49,1-12,Al Batinah North,Liwa,total,65291
+1-5,49,1-12,Al Batinah North,Liwa,expatriate,24662
+1-5,49,1-12,Al Batinah North,Liwa,omani,40629
+1-5,49,1-12,Al Batinah North,Saham,total,177024
+1-5,49,1-12,Al Batinah North,Saham,expatriate,49637
+1-5,49,1-12,Al Batinah North,Saham,omani,127387
+1-5,49,1-12,Al Batinah North,Al Khaburah,total,95724
+1-5,49,1-12,Al Batinah North,Al Khaburah,expatriate,23996
+1-5,49,1-12,Al Batinah North,Al Khaburah,omani,71728
+1-5,49,1-12,Al Batinah North,As Suwayq,total,214198
+1-5,49,1-12,Al Batinah North,As Suwayq,expatriate,63579
+1-5,49,1-12,Al Batinah North,As Suwayq,omani,150619
+1-5,49,1-12,Al Batinah North,Total,total,939746
+1-5,49,1-12,Al Batinah North,Total,expatriate,330676
+1-5,49,1-12,Al Batinah North,Total,omani,609070
+1-5,49,1-12,Al Batinah South,Ar Rustaq,total,141249
+1-5,49,1-12,Al Batinah South,Ar Rustaq,expatriate,33310
+1-5,49,1-12,Al Batinah South,Ar Rustaq,omani,107939
+1-5,49,1-12,Al Batinah South,Al Awabi,total,21350
+1-5,49,1-12,Al Batinah South,Al Awabi,expatriate,3073
+1-5,49,1-12,Al Batinah South,Al Awabi,omani,18277
+1-5,49,1-12,Al Batinah South,Nakhal,total,33555
+1-5,49,1-12,Al Batinah South,Nakhal,expatriate,7485
+1-5,49,1-12,Al Batinah South,Nakhal,omani,26070
+1-5,49,1-12,Al Batinah South,Wadi Al Maawil,total,22826
+1-5,49,1-12,Al Batinah South,Wadi Al Maawil,expatriate,4428
+1-5,49,1-12,Al Batinah South,Wadi Al Maawil,omani,18398
+1-5,49,1-12,Al Batinah South,Barka,total,249479
+1-5,49,1-12,Al Batinah South,Barka,expatriate,116527
+1-5,49,1-12,Al Batinah South,Barka,omani,132952
+1-5,49,1-12,Al Batinah South,Al Musanaah,total,117335
+1-5,49,1-12,Al Batinah South,Al Musanaah,expatriate,31802
+1-5,49,1-12,Al Batinah South,Al Musanaah,omani,85533
+1-5,49,1-12,Al Batinah South,Total,total,585794
+1-5,49,1-12,Al Batinah South,Total,expatriate,196625
+1-5,49,1-12,Al Batinah South,Total,omani,389169
+1-5,49,1-12,Adh Dhahirah,Ibri,total,188862
+1-5,49,1-12,Adh Dhahirah,Ibri,expatriate,52922
+1-5,49,1-12,Adh Dhahirah,Ibri,omani,135940
+1-5,49,1-12,Adh Dhahirah,Yanqul,total,30631
+1-5,49,1-12,Adh Dhahirah,Yanqul,expatriate,7029
+1-5,49,1-12,Adh Dhahirah,Yanqul,omani,23602
+1-5,49,1-12,Adh Dhahirah,Dank,total,27330
+1-5,49,1-12,Adh Dhahirah,Dank,expatriate,6451
+1-5,49,1-12,Adh Dhahirah,Dank,omani,20879
+1-5,49,1-12,Adh Dhahirah,Total,total,246823
+1-5,49,1-12,Adh Dhahirah,Total,expatriate,66402
+1-5,49,1-12,Adh Dhahirah,Total,omani,180421
+1-5,49,1-12,Al Wusta,Hayma,total,14408
+1-5,49,1-12,Al Wusta,Hayma,expatriate,10653
+1-5,49,1-12,Al Wusta,Hayma,omani,3755
+1-5,49,1-12,Al Wusta,Mahawt,total,20102
+1-5,49,1-12,Al Wusta,Mahawt,expatriate,5842
+1-5,49,1-12,Al Wusta,Mahawt,omani,14260
+1-5,49,1-12,Al Wusta,Ad Duqm,total,23566
+1-5,49,1-12,Al Wusta,Ad Duqm,expatriate,17904
+1-5,49,1-12,Al Wusta,Ad Duqm,omani,5662
+1-5,49,1-12,Al Wusta,Al Jazir,total,5948
+1-5,49,1-12,Al Wusta,Al Jazir,expatriate,2227
+1-5,49,1-12,Al Wusta,Al Jazir,omani,3721
+1-5,49,1-12,Al Wusta,Total,total,64024
+1-5,49,1-12,Al Wusta,Total,expatriate,36626
+1-5,49,1-12,Al Wusta,Total,omani,27398
+1-5,49,1-12,Ash Sharqiyah South,Sur,total,129511
+1-5,49,1-12,Ash Sharqiyah South,Sur,expatriate,48012
+1-5,49,1-12,Ash Sharqiyah South,Sur,omani,81499
+1-5,49,1-12,Ash Sharqiyah South,Al Kamil Wa Al Wafi,total,46261
+1-5,49,1-12,Ash Sharqiyah South,Al Kamil Wa Al Wafi,expatriate,16182
+1-5,49,1-12,Ash Sharqiyah South,Al Kamil Wa Al Wafi,omani,30079
+1-5,49,1-12,Ash Sharqiyah South,Jaalan Bani Bu Hasan,total,56147
+1-5,49,1-12,Ash Sharqiyah South,Jaalan Bani Bu Hasan,expatriate,16330
+1-5,49,1-12,Ash Sharqiyah South,Jaalan Bani Bu Hasan,omani,39817
+1-5,49,1-12,Ash Sharqiyah South,Jaalan Bani Bu Ali,total,125828
+1-5,49,1-12,Ash Sharqiyah South,Jaalan Bani Bu Ali,expatriate,35021
+1-5,49,1-12,Ash Sharqiyah South,Jaalan Bani Bu Ali,omani,90807
+1-5,49,1-12,Ash Sharqiyah South,Masirah,total,17215
+1-5,49,1-12,Ash Sharqiyah South,Masirah,expatriate,7474
+1-5,49,1-12,Ash Sharqiyah South,Masirah,omani,9741
+1-5,49,1-12,Ash Sharqiyah South,Total,total,374962
+1-5,49,1-12,Ash Sharqiyah South,Total,expatriate,123019
+1-5,49,1-12,Ash Sharqiyah South,Total,omani,251943
+1-5,49,1-12,National,Total,total,5359557
+1-5,49,1-12,National,Total,expatriate,2320208
+1-5,49,1-12,National,Total,omani,3039349

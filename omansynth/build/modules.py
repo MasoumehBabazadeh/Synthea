@@ -6,6 +6,7 @@ describing what was done to every module and why.
 """
 from __future__ import annotations
 
+import copy
 import json
 import shutil
 from pathlib import Path
@@ -14,9 +15,9 @@ from typing import Any
 import yaml
 
 from ..paths import CALIBRATION, CUSTOM_MODULES, EPI
-from . import cancer, genetics, stock_patches
+from . import cancer, genetics, morbidity, stock_patches
 from .catalog import resolve, describe
-from .patching import apply_ops, disabled_module, validate_module
+from .patching import apply_ops, bound_durations, disabled_module, validate_module
 from .templates import _detection_block, _onset_block, chronic_module
 
 Json = dict[str, Any]
@@ -55,7 +56,7 @@ def replace_onset(module: Json, key: str, spec: Json, factor: float) -> Json:
 
 
 def build_modules(out_dir: Path, factors: dict[str, float] | None = None,
-                  profile: str = "synthea") -> Json:
+                  profile: str = "synthea", existing: Path | None = None) -> Json:
     factors = factors if factors is not None else load_factors()
     if out_dir.exists():
         shutil.rmtree(out_dir)
@@ -147,6 +148,17 @@ def build_modules(out_dir: Path, factors: dict[str, float] | None = None,
     # 8) hand-written Oman modules (if any) in modules/oman/
     for path in sorted(CUSTOM_MODULES.glob("*.json")):
         put(path.name, json.load(open(path)), "custom", "hand-written Oman module")
+    # 9) common outpatient presentations the disease modules do not produce
+    #    (``existing``: the rates the other modules already produce, measured by the fit)
+    why = {morbidity.MODULE: "Common outpatient presentations by condition, age and sex",
+           morbidity.REFERRAL_MODULE: "Specialist visits of patients referred from general practice",
+           morbidity.COURSE_MODULE: "Closes outpatient problems that last longer than a few days"}
+    rates = morbidity.existing_rates(existing) if existing else None
+    for rel, module in morbidity.morbidity_modules(factors, rates).items():
+        put(rel, module, "new", why[rel],
+            "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (rates), 7-2, 1-3 (per-Omani basis), "
+            "Figures 7-12, 7-13 (referrals, waiting time); "
+            "D: diagnoses within a row (config/epidemiology/outpatient_morbidity.yaml)")
 
     # A common final layer for new ministry data across both GMF catalogs.
     for rel, item in _yaml("local_overrides.yaml").items():
@@ -172,6 +184,20 @@ def build_modules(out_dir: Path, factors: dict[str, float] | None = None,
                              "source": catalog[rel]["base"]}
             if catalog[rel]["override"]:
                 modules[rel] = mod
+    # A duration cannot be negative: bound the normal ones, in every module of the build.
+    for rel, mod in {**stock, **modules}.items():
+        if manifest[rel]["action"] == "disable":
+            continue
+        fixed = copy.deepcopy(mod)
+        bounded = bound_durations(fixed)
+        if not bounded:
+            continue
+        if manifest[rel]["action"] == "keep":
+            put(rel, fixed, "tune", "Lower limit for normally distributed durations: upstream could draw a "
+                "procedure that ends before it starts", "D: a quarter of the mean (docs/METHODS.md)")
+        else:
+            modules[rel] = fixed
+        manifest[rel]["bounded_durations"] = bounded
     describe({**stock, **modules}, manifest, catalog)
     for rel, mod in modules.items():
         dest = out_dir / rel

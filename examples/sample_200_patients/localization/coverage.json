@@ -4,13 +4,13 @@
  "n": 200,
  "reference_date": "2025-12-31",
  "actions": {
-  "keep": 197,
-  "native": 1,
-  "tune": 23,
+  "keep": 183,
+  "native": 2,
+  "tune": 37,
   "oman": 8,
   "vendor+oman": 14,
   "disable": 14,
-  "new": 29,
+  "new": 32,
   "vendor": 1
  },
  "modules": [
@@ -21,7 +21,17 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 1,
-   "matched": 1,
+   "matched": 2,
+   "variant": false
+  },
+  {
+   "name": "Oman care network",
+   "action": "native",
+   "base": "oman",
+   "kind": "native",
+   "evidence": "MOH Annual Health Report 2025; config/care_delivery.yaml; config/care_routing",
+   "codes": 0,
+   "matched": 0,
    "variant": false
   },
   {
@@ -51,7 +61,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 3,
-   "matched": 28,
+   "matched": 29,
    "variant": false
   },
   {
@@ -106,10 +116,10 @@
   },
   {
    "name": "allergies/immunotherapy.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "submodule",
-   "evidence": "synthea",
+   "evidence": "A: MOH Annual Health Report 2025 Tables 7-16 to 7-19 (no such clinic); D: share treated",
    "codes": 0,
    "matched": 0,
    "variant": false
@@ -141,7 +151,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 1,
-   "matched": 17,
+   "matched": 69,
    "variant": false
   },
   {
@@ -151,7 +161,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 1,
-   "matched": 48,
+   "matched": 25,
    "variant": true
   },
   {
@@ -171,7 +181,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 3,
-   "matched": 5,
+   "matched": 4,
    "variant": false
   },
   {
@@ -181,7 +191,7 @@
    "kind": "module",
    "evidence": "B: Al-Riyami et al. 2003 (ISAAC Oman); A: STEPS 2025 p.112",
    "codes": 2,
-   "matched": 8,
+   "matched": 3,
    "variant": true
   },
   {
@@ -201,7 +211,7 @@
    "kind": "module",
    "evidence": "A: STEPS 2025 CVD history; C: GBD 2021 Oman",
    "codes": 1,
-   "matched": 1,
+   "matched": 0,
    "variant": true
   },
   {
@@ -211,7 +221,7 @@
    "kind": "module",
    "evidence": "B: Al-Sharbati et al. 2008 (Oman school survey 7.8% symptomatic; low diagnosis); D: diagnosed fraction",
    "codes": 1,
-   "matched": 5,
+   "matched": 6,
    "variant": false
   },
   {
@@ -226,10 +236,10 @@
   },
   {
    "name": "bone_marrow_transplant.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "synthea",
+   "evidence": "D: a quarter of the mean (docs/METHODS.md)",
    "codes": 4,
    "matched": 0,
    "variant": true
@@ -276,10 +286,10 @@
   },
   {
    "name": "breast_cancer/surgery_therapy_breast.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "submodule",
-   "evidence": "synthea",
+   "evidence": "D: a quarter of the mean (docs/METHODS.md)",
    "codes": 0,
    "matched": 0,
    "variant": false
@@ -296,12 +306,12 @@
   },
   {
    "name": "bronchitis.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "synthea",
+   "evidence": "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (lower respiratory infections by age and sex)",
    "codes": 1,
-   "matched": 127,
+   "matched": 98,
    "variant": false
   },
   {
@@ -311,7 +321,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 16,
-   "matched": 20,
+   "matched": 156,
    "variant": true
   },
   {
@@ -319,7 +329,7 @@
    "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); D: coding of early CKD",
+   "evidence": "C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on haemodialysis); D: coding of early CKD, symptom scores",
    "codes": 1,
    "matched": 0,
    "variant": false
@@ -331,7 +341,7 @@
    "kind": "module",
    "evidence": "C: GBD 2021 Oman - cirrhosis & chronic liver disease prevalence ~0.15-0.25% (MASLD/HBV dominant aetiology)",
    "codes": 2,
-   "matched": 2,
+   "matched": 3,
    "variant": false
   },
   {
@@ -341,7 +351,7 @@
    "kind": "module",
    "evidence": "A: Oman Cancer Registry 2020-21; B: no national CRC screening programme",
    "codes": 8,
-   "matched": 1,
+   "matched": 2,
    "variant": true
   },
   {
@@ -351,7 +361,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 2,
-   "matched": 1,
+   "matched": 0,
    "variant": false
   },
   {
@@ -369,7 +379,7 @@
    "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users)",
+   "evidence": "A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users); A: MOH Annual Health Report 2025 Table 7-9 (birth-spacing clinics)",
    "codes": 0,
    "matched": 0,
    "variant": false
@@ -391,7 +401,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 2,
-   "matched": 3,
+   "matched": 1,
    "variant": false
   },
   {
@@ -431,7 +441,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 1,
-   "matched": 3,
+   "matched": 1,
    "variant": false
   },
   {
@@ -471,7 +481,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 2,
-   "matched": 2,
+   "matched": 1,
    "variant": true
   },
   {
@@ -551,7 +561,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 2,
-   "matched": 21,
+   "matched": 20,
    "variant": true
   },
   {
@@ -611,7 +621,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 11,
-   "matched": 16,
+   "matched": 14,
    "variant": false
   },
   {
@@ -661,7 +671,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 18,
-   "matched": 21,
+   "matched": 188,
    "variant": true
   },
   {
@@ -691,17 +701,17 @@
    "kind": "module",
    "evidence": "C: Alzheimer's Disease International MENA report; D",
    "codes": 3,
-   "matched": 17,
+   "matched": 14,
    "variant": false
   },
   {
    "name": "dental_and_oral_examination.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "synthea",
+   "evidence": "A: MOH Annual Health Report 2025 Table 7-9 (544,787 dental clinic visits)",
    "codes": 8,
-   "matched": 151,
+   "matched": 118,
    "variant": false
   },
   {
@@ -711,7 +721,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 5,
-   "matched": 18,
+   "matched": 3,
    "variant": false
   },
   {
@@ -721,7 +731,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 2,
-   "matched": 12,
+   "matched": 66,
    "variant": false
   },
   {
@@ -796,10 +806,10 @@
   },
   {
    "name": "dialysis.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "synthea",
+   "evidence": "A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on dialysis, 401,560 sessions, 11.8 sessions per patient per month)",
    "codes": 0,
    "matched": 0,
    "variant": true
@@ -826,12 +836,12 @@
   },
   {
    "name": "ear_infections.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "synthea",
+   "evidence": "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (otitis media by age and sex)",
    "codes": 1,
-   "matched": 143,
+   "matched": 95,
    "variant": false
   },
   {
@@ -841,7 +851,7 @@
    "kind": "submodule",
    "evidence": "C: GCC/MENA anxiety prevalence 3-6% (WMH surveys); D",
    "codes": 1,
-   "matched": 8,
+   "matched": 7,
    "variant": false
   },
   {
@@ -901,7 +911,7 @@
    "kind": "submodule",
    "evidence": "A: STEPS 2025 fact sheet (Omani)",
    "codes": 3,
-   "matched": 8,
+   "matched": 6,
    "variant": true
   },
   {
@@ -921,7 +931,7 @@
    "kind": "module",
    "evidence": "C: Al Rajeh 2001; Benamer & Grosset 2009 (Arab-world epilepsy prevalence 2.3-6.5/1000)",
    "codes": 3,
-   "matched": 3,
+   "matched": 2,
    "variant": false
   },
   {
@@ -966,10 +976,10 @@
   },
   {
    "name": "female_reproduction.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "synthea",
+   "evidence": "B: age-specific fertility of Omani women 2023, NCSI as tabulated by the Gulf Labour Markets and Migration programme (15-19: 3.94, 20-24: 57.71, 25-29: 152.38, 30-34: 160.44, 35-39: 130.24, 40-44: 62.53, 45-49: 6.84 per 1,000; a total fertility rate of 2.87 against the 2.90 printed with them), scaled to the total fertility rate 2.8 of MOH Annual Health Report 2025 Table 1-2; the share that passes the gate is fitted per age band",
    "codes": 0,
    "matched": 0,
    "variant": true
@@ -1001,7 +1011,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 2,
-   "matched": 0,
+   "matched": 2,
    "variant": true
   },
   {
@@ -1021,7 +1031,7 @@
    "kind": "module",
    "evidence": "C: GCC GERD symptom prevalence 20-30% (Saudi, UAE); coded GERD ~30-40% of symptomatic",
    "codes": 1,
-   "matched": 5,
+   "matched": 8,
    "variant": false
   },
   {
@@ -1116,12 +1126,12 @@
   },
   {
    "name": "heart/avrr/outcomes.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "submodule",
-   "evidence": "synthea",
+   "evidence": "D: a quarter of the mean (docs/METHODS.md)",
    "codes": 7,
-   "matched": 1,
+   "matched": 3,
    "variant": false
   },
   {
@@ -1136,10 +1146,10 @@
   },
   {
    "name": "heart/avrr/savrr_operation.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "submodule",
-   "evidence": "synthea",
+   "evidence": "D: a quarter of the mean (docs/METHODS.md)",
    "codes": 2,
    "matched": 1,
    "variant": false
@@ -1211,7 +1221,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 1,
-   "matched": 1,
+   "matched": 2,
    "variant": false
   },
   {
@@ -1241,7 +1251,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 7,
-   "matched": 1,
+   "matched": 3,
    "variant": false
   },
   {
@@ -1466,10 +1476,10 @@
   },
   {
    "name": "heart/tavr/operation.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "submodule",
-   "evidence": "synthea",
+   "evidence": "D: a quarter of the mean (docs/METHODS.md)",
    "codes": 1,
    "matched": 1,
    "variant": false
@@ -1486,12 +1496,12 @@
   },
   {
    "name": "heart/tavr/outcomes.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "submodule",
-   "evidence": "synthea",
+   "evidence": "D: a quarter of the mean (docs/METHODS.md)",
    "codes": 6,
-   "matched": 0,
+   "matched": 2,
    "variant": false
   },
   {
@@ -1611,7 +1621,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 4,
-   "matched": 50,
+   "matched": 28,
    "variant": true
   },
   {
@@ -1731,7 +1741,7 @@
    "kind": "module",
    "evidence": "A: STEPS 2025",
    "codes": 1,
-   "matched": 20,
+   "matched": 21,
    "variant": true
   },
   {
@@ -1741,7 +1751,7 @@
    "kind": "module",
    "evidence": "C: Saudi/UAE thyroid surveys; Oman MOH NCD clinic data",
    "codes": 1,
-   "matched": 0,
+   "matched": 1,
    "variant": false
   },
   {
@@ -1759,9 +1769,9 @@
    "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "C: WHO; D",
+   "evidence": "C: WHO; D (firearms). A: MOH Annual Health Report 2025 Tables 9-3/9-4, Injuries (all injuries)",
    "codes": 40,
-   "matched": 147,
+   "matched": 85,
    "variant": false
   },
   {
@@ -1771,17 +1781,17 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 4,
-   "matched": 2,
+   "matched": 1,
    "variant": false
   },
   {
    "name": "kidney_transplant.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "synthea",
+   "evidence": "A: MOH Annual Health Report 2025 Table 8-55 (38 kidney transplants), Table 7-1 (2,842 on haemodialysis), Table 7-22 (301 on peritoneal dialysis); D: share derived (38 a year against about 3,143 / 7 new patients a year, five in six alive after the wait)",
    "codes": 3,
-   "matched": 1,
+   "matched": 0,
    "variant": true
   },
   {
@@ -1831,7 +1841,7 @@
    "kind": "module",
    "evidence": "A: STEPS 2025 Omani - depressive episode in last 12 months 7.1% (M 5.9%, F 8.2%); only 10.1% received antidepressants, 9.4% counselling; D: lifetime curve chosen so that 12-month episode prevalence ~7%; coded diagnosis limited to help-seekers",
    "codes": 2,
-   "matched": 3,
+   "matched": 0,
    "variant": false
   },
   {
@@ -1981,7 +1991,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 4,
-   "matched": 4,
+   "matched": 3,
    "variant": true
   },
   {
@@ -2011,7 +2021,7 @@
    "kind": "submodule",
    "evidence": "synthea",
    "codes": 8,
-   "matched": 11,
+   "matched": 12,
    "variant": true
   },
   {
@@ -2031,7 +2041,7 @@
    "kind": "module",
    "evidence": "A: STEPS 2025 awareness",
    "codes": 6,
-   "matched": 21,
+   "matched": 15,
    "variant": true
   },
   {
@@ -2161,7 +2171,7 @@
    "kind": "module",
    "evidence": "B: Oman birth-defects data - Down syndrome ~2.0-2.5 per 1,000 live births (high maternal age, high parity)",
    "codes": 1,
-   "matched": 0,
+   "matched": 1,
    "variant": false
   },
   {
@@ -2171,7 +2181,7 @@
    "kind": "module",
    "evidence": "A: Oman STEPS 2025 Omani databook p.159 (TC>=5.0 mmol/L or meds or previously diagnosed); A: STEPS 2025 p.103 (ever told raised cholesterol) -> diagnosed fraction; A: STEPS 2025 p.105 (60.3% of diagnosed on medication)",
    "codes": 1,
-   "matched": 21,
+   "matched": 27,
    "variant": false
   },
   {
@@ -2211,7 +2221,7 @@
    "kind": "module",
    "evidence": "A: Oman National Nutrition Survey 2017 (MOH/UNICEF): anaemia in women 15-49 ~28-30%, children 6-59 m ~25%; A: MOH Health Facts 2025 - anaemia 37 per 10,000 hospital discharges; blood diseases 7% of admissions; D: ~60% of anaemia iron-deficient; episodic with treatment resolution",
    "codes": 1,
-   "matched": 35,
+   "matched": 39,
    "variant": false
   },
   {
@@ -2271,7 +2281,7 @@
    "kind": "module",
    "evidence": "C: Younossi et al. Hepatology 2016/2023 global meta-analysis - MENA NAFLD prevalence 32-36%; C: GCC hospital/primary-care ultrasound studies (Saudi Arabia, UAE, Oman) 25-45% of adults; D: diagnosed fraction ~25% (mostly incidental abdominal ultrasound)",
    "codes": 1,
-   "matched": 11,
+   "matched": 9,
    "variant": false
   },
   {
@@ -2282,6 +2292,26 @@
    "evidence": "A: Oman NCR 2020-21",
    "codes": 1,
    "matched": 0,
+   "variant": false
+  },
+  {
+   "name": "oman_outpatient_course.json",
+   "action": "new",
+   "base": "oman",
+   "kind": "module",
+   "evidence": "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (rates), 7-2, 1-3 (per-Omani basis), Figures 7-12, 7-13 (referrals, waiting time); D: diagnoses within a row (config/epidemiology/outpatient_morbidity.yaml)",
+   "codes": 0,
+   "matched": 0,
+   "variant": false
+  },
+  {
+   "name": "oman_outpatient_morbidity.json",
+   "action": "new",
+   "base": "oman",
+   "kind": "module",
+   "evidence": "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (rates), 7-2, 1-3 (per-Omani basis), Figures 7-12, 7-13 (referrals, waiting time); D: diagnoses within a row (config/epidemiology/outpatient_morbidity.yaml)",
+   "codes": 82,
+   "matched": 199,
    "variant": false
   },
   {
@@ -2311,7 +2341,7 @@
    "kind": "module",
    "evidence": "C: GCC/MENA PCOS prevalence 8-16% of reproductive-age women (Rotterdam); Oman hospital data (Al-Busaidi); D: diagnosed ~45% (infertility / menstrual work-up)",
    "codes": 1,
-   "matched": 8,
+   "matched": 6,
    "variant": false
   },
   {
@@ -2321,7 +2351,17 @@
    "kind": "module",
    "evidence": "A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys",
    "codes": 3,
-   "matched": 10,
+   "matched": 9,
+   "variant": false
+  },
+  {
+   "name": "oman_specialist_referral.json",
+   "action": "new",
+   "base": "oman",
+   "kind": "module",
+   "evidence": "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (rates), 7-2, 1-3 (per-Omani basis), Figures 7-12, 7-13 (referrals, waiting time); D: diagnoses within a row (config/epidemiology/outpatient_morbidity.yaml)",
+   "codes": 0,
+   "matched": 0,
    "variant": false
   },
   {
@@ -2331,7 +2371,7 @@
    "kind": "module",
    "evidence": "A: Oman NCR 2020-21",
    "codes": 1,
-   "matched": 0,
+   "matched": 1,
    "variant": false
   },
   {
@@ -2361,7 +2401,7 @@
    "kind": "module",
    "evidence": "B: Abiaka et al. 2013; Al-Kindi 2011 (Oman): 25(OH)D <50 nmol/L in 60-90% of Omani women and children; C: GCC systematic reviews (Bassil 2013; Chakhtoura 2018) - very high deficiency prevalence; D: coded diagnosis only after testing (~20-30% of deficient adults ever coded)",
    "codes": 1,
-   "matched": 36,
+   "matched": 34,
    "variant": false
   },
   {
@@ -2369,9 +2409,9 @@
    "action": "tune",
    "base": "synthea",
    "kind": "module",
-   "evidence": "C: UNODC World Drug Report 2024 (GCC); D",
+   "evidence": "C: UNODC World Drug Report 2024 (GCC); A: MOH Annual Health Report 2025 Table 8-41 (5,205 visits); D",
    "codes": 5,
-   "matched": 43,
+   "matched": 37,
    "variant": false
   },
   {
@@ -2381,7 +2421,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 3,
-   "matched": 6,
+   "matched": 7,
    "variant": false
   },
   {
@@ -2391,7 +2431,7 @@
    "kind": "module",
    "evidence": "C: Sadat-Ali 2012; Oman Al-Kindi 2018 hospital DXA series; D: coding fraction",
    "codes": 1,
-   "matched": 0,
+   "matched": 1,
    "variant": false
   },
   {
@@ -2401,7 +2441,7 @@
    "kind": "module",
    "evidence": "C: GBD 2021 MENA - Parkinson's prevalence ~0.5-1% of 60+",
    "codes": 2,
-   "matched": 3,
+   "matched": 0,
    "variant": false
   },
   {
@@ -2411,7 +2451,7 @@
    "kind": "module",
    "evidence": "",
    "codes": 1,
-   "matched": 15,
+   "matched": 14,
    "variant": false
   },
   {
@@ -2421,7 +2461,7 @@
    "kind": "module",
    "evidence": "A: Omani Penal Code (Royal Decree 7/2018) art. 315-318",
    "codes": 13,
-   "matched": 61,
+   "matched": 52,
    "variant": true
   },
   {
@@ -2431,7 +2471,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 7,
-   "matched": 42,
+   "matched": 37,
    "variant": true
   },
   {
@@ -2451,7 +2491,7 @@
    "kind": "module",
    "evidence": "C: GCC dermatology surveys - psoriasis 0.8-1.8% (Saudi Arabia, UAE)",
    "codes": 2,
-   "matched": 1,
+   "matched": 0,
    "variant": false
   },
   {
@@ -2461,7 +2501,7 @@
    "kind": "module",
    "evidence": "C: Almoallim et al. 2021 (Saudi RA 0.22%); Oman rheumatology registry",
    "codes": 1,
-   "matched": 1,
+   "matched": 0,
    "variant": false
   },
   {
@@ -2481,7 +2521,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 3,
-   "matched": 4,
+   "matched": 3,
    "variant": true
   },
   {
@@ -2501,7 +2541,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 4,
-   "matched": 154,
+   "matched": 156,
    "variant": false
   },
   {
@@ -2511,7 +2551,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 3,
-   "matched": 2,
+   "matched": 7,
    "variant": false
   },
   {
@@ -2531,7 +2571,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 2,
-   "matched": 159,
+   "matched": 156,
    "variant": true
   },
   {
@@ -2541,7 +2581,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 12,
-   "matched": 0,
+   "matched": 68,
    "variant": false
   },
   {
@@ -2561,15 +2601,15 @@
    "kind": "module",
    "evidence": "A: STEPS 2025 CVD history; C: GBD 2021 Oman",
    "codes": 1,
-   "matched": 0,
+   "matched": 2,
    "variant": false
   },
   {
    "name": "surgery/general_anesthesia.json",
-   "action": "keep",
+   "action": "tune",
    "base": "synthea",
    "kind": "submodule",
-   "evidence": "synthea",
+   "evidence": "D: a quarter of the mean (docs/METHODS.md)",
    "codes": 0,
    "matched": 0,
    "variant": true
@@ -2611,7 +2651,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 3,
-   "matched": 75,
+   "matched": 73,
    "variant": false
   },
   {
@@ -2831,7 +2871,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 2,
-   "matched": 1,
+   "matched": 3,
    "variant": false
   },
   {
@@ -2861,7 +2901,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 2,
-   "matched": 0,
+   "matched": 1,
    "variant": false
   },
   {
@@ -2881,7 +2921,7 @@
    "kind": "module",
    "evidence": "synthea",
    "codes": 3,
-   "matched": 140,
+   "matched": 144,
    "variant": true
   }
  ],
@@ -2902,14 +2942,27 @@
   {
    "code": "10509002",
    "label": "Acute bronchitis (disorder)",
-   "recorded": 127,
+   "recorded": 98,
    "active": 0,
-   "pct": 63.5,
+   "pct": 49.0,
    "modules": [
     "bronchitis.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "10743008",
+   "label": "Irritable bowel syndrome (disorder)",
+   "recorded": 20,
+   "active": 20,
+   "pct": 10.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 5,
    "seen": 0
   },
   {
@@ -2929,7 +2982,7 @@
    "code": "10939881000119105",
    "label": "Unhealthy alcohol drinking behavior (finding)",
    "recorded": 1,
-   "active": 1,
+   "active": 0,
    "pct": 0.5,
    "modules": [
     "encounter/substance_use_screening.json"
@@ -2941,9 +2994,9 @@
   {
    "code": "109570002",
    "label": "Primary dental caries (disorder)",
-   "recorded": 133,
+   "recorded": 100,
    "active": 0,
-   "pct": 66.5,
+   "pct": 50.0,
    "modules": [
     "dental_and_oral_examination.json"
    ],
@@ -2981,9 +3034,9 @@
   {
    "code": "110030002",
    "label": "Concussion injury of brain (disorder)",
-   "recorded": 49,
-   "active": 1,
-   "pct": 24.5,
+   "recorded": 12,
+   "active": 0,
+   "pct": 6.0,
    "modules": [
     "injuries.json"
    ],
@@ -2994,9 +3047,9 @@
   {
    "code": "110359009",
    "label": "Intellectual disability (disorder)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "cerebral_palsy.json"
    ],
@@ -3007,9 +3060,9 @@
   {
    "code": "111287006",
    "label": "Tricuspid valve regurgitation (disorder)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "vhd_tricuspid.json"
    ],
@@ -3020,9 +3073,9 @@
   {
    "code": "1121000119107",
    "label": "Chronic neck pain (finding)",
-   "recorded": 14,
-   "active": 14,
-   "pct": 7.0,
+   "recorded": 22,
+   "active": 22,
+   "pct": 11.0,
    "modules": [
     "prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json"
    ],
@@ -3046,9 +3099,9 @@
   {
    "code": "1149222004",
    "label": "Overdose (disorder)",
-   "recorded": 7,
+   "recorded": 0,
    "active": 0,
-   "pct": 3.5,
+   "pct": 0.0,
    "modules": [
     "opioid_addiction.json",
     "prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json"
@@ -3060,9 +3113,9 @@
   {
    "code": "11625007",
    "label": "Torus mandibularis (disorder)",
-   "recorded": 1,
+   "recorded": 0,
    "active": 0,
-   "pct": 0.5,
+   "pct": 0.0,
    "modules": [
     "dentures.json"
    ],
@@ -3159,15 +3212,15 @@
     "opioid_addiction.json"
    ],
    "pathway": "Migraine",
-   "referred": 3,
-   "seen": 3
+   "referred": 6,
+   "seen": 6
   },
   {
    "code": "1255252008",
    "label": "Resorption of alveolar process due to dental trauma (disorder)",
-   "recorded": 4,
+   "recorded": 1,
    "active": 0,
-   "pct": 2.0,
+   "pct": 0.5,
    "modules": [
     "dentures.json"
    ],
@@ -3178,9 +3231,9 @@
   {
    "code": "125601008",
    "label": "Injury of knee (disorder)",
-   "recorded": 10,
+   "recorded": 3,
    "active": 0,
-   "pct": 5.0,
+   "pct": 1.5,
    "modules": [
     "injuries.json"
    ],
@@ -3191,9 +3244,9 @@
   {
    "code": "125605004",
    "label": "Fracture of bone (disorder)",
-   "recorded": 75,
+   "recorded": 25,
    "active": 0,
-   "pct": 37.5,
+   "pct": 12.5,
    "modules": [
     "injuries.json"
    ],
@@ -3202,17 +3255,30 @@
    "seen": 0
   },
   {
+   "code": "126485001",
+   "label": "Urticaria (disorder)",
+   "recorded": 45,
+   "active": 0,
+   "pct": 22.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 14,
+   "seen": 0
+  },
+  {
    "code": "127013003",
    "label": "Disorder of kidney due to diabetes mellitus (disorder)",
-   "recorded": 11,
-   "active": 11,
-   "pct": 5.5,
+   "recorded": 12,
+   "active": 12,
+   "pct": 6.0,
    "modules": [
     "metabolic_syndrome/kidney_conditions.json"
    ],
    "pathway": "Diabetic kidney disease",
-   "referred": 5,
-   "seen": 5
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "127040003",
@@ -3230,14 +3296,27 @@
   {
    "code": "127294003",
    "label": "Traumatic or nontraumatic brain injury (disorder)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "injuries.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "128045006",
+   "label": "Cellulitis (disorder)",
+   "recorded": 40,
+   "active": 0,
+   "pct": 20.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 7,
    "seen": 0
   },
   {
@@ -3270,22 +3349,22 @@
   {
    "code": "128613002",
    "label": "Seizure disorder (disorder)",
-   "recorded": 3,
-   "active": 3,
-   "pct": 1.5,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "epilepsy.json"
    ],
-   "pathway": "",
-   "referred": 0,
-   "seen": 0
+   "pathway": "Epilepsy",
+   "referred": 1,
+   "seen": 1
   },
   {
    "code": "1290882004",
    "label": "History of seizure (situation)",
-   "recorded": 3,
-   "active": 3,
-   "pct": 1.5,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "epilepsy.json"
    ],
@@ -3363,16 +3442,43 @@
    "seen": 0
   },
   {
+   "code": "14302001",
+   "label": "Amenorrhea (finding)",
+   "recorded": 15,
+   "active": 0,
+   "pct": 7.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 7,
+   "seen": 0
+  },
+  {
    "code": "14760008",
    "label": "Constipation (finding)",
-   "recorded": 1,
+   "recorded": 153,
    "active": 1,
-   "pct": 0.5,
+   "pct": 76.5,
    "modules": [
-    "cerebral_palsy.json"
+    "cerebral_palsy.json",
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "1482004",
+   "label": "Cyst of meibomian gland (disorder)",
+   "recorded": 40,
+   "active": 1,
+   "pct": 20.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 26,
    "seen": 0
   },
   {
@@ -3386,6 +3492,19 @@
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "15188001",
+   "label": "Hearing loss (disorder)",
+   "recorded": 11,
+   "active": 11,
+   "pct": 5.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 7,
    "seen": 0
   },
   {
@@ -3417,9 +3536,9 @@
   {
    "code": "1551000119108",
    "label": "Nonproliferative diabetic retinopathy due to type II diabetes mellitus",
-   "recorded": 4,
-   "active": 4,
-   "pct": 2.0,
+   "recorded": 3,
+   "active": 3,
+   "pct": 1.5,
    "modules": [
     "metabolic_syndrome/diabetic_retinopathy_diagnoses.json"
    ],
@@ -3430,9 +3549,9 @@
   {
    "code": "156073000",
    "label": "Complete miscarriage (disorder)",
-   "recorded": 29,
+   "recorded": 12,
    "active": 0,
-   "pct": 14.5,
+   "pct": 6.0,
    "modules": [
     "pregnancy.json"
    ],
@@ -3443,9 +3562,9 @@
   {
    "code": "156370009",
    "label": "Psoriatic arthritis (disorder)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "psoriasis.json"
    ],
@@ -3456,9 +3575,9 @@
   {
    "code": "157141000119108",
    "label": "Proteinuria due to type 2 diabetes mellitus (disorder)",
-   "recorded": 5,
-   "active": 5,
-   "pct": 2.5,
+   "recorded": 6,
+   "active": 6,
+   "pct": 3.0,
    "modules": [
     "metabolic_syndrome/kidney_conditions.json"
    ],
@@ -3482,9 +3601,9 @@
   {
    "code": "157265008",
    "label": "Dislocation of hip joint (disorder)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "cerebral_palsy.json"
    ],
@@ -3495,9 +3614,9 @@
   {
    "code": "15802004",
    "label": "Dystonia (disorder)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "cerebral_palsy.json"
    ],
@@ -3508,9 +3627,9 @@
   {
    "code": "160968000",
    "label": "Risk activity involvement (finding)",
-   "recorded": 2,
+   "recorded": 4,
    "active": 1,
-   "pct": 1.0,
+   "pct": 2.0,
    "modules": [
     "encounter/substance_use_screening.json"
    ],
@@ -3521,9 +3640,9 @@
   {
    "code": "16114001",
    "label": "Fracture of ankle (disorder)",
-   "recorded": 20,
+   "recorded": 5,
    "active": 0,
-   "pct": 10.0,
+   "pct": 2.5,
    "modules": [
     "injuries.json"
    ],
@@ -3560,9 +3679,9 @@
   {
    "code": "161665007",
    "label": "History of renal transplant (situation)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "kidney_transplant.json"
    ],
@@ -3586,14 +3705,40 @@
   {
    "code": "161744009",
    "label": "Past pregnancy history of miscarriage (situation)",
-   "recorded": 42,
-   "active": 42,
-   "pct": 21.0,
+   "recorded": 20,
+   "active": 20,
+   "pct": 10.0,
    "modules": [
     "pregnancy.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "162031009",
+   "label": "Indigestion (finding)",
+   "recorded": 100,
+   "active": 3,
+   "pct": 50.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 48,
+   "seen": 0
+  },
+  {
+   "code": "162290004",
+   "label": "Dry eyes (finding)",
+   "recorded": 34,
+   "active": 1,
+   "pct": 17.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 6,
    "seen": 0
   },
   {
@@ -3612,22 +3757,22 @@
   {
    "code": "162864005",
    "label": "Body mass index 30+ - obesity (finding)",
-   "recorded": 48,
-   "active": 48,
-   "pct": 24.0,
+   "recorded": 44,
+   "active": 44,
+   "pct": 22.0,
    "modules": [
     "wellness_encounters.json"
    ],
    "pathway": "Obesity",
-   "referred": 48,
-   "seen": 47
+   "referred": 23,
+   "seen": 23
   },
   {
    "code": "16402000",
    "label": "Sickle cell trait (disorder)",
-   "recorded": 10,
-   "active": 10,
-   "pct": 5.0,
+   "recorded": 9,
+   "active": 9,
+   "pct": 4.5,
    "modules": [
     "oman_sickle_cell.json"
    ],
@@ -3662,11 +3807,37 @@
    "seen": 0
   },
   {
+   "code": "17741008",
+   "label": "Acute tonsillitis (disorder)",
+   "recorded": 159,
+   "active": 0,
+   "pct": 79.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 67,
+   "seen": 0
+  },
+  {
+   "code": "18070006",
+   "label": "Impacted cerumen (disorder)",
+   "recorded": 48,
+   "active": 1,
+   "pct": 24.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 8,
+   "seen": 0
+  },
+  {
    "code": "183996000",
    "label": "Sterilization requested (situation)",
-   "recorded": 3,
+   "recorded": 1,
    "active": 0,
-   "pct": 1.5,
+   "pct": 0.5,
    "modules": [
     "contraceptives/female_sterilization.json",
     "contraceptives/male_sterilization.json"
@@ -3678,9 +3849,9 @@
   {
    "code": "185086009",
    "label": "Chronic obstructive bronchitis (disorder)",
-   "recorded": 2,
-   "active": 2,
-   "pct": 1.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "copd.json"
    ],
@@ -3691,9 +3862,9 @@
   {
    "code": "18718003",
    "label": "Gingival disease (disorder)",
-   "recorded": 116,
+   "recorded": 82,
    "active": 0,
-   "pct": 58.0,
+   "pct": 41.0,
    "modules": [
     "dental_and_oral_examination.json"
    ],
@@ -3717,9 +3888,9 @@
   {
    "code": "19169002",
    "label": "Miscarriage in first trimester (disorder)",
-   "recorded": 39,
+   "recorded": 17,
    "active": 0,
-   "pct": 19.5,
+   "pct": 8.5,
    "modules": [
     "pregnancy.json"
    ],
@@ -3730,21 +3901,34 @@
   {
    "code": "192127007",
    "label": "Child attention deficit disorder (disorder)",
-   "recorded": 5,
+   "recorded": 6,
    "active": 0,
-   "pct": 2.5,
+   "pct": 3.0,
    "modules": [
     "attention_deficit_disorder.json"
    ],
    "pathway": "Developmental support",
-   "referred": 5,
+   "referred": 6,
    "seen": 5
+  },
+  {
+   "code": "193462001",
+   "label": "Insomnia (disorder)",
+   "recorded": 32,
+   "active": 0,
+   "pct": 16.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "195662009",
    "label": "Acute viral pharyngitis (disorder)",
    "recorded": 146,
-   "active": 1,
+   "active": 0,
    "pct": 73.0,
    "modules": [
     "sore_throat.json"
@@ -3769,9 +3953,9 @@
   {
    "code": "196416002",
    "label": "Impacted molars (disorder)",
-   "recorded": 15,
-   "active": 15,
-   "pct": 7.5,
+   "recorded": 13,
+   "active": 13,
+   "pct": 6.5,
    "modules": [
     "opioid_addiction.json"
    ],
@@ -3782,22 +3966,22 @@
   {
    "code": "197321007",
    "label": "Steatosis of liver (disorder)",
-   "recorded": 11,
-   "active": 11,
-   "pct": 5.5,
+   "recorded": 9,
+   "active": 9,
+   "pct": 4.5,
    "modules": [
     "oman_masld.json"
    ],
    "pathway": "MASLD",
-   "referred": 11,
-   "seen": 11
+   "referred": 3,
+   "seen": 3
   },
   {
    "code": "197927001",
    "label": "Recurrent urinary tract infection (disorder)",
-   "recorded": 5,
-   "active": 5,
-   "pct": 2.5,
+   "recorded": 10,
+   "active": 10,
+   "pct": 5.0,
    "modules": [
     "urinary_tract_infections.json"
    ],
@@ -3806,11 +3990,24 @@
    "seen": 0
   },
   {
+   "code": "198130006",
+   "label": "Female pelvic inflammatory disease (disorder)",
+   "recorded": 5,
+   "active": 0,
+   "pct": 2.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 2,
+   "seen": 0
+  },
+  {
    "code": "198992004",
    "label": "Eclampsia in pregnancy (disorder)",
-   "recorded": 21,
-   "active": 1,
-   "pct": 10.5,
+   "recorded": 10,
+   "active": 0,
+   "pct": 5.0,
    "modules": [
     "pregnancy.json"
    ],
@@ -3821,16 +4018,16 @@
   {
    "code": "19943007",
    "label": "Cirrhosis of liver (disorder)",
-   "recorded": 2,
-   "active": 2,
-   "pct": 1.0,
+   "recorded": 3,
+   "active": 3,
+   "pct": 1.5,
    "modules": [
     "cirrhosis.json",
     "hepatitis_b.json"
    ],
    "pathway": "Cirrhosis",
-   "referred": 2,
-   "seen": 2
+   "referred": 1,
+   "seen": 1
   },
   {
    "code": "200936003",
@@ -3848,9 +4045,9 @@
   {
    "code": "201834006",
    "label": "Localized, primary osteoarthritis of the hand (disorder)",
-   "recorded": 3,
-   "active": 3,
-   "pct": 1.5,
+   "recorded": 5,
+   "active": 5,
+   "pct": 2.5,
    "modules": [
     "osteoarthritis.json"
    ],
@@ -3861,9 +4058,9 @@
   {
    "code": "203082005",
    "label": "Fibromyalgia (disorder)",
-   "recorded": 6,
-   "active": 6,
-   "pct": 3.0,
+   "recorded": 2,
+   "active": 2,
+   "pct": 1.0,
    "modules": [
     "prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json"
    ],
@@ -3874,9 +4071,9 @@
   {
    "code": "203646004",
    "label": "Adolescent idiopathic scoliosis (disorder)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 2,
+   "active": 2,
+   "pct": 1.0,
    "modules": [
     "AIS_From_School_Screening_to_SOSORT_Recommendations.json"
    ],
@@ -3924,6 +4121,19 @@
    "seen": 0
   },
   {
+   "code": "21522001",
+   "label": "Abdominal pain (finding)",
+   "recorded": 147,
+   "active": 2,
+   "pct": 73.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 59,
+   "seen": 0
+  },
+  {
    "code": "21897009",
    "label": "Generalized anxiety disorder (disorder)",
    "recorded": 0,
@@ -3952,9 +4162,9 @@
   {
    "code": "22253000",
    "label": "Pain (finding)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "cerebral_palsy.json"
    ],
@@ -3978,9 +4188,9 @@
   {
    "code": "225444004",
    "label": "At risk for suicide (finding)",
-   "recorded": 3,
-   "active": 3,
-   "pct": 1.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "major_depressive_disorder.json"
    ],
@@ -4004,9 +4214,9 @@
   {
    "code": "230690007",
    "label": "Cerebrovascular accident (disorder)",
-   "recorded": 0,
+   "recorded": 2,
    "active": 0,
-   "pct": 0.0,
+   "pct": 1.0,
    "modules": [
     "heart/avrr/outcomes.json",
     "heart/cabg/outcomes.json",
@@ -4033,9 +4243,9 @@
   {
    "code": "232353008",
    "label": "Perennial allergic rhinitis with seasonal variation (disorder)",
-   "recorded": 12,
-   "active": 5,
-   "pct": 6.0,
+   "recorded": 6,
+   "active": 2,
+   "pct": 3.0,
    "modules": [
     "allergic_rhinitis.json"
    ],
@@ -4046,9 +4256,9 @@
   {
    "code": "233604007",
    "label": "Pneumonia (disorder)",
-   "recorded": 15,
-   "active": 0,
-   "pct": 7.5,
+   "recorded": 14,
+   "active": 1,
+   "pct": 7.0,
    "modules": [
     "cerebral_palsy.json",
     "covid19/outcomes.json",
@@ -4056,21 +4266,21 @@
     "pneumonia.json"
    ],
    "pathway": "Pneumonia",
-   "referred": 15,
-   "seen": 5
+   "referred": 14,
+   "seen": 9
   },
   {
    "code": "233678006",
    "label": "Childhood asthma (disorder)",
-   "recorded": 8,
-   "active": 5,
-   "pct": 4.0,
+   "recorded": 3,
+   "active": 1,
+   "pct": 1.5,
    "modules": [
     "asthma.json"
    ],
    "pathway": "Asthma",
-   "referred": 8,
-   "seen": 8
+   "referred": 3,
+   "seen": 3
   },
   {
    "code": "234466008",
@@ -4088,23 +4298,23 @@
   {
    "code": "235595009",
    "label": "Gastroesophageal reflux disease (disorder)",
-   "recorded": 5,
-   "active": 5,
-   "pct": 2.5,
+   "recorded": 8,
+   "active": 8,
+   "pct": 4.0,
    "modules": [
     "cerebral_palsy.json",
     "gerd.json"
    ],
    "pathway": "Reflux disease",
-   "referred": 1,
-   "seen": 1
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "235919008",
    "label": "Gallbladder calculus (disorder)",
-   "recorded": 0,
+   "recorded": 2,
    "active": 0,
-   "pct": 0.0,
+   "pct": 1.0,
    "modules": [
     "gallstones.json"
    ],
@@ -4115,9 +4325,9 @@
   {
    "code": "236077008",
    "label": "Protracted diarrhea (finding)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "colorectal_cancer.json"
    ],
@@ -4128,9 +4338,9 @@
   {
    "code": "237602007",
    "label": "Metabolic syndrome X (disorder)",
-   "recorded": 15,
-   "active": 15,
-   "pct": 7.5,
+   "recorded": 11,
+   "active": 11,
+   "pct": 5.5,
    "modules": [
     "metabolic_syndrome_care.json"
    ],
@@ -4141,9 +4351,9 @@
   {
    "code": "239720000",
    "label": "Tear of meniscus of knee (disorder)",
-   "recorded": 1,
+   "recorded": 2,
    "active": 0,
-   "pct": 0.5,
+   "pct": 1.0,
    "modules": [
     "injuries.json"
    ],
@@ -4167,9 +4377,9 @@
   {
    "code": "239873007",
    "label": "Osteoarthritis of knee (disorder)",
-   "recorded": 3,
-   "active": 3,
-   "pct": 1.5,
+   "recorded": 2,
+   "active": 2,
+   "pct": 1.0,
    "modules": [
     "osteoarthritis.json"
    ],
@@ -4180,9 +4390,9 @@
   {
    "code": "24079001",
    "label": "Atopic dermatitis (disorder)",
-   "recorded": 9,
-   "active": 7,
-   "pct": 4.5,
+   "recorded": 13,
+   "active": 9,
+   "pct": 6.5,
    "modules": [
     "dermatitis.json"
    ],
@@ -4193,11 +4403,12 @@
   {
    "code": "241929008",
    "label": "Acute allergic reaction (disorder)",
-   "recorded": 17,
+   "recorded": 69,
    "active": 0,
-   "pct": 8.5,
+   "pct": 34.5,
    "modules": [
-    "allergies/severe_allergic_reaction.json"
+    "allergies/severe_allergic_reaction.json",
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -4232,9 +4443,9 @@
   {
    "code": "248595008",
    "label": "Sputum finding (finding)",
-   "recorded": 9,
-   "active": 0,
-   "pct": 4.5,
+   "recorded": 8,
+   "active": 1,
+   "pct": 4.0,
    "modules": [
     "covid19/symptoms.json"
    ],
@@ -4243,11 +4454,24 @@
    "seen": 0
   },
   {
+   "code": "249366005",
+   "label": "Bleeding from nose (finding)",
+   "recorded": 58,
+   "active": 0,
+   "pct": 29.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 16,
+   "seen": 0
+  },
+  {
    "code": "249497008",
    "label": "Vomiting symptom (finding)",
-   "recorded": 2,
+   "recorded": 0,
    "active": 0,
-   "pct": 1.0,
+   "pct": 0.0,
    "modules": [
     "covid19/symptoms.json"
    ],
@@ -4258,11 +4482,25 @@
   {
    "code": "25064002",
    "label": "Headache (finding)",
-   "recorded": 4,
+   "recorded": 37,
    "active": 0,
-   "pct": 2.0,
+   "pct": 18.5,
    "modules": [
-    "covid19/symptoms.json"
+    "covid19/symptoms.json",
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "25374005",
+   "label": "Inflammation of stomach and intestine (disorder)",
+   "recorded": 83,
+   "active": 0,
+   "pct": 41.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -4336,9 +4574,9 @@
   {
    "code": "263102004",
    "label": "Fracture subluxation of wrist (disorder)",
-   "recorded": 24,
+   "recorded": 7,
    "active": 0,
-   "pct": 12.0,
+   "pct": 3.5,
    "modules": [
     "injuries.json"
    ],
@@ -4349,9 +4587,9 @@
   {
    "code": "263172003",
    "label": "Fracture of mandible (disorder)",
-   "recorded": 2,
+   "recorded": 0,
    "active": 0,
-   "pct": 1.0,
+   "pct": 0.0,
    "modules": [
     "injuries/broken_jaw.json"
    ],
@@ -4360,11 +4598,24 @@
    "seen": 0
   },
   {
+   "code": "266599000",
+   "label": "Dysmenorrhea (disorder)",
+   "recorded": 39,
+   "active": 0,
+   "pct": 19.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 14,
+   "seen": 0
+  },
+  {
    "code": "267020005",
    "label": "History of tubal ligation (situation)",
-   "recorded": 3,
-   "active": 3,
-   "pct": 1.5,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "contraceptives/female_sterilization.json"
    ],
@@ -4375,9 +4626,9 @@
   {
    "code": "267036007",
    "label": "Dyspnea (finding)",
-   "recorded": 2,
+   "recorded": 1,
    "active": 0,
-   "pct": 1.0,
+   "pct": 0.5,
    "modules": [
     "covid19/symptoms.json"
    ],
@@ -4414,9 +4665,9 @@
   {
    "code": "267102003",
    "label": "Sore throat (finding)",
-   "recorded": 0,
+   "recorded": 2,
    "active": 0,
-   "pct": 0.0,
+   "pct": 1.0,
    "modules": [
     "covid19/symptoms.json"
    ],
@@ -4427,9 +4678,9 @@
   {
    "code": "267253006",
    "label": "Fetus with chromosomal abnormality (disorder)",
-   "recorded": 10,
+   "recorded": 5,
    "active": 0,
-   "pct": 5.0,
+   "pct": 2.5,
    "modules": [
     "pregnancy.json"
    ],
@@ -4440,22 +4691,22 @@
   {
    "code": "26929004",
    "label": "Alzheimer's disease (disorder)",
-   "recorded": 2,
-   "active": 2,
-   "pct": 1.0,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "dementia.json"
    ],
    "pathway": "Dementia",
-   "referred": 2,
-   "seen": 2
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "271737000",
    "label": "Anemia (disorder)",
-   "recorded": 48,
-   "active": 14,
-   "pct": 24.0,
+   "recorded": 25,
+   "active": 11,
+   "pct": 12.5,
    "modules": [
     "anemia/anemia_sub.json",
     "hiv/hiv_baseline.json"
@@ -4465,16 +4716,42 @@
    "seen": 0
   },
   {
+   "code": "271807003",
+   "label": "Eruption of skin (disorder)",
+   "recorded": 99,
+   "active": 1,
+   "pct": 49.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 26,
+   "seen": 0
+  },
+  {
    "code": "271825005",
    "label": "Respiratory distress (finding)",
-   "recorded": 2,
+   "recorded": 1,
    "active": 0,
-   "pct": 1.0,
+   "pct": 0.5,
    "modules": [
     "covid19/outcomes.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "271939006",
+   "label": "Vaginal discharge (finding)",
+   "recorded": 21,
+   "active": 0,
+   "pct": 10.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 7,
    "seen": 0
   },
   {
@@ -4506,6 +4783,19 @@
    "seen": 0
   },
   {
+   "code": "276433004",
+   "label": "Insect bite - wound (disorder)",
+   "recorded": 36,
+   "active": 0,
+   "pct": 18.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
    "code": "278365007",
    "label": "Anticoagulant-induced bleeding (disorder)",
    "recorded": 0,
@@ -4522,9 +4812,9 @@
   {
    "code": "278558000",
    "label": "Dental filling lost (finding)",
-   "recorded": 31,
+   "recorded": 2,
    "active": 0,
-   "pct": 15.5,
+   "pct": 1.0,
    "modules": [
     "dental_and_oral_examination.json"
    ],
@@ -4535,9 +4825,9 @@
   {
    "code": "278588009",
    "label": "Fractured dental filling (finding)",
-   "recorded": 36,
+   "recorded": 10,
    "active": 0,
-   "pct": 18.0,
+   "pct": 5.0,
    "modules": [
     "dental_and_oral_examination.json"
    ],
@@ -4548,9 +4838,9 @@
   {
    "code": "278598003",
    "label": "Leaking dental filling (finding)",
-   "recorded": 30,
+   "recorded": 10,
    "active": 0,
-   "pct": 15.0,
+   "pct": 5.0,
    "modules": [
     "dental_and_oral_examination.json"
    ],
@@ -4561,9 +4851,9 @@
   {
    "code": "278602001",
    "label": "Loose dental filling (finding)",
-   "recorded": 27,
+   "recorded": 10,
    "active": 0,
-   "pct": 13.5,
+   "pct": 5.0,
    "modules": [
     "dental_and_oral_examination.json"
    ],
@@ -4574,14 +4864,27 @@
   {
    "code": "278860009",
    "label": "Chronic low back pain (finding)",
-   "recorded": 22,
-   "active": 22,
-   "pct": 11.0,
+   "recorded": 25,
+   "active": 25,
+   "pct": 12.5,
    "modules": [
     "prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "279039007",
+   "label": "Low back pain (disorder)",
+   "recorded": 68,
+   "active": 1,
+   "pct": 34.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 33,
    "seen": 0
   },
   {
@@ -4600,9 +4903,9 @@
   {
    "code": "283371005",
    "label": "Laceration of forearm (disorder)",
-   "recorded": 13,
+   "recorded": 8,
    "active": 0,
-   "pct": 6.5,
+   "pct": 4.0,
    "modules": [
     "injuries.json"
    ],
@@ -4613,9 +4916,9 @@
   {
    "code": "283385000",
    "label": "Laceration of thigh (disorder)",
-   "recorded": 10,
+   "recorded": 6,
    "active": 0,
-   "pct": 5.0,
+   "pct": 3.0,
    "modules": [
     "injuries.json"
    ],
@@ -4639,9 +4942,9 @@
   {
    "code": "284549007",
    "label": "Laceration of hand (disorder)",
-   "recorded": 24,
+   "recorded": 1,
    "active": 0,
-   "pct": 12.0,
+   "pct": 0.5,
    "modules": [
     "injuries.json"
    ],
@@ -4652,9 +4955,9 @@
   {
    "code": "284551006",
    "label": "Laceration of foot (disorder)",
-   "recorded": 17,
+   "recorded": 7,
    "active": 0,
-   "pct": 8.5,
+   "pct": 3.5,
    "modules": [
     "injuries.json"
    ],
@@ -4741,6 +5044,32 @@
    "seen": 0
   },
   {
+   "code": "29857009",
+   "label": "Chest pain (finding)",
+   "recorded": 36,
+   "active": 0,
+   "pct": 18.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 8,
+   "seen": 0
+  },
+  {
+   "code": "301354004",
+   "label": "Pain of ear (finding)",
+   "recorded": 87,
+   "active": 0,
+   "pct": 43.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 22,
+   "seen": 0
+  },
+  {
    "code": "302297009",
    "label": "Congenital deformity of foot (disorder)",
    "recorded": 0,
@@ -4756,9 +5085,9 @@
   {
    "code": "302870006",
    "label": "Hypertriglyceridemia (disorder)",
-   "recorded": 17,
-   "active": 17,
-   "pct": 8.5,
+   "recorded": 10,
+   "active": 10,
+   "pct": 5.0,
    "modules": [
     "metabolic_syndrome_care.json"
    ],
@@ -4769,9 +5098,9 @@
   {
    "code": "307426000",
    "label": "Acute infective cystitis (disorder)",
-   "recorded": 74,
+   "recorded": 68,
    "active": 0,
-   "pct": 37.0,
+   "pct": 34.0,
    "modules": [
     "urinary_tract_infections.json"
    ],
@@ -4782,14 +5111,27 @@
   {
    "code": "307731004",
    "label": "Injury of tendon of the rotator cuff of shoulder (disorder)",
-   "recorded": 9,
+   "recorded": 1,
    "active": 0,
-   "pct": 4.5,
+   "pct": 0.5,
    "modules": [
     "injuries.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "30800001",
+   "label": "Vaginitis (disorder)",
+   "recorded": 8,
+   "active": 0,
+   "pct": 4.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 3,
    "seen": 0
   },
   {
@@ -4822,9 +5164,9 @@
   {
    "code": "312608009",
    "label": "Laceration - injury (disorder)",
-   "recorded": 58,
+   "recorded": 27,
    "active": 0,
-   "pct": 29.0,
+   "pct": 13.5,
    "modules": [
     "injuries.json"
    ],
@@ -4833,10 +5175,23 @@
    "seen": 0
   },
   {
+   "code": "3135009",
+   "label": "Otitis externa (disorder)",
+   "recorded": 66,
+   "active": 0,
+   "pct": 33.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 18,
+   "seen": 0
+  },
+  {
    "code": "314529007",
    "label": "Medication review due (situation)",
    "recorded": 200,
-   "active": 121,
+   "active": 108,
    "pct": 100.0,
    "modules": [
     "med_rec.json"
@@ -4848,9 +5203,9 @@
   {
    "code": "33737001",
    "label": "Fracture of rib (disorder)",
-   "recorded": 5,
+   "recorded": 2,
    "active": 0,
-   "pct": 2.5,
+   "pct": 1.0,
    "modules": [
     "injuries.json"
    ],
@@ -4872,11 +5227,24 @@
    "seen": 0
   },
   {
+   "code": "34014006",
+   "label": "Viral disease (disorder)",
+   "recorded": 90,
+   "active": 0,
+   "pct": 45.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
    "code": "34713006",
    "label": "Vitamin D deficiency (disorder)",
-   "recorded": 36,
-   "active": 3,
-   "pct": 18.0,
+   "recorded": 34,
+   "active": 1,
+   "pct": 17.0,
    "modules": [
     "oman_vitamin_d_deficiency.json"
    ],
@@ -4885,11 +5253,24 @@
    "seen": 0
   },
   {
+   "code": "34840004",
+   "label": "Tendinitis (disorder)",
+   "recorded": 44,
+   "active": 0,
+   "pct": 22.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 16,
+   "seen": 0
+  },
+  {
    "code": "359817006",
    "label": "Closed fracture of hip",
-   "recorded": 3,
+   "recorded": 0,
    "active": 0,
-   "pct": 1.5,
+   "pct": 0.0,
    "modules": [
     "injuries.json",
     "parkinsons_disease.json"
@@ -4901,9 +5282,9 @@
   {
    "code": "35999006",
    "label": "Blighted ovum (disorder)",
-   "recorded": 23,
+   "recorded": 6,
    "active": 0,
-   "pct": 11.5,
+   "pct": 3.0,
    "modules": [
     "pregnancy.json"
    ],
@@ -4914,9 +5295,9 @@
   {
    "code": "361055000",
    "label": "Misuses drugs (finding)",
-   "recorded": 5,
-   "active": 1,
-   "pct": 2.5,
+   "recorded": 1,
+   "active": 0,
+   "pct": 0.5,
    "modules": [
     "encounter/substance_use_screening.json"
    ],
@@ -4927,15 +5308,15 @@
   {
    "code": "363349007",
    "label": "Malignant neoplasm of stomach (disorder)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "oman_stomach_cancer.json"
    ],
    "pathway": "Cancer",
-   "referred": 0,
-   "seen": 0
+   "referred": 1,
+   "seen": 1
   },
   {
    "code": "363354003",
@@ -4953,15 +5334,15 @@
   {
    "code": "363406005",
    "label": "Malignant neoplasm of colon (disorder)",
-   "recorded": 0,
+   "recorded": 1,
    "active": 0,
-   "pct": 0.0,
+   "pct": 0.5,
    "modules": [
     "colorectal_cancer.json"
    ],
    "pathway": "Cancer",
-   "referred": 0,
-   "seen": 0
+   "referred": 1,
+   "seen": 1
   },
   {
    "code": "363418001",
@@ -5018,9 +5399,9 @@
   {
    "code": "367498001",
    "label": "Seasonal allergic rhinitis (disorder)",
-   "recorded": 6,
+   "recorded": 5,
    "active": 2,
-   "pct": 3.0,
+   "pct": 2.5,
    "modules": [
     "allergic_rhinitis.json"
    ],
@@ -5031,9 +5412,9 @@
   {
    "code": "368581000119106",
    "label": "Neuropathy due to type 2 diabetes mellitus (disorder)",
-   "recorded": 10,
-   "active": 10,
-   "pct": 5.0,
+   "recorded": 5,
+   "active": 5,
+   "pct": 2.5,
    "modules": [
     "metabolic_syndrome_care.json"
    ],
@@ -5044,9 +5425,9 @@
   {
    "code": "36955009",
    "label": "Loss of taste (finding)",
-   "recorded": 8,
-   "active": 1,
-   "pct": 4.0,
+   "recorded": 10,
+   "active": 0,
+   "pct": 5.0,
    "modules": [
     "covid19/symptoms.json"
    ],
@@ -5057,9 +5438,9 @@
   {
    "code": "36971009",
    "label": "Sinusitis (disorder)",
-   "recorded": 26,
+   "recorded": 29,
    "active": 0,
-   "pct": 13.0,
+   "pct": 14.5,
    "modules": [
     "sinusitis.json"
    ],
@@ -5070,9 +5451,9 @@
   {
    "code": "370143000",
    "label": "Major depressive disorder (disorder)",
-   "recorded": 3,
-   "active": 3,
-   "pct": 1.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "major_depressive_disorder.json"
    ],
@@ -5083,9 +5464,9 @@
   {
    "code": "370247008",
    "label": "Facial laceration (disorder)",
-   "recorded": 9,
+   "recorded": 7,
    "active": 0,
-   "pct": 4.5,
+   "pct": 3.5,
    "modules": [
     "injuries.json"
    ],
@@ -5096,9 +5477,9 @@
   {
    "code": "37320007",
    "label": "Loss of teeth (disorder)",
-   "recorded": 18,
-   "active": 18,
-   "pct": 9.0,
+   "recorded": 3,
+   "active": 3,
+   "pct": 1.5,
    "modules": [
     "dentures.json"
    ],
@@ -5129,15 +5510,15 @@
     "migraine.json"
    ],
    "pathway": "Migraine",
-   "referred": 4,
-   "seen": 4
+   "referred": 1,
+   "seen": 1
   },
   {
    "code": "37849005",
    "label": "Congenital uterine anomaly (disorder)",
-   "recorded": 5,
+   "recorded": 0,
    "active": 0,
-   "pct": 2.5,
+   "pct": 0.0,
    "modules": [
     "pregnancy.json"
    ],
@@ -5148,9 +5529,9 @@
   {
    "code": "384709000",
    "label": "Sprain (morphologic abnormality)",
-   "recorded": 72,
-   "active": 1,
-   "pct": 36.0,
+   "recorded": 34,
+   "active": 0,
+   "pct": 17.0,
    "modules": [
     "injuries.json"
    ],
@@ -5161,11 +5542,38 @@
   {
    "code": "386661006",
    "label": "Fever (finding)",
-   "recorded": 16,
+   "recorded": 172,
    "active": 1,
-   "pct": 8.0,
+   "pct": 86.0,
    "modules": [
-    "covid19/symptoms.json"
+    "covid19/symptoms.json",
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "386692008",
+   "label": "Menorrhagia (finding)",
+   "recorded": 24,
+   "active": 1,
+   "pct": 12.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 20,
+   "seen": 0
+  },
+  {
+   "code": "38907003",
+   "label": "Varicella (disorder)",
+   "recorded": 7,
+   "active": 0,
+   "pct": 3.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -5174,14 +5582,40 @@
   {
    "code": "389087006",
    "label": "Hypoxemia (disorder)",
-   "recorded": 2,
+   "recorded": 1,
    "active": 0,
-   "pct": 1.0,
+   "pct": 0.5,
    "modules": [
     "covid19/outcomes.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "39021009",
+   "label": "Disorder of refraction (disorder)",
+   "recorded": 8,
+   "active": 8,
+   "pct": 4.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 7,
+   "seen": 0
+  },
+  {
+   "code": "396232000",
+   "label": "Inguinal hernia (disorder)",
+   "recorded": 7,
+   "active": 7,
+   "pct": 3.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 6,
    "seen": 0
   },
   {
@@ -5195,6 +5629,19 @@
    ],
    "pathway": "Coeliac disease",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "396347007",
+   "label": "Umbilical hernia (disorder)",
+   "recorded": 6,
+   "active": 6,
+   "pct": 3.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 6,
    "seen": 0
   },
   {
@@ -5213,9 +5660,9 @@
   {
    "code": "398254007",
    "label": "Pre-eclampsia (disorder)",
-   "recorded": 27,
-   "active": 1,
-   "pct": 13.5,
+   "recorded": 12,
+   "active": 0,
+   "pct": 6.0,
    "modules": [
     "pregnancy.json"
    ],
@@ -5226,9 +5673,9 @@
   {
    "code": "39848009",
    "label": "Whiplash injury to neck (disorder)",
-   "recorded": 22,
+   "recorded": 5,
    "active": 0,
-   "pct": 11.0,
+   "pct": 2.5,
    "modules": [
     "injuries.json"
    ],
@@ -5239,9 +5686,9 @@
   {
    "code": "39898005",
    "label": "Sleep disorder (disorder)",
-   "recorded": 2,
-   "active": 2,
-   "pct": 1.0,
+   "recorded": 7,
+   "active": 7,
+   "pct": 3.5,
    "modules": [
     "sleep_apnea.json"
    ],
@@ -5263,6 +5710,19 @@
    "seen": 0
   },
   {
+   "code": "399153001",
+   "label": "Vertigo (finding)",
+   "recorded": 25,
+   "active": 0,
+   "pct": 12.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 7,
+   "seen": 0
+  },
+  {
    "code": "399211009",
    "label": "History of myocardial infarction (situation)",
    "recorded": 0,
@@ -5279,9 +5739,9 @@
   {
    "code": "399261000",
    "label": "History of coronary artery bypass grafting (situation)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 2,
+   "active": 2,
+   "pct": 1.0,
    "modules": [
     "heart/cabg/operation.json"
    ],
@@ -5305,9 +5765,9 @@
   {
    "code": "40055000",
    "label": "Chronic sinusitis (disorder)",
-   "recorded": 22,
-   "active": 22,
-   "pct": 11.0,
+   "recorded": 38,
+   "active": 33,
+   "pct": 19.0,
    "modules": [
     "sinusitis.json"
    ],
@@ -5337,7 +5797,7 @@
    "modules": [
     "heart/stemi_pathway.json"
    ],
-   "pathway": "",
+   "pathway": "Coronary disease",
    "referred": 0,
    "seen": 0
   },
@@ -5350,29 +5810,30 @@
    "modules": [
     "heart/nsteacs_pathway.json"
    ],
-   "pathway": "",
+   "pathway": "Coronary disease",
    "referred": 0,
    "seen": 0
   },
   {
    "code": "40275004",
    "label": "Contact dermatitis (disorder)",
-   "recorded": 3,
-   "active": 0,
-   "pct": 1.5,
+   "recorded": 53,
+   "active": 1,
+   "pct": 26.5,
    "modules": [
-    "dermatitis.json"
+    "dermatitis.json",
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
-   "referred": 0,
+   "referred": 12,
    "seen": 0
   },
   {
    "code": "403190006",
    "label": "Epidermal burn of skin (disorder)",
-   "recorded": 12,
+   "recorded": 7,
    "active": 0,
-   "pct": 6.0,
+   "pct": 3.5,
    "modules": [
     "injuries.json"
    ],
@@ -5383,9 +5844,9 @@
   {
    "code": "403191005",
    "label": "Partial thickness burn (disorder)",
-   "recorded": 5,
+   "recorded": 1,
    "active": 0,
-   "pct": 2.5,
+   "pct": 0.5,
    "modules": [
     "injuries.json"
    ],
@@ -5396,14 +5857,27 @@
   {
    "code": "403192003",
    "label": "Full thickness burn (disorder)",
-   "recorded": 3,
+   "recorded": 0,
    "active": 0,
-   "pct": 1.5,
+   "pct": 0.0,
    "modules": [
     "injuries.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "404640003",
+   "label": "Dizziness (finding)",
+   "recorded": 49,
+   "active": 2,
+   "pct": 24.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 18,
    "seen": 0
   },
   {
@@ -5422,15 +5896,15 @@
   {
    "code": "408512008",
    "label": "Body mass index 40+ - severely obese (finding)",
-   "recorded": 8,
-   "active": 8,
-   "pct": 4.0,
+   "recorded": 14,
+   "active": 14,
+   "pct": 7.0,
    "modules": [
     "wellness_encounters.json"
    ],
    "pathway": "Obesity",
-   "referred": 8,
-   "seen": 8
+   "referred": 4,
+   "seen": 4
   },
   {
    "code": "408856003",
@@ -5448,9 +5922,9 @@
   {
    "code": "409089005",
    "label": "Febrile neutropenia (disorder)",
-   "recorded": 1,
+   "recorded": 0,
    "active": 0,
-   "pct": 0.5,
+   "pct": 0.0,
    "modules": [
     "acute_myeloid_leukemia.json"
    ],
@@ -5461,14 +5935,40 @@
   {
    "code": "41040004",
    "label": "Complete trisomy 21 syndrome (disorder)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "oman_down_syndrome.json"
    ],
    "pathway": "Developmental support",
-   "referred": 0,
+   "referred": 1,
+   "seen": 1
+  },
+  {
+   "code": "41256004",
+   "label": "Presbyopia (disorder)",
+   "recorded": 5,
+   "active": 5,
+   "pct": 2.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 4,
+   "seen": 0
+  },
+  {
+   "code": "41446000",
+   "label": "Blepharitis (disorder)",
+   "recorded": 21,
+   "active": 0,
+   "pct": 10.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 4,
    "seen": 0
   },
   {
@@ -5481,8 +5981,8 @@
     "stable_ischemic_heart_disease.json"
    ],
    "pathway": "Coronary disease",
-   "referred": 3,
-   "seen": 3
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "414564002",
@@ -5511,6 +6011,19 @@
    "seen": 0
   },
   {
+   "code": "41652007",
+   "label": "Pain in eye (finding)",
+   "recorded": 31,
+   "active": 0,
+   "pct": 15.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 24,
+   "seen": 0
+  },
+  {
    "code": "417357006",
    "label": "Sickling disorder due to hemoglobin S (disorder)",
    "recorded": 0,
@@ -5524,13 +6037,40 @@
    "seen": 0
   },
   {
+   "code": "418290006",
+   "label": "Itching (finding)",
+   "recorded": 44,
+   "active": 0,
+   "pct": 22.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 9,
+   "seen": 0
+  },
+  {
+   "code": "422400008",
+   "label": "Vomiting (disorder)",
+   "recorded": 130,
+   "active": 0,
+   "pct": 65.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
    "code": "422587007",
    "label": "Nausea (finding)",
-   "recorded": 2,
+   "recorded": 104,
    "active": 0,
-   "pct": 1.0,
+   "pct": 52.0,
    "modules": [
-    "covid19/symptoms.json"
+    "covid19/symptoms.json",
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -5610,16 +6150,16 @@
    "modules": [
     "prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json"
    ],
-   "pathway": "",
+   "pathway": "Migraine",
    "referred": 0,
    "seen": 0
   },
   {
    "code": "427898007",
    "label": "Infection of tooth (disorder)",
-   "recorded": 53,
+   "recorded": 20,
    "active": 0,
-   "pct": 26.5,
+   "pct": 10.0,
    "modules": [
     "dental_and_oral_examination.json"
    ],
@@ -5643,9 +6183,9 @@
   {
    "code": "428251008",
    "label": "History of appendectomy (situation)",
-   "recorded": 5,
-   "active": 5,
-   "pct": 2.5,
+   "recorded": 4,
+   "active": 4,
+   "pct": 2.0,
    "modules": [
     "appendicitis.json"
    ],
@@ -5683,53 +6223,53 @@
    "code": "431855005",
    "label": "Chronic kidney disease stage 1 (disorder)",
    "recorded": 9,
-   "active": 8,
+   "active": 9,
    "pct": 4.5,
    "modules": [
     "metabolic_syndrome/kidney_conditions.json"
    ],
    "pathway": "Early chronic kidney disease",
-   "referred": 9,
-   "seen": 9
+   "referred": 3,
+   "seen": 3
   },
   {
    "code": "431856006",
    "label": "Chronic kidney disease stage 2 (disorder)",
-   "recorded": 9,
+   "recorded": 8,
    "active": 8,
-   "pct": 4.5,
+   "pct": 4.0,
    "modules": [
     "metabolic_syndrome/kidney_conditions.json"
    ],
    "pathway": "Early chronic kidney disease",
-   "referred": 9,
-   "seen": 9
+   "referred": 3,
+   "seen": 3
   },
   {
    "code": "431857002",
    "label": "Chronic kidney disease stage 4 (disorder)",
-   "recorded": 1,
-   "active": 0,
-   "pct": 0.5,
+   "recorded": 2,
+   "active": 2,
+   "pct": 1.0,
    "modules": [
     "metabolic_syndrome/kidney_conditions.json"
    ],
    "pathway": "Chronic kidney disease stages 3 to 5",
-   "referred": 1,
-   "seen": 1
+   "referred": 2,
+   "seen": 2
   },
   {
    "code": "433144002",
    "label": "Chronic kidney disease stage 3 (disorder)",
-   "recorded": 5,
-   "active": 4,
-   "pct": 2.5,
+   "recorded": 6,
+   "active": 6,
+   "pct": 3.0,
    "modules": [
     "metabolic_syndrome/kidney_conditions.json"
    ],
    "pathway": "Chronic kidney disease stages 3 to 5",
-   "referred": 5,
-   "seen": 5
+   "referred": 6,
+   "seen": 6
   },
   {
    "code": "43724002",
@@ -5760,15 +6300,15 @@
   {
    "code": "44054006",
    "label": "Diabetes mellitus type 2 (disorder)",
-   "recorded": 18,
-   "active": 18,
-   "pct": 9.0,
+   "recorded": 10,
+   "active": 10,
+   "pct": 5.0,
    "modules": [
     "metabolic_syndrome_care.json"
    ],
    "pathway": "Diabetes",
-   "referred": 18,
-   "seen": 18
+   "referred": 10,
+   "seen": 10
   },
   {
    "code": "44301001",
@@ -5800,9 +6340,9 @@
   {
    "code": "444448004",
    "label": "Injury of medial collateral ligament of knee (disorder)",
-   "recorded": 6,
+   "recorded": 0,
    "active": 0,
-   "pct": 3.0,
+   "pct": 0.0,
    "modules": [
     "injuries.json"
    ],
@@ -5813,9 +6353,9 @@
   {
    "code": "444470001",
    "label": "Injury of anterior cruciate ligament (disorder)",
-   "recorded": 2,
+   "recorded": 0,
    "active": 0,
-   "pct": 1.0,
+   "pct": 0.0,
    "modules": [
     "injuries.json"
    ],
@@ -5826,9 +6366,9 @@
   {
    "code": "44465007",
    "label": "Sprain of ankle (disorder)",
-   "recorded": 56,
-   "active": 1,
-   "pct": 28.0,
+   "recorded": 25,
+   "active": 0,
+   "pct": 12.5,
    "modules": [
     "injuries.json"
    ],
@@ -5839,9 +6379,9 @@
   {
    "code": "444814009",
    "label": "Viral sinusitis (disorder)",
-   "recorded": 150,
+   "recorded": 152,
    "active": 2,
-   "pct": 75.0,
+   "pct": 76.0,
    "modules": [
     "sinusitis.json"
    ],
@@ -5852,9 +6392,9 @@
   {
    "code": "446096008",
    "label": "Perennial allergic rhinitis (disorder)",
-   "recorded": 10,
-   "active": 2,
-   "pct": 5.0,
+   "recorded": 18,
+   "active": 6,
+   "pct": 9.0,
    "modules": [
     "allergic_rhinitis.json"
    ],
@@ -5889,6 +6429,32 @@
    "seen": 0
   },
   {
+   "code": "45326000",
+   "label": "Pain of shoulder region (finding)",
+   "recorded": 46,
+   "active": 1,
+   "pct": 23.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 12,
+   "seen": 0
+  },
+  {
+   "code": "4556007",
+   "label": "Gastritis (disorder)",
+   "recorded": 88,
+   "active": 5,
+   "pct": 44.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 45,
+   "seen": 0
+  },
+  {
    "code": "4557003",
    "label": "Preinfarction syndrome (disorder)",
    "recorded": 0,
@@ -5904,9 +6470,9 @@
   {
    "code": "45816000",
    "label": "Pyelonephritis (disorder)",
-   "recorded": 2,
+   "recorded": 5,
    "active": 0,
-   "pct": 1.0,
+   "pct": 2.5,
    "modules": [
     "urinary_tract_infections.json"
    ],
@@ -5915,17 +6481,30 @@
    "seen": 0
   },
   {
+   "code": "45913009",
+   "label": "Laryngitis (disorder)",
+   "recorded": 81,
+   "active": 1,
+   "pct": 40.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 23,
+   "seen": 0
+  },
+  {
    "code": "46177005",
    "label": "End-stage renal disease (disorder)",
-   "recorded": 1,
+   "recorded": 0,
    "active": 0,
-   "pct": 0.5,
+   "pct": 0.0,
    "modules": [
     "metabolic_syndrome/kidney_conditions.json"
    ],
    "pathway": "Chronic kidney disease stages 3 to 5",
-   "referred": 1,
-   "seen": 1
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "46635009",
@@ -5943,9 +6522,9 @@
   {
    "code": "46752004",
    "label": "Torus palatinus (disorder)",
-   "recorded": 5,
+   "recorded": 0,
    "active": 0,
-   "pct": 2.5,
+   "pct": 0.0,
    "modules": [
     "dentures.json"
    ],
@@ -5969,9 +6548,9 @@
   {
    "code": "47318007",
    "label": "Drug-induced neutropenia (disorder)",
-   "recorded": 0,
+   "recorded": 1,
    "active": 0,
-   "pct": 0.0,
+   "pct": 0.5,
    "modules": [
     "acute_myeloid_leukemia.json"
    ],
@@ -5980,11 +6559,37 @@
    "seen": 0
   },
   {
+   "code": "473460002",
+   "label": "Allergic conjunctivitis (disorder)",
+   "recorded": 47,
+   "active": 0,
+   "pct": 23.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 5,
+   "seen": 0
+  },
+  {
+   "code": "47382004",
+   "label": "Dermatophytosis (disorder)",
+   "recorded": 41,
+   "active": 0,
+   "pct": 20.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 6,
+   "seen": 0
+  },
+  {
    "code": "47693006",
    "label": "Rupture of appendix (disorder)",
-   "recorded": 2,
+   "recorded": 0,
    "active": 0,
-   "pct": 1.0,
+   "pct": 0.0,
    "modules": [
     "appendicitis.json"
    ],
@@ -5993,16 +6598,42 @@
    "seen": 0
   },
   {
+   "code": "48277006",
+   "label": "Impetigo (disorder)",
+   "recorded": 12,
+   "active": 0,
+   "pct": 6.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
    "code": "48333001",
    "label": "Burn injury (morphologic abnormality)",
-   "recorded": 20,
+   "recorded": 8,
    "active": 0,
-   "pct": 10.0,
+   "pct": 4.0,
    "modules": [
     "injuries.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "48694002",
+   "label": "Anxiety (finding)",
+   "recorded": 18,
+   "active": 0,
+   "pct": 9.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 2,
    "seen": 0
   },
   {
@@ -6034,24 +6665,38 @@
   {
    "code": "49436004",
    "label": "Atrial fibrillation (disorder)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "atrial_fibrillation.json"
    ],
    "pathway": "Atrial fibrillation",
-   "referred": 1,
-   "seen": 1
+   "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "49650001",
+   "label": "Dysuria (finding)",
+   "recorded": 26,
+   "active": 0,
+   "pct": 13.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "49727002",
    "label": "Cough (finding)",
-   "recorded": 14,
+   "recorded": 144,
    "active": 0,
-   "pct": 7.0,
+   "pct": 72.0,
    "modules": [
-    "covid19/symptoms.json"
+    "covid19/symptoms.json",
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -6071,6 +6716,32 @@
    "seen": 0
   },
   {
+   "code": "50563003",
+   "label": "Seborrheic dermatitis (disorder)",
+   "recorded": 20,
+   "active": 1,
+   "pct": 10.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 2,
+   "seen": 0
+  },
+  {
+   "code": "53430007",
+   "label": "Pain of breast (finding)",
+   "recorded": 8,
+   "active": 1,
+   "pct": 4.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 1,
+   "seen": 0
+  },
+  {
    "code": "53827007",
    "label": "Excessive salivation (disorder)",
    "recorded": 1,
@@ -6084,24 +6755,37 @@
    "seen": 0
   },
   {
+   "code": "54150009",
+   "label": "Upper respiratory infection (disorder)",
+   "recorded": 198,
+   "active": 1,
+   "pct": 99.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
    "code": "55822004",
    "label": "Hyperlipidemia (disorder)",
-   "recorded": 21,
-   "active": 21,
-   "pct": 10.5,
+   "recorded": 27,
+   "active": 27,
+   "pct": 13.5,
    "modules": [
     "oman_dyslipidemia.json"
    ],
    "pathway": "Dyslipidaemia",
-   "referred": 21,
-   "seen": 21
+   "referred": 27,
+   "seen": 27
   },
   {
    "code": "56018004",
    "label": "Wheezing (finding)",
-   "recorded": 2,
+   "recorded": 1,
    "active": 0,
-   "pct": 1.0,
+   "pct": 0.5,
    "modules": [
     "covid19/symptoms.json"
    ],
@@ -6123,6 +6807,19 @@
    "seen": 0
   },
   {
+   "code": "56317004",
+   "label": "Alopecia (disorder)",
+   "recorded": 19,
+   "active": 19,
+   "pct": 9.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 9,
+   "seen": 0
+  },
+  {
    "code": "56786000",
    "label": "Pulmonic valve stenosis (disorder)",
    "recorded": 0,
@@ -6136,11 +6833,24 @@
    "seen": 0
   },
   {
+   "code": "57190000",
+   "label": "Myopia (disorder)",
+   "recorded": 5,
+   "active": 5,
+   "pct": 2.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 5,
+   "seen": 0
+  },
+  {
    "code": "5758002",
    "label": "Bacteremia (finding)",
-   "recorded": 1,
+   "recorded": 0,
    "active": 0,
-   "pct": 0.5,
+   "pct": 0.0,
    "modules": [
     "acute_myeloid_leukemia.json"
    ],
@@ -6150,12 +6860,13 @@
   },
   {
    "code": "57676002",
-   "label": "Joint pain",
-   "recorded": 1,
-   "active": 0,
-   "pct": 0.5,
+   "label": "Pain of joint (finding)",
+   "recorded": 87,
+   "active": 1,
+   "pct": 43.5,
    "modules": [
-    "covid19/symptoms.json"
+    "covid19/symptoms.json",
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -6164,9 +6875,9 @@
   {
    "code": "58150001",
    "label": "Fracture of clavicle (disorder)",
-   "recorded": 22,
+   "recorded": 4,
    "active": 0,
-   "pct": 11.0,
+   "pct": 2.0,
    "modules": [
     "injuries.json"
    ],
@@ -6177,22 +6888,22 @@
   {
    "code": "59621000",
    "label": "Essential hypertension (disorder)",
-   "recorded": 20,
-   "active": 20,
-   "pct": 10.0,
+   "recorded": 21,
+   "active": 21,
+   "pct": 10.5,
    "modules": [
     "hypertension.json"
    ],
    "pathway": "Hypertension",
-   "referred": 20,
-   "seen": 20
+   "referred": 21,
+   "seen": 21
   },
   {
    "code": "60234000",
    "label": "Aortic valve regurgitation (disorder)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 3,
+   "active": 3,
+   "pct": 1.5,
    "modules": [
     "vhd_aortic.json"
    ],
@@ -6203,22 +6914,22 @@
   {
    "code": "60573004",
    "label": "Aortic valve stenosis (disorder)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "vhd_aortic.json"
    ],
    "pathway": "Valvular heart disease",
-   "referred": 1,
-   "seen": 1
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "6072007",
    "label": "Bleeding from anus (disorder)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "colorectal_cancer.json"
    ],
@@ -6227,11 +6938,24 @@
    "seen": 0
   },
   {
+   "code": "60862001",
+   "label": "Tinnitus (finding)",
+   "recorded": 26,
+   "active": 0,
+   "pct": 13.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 12,
+   "seen": 0
+  },
+  {
    "code": "609496007",
    "label": "Complication occurring during pregnancy (disorder)",
-   "recorded": 2,
+   "recorded": 1,
    "active": 0,
-   "pct": 1.0,
+   "pct": 0.5,
    "modules": [
     "pregnancy.json"
    ],
@@ -6253,11 +6977,24 @@
    "seen": 0
   },
   {
+   "code": "61582004",
+   "label": "Allergic rhinitis (disorder)",
+   "recorded": 108,
+   "active": 108,
+   "pct": 54.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 16,
+   "seen": 0
+  },
+  {
    "code": "61804006",
    "label": "Alveolitis of jaw (disorder)",
-   "recorded": 18,
+   "recorded": 5,
    "active": 0,
-   "pct": 9.0,
+   "pct": 2.5,
    "modules": [
     "dental_and_oral_examination.json"
    ],
@@ -6276,17 +7013,30 @@
     "hiv/hiv_baseline.json"
    ],
    "pathway": "Chronic viral hepatitis",
-   "referred": 3,
-   "seen": 3
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "62106007",
    "label": "Concussion with no loss of consciousness (disorder)",
-   "recorded": 39,
-   "active": 1,
-   "pct": 19.5,
+   "recorded": 11,
+   "active": 0,
+   "pct": 5.5,
    "modules": [
     "injuries.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "62315008",
+   "label": "Diarrhea (finding)",
+   "recorded": 36,
+   "active": 0,
+   "pct": 18.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -6321,9 +7071,9 @@
   {
    "code": "62564004",
    "label": "Concussion with loss of consciousness (disorder)",
-   "recorded": 11,
+   "recorded": 1,
    "active": 0,
-   "pct": 5.5,
+   "pct": 0.5,
    "modules": [
     "injuries.json"
    ],
@@ -6360,9 +7110,9 @@
   {
    "code": "64859006",
    "label": "Osteoporosis (disorder)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "cerebral_palsy.json",
     "injuries.json",
@@ -6376,9 +7126,9 @@
   {
    "code": "6525002",
    "label": "Dependent drug abuse (disorder)",
-   "recorded": 5,
-   "active": 5,
-   "pct": 2.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "opioid_addiction.json"
    ],
@@ -6389,9 +7139,9 @@
   {
    "code": "65275009",
    "label": "Acute cholecystitis (disorder)",
-   "recorded": 0,
+   "recorded": 2,
    "active": 0,
-   "pct": 0.0,
+   "pct": 1.0,
    "modules": [
     "gallstones.json"
    ],
@@ -6402,9 +7152,9 @@
   {
    "code": "65363002",
    "label": "Otitis media (disorder)",
-   "recorded": 143,
-   "active": 1,
-   "pct": 71.5,
+   "recorded": 95,
+   "active": 2,
+   "pct": 47.5,
    "modules": [
     "ear_infections.json"
    ],
@@ -6445,9 +7195,9 @@
   {
    "code": "65966004",
    "label": "Fracture of forearm (disorder)",
-   "recorded": 19,
+   "recorded": 8,
    "active": 0,
-   "pct": 9.5,
+   "pct": 4.0,
    "modules": [
     "injuries.json"
    ],
@@ -6458,9 +7208,9 @@
   {
    "code": "66383009",
    "label": "Gingivitis (disorder)",
-   "recorded": 140,
-   "active": 1,
-   "pct": 70.0,
+   "recorded": 144,
+   "active": 63,
+   "pct": 72.0,
    "modules": [
     "wellness_encounters.json"
    ],
@@ -6563,11 +7313,12 @@
   {
    "code": "68235000",
    "label": "Nasal congestion (finding)",
-   "recorded": 0,
+   "recorded": 99,
    "active": 0,
-   "pct": 0.0,
+   "pct": 49.5,
    "modules": [
-    "covid19/symptoms.json"
+    "covid19/symptoms.json",
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -6577,7 +7328,7 @@
    "code": "68496003",
    "label": "Polyp of colon (disorder)",
    "recorded": 1,
-   "active": 1,
+   "active": 0,
    "pct": 0.5,
    "modules": [
     "colorectal_cancer.json"
@@ -6589,10 +7340,11 @@
   {
    "code": "68566005",
    "label": "Urinary tract infectious disease (disorder)",
-   "recorded": 0,
+   "recorded": 68,
    "active": 0,
-   "pct": 0.0,
+   "pct": 34.0,
    "modules": [
+    "oman_outpatient_morbidity.json",
     "spina_bifida.json"
    ],
    "pathway": "",
@@ -6608,18 +7360,19 @@
    "modules": [
     "oman_alpha_thalassemia.json"
    ],
-   "pathway": "Haemoglobin disorders",
-   "referred": 1,
-   "seen": 1
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "68962001",
    "label": "Muscle pain (finding)",
-   "recorded": 1,
-   "active": 0,
-   "pct": 0.5,
+   "recorded": 93,
+   "active": 1,
+   "pct": 46.5,
    "modules": [
-    "covid19/symptoms.json"
+    "covid19/symptoms.json",
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -6641,9 +7394,9 @@
   {
    "code": "698306007",
    "label": "Awaiting transplantation of kidney (situation)",
-   "recorded": 1,
+   "recorded": 0,
    "active": 0,
-   "pct": 0.5,
+   "pct": 0.0,
    "modules": [
     "kidney_transplant.json"
    ],
@@ -6680,9 +7433,9 @@
   {
    "code": "69878008",
    "label": "Polycystic ovaries (disorder)",
-   "recorded": 8,
-   "active": 8,
-   "pct": 4.0,
+   "recorded": 6,
+   "active": 6,
+   "pct": 3.0,
    "modules": [
     "oman_pcos.json"
    ],
@@ -6706,15 +7459,28 @@
   {
    "code": "69896004",
    "label": "Rheumatoid arthritis (disorder)",
-   "recorded": 1,
+   "recorded": 0,
    "active": 0,
-   "pct": 0.5,
+   "pct": 0.0,
    "modules": [
     "rheumatoid_arthritis.json"
    ],
    "pathway": "Inflammatory joint disease",
-   "referred": 1,
-   "seen": 1
+   "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "70153002",
+   "label": "Hemorrhoids (disorder)",
+   "recorded": 23,
+   "active": 0,
+   "pct": 11.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 10,
+   "seen": 0
   },
   {
    "code": "706870000",
@@ -6732,9 +7498,9 @@
   {
    "code": "70704007",
    "label": "Sprain of wrist (disorder)",
-   "recorded": 27,
+   "recorded": 9,
    "active": 0,
-   "pct": 13.5,
+   "pct": 4.5,
    "modules": [
     "injuries.json"
    ],
@@ -6784,9 +7550,9 @@
   {
    "code": "714628002",
    "label": "Prediabetes (finding)",
-   "recorded": 4,
-   "active": 4,
-   "pct": 2.0,
+   "recorded": 5,
+   "active": 5,
+   "pct": 2.5,
    "modules": [
     "metabolic_syndrome_care.json"
    ],
@@ -6795,11 +7561,24 @@
    "seen": 0
   },
   {
+   "code": "71906005",
+   "label": "Paronychia (disorder)",
+   "recorded": 41,
+   "active": 0,
+   "pct": 20.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 13,
+   "seen": 0
+  },
+  {
    "code": "72892002",
    "label": "Normal pregnancy (finding)",
-   "recorded": 61,
-   "active": 13,
-   "pct": 30.5,
+   "recorded": 52,
+   "active": 2,
+   "pct": 26.0,
    "modules": [
     "pregnancy.json"
    ],
@@ -6823,9 +7602,9 @@
   {
    "code": "74400008",
    "label": "Appendicitis (disorder)",
-   "recorded": 5,
+   "recorded": 4,
    "active": 0,
-   "pct": 2.5,
+   "pct": 2.0,
    "modules": [
     "appendicitis.json"
    ],
@@ -6836,9 +7615,9 @@
   {
    "code": "75498004",
    "label": "Acute bacterial sinusitis (disorder)",
-   "recorded": 26,
+   "recorded": 34,
    "active": 0,
-   "pct": 13.0,
+   "pct": 17.0,
    "modules": [
     "sinusitis.json"
    ],
@@ -6849,15 +7628,28 @@
   {
    "code": "76571007",
    "label": "Septic shock (disorder)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "covid19/outcomes.json",
     "sepsis.json"
    ],
    "pathway": "",
    "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "76742009",
+   "label": "Postmenopausal bleeding (finding)",
+   "recorded": 3,
+   "active": 0,
+   "pct": 1.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 3,
    "seen": 0
   },
   {
@@ -6876,9 +7668,9 @@
   {
    "code": "770349000",
    "label": "Sepsis caused by virus (disorder)",
-   "recorded": 1,
+   "recorded": 0,
    "active": 0,
-   "pct": 0.5,
+   "pct": 0.0,
    "modules": [
     "covid19/outcomes.json"
    ],
@@ -6887,24 +7679,37 @@
    "seen": 0
   },
   {
-   "code": "78275009",
-   "label": "Obstructive sleep apnea syndrome (disorder)",
-   "recorded": 0,
+   "code": "78164000",
+   "label": "Feeding problem (finding)",
+   "recorded": 15,
    "active": 0,
-   "pct": 0.0,
+   "pct": 7.5,
    "modules": [
-    "sleep_apnea.json"
+    "oman_outpatient_morbidity.json"
    ],
-   "pathway": "Sleep apnoea",
+   "pathway": "",
    "referred": 0,
    "seen": 0
   },
   {
+   "code": "78275009",
+   "label": "Obstructive sleep apnea syndrome (disorder)",
+   "recorded": 6,
+   "active": 6,
+   "pct": 3.0,
+   "modules": [
+    "sleep_apnea.json"
+   ],
+   "pathway": "Sleep apnoea",
+   "referred": 3,
+   "seen": 2
+  },
+  {
    "code": "79586000",
    "label": "Tubal pregnancy (disorder)",
-   "recorded": 8,
+   "recorded": 2,
    "active": 0,
-   "pct": 4.0,
+   "pct": 1.0,
    "modules": [
     "pregnancy.json"
    ],
@@ -6926,11 +7731,50 @@
    "seen": 0
   },
   {
+   "code": "79890006",
+   "label": "Loss of appetite (finding)",
+   "recorded": 46,
+   "active": 0,
+   "pct": 23.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "80182007",
+   "label": "Irregular periods (finding)",
+   "recorded": 42,
+   "active": 0,
+   "pct": 21.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 14,
+   "seen": 0
+  },
+  {
+   "code": "80313002",
+   "label": "Palpitations (finding)",
+   "recorded": 34,
+   "active": 0,
+   "pct": 17.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 9,
+   "seen": 0
+  },
+  {
    "code": "80394007",
    "label": "Hyperglycemia (disorder)",
-   "recorded": 10,
-   "active": 10,
-   "pct": 5.0,
+   "recorded": 4,
+   "active": 4,
+   "pct": 2.0,
    "modules": [
     "metabolic_syndrome_care.json"
    ],
@@ -6941,9 +7785,9 @@
   {
    "code": "80583007",
    "label": "Severe anxiety (panic) (finding)",
-   "recorded": 8,
-   "active": 1,
-   "pct": 4.0,
+   "recorded": 7,
+   "active": 0,
+   "pct": 3.5,
    "modules": [
     "encounter/anxiety_screening.json"
    ],
@@ -6965,11 +7809,37 @@
    "seen": 0
   },
   {
+   "code": "81680005",
+   "label": "Neck pain (finding)",
+   "recorded": 42,
+   "active": 1,
+   "pct": 21.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 18,
+   "seen": 0
+  },
+  {
+   "code": "82272006",
+   "label": "Common cold (disorder)",
+   "recorded": 188,
+   "active": 0,
+   "pct": 94.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
    "code": "82423001",
    "label": "Chronic pain (finding)",
-   "recorded": 39,
-   "active": 39,
-   "pct": 19.5,
+   "recorded": 37,
+   "active": 37,
+   "pct": 18.5,
    "modules": [
     "opioid_addiction.json",
     "prescribing_opioids_for_chronic_pain_and_treatment_of_oud.json"
@@ -6981,9 +7851,9 @@
   {
    "code": "83664006",
    "label": "Idiopathic atrophic hypothyroidism (disorder)",
-   "recorded": 0,
-   "active": 0,
-   "pct": 0.0,
+   "recorded": 1,
+   "active": 1,
+   "pct": 0.5,
    "modules": [
     "hypothyroidism.json"
    ],
@@ -6994,9 +7864,9 @@
   {
    "code": "840539006",
    "label": "Disease caused by severe acute respiratory syndrome coronavirus 2 (disorder)",
-   "recorded": 20,
+   "recorded": 19,
    "active": 0,
-   "pct": 10.0,
+   "pct": 9.5,
    "modules": [
     "covid19/infection.json"
    ],
@@ -7007,9 +7877,9 @@
   {
    "code": "840544004",
    "label": "Suspected disease caused by Severe acute respiratory coronavirus 2 (situation)",
-   "recorded": 21,
+   "recorded": 20,
    "active": 0,
-   "pct": 10.5,
+   "pct": 10.0,
    "modules": [
     "covid19/infection.json"
    ],
@@ -7026,18 +7896,19 @@
    "modules": [
     "covid19/outcomes.json"
    ],
-   "pathway": "",
+   "pathway": "Heart failure",
    "referred": 0,
    "seen": 0
   },
   {
    "code": "84229001",
    "label": "Fatigue (finding)",
-   "recorded": 9,
-   "active": 1,
-   "pct": 4.5,
+   "recorded": 108,
+   "active": 0,
+   "pct": 54.0,
    "modules": [
-    "covid19/symptoms.json"
+    "covid19/symptoms.json",
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -7053,29 +7924,29 @@
     "glaucoma.json"
    ],
    "pathway": "Glaucoma",
-   "referred": 1,
-   "seen": 1
+   "referred": 0,
+   "seen": 0
   },
   {
    "code": "84757009",
    "label": "Epilepsy (disorder)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 2,
+   "active": 2,
+   "pct": 1.0,
    "modules": [
     "cerebral_palsy.json",
     "epilepsy.json"
    ],
    "pathway": "Epilepsy",
-   "referred": 1,
-   "seen": 1
+   "referred": 2,
+   "seen": 2
   },
   {
    "code": "85116003",
    "label": "Miscarriage in second trimester (disorder)",
-   "recorded": 16,
+   "recorded": 6,
    "active": 0,
-   "pct": 8.0,
+   "pct": 3.0,
    "modules": [
     "pregnancy.json"
    ],
@@ -7151,15 +8022,15 @@
   {
    "code": "87522002",
    "label": "Iron deficiency anemia (disorder)",
-   "recorded": 35,
-   "active": 1,
-   "pct": 17.5,
+   "recorded": 39,
+   "active": 0,
+   "pct": 19.5,
    "modules": [
     "oman_iron_deficiency_anemia.json"
    ],
    "pathway": "Iron deficiency anaemia",
-   "referred": 35,
-   "seen": 35
+   "referred": 39,
+   "seen": 39
   },
   {
    "code": "87628006",
@@ -7188,24 +8059,50 @@
    "seen": 0
   },
   {
+   "code": "88616000",
+   "label": "Acne vulgaris (disorder)",
+   "recorded": 48,
+   "active": 1,
+   "pct": 24.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 18,
+   "seen": 0
+  },
+  {
    "code": "88805009",
    "label": "Chronic congestive heart failure (disorder)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "congestive_heart_failure.json"
    ],
    "pathway": "Heart failure",
-   "referred": 1,
-   "seen": 1
+   "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "89164003",
+   "label": "Breast lump (finding)",
+   "recorded": 11,
+   "active": 0,
+   "pct": 5.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 9,
+   "seen": 0
   },
   {
    "code": "9014002",
    "label": "Psoriasis (disorder)",
-   "recorded": 1,
-   "active": 1,
-   "pct": 0.5,
+   "recorded": 0,
+   "active": 0,
+   "pct": 0.0,
    "modules": [
     "psoriasis.json"
    ],
@@ -7216,9 +8113,9 @@
   {
    "code": "90460009",
    "label": "Injury of neck (disorder)",
-   "recorded": 22,
+   "recorded": 5,
    "active": 0,
-   "pct": 11.0,
+   "pct": 2.5,
    "modules": [
     "injuries.json"
    ],
@@ -7253,11 +8150,24 @@
    "seen": 0
   },
   {
+   "code": "90834002",
+   "label": "Pain in limb (finding)",
+   "recorded": 97,
+   "active": 1,
+   "pct": 48.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 50,
+   "seen": 0
+  },
+  {
    "code": "91302008",
    "label": "Sepsis (disorder)",
-   "recorded": 4,
-   "active": 4,
-   "pct": 2.0,
+   "recorded": 3,
+   "active": 3,
+   "pct": 1.5,
    "modules": [
     "sepsis.json"
    ],
@@ -7275,6 +8185,19 @@
     "vhd_pulmonic.json"
    ],
    "pathway": "Valvular heart disease",
+   "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "91487003",
+   "label": "Diaper rash (disorder)",
+   "recorded": 35,
+   "active": 0,
+   "pct": 17.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
    "referred": 0,
    "seen": 0
   },
@@ -7396,6 +8319,19 @@
    "seen": 0
   },
   {
+   "code": "95570007",
+   "label": "Kidney stone (disorder)",
+   "recorded": 21,
+   "active": 0,
+   "pct": 10.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 7,
+   "seen": 0
+  },
+  {
    "code": "97331000119101",
    "label": "Macular edema and retinopathy due to type 2 diabetes mellitus (disorder)",
    "recorded": 0,
@@ -7403,6 +8339,32 @@
    "pct": 0.0,
    "modules": [
     "metabolic_syndrome/diabetic_retinopathy_diagnoses.json"
+   ],
+   "pathway": "",
+   "referred": 0,
+   "seen": 0
+  },
+  {
+   "code": "9826008",
+   "label": "Conjunctivitis (disorder)",
+   "recorded": 93,
+   "active": 0,
+   "pct": 46.5,
+   "modules": [
+    "oman_outpatient_morbidity.json"
+   ],
+   "pathway": "",
+   "referred": 11,
+   "seen": 0
+  },
+  {
+   "code": "9991008",
+   "label": "Abdominal colic (finding)",
+   "recorded": 74,
+   "active": 0,
+   "pct": 37.0,
+   "modules": [
+    "oman_outpatient_morbidity.json"
    ],
    "pathway": "",
    "referred": 0,
@@ -7423,8 +8385,8 @@
    "true": 10
   },
   "UNEMPLOYED": {
-   "false": 111,
-   "true": 10
+   "false": 114,
+   "true": 7
   },
   "UNINSURED": {
    "false": 200
@@ -7446,7 +8408,7 @@
  },
  "sdoh_patients": 200,
  "pathways": 40,
- "route_codes": 95,
- "observed_codes": 193,
- "pair_count": 8072
+ "route_codes": 99,
+ "observed_codes": 253,
+ "pair_count": 18128
 }

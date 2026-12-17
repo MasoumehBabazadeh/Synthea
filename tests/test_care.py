@@ -30,12 +30,14 @@ def test_pathway_definitions():
     cfg = json.loads((CONFIG / "care_pathways.json").read_text())
     hospitals = cfg["clinic_visits_2025"]
     assert sum(hospitals["Cardiology"].values()) == 74100
-    assert hospitals["Oncology"] == {"Royal Hospital": 16275, "Sultan Qaboos Hospital": 1570}
+    assert hospitals["Oncology"] == {"Royal Hospital": 16275, "As Sultan Qaboos Hospital": 1570}
     assert sum(hospitals["Nephrology"].values()) == 34373 + 1424 + 1086
     mapping = {}
     for path in cfg["pathways"]:
         assert path["lead_specialty"] in {v["specialty"] for v in path["visits"]
                                          if v["site"] == "HOSPITAL"}
+        # Every visit names the clinic of the care network that holds it.
+        assert all(v.get("clinic") for v in path["visits"] + [path.get("adult_visit") or path["visits"][0]])
         for code in path["codes"]:
             assert code not in mapping
             mapping[code] = path
@@ -63,11 +65,36 @@ def audit(out: Path):
     providers = list(rows("providers"))
     staff = {r["Id"]: r for r in providers}
     scenario = json.loads((out / "care_pathways.json").read_text())
-    sites = {r["Id"]: r["NAME"] for r in rows("organizations")}
+    network = json.loads((out / "care_network.json").read_text())
     leads = {code: path["lead_specialty"] for path in scenario["pathways"] for code in path["codes"]}
     leads.update({code: specialty for specialty, codes in scenario["encounter_specialties"].items()
                   for code in codes})
     assert len(staff) == len(providers) == len({r["NPI"] for r in providers})
+    # Every encounter is attributed to an MOH institution, a clinic and a listed clinician.
+    sites = {r["Id"]: r for r in rows("organizations")}
+    assert all(r["FACILITY_LEVEL"] for r in sites.values())
+    offered = {(f["name"], network["services"][s]["specialty"])
+               for f in network["facilities"] for s in f["services"]}
+    clinic = {r["ENCOUNTER"]: r for r in rows("encounter_services")}
+    enc = {r["Id"]: r for r in rows("encounters")}
+    seen = Counter()
+    for e in enc.values():
+        assert e["ORGANIZATION"] in sites and e["Id"] in clinic
+        assert staff[e["PROVIDER"]]["ORGANIZATION"] == e["ORGANIZATION"]
+        assert clinic[e["Id"]]["FACILITY_LEVEL"] == sites[e["ORGANIZATION"]]["FACILITY_LEVEL"]
+        if e["ENCOUNTERCLASS"] in ("inpatient", "emergency"):
+            assert "hospital" in clinic[e["Id"]]["FACILITY_LEVEL"] or e["ENCOUNTERCLASS"] == "emergency"
+        # A specialist works where the network has a clinic of that specialty.
+        specialty = staff[e["PROVIDER"]]["SPECIALITY"]
+        if specialty in scenario["specialty_clinics"]:
+            assert (sites[e["ORGANIZATION"]]["NAME"], specialty) in offered
+        seen[e["PROVIDER"]] += 1
+    assert {k: int(v["ENCOUNTERS"]) for k, v in staff.items() if int(v["ENCOUNTERS"])} == dict(seen)
+    assert all(int(p["ENCOUNTERS"]) == seen[p["Id"]] for p in providers)
+    members = list(rows("care_team_members"))
+    assert members and all(m["PROVIDER"] in staff and m["SPECIALITY"] == staff[m["PROVIDER"]]["SPECIALITY"]
+                           for m in members)
+    assert len({m["ROLE"] for m in members}) > 5
     teams = {r["Id"]: r for r in rows("care_teams")}
     orders = {r["Id"]: r for r in rows("referrals")}
     diagnoses = {(r["PATIENT"], r["ENCOUNTER"], r["CODE"]) for r in rows("conditions")}
@@ -76,13 +103,11 @@ def audit(out: Path):
     visits = list(rows("specialist_visits"))
     index = {v["ENCOUNTER"]: v for v in visits}
     assert len(index) == len(visits) > 0
-    enc = {r["Id"]: r for r in rows("encounters")}
     assert index.keys() <= enc.keys()
-    counts = Counter(e["PROVIDER"] for e in enc.values())
-    assert all(int(p["ENCOUNTERS"]) == counts[p["Id"]] for p in providers)
     for order in orders.values():
-        origin = teams[order["TEAM"]]["DIAGNOSIS_ENCOUNTER"]
-        assert order["REFERRER"] == enc[origin]["PROVIDER"]
+        if order["TEAM"]:      # a referral of the outpatient module has no care team
+            origin = teams[order["TEAM"]]["DIAGNOSIS_ENCOUNTER"]
+            assert order["REFERRER"] == enc[origin]["PROVIDER"]
         assert (order["ORDER_KIND"] == "follow_up") == (order["REFERRER"] == order["PROVIDER"])
     linked = set()
     for row in rows("care_team_encounters"):
@@ -94,22 +119,25 @@ def audit(out: Path):
             linked.add(row["ENCOUNTER"])
     assert linked == index.keys()
     births = {r["Id"]: datetime.fromisoformat(r["BIRTHDATE"]) for r in rows("patients")}
-    transition = {code: path["adult_visit"]["specialty"] for path in scenario["pathways"]
-                  if path.get("adult_visit") for code in path["codes"]}
+    transition = {code: (path["lead_specialty"], path["adult_visit"]["specialty"])
+                  for path in scenario["pathways"] if path.get("adult_visit") for code in path["codes"]}
+
+    def adult(event):
+        dob = births[event["PATIENT"]]
+        when = datetime.fromisoformat(event["START"][:10])
+        return when.year - dob.year - ((when.month, when.day) < (dob.month, dob.day)) >= 18
+
+    # The network sends a visit for a mapped reason to general practice or to the clinic that
+    # owns the problem. Those the lead specialty handled carry the clinical record of the visit.
     direct = set()
     for eid, event in enc.items():
-        specialty = staff[event["PROVIDER"]]["SPECIALITY"]
-        if specialty in scenario["specialty_clinics"]:
-            clinic = scenario["specialty_clinics"][specialty]
-            assert sites[event["ORGANIZATION"]] in scenario["clinic_visits_2025"][clinic]
-        if (eid not in index and event["REASONCODE"] in leads
+        code = event["REASONCODE"]
+        if (eid not in index and code in leads
                 and event["ENCOUNTERCLASS"] in {"ambulatory", "outpatient", "virtual"}):
-            dob = births[event["PATIENT"]]
-            when = datetime.fromisoformat(event["START"][:10])
-            age = when.year - dob.year - ((when.month, when.day) < (dob.month, dob.day))
-            code = event["REASONCODE"]
-            assert specialty == (transition[code] if code in transition and age >= 18 else leads[code])
-            direct.add(eid)
+            lead = transition[code][1] if code in transition and adult(event) else leads[code]
+            if staff[event["PROVIDER"]]["SPECIALITY"] == lead:
+                assert clinic[eid]["CARE_LEVEL"] in ("specialist", "primary")
+                direct.add(eid)
     assert direct
     for name in ("conditions", "medications", "observations", "procedures"):
         mapped_events = [row for row in rows(name) if row["ENCOUNTER"] in direct]
@@ -122,20 +150,25 @@ def audit(out: Path):
         t = teams[v["TEAM"]]
         assert v["PATIENT"] == e["PATIENT"] == t["PATIENT"] == order["PATIENT"]
         assert v["REASONCODE"] == e["REASONCODE"] == t["CODE"]
-        assert v["PROVIDER"] == e["PROVIDER"] == order["PROVIDER"]
+        assert v["PROVIDER"] == e["PROVIDER"]
+        if order["FIRST_VISIT"] == eid:      # later visits may meet the successor in the post
+            assert order["PROVIDER"] == v["PROVIDER"]
         assert v["ORGANIZATION"] == e["ORGANIZATION"] == staff[v["PROVIDER"]]["ORGANIZATION"]
         assert v["SPECIALITY"] == staff[v["PROVIDER"]]["SPECIALITY"]
         assert t["START"] < v["START"] and (not t["STOP"] or v["START"] < t["STOP"])
         assert datetime.fromisoformat(e["START"].replace("Z", "+00:00")) == datetime.fromisoformat(v["START"])
+        # The assessment by the lead specialty moves to adult services at eighteen.
+        if v["REASONCODE"] in transition and v["SPECIALITY"] in transition[v["REASONCODE"]]:
+            assert v["SPECIALITY"] == transition[v["REASONCODE"]][adult(e)]
     for table in ("claims", "claims_transactions"):
         linked = set()
         for r in rows(table):
             key = r["APPOINTMENTID"]
-            if key in index or key in direct:
+            if key in enc:      # the clinic and clinician of the claim are those of the visit
                 assert r["PATIENTID"] == enc[key]["PATIENT"]
                 assert r["PROVIDERID"] == enc[key]["PROVIDER"]
                 linked.add(key)
-        assert linked == direct | index.keys()
+        assert linked >= direct | index.keys()
     for m in rows("medications"):
         key = m["ENCOUNTER"]
         if key in index:
@@ -165,7 +198,7 @@ def audit(out: Path):
 def test_native_care(tmp_path):
     out = tmp_path / "native"
     cfg = RunConfig.from_yaml(population=30, clinician_seed=42, seed=42, formats=["all"],
-                              output_dir=str(out), dashboard=False, validate=False)
+                              output_dir=str(out), dashboard=False)
     result = run(cfg)
     assert result["exported_patients"] == result["localization"]["sdoh_patients"] == 30
     assert result["quality"]["errors"] == 0
@@ -182,7 +215,8 @@ def test_native_care(tmp_path):
                 hba1c.append(resource["valueQuantity"])
     assert hba1c and all(v["unit"] == "%" and 3 <= v["value"] <= 20 for v in hba1c)
     assert result["localization"]["pathways"] == 40
-    assert result["localization"]["route_codes"] == 95
+    scenario = json.loads((CONFIG / "care_pathways.json").read_text())
+    assert result["localization"]["route_codes"] == sum(len(p["codes"]) for p in scenario["pathways"]) == 99
     with (out / "csv/sdoh.csv").open() as stream:
         for row in csv.DictReader(stream):
             assert row["NATIONALITY"] == "omani"
@@ -190,8 +224,10 @@ def test_native_care(tmp_path):
                 assert 19 <= int(row["AGE"]) <= 60
     assert result["care"]["missed_visits"] > 0
     roster = result["care"]["roster"]
-    assert abs(roster["gp"] / roster["specialists"] - 4643 / 3267) < 0.01
-    assert abs(roster["nurses"] / (roster["gp"] + roster["specialists"]) - 17416 / 7910) < 0.01
+    assert roster["sites"] == 273 and min(roster.values()) > 0
+    assert result["care"]["network"]["organizations"] <= 273
+    assert result["care_delivery"]["share_mismatch_pp"].keys() == {
+        "clinic_type", "specialist_mix", "institution"}
     assert result["engine"] == json.loads((out / "engine.json").read_text())
     audit(out)
     from scripts.specialty_coverage import summarize

@@ -1,0 +1,331 @@
+table_no,pdf_page,report_page,section,activity,provider,year,value,note
+10-4,515,10-10,Inpatients,Number of staffed beds,Medical City Hospital for Military and Security Services,2025,1105,
+10-4,515,10-10,Inpatients,Number of staffed beds,Medical City Hospital for Military and Security Services,2024,1018,
+10-4,515,10-10,Inpatients,Number of staffed beds,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Number of staffed beds,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Number of staffed beds,Sultan Qaboos University Hospital,2025,445,
+10-4,515,10-10,Inpatients,Number of staffed beds,Sultan Qaboos University Hospital,2024,444,
+10-4,515,10-10,Inpatients,Number of staffed beds,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,101,
+10-4,515,10-10,Inpatients,Number of staffed beds,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,101,
+10-4,515,10-10,Inpatients,Number of staffed beds,Total,2025,1651,
+10-4,515,10-10,Inpatients,Number of staffed beds,Total,2024,1563,
+10-4,515,10-10,Inpatients,Total Discharges (including deaths),Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,515,10-10,Inpatients,Total Discharges (including deaths),Medical City Hospital for Military and Security Services,2024,0,
+10-4,515,10-10,Inpatients,Total Discharges (including deaths),Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Total Discharges (including deaths),Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Total Discharges (including deaths),Sultan Qaboos University Hospital,2025,25958,
+10-4,515,10-10,Inpatients,Total Discharges (including deaths),Sultan Qaboos University Hospital,2024,26542,
+10-4,515,10-10,Inpatients,Total Discharges (including deaths),Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,3912,
+10-4,515,10-10,Inpatients,Total Discharges (including deaths),Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,3647,
+10-4,515,10-10,Inpatients,Total Discharges (including deaths),Total,2025,29870,
+10-4,515,10-10,Inpatients,Total Discharges (including deaths),Total,2024,30189,
+10-4,515,10-10,Inpatients,Deaths **,Medical City Hospital for Military and Security Services,2025,494,
+10-4,515,10-10,Inpatients,Deaths **,Medical City Hospital for Military and Security Services,2024,498,
+10-4,515,10-10,Inpatients,Deaths **,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Deaths **,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Deaths **,Sultan Qaboos University Hospital,2025,559,
+10-4,515,10-10,Inpatients,Deaths **,Sultan Qaboos University Hospital,2024,378,
+10-4,515,10-10,Inpatients,Deaths **,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,250,
+10-4,515,10-10,Inpatients,Deaths **,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,225,
+10-4,515,10-10,Inpatients,Deaths **,Total,2025,1303,
+10-4,515,10-10,Inpatients,Deaths **,Total,2024,1101,
+10-4,515,10-10,Inpatients,Mean length of stay,Medical City Hospital for Military and Security Services,2025,6,
+10-4,515,10-10,Inpatients,Mean length of stay,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,515,10-10,Inpatients,Mean length of stay,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Mean length of stay,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Mean length of stay,Sultan Qaboos University Hospital,2025,4,
+10-4,515,10-10,Inpatients,Mean length of stay,Sultan Qaboos University Hospital,2024,4,
+10-4,515,10-10,Inpatients,Mean length of stay,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,7,
+10-4,515,10-10,Inpatients,Mean length of stay,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,7,
+10-4,515,10-10,Inpatients,Mean length of stay,Total,2025,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Mean length of stay,Total,2024,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Bed Occupancy rate,Medical City Hospital for Military and Security Services,2025,1,
+10-4,515,10-10,Inpatients,Bed Occupancy rate,Medical City Hospital for Military and Security Services,2024,1,
+10-4,515,10-10,Inpatients,Bed Occupancy rate,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Bed Occupancy rate,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Bed Occupancy rate,Sultan Qaboos University Hospital,2025,1,
+10-4,515,10-10,Inpatients,Bed Occupancy rate,Sultan Qaboos University Hospital,2024,1,
+10-4,515,10-10,Inpatients,Bed Occupancy rate,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,1,
+10-4,515,10-10,Inpatients,Bed Occupancy rate,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,1,
+10-4,515,10-10,Inpatients,Bed Occupancy rate,Total,2025,,cell shaded grey in report
+10-4,515,10-10,Inpatients,Bed Occupancy rate,Total,2024,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Total deliveries,Medical City Hospital for Military and Security Services,2025,2968,
+10-4,515,10-10,Deliveries and Births,Total deliveries,Medical City Hospital for Military and Security Services,2024,2244,
+10-4,515,10-10,Deliveries and Births,Total deliveries,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Total deliveries,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Total deliveries,Sultan Qaboos University Hospital,2025,2699,
+10-4,515,10-10,Deliveries and Births,Total deliveries,Sultan Qaboos University Hospital,2024,2901,
+10-4,515,10-10,Deliveries and Births,Total deliveries,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Total deliveries,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Total deliveries,Total,2025,5667,
+10-4,515,10-10,Deliveries and Births,Total deliveries,Total,2024,5145,
+10-4,515,10-10,Deliveries and Births,Live births,Medical City Hospital for Military and Security Services,2025,3015,
+10-4,515,10-10,Deliveries and Births,Live births,Medical City Hospital for Military and Security Services,2024,2278,
+10-4,515,10-10,Deliveries and Births,Live births,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Live births,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Live births,Sultan Qaboos University Hospital,2025,2723,
+10-4,515,10-10,Deliveries and Births,Live births,Sultan Qaboos University Hospital,2024,2956,
+10-4,515,10-10,Deliveries and Births,Live births,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Live births,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Live births,Total,2025,5738,
+10-4,515,10-10,Deliveries and Births,Live births,Total,2024,5234,
+10-4,515,10-10,Deliveries and Births,Low birth weight (<2.5kg) (% of live births),Medical City Hospital for Military and Security Services,2025,9.0,
+10-4,515,10-10,Deliveries and Births,Low birth weight (<2.5kg) (% of live births),Medical City Hospital for Military and Security Services,2024,21.3,
+10-4,515,10-10,Deliveries and Births,Low birth weight (<2.5kg) (% of live births),Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Low birth weight (<2.5kg) (% of live births),Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Low birth weight (<2.5kg) (% of live births),Sultan Qaboos University Hospital,2025,14.0,
+10-4,515,10-10,Deliveries and Births,Low birth weight (<2.5kg) (% of live births),Sultan Qaboos University Hospital,2024,14.1,
+10-4,515,10-10,Deliveries and Births,Low birth weight (<2.5kg) (% of live births),Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Low birth weight (<2.5kg) (% of live births),Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Low birth weight (<2.5kg) (% of live births),Total,2025,15.2,
+10-4,515,10-10,Deliveries and Births,Low birth weight (<2.5kg) (% of live births),Total,2024,17.2,
+10-4,515,10-10,Deliveries and Births,Stillbirths,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,515,10-10,Deliveries and Births,Stillbirths,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,515,10-10,Deliveries and Births,Stillbirths,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Stillbirths,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Stillbirths,Sultan Qaboos University Hospital,2025,23,
+10-4,515,10-10,Deliveries and Births,Stillbirths,Sultan Qaboos University Hospital,2024,15,
+10-4,515,10-10,Deliveries and Births,Stillbirths,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Stillbirths,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,,cell shaded grey in report
+10-4,515,10-10,Deliveries and Births,Stillbirths,Total,2025,23,
+10-4,515,10-10,Deliveries and Births,Stillbirths,Total,2024,15,
+10-4,515,10-10,Laboratory Procedures,Hematology (includes blood grouping)*,Medical City Hospital for Military and Security Services,2025,,cell shaded grey in report
+10-4,515,10-10,Laboratory Procedures,Hematology (includes blood grouping)*,Medical City Hospital for Military and Security Services,2024,,cell shaded grey in report
+10-4,515,10-10,Laboratory Procedures,Hematology (includes blood grouping)*,Petroleum Development Oman,2025,114002,
+10-4,515,10-10,Laboratory Procedures,Hematology (includes blood grouping)*,Petroleum Development Oman,2024,115314,
+10-4,515,10-10,Laboratory Procedures,Hematology (includes blood grouping)*,Sultan Qaboos University Hospital,2025,984182,
+10-4,515,10-10,Laboratory Procedures,Hematology (includes blood grouping)*,Sultan Qaboos University Hospital,2024,976806,
+10-4,515,10-10,Laboratory Procedures,Hematology (includes blood grouping)*,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,77676,
+10-4,515,10-10,Laboratory Procedures,Hematology (includes blood grouping)*,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,31906,
+10-4,515,10-10,Laboratory Procedures,Hematology (includes blood grouping)*,Total,2025,1175860,
+10-4,515,10-10,Laboratory Procedures,Hematology (includes blood grouping)*,Total,2024,1163727,
+10-4,515,10-10,Laboratory Procedures,Biochemistry,Medical City Hospital for Military and Security Services,2025,,cell shaded grey in report
+10-4,515,10-10,Laboratory Procedures,Biochemistry,Medical City Hospital for Military and Security Services,2024,,cell shaded grey in report
+10-4,515,10-10,Laboratory Procedures,Biochemistry,Petroleum Development Oman,2025,168038,
+10-4,515,10-10,Laboratory Procedures,Biochemistry,Petroleum Development Oman,2024,163157,
+10-4,515,10-10,Laboratory Procedures,Biochemistry,Sultan Qaboos University Hospital,2025,2697461,
+10-4,515,10-10,Laboratory Procedures,Biochemistry,Sultan Qaboos University Hospital,2024,2541332,
+10-4,515,10-10,Laboratory Procedures,Biochemistry,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,545727,
+10-4,515,10-10,Laboratory Procedures,Biochemistry,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,489866,
+10-4,515,10-10,Laboratory Procedures,Biochemistry,Total,2025,3411226,
+10-4,515,10-10,Laboratory Procedures,Biochemistry,Total,2024,3643455,
+10-4,515,10-10,Laboratory Procedures,Bacteriology,Medical City Hospital for Military and Security Services,2025,,cell shaded grey in report
+10-4,515,10-10,Laboratory Procedures,Bacteriology,Medical City Hospital for Military and Security Services,2024,,cell shaded grey in report
+10-4,515,10-10,Laboratory Procedures,Bacteriology,Petroleum Development Oman,2025,5951,
+10-4,515,10-10,Laboratory Procedures,Bacteriology,Petroleum Development Oman,2024,6012,
+10-4,515,10-10,Laboratory Procedures,Bacteriology,Sultan Qaboos University Hospital,2025,232446,
+10-4,515,10-10,Laboratory Procedures,Bacteriology,Sultan Qaboos University Hospital,2024,120638,
+10-4,515,10-10,Laboratory Procedures,Bacteriology,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,21350,
+10-4,515,10-10,Laboratory Procedures,Bacteriology,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,30305,
+10-4,515,10-10,Laboratory Procedures,Bacteriology,Total,2025,259747,
+10-4,515,10-10,Laboratory Procedures,Bacteriology,Total,2024,179033,
+10-4,515,10-10,Laboratory Procedures,Histology/Cytology,Medical City Hospital for Military and Security Services,2025,,cell shaded grey in report
+10-4,515,10-10,Laboratory Procedures,Histology/Cytology,Medical City Hospital for Military and Security Services,2024,,cell shaded grey in report
+10-4,515,10-10,Laboratory Procedures,Histology/Cytology,Petroleum Development Oman,2025,345,
+10-4,515,10-10,Laboratory Procedures,Histology/Cytology,Petroleum Development Oman,2024,330,
+10-4,515,10-10,Laboratory Procedures,Histology/Cytology,Sultan Qaboos University Hospital,2025,38382,
+10-4,515,10-10,Laboratory Procedures,Histology/Cytology,Sultan Qaboos University Hospital,2024,39978,
+10-4,515,10-10,Laboratory Procedures,Histology/Cytology,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,5739,
+10-4,515,10-10,Laboratory Procedures,Histology/Cytology,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,5566,
+10-4,515,10-10,Laboratory Procedures,Histology/Cytology,Total,2025,44466,
+10-4,515,10-10,Laboratory Procedures,Histology/Cytology,Total,2024,46461,
+10-4,515,10-10,Laboratory Procedures,Others,Medical City Hospital for Military and Security Services,2025,,cell shaded grey in report
+10-4,515,10-10,Laboratory Procedures,Others,Medical City Hospital for Military and Security Services,2024,,cell shaded grey in report
+10-4,515,10-10,Laboratory Procedures,Others,Petroleum Development Oman,2025,4576,
+10-4,515,10-10,Laboratory Procedures,Others,Petroleum Development Oman,2024,485,
+10-4,515,10-10,Laboratory Procedures,Others,Sultan Qaboos University Hospital,2025,47810,
+10-4,515,10-10,Laboratory Procedures,Others,Sultan Qaboos University Hospital,2024,324898,
+10-4,515,10-10,Laboratory Procedures,Others,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,,blank in report
+10-4,515,10-10,Laboratory Procedures,Others,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,2518,
+10-4,515,10-10,Laboratory Procedures,Others,Total,2025,52386,
+10-4,515,10-10,Laboratory Procedures,Others,Total,2024,335823,
+10-4,515,10-10,Laboratory Procedures,Total Tests,Medical City Hospital for Military and Security Services,2025,3051442,
+10-4,515,10-10,Laboratory Procedures,Total Tests,Medical City Hospital for Military and Security Services,2024,3050810,
+10-4,515,10-10,Laboratory Procedures,Total Tests,Petroleum Development Oman,2025,292912,
+10-4,515,10-10,Laboratory Procedures,Total Tests,Petroleum Development Oman,2024,285298,
+10-4,515,10-10,Laboratory Procedures,Total Tests,Sultan Qaboos University Hospital,2025,4000281,
+10-4,515,10-10,Laboratory Procedures,Total Tests,Sultan Qaboos University Hospital,2024,4003652,
+10-4,515,10-10,Laboratory Procedures,Total Tests,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,650492,
+10-4,515,10-10,Laboratory Procedures,Total Tests,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,560161,
+10-4,515,10-10,Laboratory Procedures,Total Tests,Total,2025,7995127,
+10-4,515,10-10,Laboratory Procedures,Total Tests,Total,2024,8419309,
+10-4,515,10-10,Laboratory Procedures,No. of Blood units collected,Medical City Hospital for Military and Security Services,2025,58225,
+10-4,515,10-10,Laboratory Procedures,No. of Blood units collected,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,515,10-10,Laboratory Procedures,No. of Blood units collected,Petroleum Development Oman,2025,,blank in report
+10-4,515,10-10,Laboratory Procedures,No. of Blood units collected,Petroleum Development Oman,2024,,blank in report
+10-4,515,10-10,Laboratory Procedures,No. of Blood units collected,Sultan Qaboos University Hospital,2025,,blank in report
+10-4,515,10-10,Laboratory Procedures,No. of Blood units collected,Sultan Qaboos University Hospital,2024,11890,
+10-4,515,10-10,Laboratory Procedures,No. of Blood units collected,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,4159,
+10-4,515,10-10,Laboratory Procedures,No. of Blood units collected,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,,blank in report
+10-4,515,10-10,Laboratory Procedures,No. of Blood units collected,Total,2025,62384,
+10-4,515,10-10,Laboratory Procedures,No. of Blood units collected,Total,2024,11890,
+10-4,516,10-11,Radiology Procedures,Plain X-ray,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,516,10-11,Radiology Procedures,Plain X-ray,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,516,10-11,Radiology Procedures,Plain X-ray,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Radiology Procedures,Plain X-ray,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Radiology Procedures,Plain X-ray,Sultan Qaboos University Hospital,2025,60176,
+10-4,516,10-11,Radiology Procedures,Plain X-ray,Sultan Qaboos University Hospital,2024,57297,
+10-4,516,10-11,Radiology Procedures,Plain X-ray,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,5392,
+10-4,516,10-11,Radiology Procedures,Plain X-ray,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,5211,
+10-4,516,10-11,Radiology Procedures,Plain X-ray,Total,2025,65568,
+10-4,516,10-11,Radiology Procedures,Plain X-ray,Total,2024,71764,
+10-4,516,10-11,Radiology Procedures,Special Procedures,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,516,10-11,Radiology Procedures,Special Procedures,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,516,10-11,Radiology Procedures,Special Procedures,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Radiology Procedures,Special Procedures,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Radiology Procedures,Special Procedures,Sultan Qaboos University Hospital,2025,2186,
+10-4,516,10-11,Radiology Procedures,Special Procedures,Sultan Qaboos University Hospital,2024,668,
+10-4,516,10-11,Radiology Procedures,Special Procedures,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,16042,
+10-4,516,10-11,Radiology Procedures,Special Procedures,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,16585,
+10-4,516,10-11,Radiology Procedures,Special Procedures,Total,2025,18228,
+10-4,516,10-11,Radiology Procedures,Special Procedures,Total,2024,22803,
+10-4,516,10-11,Radiology Procedures,Ultrasound,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,516,10-11,Radiology Procedures,Ultrasound,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,516,10-11,Radiology Procedures,Ultrasound,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Radiology Procedures,Ultrasound,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Radiology Procedures,Ultrasound,Sultan Qaboos University Hospital,2025,20205,
+10-4,516,10-11,Radiology Procedures,Ultrasound,Sultan Qaboos University Hospital,2024,19573,
+10-4,516,10-11,Radiology Procedures,Ultrasound,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,6490,
+10-4,516,10-11,Radiology Procedures,Ultrasound,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,7029,
+10-4,516,10-11,Radiology Procedures,Ultrasound,Total,2025,26695,
+10-4,516,10-11,Radiology Procedures,Ultrasound,Total,2024,30228,
+10-4,516,10-11,Radiology Procedures,Others,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,516,10-11,Radiology Procedures,Others,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,516,10-11,Radiology Procedures,Others,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Radiology Procedures,Others,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Radiology Procedures,Others,Sultan Qaboos University Hospital,2025,32191,
+10-4,516,10-11,Radiology Procedures,Others,Sultan Qaboos University Hospital,2024,33142,
+10-4,516,10-11,Radiology Procedures,Others,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,1729,
+10-4,516,10-11,Radiology Procedures,Others,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,2525,
+10-4,516,10-11,Radiology Procedures,Others,Total,2025,33920,
+10-4,516,10-11,Radiology Procedures,Others,Total,2024,35667,
+10-4,516,10-11,Radiology Procedures,Total Radiological Procedures,Medical City Hospital for Military and Security Services,2025,86885,
+10-4,516,10-11,Radiology Procedures,Total Radiological Procedures,Medical City Hospital for Military and Security Services,2024,171538,
+10-4,516,10-11,Radiology Procedures,Total Radiological Procedures,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Radiology Procedures,Total Radiological Procedures,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Radiology Procedures,Total Radiological Procedures,Sultan Qaboos University Hospital,2025,114758,
+10-4,516,10-11,Radiology Procedures,Total Radiological Procedures,Sultan Qaboos University Hospital,2024,110680,
+10-4,516,10-11,Radiology Procedures,Total Radiological Procedures,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,29653,
+10-4,516,10-11,Radiology Procedures,Total Radiological Procedures,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,31350,
+10-4,516,10-11,Radiology Procedures,Total Radiological Procedures,Total,2025,231296,
+10-4,516,10-11,Radiology Procedures,Total Radiological Procedures,Total,2024,332000,
+10-4,516,10-11,Dental Activities,No. of dental extractions,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,516,10-11,Dental Activities,No. of dental extractions,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,516,10-11,Dental Activities,No. of dental extractions,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Dental Activities,No. of dental extractions,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Dental Activities,No. of dental extractions,Sultan Qaboos University Hospital,2025,934,
+10-4,516,10-11,Dental Activities,No. of dental extractions,Sultan Qaboos University Hospital,2024,1009,
+10-4,516,10-11,Dental Activities,No. of dental extractions,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,,blank in report
+10-4,516,10-11,Dental Activities,No. of dental extractions,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,,blank in report
+10-4,516,10-11,Dental Activities,No. of dental extractions,Total,2025,934,
+10-4,516,10-11,Dental Activities,No. of dental extractions,Total,2024,1933,
+10-4,516,10-11,Dental Activities,No. of dental fillings,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,516,10-11,Dental Activities,No. of dental fillings,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,516,10-11,Dental Activities,No. of dental fillings,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Dental Activities,No. of dental fillings,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Dental Activities,No. of dental fillings,Sultan Qaboos University Hospital,2025,1242,
+10-4,516,10-11,Dental Activities,No. of dental fillings,Sultan Qaboos University Hospital,2024,1349,
+10-4,516,10-11,Dental Activities,No. of dental fillings,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,,blank in report
+10-4,516,10-11,Dental Activities,No. of dental fillings,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,,blank in report
+10-4,516,10-11,Dental Activities,No. of dental fillings,Total,2025,1242,
+10-4,516,10-11,Dental Activities,No. of dental fillings,Total,2024,1500,
+10-4,516,10-11,Dental Activities,Other dental treatments,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,516,10-11,Dental Activities,Other dental treatments,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,516,10-11,Dental Activities,Other dental treatments,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Dental Activities,Other dental treatments,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Dental Activities,Other dental treatments,Sultan Qaboos University Hospital,2025,9367,
+10-4,516,10-11,Dental Activities,Other dental treatments,Sultan Qaboos University Hospital,2024,9842,
+10-4,516,10-11,Dental Activities,Other dental treatments,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,,blank in report
+10-4,516,10-11,Dental Activities,Other dental treatments,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,,blank in report
+10-4,516,10-11,Dental Activities,Other dental treatments,Total,2025,9367,
+10-4,516,10-11,Dental Activities,Other dental treatments,Total,2024,19480,
+10-4,516,10-11,Dental Activities,Total Dental Activities,Medical City Hospital for Military and Security Services,2025,113544,
+10-4,516,10-11,Dental Activities,Total Dental Activities,Medical City Hospital for Military and Security Services,2024,109943,
+10-4,516,10-11,Dental Activities,Total Dental Activities,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Dental Activities,Total Dental Activities,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Dental Activities,Total Dental Activities,Sultan Qaboos University Hospital,2025,11543,
+10-4,516,10-11,Dental Activities,Total Dental Activities,Sultan Qaboos University Hospital,2024,12200,
+10-4,516,10-11,Dental Activities,Total Dental Activities,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,3729,
+10-4,516,10-11,Dental Activities,Total Dental Activities,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,0,
+10-4,516,10-11,Dental Activities,Total Dental Activities,Total,2025,128816,
+10-4,516,10-11,Dental Activities,Total Dental Activities,Total,2024,132856,
+10-4,516,10-11,Surgical Procedures,Major Operations,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,516,10-11,Surgical Procedures,Major Operations,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,516,10-11,Surgical Procedures,Major Operations,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Surgical Procedures,Major Operations,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Surgical Procedures,Major Operations,Sultan Qaboos University Hospital,2025,6469,
+10-4,516,10-11,Surgical Procedures,Major Operations,Sultan Qaboos University Hospital,2024,6861,
+10-4,516,10-11,Surgical Procedures,Major Operations,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,971,
+10-4,516,10-11,Surgical Procedures,Major Operations,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,1066,
+10-4,516,10-11,Surgical Procedures,Major Operations,Total,2025,7440,
+10-4,516,10-11,Surgical Procedures,Major Operations,Total,2024,7927,
+10-4,516,10-11,Surgical Procedures,Minor Operations,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,516,10-11,Surgical Procedures,Minor Operations,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,516,10-11,Surgical Procedures,Minor Operations,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Surgical Procedures,Minor Operations,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Surgical Procedures,Minor Operations,Sultan Qaboos University Hospital,2025,4875,
+10-4,516,10-11,Surgical Procedures,Minor Operations,Sultan Qaboos University Hospital,2024,4378,
+10-4,516,10-11,Surgical Procedures,Minor Operations,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,288,
+10-4,516,10-11,Surgical Procedures,Minor Operations,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,72,
+10-4,516,10-11,Surgical Procedures,Minor Operations,Total,2025,5163,
+10-4,516,10-11,Surgical Procedures,Minor Operations,Total,2024,4450,
+10-4,516,10-11,Surgical Procedures,Total Surgical Procedures,Medical City Hospital for Military and Security Services,2025,14010,
+10-4,516,10-11,Surgical Procedures,Total Surgical Procedures,Medical City Hospital for Military and Security Services,2024,7659,
+10-4,516,10-11,Surgical Procedures,Total Surgical Procedures,Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Surgical Procedures,Total Surgical Procedures,Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Surgical Procedures,Total Surgical Procedures,Sultan Qaboos University Hospital,2025,11344,
+10-4,516,10-11,Surgical Procedures,Total Surgical Procedures,Sultan Qaboos University Hospital,2024,11239,
+10-4,516,10-11,Surgical Procedures,Total Surgical Procedures,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,1259,
+10-4,516,10-11,Surgical Procedures,Total Surgical Procedures,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,1138,
+10-4,516,10-11,Surgical Procedures,Total Surgical Procedures,Total,2025,26613,
+10-4,516,10-11,Surgical Procedures,Total Surgical Procedures,Total,2024,20036,
+10-4,516,10-11,Outpatient Visits,Hospitals (O.P.D),Medical City Hospital for Military and Security Services,2025,966331,
+10-4,516,10-11,Outpatient Visits,Hospitals (O.P.D),Medical City Hospital for Military and Security Services,2024,922737,
+10-4,516,10-11,Outpatient Visits,Hospitals (O.P.D),Petroleum Development Oman,2025,,cell shaded grey in report
+10-4,516,10-11,Outpatient Visits,Hospitals (O.P.D),Petroleum Development Oman,2024,,cell shaded grey in report
+10-4,516,10-11,Outpatient Visits,Hospitals (O.P.D),Sultan Qaboos University Hospital,2025,122807,
+10-4,516,10-11,Outpatient Visits,Hospitals (O.P.D),Sultan Qaboos University Hospital,2024,403003,
+10-4,516,10-11,Outpatient Visits,Hospitals (O.P.D),Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,32793,
+10-4,516,10-11,Outpatient Visits,Hospitals (O.P.D),Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,35201,
+10-4,516,10-11,Outpatient Visits,Hospitals (O.P.D),Total,2025,1121931,
+10-4,516,10-11,Outpatient Visits,Hospitals (O.P.D),Total,2024,1360941,
+10-4,516,10-11,Outpatient Visits,Dispensaries / Primary Health Care Centres (O.P.D),Medical City Hospital for Military and Security Services,2025,284880,
+10-4,516,10-11,Outpatient Visits,Dispensaries / Primary Health Care Centres (O.P.D),Medical City Hospital for Military and Security Services,2024,498090,
+10-4,516,10-11,Outpatient Visits,Dispensaries / Primary Health Care Centres (O.P.D),Petroleum Development Oman,2025,85599,
+10-4,516,10-11,Outpatient Visits,Dispensaries / Primary Health Care Centres (O.P.D),Petroleum Development Oman,2024,97323,
+10-4,516,10-11,Outpatient Visits,Dispensaries / Primary Health Care Centres (O.P.D),Sultan Qaboos University Hospital,2025,28946,
+10-4,516,10-11,Outpatient Visits,Dispensaries / Primary Health Care Centres (O.P.D),Sultan Qaboos University Hospital,2024,28526,
+10-4,516,10-11,Outpatient Visits,Dispensaries / Primary Health Care Centres (O.P.D),Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,,blank in report
+10-4,516,10-11,Outpatient Visits,Dispensaries / Primary Health Care Centres (O.P.D),Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,0,
+10-4,516,10-11,Outpatient Visits,Dispensaries / Primary Health Care Centres (O.P.D),Total,2025,399425,
+10-4,516,10-11,Outpatient Visits,Dispensaries / Primary Health Care Centres (O.P.D),Total,2024,842033,
+10-4,516,10-11,Outpatient Visits,A/E Visit,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-4,516,10-11,Outpatient Visits,A/E Visit,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-4,516,10-11,Outpatient Visits,A/E Visit,Petroleum Development Oman,2025,7321,
+10-4,516,10-11,Outpatient Visits,A/E Visit,Petroleum Development Oman,2024,,blank in report
+10-4,516,10-11,Outpatient Visits,A/E Visit,Sultan Qaboos University Hospital,2025,54132,
+10-4,516,10-11,Outpatient Visits,A/E Visit,Sultan Qaboos University Hospital,2024,,blank in report
+10-4,516,10-11,Outpatient Visits,A/E Visit,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,2090,
+10-4,516,10-11,Outpatient Visits,A/E Visit,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,,blank in report
+10-4,516,10-11,Outpatient Visits,A/E Visit,Total,2025,63543,
+10-4,516,10-11,Outpatient Visits,A/E Visit,Total,2024,,blank in report
+10-4,516,10-11,Outpatient Visits,Total OPD Visits,Medical City Hospital for Military and Security Services,2025,1251211,
+10-4,516,10-11,Outpatient Visits,Total OPD Visits,Medical City Hospital for Military and Security Services,2024,1420827,
+10-4,516,10-11,Outpatient Visits,Total OPD Visits,Petroleum Development Oman,2025,92920,
+10-4,516,10-11,Outpatient Visits,Total OPD Visits,Petroleum Development Oman,2024,97323,
+10-4,516,10-11,Outpatient Visits,Total OPD Visits,Sultan Qaboos University Hospital,2025,205885,
+10-4,516,10-11,Outpatient Visits,Total OPD Visits,Sultan Qaboos University Hospital,2024,431529,
+10-4,516,10-11,Outpatient Visits,Total OPD Visits,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,34883,
+10-4,516,10-11,Outpatient Visits,Total OPD Visits,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,35201,
+10-4,516,10-11,Outpatient Visits,Total OPD Visits,Total,2025,1584899,
+10-4,516,10-11,Outpatient Visits,Total OPD Visits,Total,2024,2202974,
+10-4,516,10-11,Outpatient Visits,Daily average Visits,Medical City Hospital for Military and Security Services,2025,3428,
+10-4,516,10-11,Outpatient Visits,Daily average Visits,Medical City Hospital for Military and Security Services,2024,3893,
+10-4,516,10-11,Outpatient Visits,Daily average Visits,Petroleum Development Oman,2025,255,
+10-4,516,10-11,Outpatient Visits,Daily average Visits,Petroleum Development Oman,2024,267,
+10-4,516,10-11,Outpatient Visits,Daily average Visits,Sultan Qaboos University Hospital,2025,497,
+10-4,516,10-11,Outpatient Visits,Daily average Visits,Sultan Qaboos University Hospital,2024,1182,
+10-4,516,10-11,Outpatient Visits,Daily average Visits,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,96,
+10-4,516,10-11,Outpatient Visits,Daily average Visits,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,96,
+10-4,516,10-11,Outpatient Visits,Daily average Visits,Total,2025,4276,
+10-4,516,10-11,Outpatient Visits,Daily average Visits,Total,2024,6036,

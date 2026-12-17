@@ -1,0 +1,12 @@
+# Fertility of Omani women by age of mother.
+#
+# asfr_2023: births per 1,000 women per year, Omani population, 2023 (tier B).
+#   Source: National Centre for Statistics and Information (Oman data portal, population
+#   section), as tabulated by the Gulf Labour Markets, Migration and Population programme,
+#   "Oman: Age-Specific Fertility Rates and Total Fertility Rates (Omani population, 2006-2023)",
+#   https://gulfmigration.grc.net/oman-age-specific-fertility-rates-and-total-fertility-rates-omani-population-2006-2023/
+#   Read through a web search summary, not from the NCSI table itself; the seven values give a
+#   total fertility rate of 2.87 against the 2.90 printed with them.
+# The simulation uses the shape; the level is scaled to the total fertility rate of the
+# MOH Annual Health Report 2025 (Table 1-2, Omani, 2025).
+asfr_2023: {15: 3.94, 20: 57.71, 25: 152.38, 30: 160.44, 35: 130.24, 40: 62.53, 45: 6.84}

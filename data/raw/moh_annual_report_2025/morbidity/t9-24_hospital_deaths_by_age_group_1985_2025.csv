@@ -1,0 +1,166 @@
+table_no,pdf_page,report_page,year,age_group,sex,nationality,measure,value
+9-24,473,9-48,2025,Under 7 days,Both,All,deaths_count,256
+9-24,473,9-48,2025,Under 7 days,Both,Omani,deaths_count,235
+9-24,473,9-48,2025,Under 7 days,Both,Non-Omani,deaths_count,21
+9-24,473,9-48,2025,Under 7 days,Male,Omani,deaths_count,136
+9-24,473,9-48,2025,Under 7 days,Male,Non-Omani,deaths_count,13
+9-24,473,9-48,2025,Under 7 days,Female,Omani,deaths_count,99
+9-24,473,9-48,2025,Under 7 days,Female,Non-Omani,deaths_count,8
+9-24,473,9-48,2025,7-28 days,Both,All,deaths_count,78
+9-24,473,9-48,2025,7-28 days,Both,Omani,deaths_count,72
+9-24,473,9-48,2025,7-28 days,Both,Non-Omani,deaths_count,6
+9-24,473,9-48,2025,7-28 days,Male,Omani,deaths_count,38
+9-24,473,9-48,2025,7-28 days,Male,Non-Omani,deaths_count,1
+9-24,473,9-48,2025,7-28 days,Female,Omani,deaths_count,34
+9-24,473,9-48,2025,7-28 days,Female,Non-Omani,deaths_count,5
+9-24,473,9-48,2025,29 days-<1 year,Both,All,deaths_count,109
+9-24,473,9-48,2025,29 days-<1 year,Both,Omani,deaths_count,99
+9-24,473,9-48,2025,29 days-<1 year,Both,Non-Omani,deaths_count,10
+9-24,473,9-48,2025,29 days-<1 year,Male,Omani,deaths_count,53
+9-24,473,9-48,2025,29 days-<1 year,Male,Non-Omani,deaths_count,5
+9-24,473,9-48,2025,29 days-<1 year,Female,Omani,deaths_count,46
+9-24,473,9-48,2025,29 days-<1 year,Female,Non-Omani,deaths_count,5
+9-24,473,9-48,2025,1-4 years,Both,All,deaths_count,51
+9-24,473,9-48,2025,1-4 years,Both,Omani,deaths_count,45
+9-24,473,9-48,2025,1-4 years,Both,Non-Omani,deaths_count,6
+9-24,473,9-48,2025,1-4 years,Male,Omani,deaths_count,20
+9-24,473,9-48,2025,1-4 years,Male,Non-Omani,deaths_count,4
+9-24,473,9-48,2025,1-4 years,Female,Omani,deaths_count,25
+9-24,473,9-48,2025,1-4 years,Female,Non-Omani,deaths_count,2
+9-24,473,9-48,2025,5-14 years,Both,All,deaths_count,85
+9-24,473,9-48,2025,5-14 years,Both,Omani,deaths_count,78
+9-24,473,9-48,2025,5-14 years,Both,Non-Omani,deaths_count,7
+9-24,473,9-48,2025,5-14 years,Male,Omani,deaths_count,44
+9-24,473,9-48,2025,5-14 years,Male,Non-Omani,deaths_count,2
+9-24,473,9-48,2025,5-14 years,Female,Omani,deaths_count,34
+9-24,473,9-48,2025,5-14 years,Female,Non-Omani,deaths_count,5
+9-24,473,9-48,2025,15-44 years,Both,All,deaths_count,362
+9-24,473,9-48,2025,15-44 years,Both,Omani,deaths_count,253
+9-24,473,9-48,2025,15-44 years,Both,Non-Omani,deaths_count,109
+9-24,473,9-48,2025,15-44 years,Male,Omani,deaths_count,143
+9-24,473,9-48,2025,15-44 years,Male,Non-Omani,deaths_count,89
+9-24,473,9-48,2025,15-44 years,Female,Omani,deaths_count,110
+9-24,473,9-48,2025,15-44 years,Female,Non-Omani,deaths_count,20
+9-24,473,9-48,2025,45-59 years,Both,All,deaths_count,456
+9-24,473,9-48,2025,45-59 years,Both,Omani,deaths_count,365
+9-24,473,9-48,2025,45-59 years,Both,Non-Omani,deaths_count,91
+9-24,473,9-48,2025,45-59 years,Male,Omani,deaths_count,223
+9-24,473,9-48,2025,45-59 years,Male,Non-Omani,deaths_count,75
+9-24,473,9-48,2025,45-59 years,Female,Omani,deaths_count,142
+9-24,473,9-48,2025,45-59 years,Female,Non-Omani,deaths_count,16
+9-24,473,9-48,2025,60 years & above,Both,All,deaths_count,2595
+9-24,473,9-48,2025,60 years & above,Both,Omani,deaths_count,2492
+9-24,473,9-48,2025,60 years & above,Both,Non-Omani,deaths_count,103
+9-24,473,9-48,2025,60 years & above,Male,Omani,deaths_count,1306
+9-24,473,9-48,2025,60 years & above,Male,Non-Omani,deaths_count,55
+9-24,473,9-48,2025,60 years & above,Female,Omani,deaths_count,1186
+9-24,473,9-48,2025,60 years & above,Female,Non-Omani,deaths_count,48
+9-24,473,9-48,2025,Total,Both,All,deaths_count,3992
+9-24,473,9-48,2025,Total,Both,Omani,deaths_count,3639
+9-24,473,9-48,2025,Total,Both,Non-Omani,deaths_count,353
+9-24,473,9-48,2025,Total,Male,Omani,deaths_count,1963
+9-24,473,9-48,2025,Total,Male,Non-Omani,deaths_count,244
+9-24,473,9-48,2025,Total,Female,Omani,deaths_count,1676
+9-24,473,9-48,2025,Total,Female,Non-Omani,deaths_count,109
+9-24,473,9-48,2024,Under 7 days,Both,All,deaths_count,240
+9-24,473,9-48,2023,Under 7 days,Both,All,deaths_count,232
+9-24,473,9-48,2022,Under 7 days,Both,All,deaths_count,292
+9-24,473,9-48,2021,Under 7 days,Both,All,deaths_count,366
+9-24,473,9-48,2020,Under 7 days,Both,All,deaths_count,389
+9-24,473,9-48,2015,Under 7 days,Both,All,deaths_count,416
+9-24,473,9-48,2010,Under 7 days,Both,All,deaths_count,290
+9-24,473,9-48,2005,Under 7 days,Both,All,deaths_count,187
+9-24,473,9-48,2000,Under 7 days,Both,All,deaths_count,202
+9-24,473,9-48,2024,7-28 days,Both,All,deaths_count,95
+9-24,473,9-48,2023,7-28 days,Both,All,deaths_count,111
+9-24,473,9-48,2022,7-28 days,Both,All,deaths_count,112
+9-24,473,9-48,2021,7-28 days,Both,All,deaths_count,33
+9-24,473,9-48,2020,7-28 days,Both,All,deaths_count,34
+9-24,473,9-48,2015,7-28 days,Both,All,deaths_count,67
+9-24,473,9-48,2010,7-28 days,Both,All,deaths_count,59
+9-24,473,9-48,2005,7-28 days,Both,All,deaths_count,38
+9-24,473,9-48,2000,7-28 days,Both,All,deaths_count,65
+9-24,473,9-48,2024,29 days-<1 year,Both,All,deaths_count,125
+9-24,473,9-48,2023,29 days-<1 year,Both,All,deaths_count,128
+9-24,473,9-48,2022,29 days-<1 year,Both,All,deaths_count,166
+9-24,473,9-48,2021,29 days-<1 year,Both,All,deaths_count,104
+9-24,473,9-48,2020,29 days-<1 year,Both,All,deaths_count,84
+9-24,473,9-48,2015,29 days-<1 year,Both,All,deaths_count,107
+9-24,473,9-48,2010,29 days-<1 year,Both,All,deaths_count,138
+9-24,473,9-48,2005,29 days-<1 year,Both,All,deaths_count,90
+9-24,473,9-48,2000,29 days-<1 year,Both,All,deaths_count,102
+9-24,473,9-48,1995,29 days-<1 year,Both,All,deaths_count,97
+9-24,473,9-48,1990,29 days-<1 year,Both,All,deaths_count,172
+9-24,473,9-48,1985,29 days-<1 year,Both,All,deaths_count,347
+9-24,473,9-48,2024,1-4 years,Both,All,deaths_count,58
+9-24,473,9-48,2023,1-4 years,Both,All,deaths_count,66
+9-24,473,9-48,2022,1-4 years,Both,All,deaths_count,88
+9-24,473,9-48,2021,1-4 years,Both,All,deaths_count,63
+9-24,473,9-48,2020,1-4 years,Both,All,deaths_count,59
+9-24,473,9-48,2015,1-4 years,Both,All,deaths_count,66
+9-24,473,9-48,2010,1-4 years,Both,All,deaths_count,75
+9-24,473,9-48,2005,1-4 years,Both,All,deaths_count,63
+9-24,473,9-48,2000,1-4 years,Both,All,deaths_count,59
+9-24,473,9-48,1995,1-4 years,Both,All,deaths_count,81
+9-24,473,9-48,1990,1-4 years,Both,All,deaths_count,110
+9-24,473,9-48,1985,1-4 years,Both,All,deaths_count,125
+9-24,473,9-48,2024,5-14 years,Both,All,deaths_count,75
+9-24,473,9-48,2023,5-14 years,Both,All,deaths_count,80
+9-24,473,9-48,2022,5-14 years,Both,All,deaths_count,86
+9-24,473,9-48,2021,5-14 years,Both,All,deaths_count,63
+9-24,473,9-48,2020,5-14 years,Both,All,deaths_count,46
+9-24,473,9-48,2015,5-14 years,Both,All,deaths_count,47
+9-24,473,9-48,2010,5-14 years,Both,All,deaths_count,62
+9-24,473,9-48,2005,5-14 years,Both,All,deaths_count,62
+9-24,473,9-48,2000,5-14 years,Both,All,deaths_count,65
+9-24,473,9-48,1995,5-14 years,Both,All,deaths_count,67
+9-24,473,9-48,1990,5-14 years,Both,All,deaths_count,70
+9-24,473,9-48,1985,5-14 years,Both,All,deaths_count,49
+9-24,473,9-48,2024,15-44 years,Both,All,deaths_count,399
+9-24,473,9-48,2023,15-44 years,Both,All,deaths_count,418
+9-24,473,9-48,2022,15-44 years,Both,All,deaths_count,450
+9-24,473,9-48,2021,15-44 years,Both,All,deaths_count,867
+9-24,473,9-48,2020,15-44 years,Both,All,deaths_count,517
+9-24,473,9-48,2015,15-44 years,Both,All,deaths_count,460
+9-24,473,9-48,2010,15-44 years,Both,All,deaths_count,402
+9-24,473,9-48,2005,15-44 years,Both,All,deaths_count,372
+9-24,473,9-48,2000,15-44 years,Both,All,deaths_count,301
+9-24,473,9-48,1995,15-44 years,Both,All,deaths_count,233
+9-24,473,9-48,1990,15-44 years,Both,All,deaths_count,238
+9-24,473,9-48,1985,15-44 years,Both,All,deaths_count,189
+9-24,473,9-48,2024,45-59 years,Both,All,deaths_count,436
+9-24,473,9-48,2023,45-59 years,Both,All,deaths_count,458
+9-24,473,9-48,2022,45-59 years,Both,All,deaths_count,469
+9-24,473,9-48,2021,45-59 years,Both,All,deaths_count,1030
+9-24,473,9-48,2020,45-59 years,Both,All,deaths_count,688
+9-24,473,9-48,2015,45-59 years,Both,All,deaths_count,510
+9-24,473,9-48,2010,45-59 years,Both,All,deaths_count,554
+9-24,473,9-48,2005,45-59 years,Both,All,deaths_count,542
+9-24,473,9-48,2000,45-59 years,Both,All,deaths_count,537
+9-24,473,9-48,2024,60 years & above,Both,All,deaths_count,2493
+9-24,473,9-48,2023,60 years & above,Both,All,deaths_count,2446
+9-24,473,9-48,2022,60 years & above,Both,All,deaths_count,2624
+9-24,473,9-48,2021,60 years & above,Both,All,deaths_count,3584
+9-24,473,9-48,2020,60 years & above,Both,All,deaths_count,3173
+9-24,473,9-48,2015,60 years & above,Both,All,deaths_count,2078
+9-24,473,9-48,2010,60 years & above,Both,All,deaths_count,1765
+9-24,473,9-48,2005,60 years & above,Both,All,deaths_count,1495
+9-24,473,9-48,2000,60 years & above,Both,All,deaths_count,1216
+9-24,473,9-48,2024,Total,Both,All,deaths_count,3921
+9-24,473,9-48,2023,Total,Both,All,deaths_count,3939
+9-24,473,9-48,2022,Total,Both,All,deaths_count,4287
+9-24,473,9-48,2021,Total,Both,All,deaths_count,6110
+9-24,473,9-48,2020,Total,Both,All,deaths_count,4990
+9-24,473,9-48,2015,Total,Both,All,deaths_count,3335
+9-24,473,9-48,2010,Total,Both,All,deaths_count,3055
+9-24,473,9-48,2005,Total,Both,All,deaths_count,2662
+9-24,473,9-48,2000,Total,Both,All,deaths_count,2345
+9-24,473,9-48,1995,Total,Both,All,deaths_count,1885
+9-24,473,9-48,1990,Total,Both,All,deaths_count,1689
+9-24,473,9-48,1985,Total,Both,All,deaths_count,1545
+9-24,473,9-48,1995,Under 28 days (merged cell: Under 7 days + 7-28 days),Both,All,deaths_count,279
+9-24,473,9-48,1990,Under 28 days (merged cell: Under 7 days + 7-28 days),Both,All,deaths_count,401
+9-24,473,9-48,1985,Under 28 days (merged cell: Under 7 days + 7-28 days),Both,All,deaths_count,497
+9-24,473,9-48,1995,45 years & above (merged cell: 45-59 + 60 & above),Both,All,deaths_count,1407
+9-24,473,9-48,1990,45 years & above (merged cell: 45-59 + 60 & above),Both,All,deaths_count,1099
+9-24,473,9-48,1985,45 years & above (merged cell: 45-59 + 60 & above),Both,All,deaths_count,835

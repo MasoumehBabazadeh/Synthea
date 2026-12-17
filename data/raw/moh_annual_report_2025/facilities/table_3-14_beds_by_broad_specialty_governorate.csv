@@ -1,0 +1,90 @@
+table_no,pdf_page,report_page,year,scope,governorate,measure,value
+3-14,106,3-37,2025,MOH institutions only,Muscat,pct_of_total_beds,34.30%
+3-14,106,3-37,2025,MOH institutions only,Muscat,total_beds,1816
+3-14,106,3-37,2025,MOH institutions only,Muscat,general_beds,80
+3-14,106,3-37,2025,MOH institutions only,Muscat,gynecological_obstetric_beds,252
+3-14,106,3-37,2025,MOH institutions only,Muscat,pediatric_beds,224
+3-14,106,3-37,2025,MOH institutions only,Muscat,surgical_beds,483
+3-14,106,3-37,2025,MOH institutions only,Muscat,medical_beds,777
+3-14,106,3-37,2025,MOH institutions only,Dhofar,pct_of_total_beds,13.00%
+3-14,106,3-37,2025,MOH institutions only,Dhofar,total_beds,685
+3-14,106,3-37,2025,MOH institutions only,Dhofar,general_beds,51
+3-14,106,3-37,2025,MOH institutions only,Dhofar,gynecological_obstetric_beds,108
+3-14,106,3-37,2025,MOH institutions only,Dhofar,pediatric_beds,156
+3-14,106,3-37,2025,MOH institutions only,Dhofar,surgical_beds,97
+3-14,106,3-37,2025,MOH institutions only,Dhofar,medical_beds,273
+3-14,106,3-37,2025,MOH institutions only,Musandam,pct_of_total_beds,3.00%
+3-14,106,3-37,2025,MOH institutions only,Musandam,total_beds,158
+3-14,106,3-37,2025,MOH institutions only,Musandam,general_beds,9
+3-14,106,3-37,2025,MOH institutions only,Musandam,gynecological_obstetric_beds,21
+3-14,106,3-37,2025,MOH institutions only,Musandam,pediatric_beds,47
+3-14,106,3-37,2025,MOH institutions only,Musandam,surgical_beds,24
+3-14,106,3-37,2025,MOH institutions only,Musandam,medical_beds,57
+3-14,106,3-37,2025,MOH institutions only,Al Buraymi,pct_of_total_beds,2.80%
+3-14,106,3-37,2025,MOH institutions only,Al Buraymi,total_beds,150
+3-14,106,3-37,2025,MOH institutions only,Al Buraymi,general_beds,7
+3-14,106,3-37,2025,MOH institutions only,Al Buraymi,gynecological_obstetric_beds,30
+3-14,106,3-37,2025,MOH institutions only,Al Buraymi,pediatric_beds,39
+3-14,106,3-37,2025,MOH institutions only,Al Buraymi,surgical_beds,38
+3-14,106,3-37,2025,MOH institutions only,Al Buraymi,medical_beds,36
+3-14,106,3-37,2025,MOH institutions only,Ad Dakhliyah,pct_of_total_beds,11.30%
+3-14,106,3-37,2025,MOH institutions only,Ad Dakhliyah,total_beds,599
+3-14,106,3-37,2025,MOH institutions only,Ad Dakhliyah,general_beds,24
+3-14,106,3-37,2025,MOH institutions only,Ad Dakhliyah,gynecological_obstetric_beds,127
+3-14,106,3-37,2025,MOH institutions only,Ad Dakhliyah,pediatric_beds,140
+3-14,106,3-37,2025,MOH institutions only,Ad Dakhliyah,surgical_beds,129
+3-14,106,3-37,2025,MOH institutions only,Ad Dakhliyah,medical_beds,179
+3-14,106,3-37,2025,MOH institutions only,Al Batinah North,pct_of_total_beds,10.60%
+3-14,106,3-37,2025,MOH institutions only,Al Batinah North,total_beds,560
+3-14,106,3-37,2025,MOH institutions only,Al Batinah North,general_beds,0
+3-14,106,3-37,2025,MOH institutions only,Al Batinah North,gynecological_obstetric_beds,125
+3-14,106,3-37,2025,MOH institutions only,Al Batinah North,pediatric_beds,103
+3-14,106,3-37,2025,MOH institutions only,Al Batinah North,surgical_beds,146
+3-14,106,3-37,2025,MOH institutions only,Al Batinah North,medical_beds,186
+3-14,106,3-37,2025,MOH institutions only,Al Batinah South,pct_of_total_beds,4.80%
+3-14,106,3-37,2025,MOH institutions only,Al Batinah South,total_beds,256
+3-14,106,3-37,2025,MOH institutions only,Al Batinah South,general_beds,0
+3-14,106,3-37,2025,MOH institutions only,Al Batinah South,gynecological_obstetric_beds,52
+3-14,106,3-37,2025,MOH institutions only,Al Batinah South,pediatric_beds,49
+3-14,106,3-37,2025,MOH institutions only,Al Batinah South,surgical_beds,52
+3-14,106,3-37,2025,MOH institutions only,Al Batinah South,medical_beds,103
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah South,pct_of_total_beds,6.70%
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah South,total_beds,354
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah South,general_beds,18
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah South,gynecological_obstetric_beds,78
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah South,pediatric_beds,84
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah South,surgical_beds,61
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah South,medical_beds,113
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah North,pct_of_total_beds,7.00%
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah North,total_beds,370
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah North,general_beds,11
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah North,gynecological_obstetric_beds,68
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah North,pediatric_beds,87
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah North,surgical_beds,75
+3-14,106,3-37,2025,MOH institutions only,Ash Sharqiyah North,medical_beds,129
+3-14,106,3-37,2025,MOH institutions only,Adh Dhahirah,pct_of_total_beds,4.90%
+3-14,106,3-37,2025,MOH institutions only,Adh Dhahirah,total_beds,261
+3-14,106,3-37,2025,MOH institutions only,Adh Dhahirah,general_beds,6
+3-14,106,3-37,2025,MOH institutions only,Adh Dhahirah,gynecological_obstetric_beds,63
+3-14,106,3-37,2025,MOH institutions only,Adh Dhahirah,pediatric_beds,53
+3-14,106,3-37,2025,MOH institutions only,Adh Dhahirah,surgical_beds,69
+3-14,106,3-37,2025,MOH institutions only,Adh Dhahirah,medical_beds,70
+3-14,106,3-37,2025,MOH institutions only,Al Wusta,pct_of_total_beds,1.50%
+3-14,106,3-37,2025,MOH institutions only,Al Wusta,total_beds,80
+3-14,106,3-37,2025,MOH institutions only,Al Wusta,general_beds,2
+3-14,106,3-37,2025,MOH institutions only,Al Wusta,gynecological_obstetric_beds,12
+3-14,106,3-37,2025,MOH institutions only,Al Wusta,pediatric_beds,24
+3-14,106,3-37,2025,MOH institutions only,Al Wusta,surgical_beds,6
+3-14,106,3-37,2025,MOH institutions only,Al Wusta,medical_beds,36
+3-14,106,3-37,2025,MOH institutions only,Total,pct_of_total_beds,100%
+3-14,106,3-37,2025,MOH institutions only,Total,total_beds,5289
+3-14,106,3-37,2025,MOH institutions only,Total,general_beds,208
+3-14,106,3-37,2025,MOH institutions only,Total,gynecological_obstetric_beds,936
+3-14,106,3-37,2025,MOH institutions only,Total,pediatric_beds,1006
+3-14,106,3-37,2025,MOH institutions only,Total,surgical_beds,1180
+3-14,106,3-37,2025,MOH institutions only,Total,medical_beds,1959
+3-14,106,3-37,2025,MOH institutions only,% of Total beds,general_beds,4%
+3-14,106,3-37,2025,MOH institutions only,% of Total beds,gynecological_obstetric_beds,18%
+3-14,106,3-37,2025,MOH institutions only,% of Total beds,pediatric_beds,19%
+3-14,106,3-37,2025,MOH institutions only,% of Total beds,surgical_beds,22%
+3-14,106,3-37,2025,MOH institutions only,% of Total beds,medical_beds,37%

@@ -1,0 +1,277 @@
+table_no,pdf_page,report_page,year,nationality_block,age_group_or_row,governorate,value,unit
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Al Wusta,188,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Adh Dhahirah,3352,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Ash Sharqiyah North,13531,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Ash Sharqiyah South,14002,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Al Batinah South,26713,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Al Batinah North,51799,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Ad Dakhliyah,6027,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Al Buraymi,4335,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Musandam,651,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Dhofar,35642,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Muscat,28556,visits
+10-11,524,10-19,2025,Omani,Children < 5 Yrs,Total,184796,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Al Wusta,443,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Adh Dhahirah,9638,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Ash Sharqiyah North,19510,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Ash Sharqiyah South,28422,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Al Batinah South,45387,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Al Batinah North,64243,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Ad Dakhliyah,9083,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Al Buraymi,9144,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Musandam,1140,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Dhofar,60989,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Muscat,69455,visits
+10-11,524,10-19,2025,Omani,From 5 to 14 Yrs,Total,317454,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Al Wusta,7919,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Adh Dhahirah,42442,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Ash Sharqiyah North,125043,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Ash Sharqiyah South,172912,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Al Batinah South,214879,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Al Batinah North,385381,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Ad Dakhliyah,79500,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Al Buraymi,54919,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Musandam,3173,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Dhofar,195014,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Muscat,243951,visits
+10-11,524,10-19,2025,Omani,From 15-59 Years,Total,1525133,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Al Wusta,315,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Adh Dhahirah,21677,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Ash Sharqiyah North,17524,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Ash Sharqiyah South,45544,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Al Batinah South,52369,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Al Batinah North,35949,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Ad Dakhliyah,2419,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Al Buraymi,4646,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Musandam,1406,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Dhofar,152997,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Muscat,170580,visits
+10-11,524,10-19,2025,Omani,60 Years & Above,Total,505426,visits
+10-11,524,10-19,2025,Omani,Omani Total,Al Wusta,8865,visits
+10-11,524,10-19,2025,Omani,Omani Total,Adh Dhahirah,77109,visits
+10-11,524,10-19,2025,Omani,Omani Total,Ash Sharqiyah North,175608,visits
+10-11,524,10-19,2025,Omani,Omani Total,Ash Sharqiyah South,260880,visits
+10-11,524,10-19,2025,Omani,Omani Total,Al Batinah South,339348,visits
+10-11,524,10-19,2025,Omani,Omani Total,Al Batinah North,537372,visits
+10-11,524,10-19,2025,Omani,Omani Total,Ad Dakhliyah,97029,visits
+10-11,524,10-19,2025,Omani,Omani Total,Al Buraymi,73044,visits
+10-11,524,10-19,2025,Omani,Omani Total,Musandam,6370,visits
+10-11,524,10-19,2025,Omani,Omani Total,Dhofar,444642,visits
+10-11,524,10-19,2025,Omani,Omani Total,Muscat,512542,visits
+10-11,524,10-19,2025,Omani,Omani Total,Total,2532809,visits
+10-11,524,10-19,2025,Omani,% of Omani to total,Al Wusta,18,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Adh Dhahirah,44,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Ash Sharqiyah North,75,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Ash Sharqiyah South,69,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Al Batinah South,58,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Al Batinah North,62,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Ad Dakhliyah,46,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Al Buraymi,67,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Musandam,40,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Dhofar,52,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Muscat,36,pct
+10-11,524,10-19,2025,Omani,% of Omani to total,Total,52,pct
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Al Wusta,331,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Adh Dhahirah,3973,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Ash Sharqiyah North,3373,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Ash Sharqiyah South,4220,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Al Batinah South,10726,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Al Batinah North,16618,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Ad Dakhliyah,2904,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Al Buraymi,1103.5,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Musandam,89,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Dhofar,23089,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Muscat,56111,visits
+10-11,524,10-19,2025,Non-Omani,Children < 5 Yrs,Total,122538,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Al Wusta,488,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Adh Dhahirah,28806,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Ash Sharqiyah North,3684,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Ash Sharqiyah South,5693,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Al Batinah South,10247,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Al Batinah North,20750,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Ad Dakhliyah,3369,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Al Buraymi,2168.5,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Musandam,568,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Dhofar,29863,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Muscat,83824,visits
+10-11,524,10-19,2025,Non-Omani,From 5 to 14 Yrs,Total,189461,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Al Wusta,38464,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Adh Dhahirah,14664,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Ash Sharqiyah North,52950,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Ash Sharqiyah South,102554,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Al Batinah South,185855,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Al Batinah North,282005,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Ad Dakhliyah,105019,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Al Buraymi,31879,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Musandam,8582,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Dhofar,206807,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Muscat,490291,visits
+10-11,524,10-19,2025,Non-Omani,From 15-59 Years,Total,1519070,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Al Wusta,246,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Adh Dhahirah,48799,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Ash Sharqiyah North,0,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Ash Sharqiyah South,5487,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Al Batinah South,37727,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Al Batinah North,14651,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Ad Dakhliyah,1270,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Al Buraymi,1067,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Musandam,402,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Dhofar,156422,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Muscat,281872,visits
+10-11,524,10-19,2025,Non-Omani,60 Years & Above,Total,547943,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Al Wusta,39529,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Adh Dhahirah,96242,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Ash Sharqiyah North,60007,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Ash Sharqiyah South,117954,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Al Batinah South,244555,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Al Batinah North,334024,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Ad Dakhliyah,112562,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Al Buraymi,36218,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Musandam,9641,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Dhofar,416181,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Muscat,912098,visits
+10-11,524,10-19,2025,Non-Omani,Non-Omani Total,Total,2379011,visits
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Al Wusta,82,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Adh Dhahirah,56,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Ash Sharqiyah North,25,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Ash Sharqiyah South,31,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Al Batinah South,42,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Al Batinah North,38,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Ad Dakhliyah,54,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Al Buraymi,33,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Musandam,60,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Dhofar,48,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Muscat,64,pct
+10-11,524,10-19,2025,Non-Omani,% of Non-Omani to total,Total,48.4,pct
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Al Wusta,519,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Adh Dhahirah,7325,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Ash Sharqiyah North,16904,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Ash Sharqiyah South,18222,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Al Batinah South,37439,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Al Batinah North,68417,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Ad Dakhliyah,8931,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Al Buraymi,5439,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Musandam,740,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Dhofar,58731,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Muscat,84667,visits
+10-11,524,10-19,2025,Total,Children < 5 Yrs,Total,307334,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Al Wusta,931,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Adh Dhahirah,38444,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Ash Sharqiyah North,23194,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Ash Sharqiyah South,34115,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Al Batinah South,55634,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Al Batinah North,84993,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Ad Dakhliyah,12452,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Al Buraymi,11312,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Musandam,1708,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Dhofar,90852,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Muscat,153279,visits
+10-11,524,10-19,2025,Total,From 5 to 14 Yrs,Total,506914,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Al Wusta,46383,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Adh Dhahirah,57106,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Ash Sharqiyah North,177993,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Ash Sharqiyah South,275466,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Al Batinah South,400734,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Al Batinah North,667386,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Ad Dakhliyah,184519,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Al Buraymi,86798,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Musandam,11755,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Dhofar,401821,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Muscat,734242,visits
+10-11,524,10-19,2025,Total,From 15-59 Years,Total,3044203,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Al Wusta,561,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Adh Dhahirah,70476,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Ash Sharqiyah North,17524,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Ash Sharqiyah South,51031,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Al Batinah South,90096,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Al Batinah North,50600,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Ad Dakhliyah,3689,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Al Buraymi,5713,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Musandam,1808,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Dhofar,309419,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Muscat,452452,visits
+10-11,524,10-19,2025,Total,60 Years & Above,Total,1053369,visits
+10-11,524,10-19,2025,Total,All persons Total,Al Wusta,48394,visits
+10-11,524,10-19,2025,Total,All persons Total,Adh Dhahirah,173351,visits
+10-11,524,10-19,2025,Total,All persons Total,Ash Sharqiyah North,235615,visits
+10-11,524,10-19,2025,Total,All persons Total,Ash Sharqiyah South,378834,visits
+10-11,524,10-19,2025,Total,All persons Total,Al Batinah South,583903,visits
+10-11,524,10-19,2025,Total,All persons Total,Al Batinah North,871396,visits
+10-11,524,10-19,2025,Total,All persons Total,Ad Dakhliyah,209591,visits
+10-11,524,10-19,2025,Total,All persons Total,Al Buraymi,109262,visits
+10-11,524,10-19,2025,Total,All persons Total,Musandam,16011,visits
+10-11,524,10-19,2025,Total,All persons Total,Dhofar,860823,visits
+10-11,524,10-19,2025,Total,All persons Total,Muscat,1424640,visits
+10-11,524,10-19,2025,Total,All persons Total,Total,4911820,visits
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Al Wusta,1,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Adh Dhahirah,17,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Ash Sharqiyah North,46,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Ash Sharqiyah South,50,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Al Batinah South,102,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Al Batinah North,187,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Ad Dakhliyah,24,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Al Buraymi,15,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Musandam,2,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Dhofar,160,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Muscat,231,visits_per_day
+10-11,524,10-19,2025,Average visits per day,Children < 5 Yrs,Total,842,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Al Wusta,3,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Adh Dhahirah,85,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Ash Sharqiyah North,63,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Ash Sharqiyah South,93,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Al Batinah South,152,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Al Batinah North,233,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Ad Dakhliyah,34,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Al Buraymi,31,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Musandam,5,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Dhofar,248,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Muscat,419,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 5 to 14 Yrs,Total,1389,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Al Wusta,127,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Adh Dhahirah,127,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Ash Sharqiyah North,486,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Ash Sharqiyah South,753,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Al Batinah South,1095,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Al Batinah North,1823,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Ad Dakhliyah,504,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Al Buraymi,237,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Musandam,32,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Dhofar,1098,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Muscat,2006,visits_per_day
+10-11,524,10-19,2025,Average visits per day,From 15-59 Years,Total,8340,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Al Wusta,2,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Adh Dhahirah,166,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Ash Sharqiyah North,48,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Ash Sharqiyah South,139,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Al Batinah South,246,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Al Batinah North,138,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Ad Dakhliyah,10,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Al Buraymi,16,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Musandam,5,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Dhofar,845,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Muscat,1236,visits_per_day
+10-11,524,10-19,2025,Average visits per day,60 Years & Above,Total,2886,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Al Wusta,132,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Adh Dhahirah,395,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Ash Sharqiyah North,644,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Ash Sharqiyah South,1035,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Al Batinah South,1595,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Al Batinah North,2381,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Ad Dakhliyah,573,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Al Buraymi,299,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Musandam,44,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Dhofar,2352,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Muscat,3892,visits_per_day
+10-11,524,10-19,2025,Average visits per day,All Persons,Total,13457,visits_per_day
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Al Wusta,5,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Adh Dhahirah,22,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Ash Sharqiyah North,51,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Ash Sharqiyah South,100,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Al Batinah South,90,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Al Batinah North,19,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Ad Dakhliyah,2,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Al Buraymi,100,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Musandam,100,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Dhofar,23,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Muscat,3,pct
+10-11,524,10-19,2025,Coverage,Coverage percentage of private clinics data,Total,18,pct

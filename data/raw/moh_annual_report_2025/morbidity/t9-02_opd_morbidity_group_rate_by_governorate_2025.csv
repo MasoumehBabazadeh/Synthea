@@ -1,0 +1,277 @@
+table_no,pdf_page,report_page,year,disease_group,row_type,parent_group,governorate,measure,value
+9-2,430,9-5,2025,Communicable Diseases,group,,National Total,rate_per_10000_population,5163
+9-2,430,9-5,2025,Communicable Diseases,group,,Al Wusta,rate_per_10000_population,10595
+9-2,430,9-5,2025,Communicable Diseases,group,,Adh Dhahirah,rate_per_10000_population,6163
+9-2,430,9-5,2025,Communicable Diseases,group,,Ash Sharqiyah North,rate_per_10000_population,5847
+9-2,430,9-5,2025,Communicable Diseases,group,,Ash Sharqiyah South,rate_per_10000_population,7971
+9-2,430,9-5,2025,Communicable Diseases,group,,Al Batinah South,rate_per_10000_population,6225
+9-2,430,9-5,2025,Communicable Diseases,group,,Al Batinah North,rate_per_10000_population,5860
+9-2,430,9-5,2025,Communicable Diseases,group,,Ad Dakhliyah,rate_per_10000_population,6005
+9-2,430,9-5,2025,Communicable Diseases,group,,Al Buraymi,rate_per_10000_population,5638
+9-2,430,9-5,2025,Communicable Diseases,group,,Musandam,rate_per_10000_population,9151
+9-2,430,9-5,2025,Communicable Diseases,group,,Dhofar,rate_per_10000_population,6998
+9-2,430,9-5,2025,Communicable Diseases,group,,Muscat,rate_per_10000_population,1972
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,National Total,rate_per_10000_population,4629
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Al Wusta,rate_per_10000_population,9826
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Adh Dhahirah,rate_per_10000_population,5564
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,5393
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,7244
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Al Batinah South,rate_per_10000_population,5669
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Al Batinah North,rate_per_10000_population,5302
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,5240
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Al Buraymi,rate_per_10000_population,5038
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Musandam,rate_per_10000_population,8245
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Dhofar,rate_per_10000_population,6119
+9-2,430,9-5,2025,1. Airborne infection,sub,Communicable Diseases,Muscat,rate_per_10000_population,1738
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,National Total,rate_per_10000_population,293
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Al Wusta,rate_per_10000_population,474
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Adh Dhahirah,rate_per_10000_population,370
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,256
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,368
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Al Batinah South,rate_per_10000_population,322
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Al Batinah North,rate_per_10000_population,299
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,381
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Al Buraymi,rate_per_10000_population,429
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Musandam,rate_per_10000_population,414
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Dhofar,rate_per_10000_population,468
+9-2,430,9-5,2025,"2. From contaminated hands, food & water",sub,Communicable Diseases,Muscat,rate_per_10000_population,137
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,National Total,rate_per_10000_population,241
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Al Wusta,rate_per_10000_population,295
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Adh Dhahirah,rate_per_10000_population,229
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,199
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,359
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Al Batinah South,rate_per_10000_population,233
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Al Batinah North,rate_per_10000_population,259
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,384
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Al Buraymi,rate_per_10000_population,171
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Musandam,rate_per_10000_population,492
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Dhofar,rate_per_10000_population,411
+9-2,430,9-5,2025,3. Others,sub,Communicable Diseases,Muscat,rate_per_10000_population,98
+9-2,430,9-5,2025,Non Communicable Diseases,group,,National Total,rate_per_10000_population,6905
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Al Wusta,rate_per_10000_population,11570
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Adh Dhahirah,rate_per_10000_population,9013
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Ash Sharqiyah North,rate_per_10000_population,7955
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Ash Sharqiyah South,rate_per_10000_population,10068
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Al Batinah South,rate_per_10000_population,7502
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Al Batinah North,rate_per_10000_population,7781
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Ad Dakhliyah,rate_per_10000_population,7791
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Al Buraymi,rate_per_10000_population,8184
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Musandam,rate_per_10000_population,13048
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Dhofar,rate_per_10000_population,8782
+9-2,430,9-5,2025,Non Communicable Diseases,group,,Muscat,rate_per_10000_population,3291
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,National Total,rate_per_10000_population,288
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,416
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,419
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,309
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,287
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,219
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,274
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,362
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,352
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Musandam,rate_per_10000_population,311
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,432
+9-2,430,9-5,2025,"1. Endocrine, Nutritional, Metabolic & Immunity Disorders",sub,Non Communicable Diseases,Muscat,rate_per_10000_population,210
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,National Total,rate_per_10000_population,169
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,79
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,276
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,200
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,134
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,147
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,169
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,541
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,158
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,156
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,79
+9-2,430,9-5,2025,2. Disease of Blood & Blood Forming Organs,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,61
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,National Total,rate_per_10000_population,165
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,122
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,184
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,135
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,212
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,174
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,178
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,145
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,150
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,244
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,234
+9-2,430,9-5,2025,3. Dis. of Nervous System & Mental Disorders,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,130
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,National Total,rate_per_10000_population,519
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,435
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,682
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,508
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,1095
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,535
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,521
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,629
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,712
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,934
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,510
+9-2,430,9-5,2025,4. Diseases of the Eye & Adnexa,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,282
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,National Total,rate_per_10000_population,346
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,456
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,508
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,419
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,455
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,416
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,417
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,418
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,395
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,604
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,317
+9-2,430,9-5,2025,5. Diseases of the Ear & Mastoid,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,174
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,National Total,rate_per_10000_population,260
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,274
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,345
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,280
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,437
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,194
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,298
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,259
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,239
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,429
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,325
+9-2,430,9-5,2025,6. Diseases of the Circulatory System,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,172
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,National Total,rate_per_10000_population,290
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,523
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,326
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,337
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,541
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,276
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,305
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,247
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,350
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,394
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,404
+9-2,430,9-5,2025,7. Diseases of the Respiratory System,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,166
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,National Total,rate_per_10000_population,2108
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,5308
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,2648
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,2567
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,3084
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,2293
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,2348
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,2245
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,2524
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,4072
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,3046
+9-2,430,9-5,2025,8. Diseases of the Digestive System,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,847
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,National Total,rate_per_10000_population,28
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,11
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,64
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,31
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,32
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,38
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,35
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,25
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,41
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,29
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,26
+9-2,430,9-5,2025,9. Disorders of the Breast,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,14
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,National Total,rate_per_10000_population,585
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,588
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,819
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,610
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,915
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,684
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,688
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,639
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,730
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,1655
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,781
+9-2,430,9-5,2025,10. Diseases of the Skin & Subcutaneous tissue,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,220
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,National Total,rate_per_10000_population,1353
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,2129
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,1706
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,1612
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,1930
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,1680
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,1583
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,1535
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,1571
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,3045
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,1594
+9-2,430,9-5,2025,11. Diseases of the Musculoskeletal System & Connective Tissues,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,570
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,National Total,rate_per_10000_population,281
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,625
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,353
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,351
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,360
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,279
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,350
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,303
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,333
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,459
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,400
+9-2,430,9-5,2025,12. Diseases of the Urinary System,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,120
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,National Total,rate_per_10000_population,35
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,18
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,44
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,48
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,36
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,42
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,38
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,24
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,45
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,84
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,41
+9-2,430,9-5,2025,13. Diseases of the Male Genital System#,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,25
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,National Total,rate_per_10000_population,607
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Al Wusta,rate_per_10000_population,1013
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Adh Dhahirah,rate_per_10000_population,776
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Ash Sharqiyah North,rate_per_10000_population,673
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Ash Sharqiyah South,rate_per_10000_population,597
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Al Batinah South,rate_per_10000_population,734
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Al Batinah North,rate_per_10000_population,729
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Ad Dakhliyah,rate_per_10000_population,489
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Al Buraymi,rate_per_10000_population,788
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Musandam,rate_per_10000_population,689
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Dhofar,rate_per_10000_population,777
+9-2,430,9-5,2025,14. Diseases of the Female Genital System#,sub,Non Communicable Diseases,Muscat,rate_per_10000_population,394
+9-2,430,9-5,2025,Injuries and Poisoning,group,,National Total,rate_per_10000_population,466
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Al Wusta,rate_per_10000_population,779
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Adh Dhahirah,rate_per_10000_population,423
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Ash Sharqiyah North,rate_per_10000_population,567
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Ash Sharqiyah South,rate_per_10000_population,733
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Al Batinah South,rate_per_10000_population,721
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Al Batinah North,rate_per_10000_population,387
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Ad Dakhliyah,rate_per_10000_population,569
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Al Buraymi,rate_per_10000_population,627
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Musandam,rate_per_10000_population,796
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Dhofar,rate_per_10000_population,549
+9-2,430,9-5,2025,Injuries and Poisoning,group,,Muscat,rate_per_10000_population,232
+9-2,430,9-5,2025,Maternal Causes*,group,,National Total,rate_per_10000_population,740
+9-2,430,9-5,2025,Maternal Causes*,group,,Al Wusta,rate_per_10000_population,565
+9-2,430,9-5,2025,Maternal Causes*,group,,Adh Dhahirah,rate_per_10000_population,758
+9-2,430,9-5,2025,Maternal Causes*,group,,Ash Sharqiyah North,rate_per_10000_population,946
+9-2,430,9-5,2025,Maternal Causes*,group,,Ash Sharqiyah South,rate_per_10000_population,629
+9-2,430,9-5,2025,Maternal Causes*,group,,Al Batinah South,rate_per_10000_population,741
+9-2,430,9-5,2025,Maternal Causes*,group,,Al Batinah North,rate_per_10000_population,928
+9-2,430,9-5,2025,Maternal Causes*,group,,Ad Dakhliyah,rate_per_10000_population,549
+9-2,430,9-5,2025,Maternal Causes*,group,,Al Buraymi,rate_per_10000_population,839
+9-2,430,9-5,2025,Maternal Causes*,group,,Musandam,rate_per_10000_population,545
+9-2,430,9-5,2025,Maternal Causes*,group,,Dhofar,rate_per_10000_population,1139
+9-2,430,9-5,2025,Maternal Causes*,group,,Muscat,rate_per_10000_population,563
+9-2,430,9-5,2025,Perinatal Causes**,group,,National Total,rate_per_10000_population,2490
+9-2,430,9-5,2025,Perinatal Causes**,group,,Al Wusta,rate_per_10000_population,10952
+9-2,430,9-5,2025,Perinatal Causes**,group,,Adh Dhahirah,rate_per_10000_population,1988
+9-2,430,9-5,2025,Perinatal Causes**,group,,Ash Sharqiyah North,rate_per_10000_population,1752
+9-2,430,9-5,2025,Perinatal Causes**,group,,Ash Sharqiyah South,rate_per_10000_population,1452
+9-2,430,9-5,2025,Perinatal Causes**,group,,Al Batinah South,rate_per_10000_population,3529
+9-2,430,9-5,2025,Perinatal Causes**,group,,Al Batinah North,rate_per_10000_population,3406
+9-2,430,9-5,2025,Perinatal Causes**,group,,Ad Dakhliyah,rate_per_10000_population,2043
+9-2,430,9-5,2025,Perinatal Causes**,group,,Al Buraymi,rate_per_10000_population,3712
+9-2,430,9-5,2025,Perinatal Causes**,group,,Musandam,rate_per_10000_population,3182
+9-2,430,9-5,2025,Perinatal Causes**,group,,Dhofar,rate_per_10000_population,1360
+9-2,430,9-5,2025,Perinatal Causes**,group,,Muscat,rate_per_10000_population,2904
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,National Total,rate_per_10000_population,14983
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Al Wusta,rate_per_10000_population,28872
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Adh Dhahirah,rate_per_10000_population,18699
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Ash Sharqiyah North,rate_per_10000_population,18558
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Ash Sharqiyah South,rate_per_10000_population,21902
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Al Batinah South,rate_per_10000_population,16658
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Al Batinah North,rate_per_10000_population,17134
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Ad Dakhliyah,rate_per_10000_population,16592
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Al Buraymi,rate_per_10000_population,17107
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Musandam,rate_per_10000_population,27222
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Dhofar,rate_per_10000_population,19605
+9-2,430,9-5,2025,"Total (rate per 10,000 population)",total,,Muscat,rate_per_10000_population,6558

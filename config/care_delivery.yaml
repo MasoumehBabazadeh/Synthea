@@ -1,0 +1,479 @@
+# ---------------------------------------------------------------------------
+# Who delivers which care, and where - Ministry of Health (MOH) Oman.
+#
+# Source for facilities, clinics, beds and workforce: MOH Annual Health Report
+# 2025 (National Center for Health Information), transcribed and checked in
+# data/raw/moh_annual_report_2025/.  Evidence tier per value:
+#   A  = printed in the report            D = modelling assumption (not in the report)
+# Everything marked D is a scenario default that MOH can replace.
+# omansynth/build/network.py turns this file plus the report tables into the
+# care network used by the Java care module.
+# ---------------------------------------------------------------------------
+source:
+  document: "Annual Health Report 2025, Ministry of Health, Sultanate of Oman (published 2026)"
+  scope: "MOH institutions only (no SQU/University Medical City, armed forces, police, Diwan, PDO, private)"
+
+# ---- patient routing ------------------------------------------------------
+routing:
+  paediatric_age_max: 12        # D  under-13s with a medical problem are seen by paediatrics
+  # Share of non-emergency visits for a condition handled by the GP in primary care,
+  # by the management class given in config/care_routing/conditions.csv.          (D)
+  # `referral`: seen in general practice; the specialist clinic sees the patient only after a
+  # referral, as separate new-patient and follow-up visits (config/epidemiology/outpatient_morbidity.yaml).
+  phc_share: {always: 1.0, mostly: 0.8, shared: 0.5, specialist: 0.0, referral: 1.0}
+  # Encounter classes that are always handled by the same service.
+  class_defaults:
+    wellness: gp
+    ambulatory: gp
+    outpatient: gp
+    virtual: gp
+    home: gp
+    urgentcare: emergency
+    emergency: emergency
+    inpatient: general_medicine
+    snf: general_medicine          # no skilled-nursing sector in Oman: long stays are hospital care
+    hospice: palliative_care
+  # Emergency-class encounters stay with A&E except for these owning services.
+  emergency_bypass: [obgyn, neonatal]
+  # Clinics that own an outpatient encounter because of the procedure done in it.
+  procedure_first: [dialysis, radiation_oncology]
+  # Distance at which a clinic is half as likely to be used as one next door.          (D)
+  travel_km: 30
+  emergency_km: 10
+  # Clinics for one sex or age group; anyone else is seen by the service named.         (D)
+  female_only: [antenatal, obgyn, fertility]
+  adult_equivalent: {paediatrics: general_medicine, paediatric_surgery: general_surgery,
+                     neonatal: general_medicine, child_health: gp}
+  # A care-team member counts as current if seen for the condition in the last N years. (D)
+  team_active_years: 2
+  # A PHC service has no inpatient beds: admissions go to the owning specialty.
+  inpatient_owner: {gp: general_medicine, child_health: paediatrics, antenatal: obgyn,
+                    birth_spacing: obgyn, dental: maxillofacial, emergency: general_medicine,
+                    dialysis: nephrology, fertility: obgyn, palliative_care: general_medicine, dietitian: general_medicine,
+                    physiotherapy: orthopaedics, radiology: general_medicine,
+                    phc_nurse: general_medicine, hospital_nurse: general_medicine}
+  # Under-13s: these adult services are replaced by the paediatric one.
+  paediatric_redirect:
+    paediatrics: [general_medicine, diabetes_endocrine, cardiology, gastroenterology, nephrology,
+                  neurology, haematology, rheumatology, pulmonology, infectious_disease]
+    paediatric_surgery: [general_surgery, urology]
+    child_health: []
+
+# ---- workforce ------------------------------------------------------------
+staffing:
+  # Clinician posts are scaled to the share of the MOH-served population that is
+  # simulated, with at least one post per clinic.  Reference = Omani nationals
+  # (Omanis make 95.7% of MOH outpatient visits, report Table 7-1).
+  reference_population: 3039349   # A  config/epidemiology/demographics.yaml
+  tenure_years: 10                # D  a post is held by a new clinician every 10 years
+  earliest_year: 1970             # A  facilities printed "before 1970" open here
+  excluded_units: ["National HQ", "Medical Services"]   # A  HQ carries 1,001 GPs (OMSB trainees)
+  phc_nurses: 3916                # A  Table 4-8 "Primary health care" nursing
+  outpatient_nurses: 506          # A  Table 4-8 "Out patient department"
+  renal_nurses: 811               # A  Table 4-8 "Renal Medicine Unit"
+  dietitians: 235                 # A  Table 4-8 "Dietician"
+  # Routing weight of clinics the report shows without outpatient visits.
+  visits_per_bed: 150             # D  outpatient visits a year per inpatient bed of the specialty
+  visits_per_specialist: 1500     # D  outpatient visits a year per specialist
+  assumed_clinic_visits: 5000     # D  an assumed site of a clinic type with no printed visits anywhere
+
+# Clinician titles shown as care-team roles (Synthea specialty -> title).
+titles:
+  GENERAL PRACTICE: General practitioner
+  FAMILY PRACTICE: Family physician
+  EMERGENCY MEDICINE: Emergency physician
+  INTERNAL MEDICINE: Internal medicine physician
+  ENDOCRINOLOGY: Diabetologist / endocrinologist
+  CARDIOVASCULAR DISEASE (CARDIOLOGY): Cardiologist
+  GASTROENTEROLOGY: Gastroenterologist
+  NEPHROLOGY: Nephrologist
+  DERMATOLOGY: Dermatologist
+  NEUROLOGY: Neurologist
+  PSYCHIATRY: Psychiatrist
+  ADDICTION MEDICINE: Addiction psychiatrist
+  MEDICAL ONCOLOGY: Oncologist
+  RADIATION ONCOLOGY: Radiation oncologist
+  HEMATOLOGY: Haematologist
+  RHEUMATOLOGY: Rheumatologist
+  PULMONARY DISEASE: Pulmonologist
+  INFECTIOUS DISEASE: Infectious disease physician
+  HOSPICE/PALLIATIVE CARE: Palliative care physician
+  GENERAL SURGERY: General surgeon
+  UROLOGY: Urologist
+  ORTHOPEDIC SURGERY: Orthopaedic surgeon
+  PLASTIC AND RECONSTRUCTIVE SURGERY: Plastic surgeon
+  HAND SURGERY: Hand surgeon
+  OPHTHALMOLOGY: Ophthalmologist
+  OTOLARYNGOLOGY: ENT surgeon
+  NEUROSURGERY: Neurosurgeon
+  VASCULAR SURGERY: Vascular surgeon
+  CARDIAC SURGERY: Cardiothoracic surgeon
+  MAXILLOFACIAL SURGERY: Oral and maxillofacial surgeon
+  OBSTETRICS/GYNECOLOGY: Obstetrician-gynaecologist
+  PEDIATRIC MEDICINE: Paediatrician
+  CRITICAL CARE (INTENSIVISTS): Intensivist / anaesthetist
+  DIAGNOSTIC RADIOLOGY: Radiologist
+  DENTIST: Dentist
+  PHYSICAL THERAPY: Physiotherapist
+  REGISTERED DIETITIAN OR NUTRITION PROFESSIONAL: Dietitian
+  CLINICAL NURSE SPECIALIST: Nurse
+
+# ---- services -------------------------------------------------------------
+# label        clinic name as the report prints it (or closest)
+# level        phc = health centre / extended health centre / local hospital;
+#              specialist = extended health centre specialist clinic or hospital
+# specialty    Synthea clinician specialty of the doctors holding the posts
+# opd          keywords matched (lower case) against the clinic rows of Tables 7-16..7-20
+# beds         "group/specialty" rows of Tables 3-15..3-17 that make the service an inpatient one
+# workforce    row of Table 4-13 (consultants + specialists by specialty and unit)
+# sites        D  hospitals assumed to offer a service the report does not tabulate
+# fallback     service used where this one is not offered within reach
+services:
+  gp:
+    label: General Practice Clinic
+    level: phc
+    specialty: GENERAL PRACTICE
+    opd: ["general practice", "gp /"]
+    workforce: Family Medicine          # family physicians share the GP clinics
+    workforce_specialty: FAMILY PRACTICE
+  child_health:
+    label: Child Health and Immunization Clinic
+    level: phc
+    specialty: GENERAL PRACTICE
+    opd: ["child health"]
+    shares_staff_with: gp
+  antenatal:
+    label: Ante- and Post-Natal Care Clinic
+    level: phc
+    specialty: GENERAL PRACTICE
+    opd: ["ante", "natal care"]
+    shares_staff_with: gp
+  birth_spacing:
+    label: Birth Spacing Clinic
+    level: phc
+    specialty: GENERAL PRACTICE
+    opd: ["birth spacing"]
+    shares_staff_with: gp
+  dental:
+    label: Dental Clinic
+    level: phc
+    specialty: DENTIST
+    opd: ["dental"]
+  phc_nurse:
+    label: Primary Care Nursing
+    level: phc
+    specialty: CLINICAL NURSE SPECIALIST
+    follows: gp                         # offered wherever a GP clinic is
+  emergency:
+    label: Accident and Emergency
+    level: specialist
+    specialty: EMERGENCY MEDICINE
+    opd: ["a & e"]
+    workforce: Emergency Medicine
+    extra_staff: hospital_gp            # medical officers of the hospital staff A&E with them
+    fallback: [gp]
+  general_medicine:
+    label: General Medicine Clinic
+    level: specialist
+    specialty: INTERNAL MEDICINE
+    opd: ["general medicine", "internal medicine"]
+    beds: ["Medicine/General", "General Beds/General Beds", "Miscellaneous Beds/Isolation",
+           "Miscellaneous Beds/VIP & Private", "Miscellaneous Beds/Special Nursing Ward"]
+    workforce: Internal Medicine
+    fallback: [gp]
+  diabetes_endocrine:
+    label: Diabetology Clinic
+    level: specialist
+    specialty: ENDOCRINOLOGY
+    opd: ["diabet"]
+    workforce: Internal Medicine
+    sites: [Royal Hospital]             # D  National Diabetes and Endocrine Centre (not in the report tables)
+    fallback: [general_medicine]
+  cardiology:
+    label: Cardiology Clinic
+    level: specialist
+    specialty: CARDIOVASCULAR DISEASE (CARDIOLOGY)
+    opd: ["cardiology"]
+    beds: ["Medicine/Cardiology", "Special Units/Coronary Care Unit (CCU)"]
+    workforce: Internal Medicine
+    fallback: [general_medicine]
+  gastroenterology:
+    label: Gastro-enterology Clinic
+    level: specialist
+    specialty: GASTROENTEROLOGY
+    opd: ["gastro"]
+    workforce: Internal Medicine
+    fallback: [general_medicine]
+  nephrology:
+    label: Nephrology Clinic
+    level: specialist
+    specialty: NEPHROLOGY
+    opd: ["nephrology"]
+    beds: ["Medicine/Nephrology"]
+    workforce: Internal Medicine
+    fallback: [general_medicine]
+  dialysis:
+    label: Renal Dialysis Unit
+    level: specialist
+    specialty: CLINICAL NURSE SPECIALIST   # sessions are nurse-led; the nephrologist is seen in the nephrology clinic
+    dialysis_units: true                # A  Table 3-22
+    workforce: Internal Medicine
+    fallback: [nephrology, general_medicine]
+  dermatology:
+    label: Dermatology Clinic
+    level: specialist
+    specialty: DERMATOLOGY
+    opd: ["dermatology"]
+    beds: ["Medicine/Dermatology"]
+    workforce: Dermatology
+    fallback: [general_medicine]
+  neurology:
+    label: Neurology Clinic
+    level: specialist
+    specialty: NEUROLOGY
+    opd: ["neurology"]
+    beds: ["Medicine/Neurology"]
+    workforce: Neurology
+    fallback: [general_medicine]
+  psychiatry:
+    label: Psychiatric Clinic
+    level: specialist
+    specialty: PSYCHIATRY
+    opd: ["psychiatr"]
+    beds: ["Medicine/Psychiatry"]
+    workforce: Psychiatry
+    fallback: [general_medicine]
+  addiction:
+    label: Addiction Treatment and Rehabilitation
+    level: specialist
+    specialty: ADDICTION MEDICINE
+    beds: ["Medicine/addiction recovery"]
+    workforce: Psychiatry
+    sites: [Al Masarra Hospital]        # D  addiction service before Muscat Taafi Center opened (2025)
+    fallback: [psychiatry]
+  oncology:
+    label: Oncology Clinic
+    level: specialist
+    specialty: MEDICAL ONCOLOGY
+    opd: ["oncology"]
+    beds: ["Medicine/Oncology"]
+    workforce: Internal Medicine
+    fallback: [general_medicine]
+  radiation_oncology:
+    label: Radiation Oncology
+    level: specialist
+    specialty: RADIATION ONCOLOGY
+    workforce: Radiation Oncology
+    workforce_sites: true               # A  offered where Table 4-13 lists the specialists
+    fallback: [oncology]
+  haematology:
+    label: Haematology
+    level: specialist
+    specialty: HEMATOLOGY
+    beds: ["Medicine/Hematology"]
+    workforce: Internal Medicine
+    sites: [As Sultan Qaboos Hospital, Sohar Hospital, Nizwa Hospital]   # D  regional haemoglobinopathy care
+    fallback: [general_medicine]
+  rheumatology:
+    label: Rheumatology
+    level: specialist
+    specialty: RHEUMATOLOGY
+    workforce: Internal Medicine
+    sites: [Royal Hospital, As Sultan Qaboos Hospital]     # D
+    fallback: [general_medicine]
+  pulmonology:
+    label: Chest Medicine
+    level: specialist
+    specialty: PULMONARY DISEASE
+    workforce: Internal Medicine
+    sites: [Royal Hospital, Ar Rahmah Hospital, As Sultan Qaboos Hospital]   # D  Ar Rahmah is the chest/TB hospital (Table 7-25 note)
+    fallback: [general_medicine]
+  infectious_disease:
+    label: Infectious Diseases
+    level: specialist
+    specialty: INFECTIOUS DISEASE
+    workforce: Internal Medicine
+    sites: [Royal Hospital, As Sultan Qaboos Hospital]     # D
+    fallback: [general_medicine]
+  genetics:
+    label: National Genetic Centre
+    level: specialist
+    specialty: PEDIATRIC MEDICINE
+    workforce: Pediatrics
+    sites: [Royal Hospital]             # D  the centre sits on the Royal Hospital campus
+    fallback: [paediatrics, general_medicine]
+  palliative_care:
+    label: Palliative Care
+    level: specialist
+    specialty: HOSPICE/PALLIATIVE CARE
+    workforce: Internal Medicine
+    sites: [Royal Hospital]             # D
+    fallback: [oncology, general_medicine]
+  general_surgery:
+    label: General Surgery Clinic
+    level: specialist
+    specialty: GENERAL SURGERY
+    opd: ["general surgery", "surgery clinics"]
+    beds: ["Surgery/General", "Surgery/Other Surgeries",
+           "Surgery/General + Plastic + Hand Surgery (merged cell)"]
+    workforce: General Surgery
+    fallback: [gp]
+  urology:
+    label: Urology Clinic
+    level: specialist
+    specialty: UROLOGY
+    opd: ["urology"]
+    beds: ["Surgery/Urology"]
+    workforce: Urologic Surgery
+    fallback: [general_surgery]
+  orthopaedics:
+    label: Orthopaedic Clinic
+    level: specialist
+    specialty: ORTHOPEDIC SURGERY
+    opd: ["orthop"]
+    beds: ["Surgery/Orthopedics"]
+    workforce: Orthopedic Surgery
+    fallback: [general_surgery]
+  plastic_surgery:
+    label: Plastic Surgery Clinic
+    level: specialist
+    specialty: PLASTIC AND RECONSTRUCTIVE SURGERY
+    opd: ["plastic"]
+    beds: ["Surgery/Plastic", "Surgery/Burns"]
+    workforce: Plastic Surgery
+    fallback: [general_surgery]
+  hand_surgery:
+    label: Hand Surgery Clinic
+    level: specialist
+    specialty: HAND SURGERY
+    opd: ["hand surgery"]
+    workforce: Plastic Surgery
+    fallback: [orthopaedics, general_surgery]
+  ophthalmology:
+    label: Ophthalmology Clinic
+    level: specialist
+    specialty: OPHTHALMOLOGY
+    opd: ["ophthalm"]
+    beds: ["Surgery/Ophthalmology"]
+    workforce: Ophthalmology
+    fallback: [gp]
+  ent:
+    label: Ear, Nose and Throat Clinic
+    level: specialist
+    specialty: OTOLARYNGOLOGY
+    opd: ["ear, nose", "ent "]
+    beds: ["Surgery/ENT"]
+    workforce: Otolaryngology - Head and Neck Surgery
+    fallback: [gp]
+  neurosurgery:
+    label: Neurosurgery
+    level: specialist
+    specialty: NEUROSURGERY
+    beds: ["Surgery/Neurosurgery"]
+    workforce: Neurosurgery
+    workforce_sites: true
+    fallback: [general_surgery]
+  vascular_surgery:
+    label: Vascular Surgery
+    level: specialist
+    specialty: VASCULAR SURGERY
+    workforce: Vascular Surgery
+    workforce_sites: true
+    fallback: [general_surgery]
+  cardiothoracic_surgery:
+    label: Cardio-Thoracic Surgery
+    level: specialist
+    specialty: CARDIAC SURGERY
+    beds: ["Surgery/Cardio-Thoracic"]
+    workforce: Cardiac Surgery
+    workforce_sites: true
+    fallback: [cardiology, general_surgery]
+  paediatric_surgery:
+    label: Paediatric Surgery
+    level: specialist
+    specialty: GENERAL SURGERY
+    beds: ["Surgery/Pediatrics (pediatric surgery)"]
+    workforce: Pediatric Surgery
+    workforce_sites: true
+    fallback: [general_surgery]
+  maxillofacial:
+    label: Oral and Maxillofacial Surgery
+    level: specialist
+    specialty: MAXILLOFACIAL SURGERY
+    beds: ["Surgery/Dental"]
+    workforce: Oral and Maxillofacial Surgery
+    workforce_sites: true
+    fallback: [dental, general_surgery]
+  transplant:
+    label: Organ Transplantation
+    level: specialist
+    specialty: NEPHROLOGY
+    workforce: Internal Medicine
+    sites: [Royal Hospital]             # A  report chapter 8, organ transplantation (Royal Hospital)
+    fallback: [nephrology, general_surgery]
+  obgyn:
+    label: Gynaecology and Obstetric Clinic
+    level: specialist
+    specialty: OBSTETRICS/GYNECOLOGY
+    opd: ["gynae"]
+    beds: ["Gynecology & Obstetrics/Gynecology & Obstetrics",
+           "Gynecological & Obstetric/Gynecological & Obstetric"]
+    workforce: Obstetrics & Gynecology
+    fallback: [gp]
+  fertility:
+    label: Fertility Clinic
+    level: specialist
+    specialty: OBSTETRICS/GYNECOLOGY
+    opd: ["fertility"]
+    workforce: Obstetrics & Gynecology
+    fallback: [obgyn]
+  paediatrics:
+    label: Paediatric Clinic
+    level: specialist
+    specialty: PEDIATRIC MEDICINE
+    opd: ["paediatric"]
+    hospital_levels_only: true          # "Child Health" clinics at PHC level are GP-run (see child_health)
+    beds: ["Pediatrics/Pediatrics", "Paediatrics/Paediatrics", "Pediatric Beds/Pediatric Beds",
+           "Pediatrics/Pediatrics Isolation", "Paediatrics/Isolation", "Pediatrics/Intensive Care Unit"]
+    workforce: Pediatrics
+    fallback: [gp]
+  neonatal:
+    label: Neonatal Unit
+    level: specialist
+    specialty: PEDIATRIC MEDICINE
+    opd: ["neonatal"]
+    beds: ["Pediatrics/SCBU/Nursery", "Paediatrics/SCBU/Nursery"]
+    workforce: Pediatrics
+    fallback: [paediatrics]
+  critical_care:
+    label: Intensive Care Unit
+    level: specialist
+    specialty: CRITICAL CARE (INTENSIVISTS)
+    beds: ["Special Units/Intensive Care Unit (ICU)"]
+    workforce: Anesthesia
+    fallback: [general_medicine]
+  radiology:
+    label: Radiology Department
+    level: specialist
+    specialty: DIAGNOSTIC RADIOLOGY
+    workforce: Radiology
+    workforce_sites: true
+    fallback: [general_medicine]
+  physiotherapy:
+    label: Physiotherapy Department
+    level: specialist
+    specialty: PHYSICAL THERAPY
+    cadre: physiotherapists             # A  Tables 4-10 / 4-11 physiotherapists by unit
+    fallback: [orthopaedics, gp]
+  dietitian:
+    label: Dietetic Clinic
+    level: specialist
+    specialty: REGISTERED DIETITIAN OR NUTRITION PROFESSIONAL
+    cadre: dietitians
+    fallback: [phc_nurse]
+  hospital_nurse:
+    label: Outpatient Nursing
+    level: specialist
+    specialty: CLINICAL NURSE SPECIALIST
+    cadre: outpatient_nurses
+    fallback: [phc_nurse]

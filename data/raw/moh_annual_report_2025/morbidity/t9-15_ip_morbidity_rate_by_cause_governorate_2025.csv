@@ -1,0 +1,1010 @@
+table_no,pdf_page,report_page,year,sex,icd10_chapter,condition,row_type,parent_group,governorate_or_hospital,measure,value,value_as_printed
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,National Total,rate_per_10000_population,14,14
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Al Wusta,rate_per_10000_population,63,63
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Adh Dhahirah,rate_per_10000_population,20,20
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Ash Sharqiyah North,rate_per_10000_population,16,16
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Ash Sharqiyah South,rate_per_10000_population,14,14
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Al Batinah South,rate_per_10000_population,8,8
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Al Batinah North,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Ad Dakhliyah,rate_per_10000_population,16,16
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Al Buraymi,rate_per_10000_population,23,23
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Musandam,rate_per_10000_population,24,24
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Dhofar,rate_per_10000_population,23,23
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,I,Certain Infectious & Parasitic Diseases,group,,Royal Hospital,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,National Total,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Wusta,rate_per_10000_population,49,49
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Adh Dhahirah,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah North,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah South,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah South,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah North,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ad Dakhliyah,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Buraymi,rate_per_10000_population,17,17
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Musandam,rate_per_10000_population,16,16
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Dhofar,rate_per_10000_population,13,13
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,I,Intestinal infectious diseases,sub,Certain Infectious & Parasitic Diseases,Royal Hospital,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,National Total,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Wusta,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Adh Dhahirah,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah North,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah South,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah South,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah North,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Ad Dakhliyah,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Al Buraymi,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Musandam,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Dhofar,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,I,Other Bacterial infectious diseases,sub,Certain Infectious & Parasitic Diseases,Royal Hospital,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,National Total,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Al Wusta,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Adh Dhahirah,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah North,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah South,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Al Batinah South,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Al Batinah North,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Ad Dakhliyah,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Al Buraymi,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Musandam,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Dhofar,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,I,Viral Infections (including Covid-19),sub,Certain Infectious & Parasitic Diseases,Royal Hospital,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,National Total,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Al Wusta,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Adh Dhahirah,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah North,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Ash Sharqiyah South,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah South,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Al Batinah North,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Ad Dakhliyah,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Al Buraymi,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Musandam,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Dhofar,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,I,Other Infectious & Parasitic Diseases,sub,Certain Infectious & Parasitic Diseases,Royal Hospital,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,National Total,rate_per_10000_population,11,11
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Al Wusta,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Adh Dhahirah,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Ash Sharqiyah North,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Ash Sharqiyah South,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Al Batinah South,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Al Batinah North,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Ad Dakhliyah,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Al Buraymi,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Musandam,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Dhofar,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Khoula Hospital,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,II,Neoplasms,group,,Royal Hospital,rate_per_10000_population,23,23
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,National Total,rate_per_10000_population,8,8
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Al Wusta,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Adh Dhahirah,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Ash Sharqiyah North,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Ash Sharqiyah South,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Al Batinah South,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Al Batinah North,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Ad Dakhliyah,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Al Buraymi,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Musandam,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Dhofar,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Khoula Hospital,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,II,Malignant & In situ Neoplasms,sub,Neoplasms,Royal Hospital,rate_per_10000_population,20,20
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,National Total,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Al Wusta,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Adh Dhahirah,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Ash Sharqiyah North,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Ash Sharqiyah South,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Al Batinah South,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Al Batinah North,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Ad Dakhliyah,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Al Buraymi,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Musandam,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Dhofar,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Khoula Hospital,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,II,Benign Neoplasms,sub,Neoplasms,Royal Hospital,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,National Total,rate_per_10000_population,40,40
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Al Wusta,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Adh Dhahirah,rate_per_10000_population,50,50
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Ash Sharqiyah North,rate_per_10000_population,305,305
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Ash Sharqiyah South,rate_per_10000_population,30,30
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Al Batinah South,rate_per_10000_population,23,23
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Al Batinah North,rate_per_10000_population,14,14
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Ad Dakhliyah,rate_per_10000_population,42,42
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Al Buraymi,rate_per_10000_population,28,28
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Musandam,rate_per_10000_population,26,26
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Dhofar,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,III,Diseases of Blood & Blood-Forming Organs,group,,Royal Hospital,rate_per_10000_population,14,14
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,National Total,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Wusta,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Adh Dhahirah,rate_per_10000_population,8,8
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah North,rate_per_10000_population,11,11
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah South,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah South,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah North,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ad Dakhliyah,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Buraymi,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Musandam,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Dhofar,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,III,Iron & other deficiency anaemias,sub,Diseases of Blood & Blood-Forming Organs,Royal Hospital,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,National Total,rate_per_10000_population,32,32
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Wusta,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Adh Dhahirah,rate_per_10000_population,30,30
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah North,rate_per_10000_population,292,292
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah South,rate_per_10000_population,20,20
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah South,rate_per_10000_population,16,16
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah North,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Ad Dakhliyah,rate_per_10000_population,35,35
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Al Buraymi,rate_per_10000_population,21,21
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Musandam,rate_per_10000_population,19,19
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Dhofar,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,III,Hemolytic & unspecified anaemias,sub,Diseases of Blood & Blood-Forming Organs,Royal Hospital,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,National Total,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Al Wusta,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Adh Dhahirah,rate_per_10000_population,11,11
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah North,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Ash Sharqiyah South,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah South,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Al Batinah North,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Ad Dakhliyah,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Al Buraymi,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Musandam,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Dhofar,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,III,Other disorders of blood & blood forming organs,sub,Diseases of Blood & Blood-Forming Organs,Royal Hospital,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,National Total,rate_per_10000_population,14,14
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Al Wusta,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Adh Dhahirah,rate_per_10000_population,16,16
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Ash Sharqiyah North,rate_per_10000_population,17,17
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Ash Sharqiyah South,rate_per_10000_population,15,15
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Al Batinah South,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Al Batinah North,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Ad Dakhliyah,rate_per_10000_population,13,13
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Al Buraymi,rate_per_10000_population,16,16
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Musandam,rate_per_10000_population,13,13
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Dhofar,rate_per_10000_population,11,11
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Khoula Hospital,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,IV,"Endocrine, Nutrition, & Metabolic Diseases",group,,Royal Hospital,rate_per_10000_population,11,11
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",National Total,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Wusta,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Adh Dhahirah,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah North,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah South,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah South,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah North,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ad Dakhliyah,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Buraymi,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Musandam,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Dhofar,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Disorders of the thyroid and parathyroid glands,sub,"Endocrine, Nutrition, & Metabolic Diseases",Royal Hospital,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",National Total,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Wusta,rate_per_10000_population,8,8
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Adh Dhahirah,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah North,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah South,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah South,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah North,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ad Dakhliyah,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Buraymi,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Musandam,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Dhofar,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Khoula Hospital,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Diabetes & blood sugar related disorders,sub,"Endocrine, Nutrition, & Metabolic Diseases",Royal Hospital,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",National Total,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Wusta,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Adh Dhahirah,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah North,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah South,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah South,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah North,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Ad Dakhliyah,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Buraymi,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Musandam,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Dhofar,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Khoula Hospital,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,IV,Obesity & other metabolic disorders (exclude gout),sub,"Endocrine, Nutrition, & Metabolic Diseases",Royal Hospital,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",National Total,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Wusta,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Adh Dhahirah,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah North,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ash Sharqiyah South,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah South,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Batinah North,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Ad Dakhliyah,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Al Buraymi,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Musandam,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Dhofar,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,IV,Other Endocrine disorders & Nutrition symptoms,sub,"Endocrine, Nutrition, & Metabolic Diseases",Royal Hospital,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,National Total,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Al Wusta,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Adh Dhahirah,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Ash Sharqiyah North,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Ash Sharqiyah South,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Al Batinah South,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Al Batinah North,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Ad Dakhliyah,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Al Buraymi,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Musandam,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Dhofar,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,8,8
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,V,Mental & Behavioural Disorders,group,,Royal Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,National Total,rate_per_10000_population,20,20
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Al Wusta,rate_per_10000_population,19,19
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Adh Dhahirah,rate_per_10000_population,25,25
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Ash Sharqiyah North,rate_per_10000_population,30,30
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Ash Sharqiyah South,rate_per_10000_population,15,15
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Al Batinah South,rate_per_10000_population,14,14
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Al Batinah North,rate_per_10000_population,13,13
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Ad Dakhliyah,rate_per_10000_population,18,18
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Al Buraymi,rate_per_10000_population,19,19
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Musandam,rate_per_10000_population,23,23
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Dhofar,rate_per_10000_population,16,16
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,15,15
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Khoula Hospital,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of Nervous System & Sense Organs,group,,Royal Hospital,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,National Total,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Al Wusta,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Adh Dhahirah,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah North,rate_per_10000_population,11,11
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah South,rate_per_10000_population,11,11
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Al Batinah South,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Al Batinah North,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Ad Dakhliyah,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Al Buraymi,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Musandam,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Dhofar,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Khoula Hospital,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Nervous System,sub,Diseases of Nervous System & Sense Organs,Royal Hospital,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,National Total,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Al Wusta,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Adh Dhahirah,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah North,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah South,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Al Batinah South,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Al Batinah North,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Ad Dakhliyah,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Al Buraymi,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Musandam,rate_per_10000_population,12,12
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Dhofar,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Cataract,sub,Diseases of Nervous System & Sense Organs,Royal Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,National Total,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Al Wusta,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Adh Dhahirah,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah North,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah South,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Al Batinah South,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Al Batinah North,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Ad Dakhliyah,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Al Buraymi,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Musandam,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Dhofar,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Glaucoma,sub,Diseases of Nervous System & Sense Organs,Royal Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,National Total,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Al Wusta,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Adh Dhahirah,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah North,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah South,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Al Batinah South,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Al Batinah North,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Ad Dakhliyah,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Al Buraymi,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Musandam,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Dhofar,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Khoula Hospital,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,VI-VIII,Other Eye Disorders,sub,Diseases of Nervous System & Sense Organs,Royal Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,National Total,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Al Wusta,rate_per_10000_population,14,14
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Adh Dhahirah,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah North,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Ash Sharqiyah South,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Al Batinah South,rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Al Batinah North,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Ad Dakhliyah,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Al Buraymi,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Musandam,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Dhofar,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,VI-VIII,Diseases of the Ear & Mastoid,sub,Diseases of Nervous System & Sense Organs,Royal Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,National Total,rate_per_10000_population,36,36
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Al Wusta,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Adh Dhahirah,rate_per_10000_population,43,43
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Ash Sharqiyah North,rate_per_10000_population,31,31
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Ash Sharqiyah South,rate_per_10000_population,30,30
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Al Batinah South,rate_per_10000_population,21,21
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Al Batinah North,rate_per_10000_population,31,31
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Ad Dakhliyah,rate_per_10000_population,28,28
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Al Buraymi,rate_per_10000_population,22,22
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Musandam,rate_per_10000_population,29,29
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Dhofar,rate_per_10000_population,28,28
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Khoula Hospital,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Diseases of the Circulatory System,group,,Royal Hospital,rate_per_10000_population,38,38
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,National Total,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Al Wusta,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Adh Dhahirah,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah North,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah South,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Al Batinah South,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Al Batinah North,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Ad Dakhliyah,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Al Buraymi,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Musandam,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Dhofar,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Hypertension and hypertensive diseases,sub,Diseases of the Circulatory System,Royal Hospital,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,National Total,rate_per_10000_population,11,11
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Al Wusta,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Adh Dhahirah,rate_per_10000_population,13,13
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah North,rate_per_10000_population,7,7
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah South,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Al Batinah South,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Al Batinah North,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Ad Dakhliyah,rate_per_10000_population,9,9
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Al Buraymi,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Musandam,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Dhofar,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Ischemic heart diseases,sub,Diseases of the Circulatory System,Royal Hospital,rate_per_10000_population,17,17
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,National Total,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Al Wusta,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Adh Dhahirah,rate_per_10000_population,8,8
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah North,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Ash Sharqiyah South,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Al Batinah South,rate_per_10000_population,4,4
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Al Batinah North,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Ad Dakhliyah,rate_per_10000_population,3,3
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Al Buraymi,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Musandam,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Dhofar,rate_per_10000_population,6,6
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Khoula Hospital,rate_per_10000_population,8,8
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Cerebrovascular diseases,sub,Diseases of the Circulatory System,Royal Hospital,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,National Total,rate_per_10000_population,16,16
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Al Wusta,rate_per_10000_population,5,5
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Adh Dhahirah,rate_per_10000_population,18,18
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Ash Sharqiyah North,rate_per_10000_population,16,16
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Ash Sharqiyah South,rate_per_10000_population,11,11
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Al Batinah South,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Al Batinah North,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Ad Dakhliyah,rate_per_10000_population,12,12
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Al Buraymi,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Musandam,rate_per_10000_population,10,10
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Dhofar,rate_per_10000_population,11,11
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,2,2
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Khoula Hospital,rate_per_10000_population,1,1
+9-15,455,9-30,2025,Both,"IX (printed ""X"")",Other disorders and symptoms of cardiovascular system,sub,Diseases of the Circulatory System,Royal Hospital,rate_per_10000_population,19,19
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,National Total,rate_per_10000_population,70,70
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Al Wusta,rate_per_10000_population,450,450
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Adh Dhahirah,rate_per_10000_population,90,90
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Ash Sharqiyah North,rate_per_10000_population,157,157
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Ash Sharqiyah South,rate_per_10000_population,123,123
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Al Batinah South,rate_per_10000_population,36,36
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Al Batinah North,rate_per_10000_population,50,50
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Ad Dakhliyah,rate_per_10000_population,90,90
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Al Buraymi,rate_per_10000_population,71,71
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Musandam,rate_per_10000_population,95,95
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Dhofar,rate_per_10000_population,90,90
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,13,13
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Khoula Hospital,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,X,Diseases of Respiratory System,group,,Royal Hospital,rate_per_10000_population,17,17
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,National Total,rate_per_10000_population,19,19
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Al Wusta,rate_per_10000_population,322,322
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Adh Dhahirah,rate_per_10000_population,16,16
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Ash Sharqiyah North,rate_per_10000_population,70,70
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Ash Sharqiyah South,rate_per_10000_population,31,31
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Al Batinah South,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Al Batinah North,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Ad Dakhliyah,rate_per_10000_population,31,31
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Al Buraymi,rate_per_10000_population,17,17
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Musandam,rate_per_10000_population,22,22
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Dhofar,rate_per_10000_population,26,26
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,X,Upper respiratory infections,sub,Diseases of Respiratory System,Royal Hospital,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,National Total,rate_per_10000_population,27,27
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Al Wusta,rate_per_10000_population,85,85
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Adh Dhahirah,rate_per_10000_population,28,28
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Ash Sharqiyah North,rate_per_10000_population,49,49
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Ash Sharqiyah South,rate_per_10000_population,67,67
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Al Batinah South,rate_per_10000_population,19,19
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Al Batinah North,rate_per_10000_population,20,20
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Ad Dakhliyah,rate_per_10000_population,28,28
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Al Buraymi,rate_per_10000_population,31,31
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Musandam,rate_per_10000_population,40,40
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Dhofar,rate_per_10000_population,41,41
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,X,Lower respiratory infections,sub,Diseases of Respiratory System,Royal Hospital,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,National Total,rate_per_10000_population,7,7
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Al Wusta,rate_per_10000_population,39,39
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Adh Dhahirah,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Ash Sharqiyah North,rate_per_10000_population,13,13
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Ash Sharqiyah South,rate_per_10000_population,10,10
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Al Batinah South,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Al Batinah North,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Ad Dakhliyah,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Al Buraymi,rate_per_10000_population,6,6
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Musandam,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Dhofar,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,X,Asthma,sub,Diseases of Respiratory System,Royal Hospital,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,National Total,rate_per_10000_population,16,16
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Al Wusta,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Adh Dhahirah,rate_per_10000_population,38,38
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Ash Sharqiyah North,rate_per_10000_population,24,24
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Ash Sharqiyah South,rate_per_10000_population,15,15
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Al Batinah South,rate_per_10000_population,10,10
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Al Batinah North,rate_per_10000_population,20,20
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Ad Dakhliyah,rate_per_10000_population,22,22
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Al Buraymi,rate_per_10000_population,17,17
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Musandam,rate_per_10000_population,27,27
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Dhofar,rate_per_10000_population,14,14
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,6,6
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Khoula Hospital,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,X,Other disorders & symptoms of respiratory diseases,sub,Diseases of Respiratory System,Royal Hospital,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,National Total,rate_per_10000_population,33,33
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Al Wusta,rate_per_10000_population,23,23
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Adh Dhahirah,rate_per_10000_population,43,43
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Ash Sharqiyah North,rate_per_10000_population,56,56
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Ash Sharqiyah South,rate_per_10000_population,40,40
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Al Batinah South,rate_per_10000_population,25,25
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Al Batinah North,rate_per_10000_population,27,27
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Ad Dakhliyah,rate_per_10000_population,23,23
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Al Buraymi,rate_per_10000_population,47,47
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Musandam,rate_per_10000_population,33,33
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Dhofar,rate_per_10000_population,42,42
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,7,7
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Khoula Hospital,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XI,Diseases of the Digestive System,group,,Royal Hospital,rate_per_10000_population,19,19
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,National Total,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Al Wusta,rate_per_10000_population,6,6
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Adh Dhahirah,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Ash Sharqiyah North,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Ash Sharqiyah South,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Al Batinah South,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Al Batinah North,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Ad Dakhliyah,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Al Buraymi,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Musandam,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Dhofar,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XI,Diseases of jaw & oral cavity,sub,Diseases of the Digestive System,Royal Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,National Total,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Al Wusta,rate_per_10000_population,7,7
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Adh Dhahirah,rate_per_10000_population,11,11
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Ash Sharqiyah North,rate_per_10000_population,17,17
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Ash Sharqiyah South,rate_per_10000_population,12,12
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Al Batinah South,rate_per_10000_population,10,10
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Al Batinah North,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Ad Dakhliyah,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Al Buraymi,rate_per_10000_population,8,8
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Musandam,rate_per_10000_population,14,14
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Dhofar,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Khoula Hospital,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Diseases of Appendix,sub,Diseases of the Digestive System,Royal Hospital,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,National Total,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Al Wusta,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Adh Dhahirah,rate_per_10000_population,8,8
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Ash Sharqiyah North,rate_per_10000_population,7,7
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Ash Sharqiyah South,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Al Batinah South,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Al Batinah North,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Ad Dakhliyah,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Al Buraymi,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Musandam,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Dhofar,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Khoula Hospital,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Hernia,sub,Diseases of the Digestive System,Royal Hospital,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,National Total,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Al Wusta,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Adh Dhahirah,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Ash Sharqiyah North,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Ash Sharqiyah South,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Al Batinah South,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Al Batinah North,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Ad Dakhliyah,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Al Buraymi,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Musandam,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Dhofar,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XI,Irritable bowel and other functional intestinal disorders,sub,Diseases of the Digestive System,Royal Hospital,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,National Total,rate_per_10000_population,18,18
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Al Wusta,rate_per_10000_population,10,10
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Adh Dhahirah,rate_per_10000_population,20,20
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Ash Sharqiyah North,rate_per_10000_population,29,29
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Ash Sharqiyah South,rate_per_10000_population,22,22
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Al Batinah South,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Al Batinah North,rate_per_10000_population,13,13
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Ad Dakhliyah,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Al Buraymi,rate_per_10000_population,32,32
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Musandam,rate_per_10000_population,13,13
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Dhofar,rate_per_10000_population,25,25
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Khoula Hospital,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XI,Other Disorders of digestive system,sub,Diseases of the Digestive System,Royal Hospital,rate_per_10000_population,12,12
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,National Total,rate_per_10000_population,7,7
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Al Wusta,rate_per_10000_population,13,13
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Adh Dhahirah,rate_per_10000_population,12,12
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Ash Sharqiyah North,rate_per_10000_population,7,7
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Ash Sharqiyah South,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Al Batinah South,rate_per_10000_population,10,10
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Al Batinah North,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Ad Dakhliyah,rate_per_10000_population,6,6
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Al Buraymi,rate_per_10000_population,8,8
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Musandam,rate_per_10000_population,18,18
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Dhofar,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Khoula Hospital,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XII,Diseases of Skin & Subcutaneous Tissue,group,,Royal Hospital,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,National Total,rate_per_10000_population,17,17
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Al Wusta,rate_per_10000_population,14,14
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Adh Dhahirah,rate_per_10000_population,25,25
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Ash Sharqiyah North,rate_per_10000_population,24,24
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Ash Sharqiyah South,rate_per_10000_population,7,7
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Al Batinah South,rate_per_10000_population,11,11
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Al Batinah North,rate_per_10000_population,12,12
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Ad Dakhliyah,rate_per_10000_population,12,12
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Al Buraymi,rate_per_10000_population,25,25
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Musandam,rate_per_10000_population,8,8
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Dhofar,rate_per_10000_population,14,14
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Khoula Hospital,rate_per_10000_population,21,21
+9-15,456,9-31,2025,Both,XIII,Diseases of Musculoskeletal System & Connective tissue,group,,Royal Hospital,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,National Total,rate_per_10000_population,29,29
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Al Wusta,rate_per_10000_population,28,28
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Adh Dhahirah,rate_per_10000_population,36,36
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Ash Sharqiyah North,rate_per_10000_population,32,32
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Ash Sharqiyah South,rate_per_10000_population,27,27
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Al Batinah South,rate_per_10000_population,20,20
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Al Batinah North,rate_per_10000_population,25,25
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Ad Dakhliyah,rate_per_10000_population,25,25
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Al Buraymi,rate_per_10000_population,24,24
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Musandam,rate_per_10000_population,29,29
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Dhofar,rate_per_10000_population,35,35
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Khoula Hospital,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XIV,Diseases of the Genitourinary System,group,,Royal Hospital,rate_per_10000_population,27,27
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,National Total,rate_per_10000_population,6,6
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Al Wusta,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Adh Dhahirah,rate_per_10000_population,6,6
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Ash Sharqiyah North,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Ash Sharqiyah South,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Al Batinah South,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Al Batinah North,rate_per_10000_population,6,6
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Ad Dakhliyah,rate_per_10000_population,6,6
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Al Buraymi,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Musandam,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Dhofar,rate_per_10000_population,8,8
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Glomerulonephritis, nephritis, nephrotic & renal Failure",sub,Diseases of the Genitourinary System,Royal Hospital,rate_per_10000_population,7,7
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,National Total,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Al Wusta,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Adh Dhahirah,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Ash Sharqiyah North,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Ash Sharqiyah South,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Al Batinah South,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Al Batinah North,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Ad Dakhliyah,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Al Buraymi,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Musandam,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Dhofar,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Infections of the kidney, renal pelvis, ureters, cystitis & urethritis",sub,Diseases of the Genitourinary System,Royal Hospital,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,National Total,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Al Wusta,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Adh Dhahirah,rate_per_10000_population,6,6
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Ash Sharqiyah North,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Ash Sharqiyah South,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Al Batinah South,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Al Batinah North,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Ad Dakhliyah,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Al Buraymi,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Musandam,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Dhofar,rate_per_10000_population,8,8
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,"Calculus of Kidney, ureters & lower urinary tract",sub,Diseases of the Genitourinary System,Royal Hospital,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,National Total,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Al Wusta,rate_per_10000_population,20,20
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Adh Dhahirah,rate_per_10000_population,7,7
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Ash Sharqiyah North,rate_per_10000_population,17,17
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Ash Sharqiyah South,rate_per_10000_population,12,12
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Al Batinah South,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Al Batinah North,rate_per_10000_population,6,6
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Ad Dakhliyah,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Al Buraymi,rate_per_10000_population,8,8
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Musandam,rate_per_10000_population,14,14
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Dhofar,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,Other Diseases of the Urinary System,sub,Diseases of the Genitourinary System,Royal Hospital,rate_per_10000_population,7,7
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,National Total,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Al Wusta,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Adh Dhahirah,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Ash Sharqiyah North,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Ash Sharqiyah South,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Al Batinah South,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Al Batinah North,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Ad Dakhliyah,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Al Buraymi,rate_per_10000_population,3,3
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Musandam,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Dhofar,rate_per_10000_population,4,4
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Khoula Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,Diseases of male genital organs*,sub,Diseases of the Genitourinary System,Royal Hospital,rate_per_10000_population,2,2
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,National Total,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Al Wusta,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Adh Dhahirah,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Ash Sharqiyah North,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Ash Sharqiyah South,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Al Batinah South,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Al Batinah North,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Ad Dakhliyah,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Al Buraymi,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Musandam,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Dhofar,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Khoula Hospital,rate_per_10000_population,1,1
+9-15,456,9-31,2025,Both,XIV,Disorders of the breast,sub,Diseases of the Genitourinary System,Royal Hospital,rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,National Total,rate_per_10000_population,18,18
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Al Wusta,rate_per_10000_population,5,5
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Adh Dhahirah,rate_per_10000_population,32,32
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Ash Sharqiyah North,rate_per_10000_population,14,14
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Ash Sharqiyah South,rate_per_10000_population,12,12
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Al Batinah South,rate_per_10000_population,13,13
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Al Batinah North,rate_per_10000_population,17,17
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Ad Dakhliyah,rate_per_10000_population,13,13
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Al Buraymi,rate_per_10000_population,18,18
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Musandam,rate_per_10000_population,12,12
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Dhofar,rate_per_10000_population,17,17
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Khoula Hospital,rate_per_10000_population,9,9
+9-15,456,9-31,2025,Both,XIV,Diseases of female genital organs*,sub,Diseases of the Genitourinary System,Royal Hospital,rate_per_10000_population,15,15
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,National Total,rate_per_10000_population,197,197
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Al Wusta,rate_per_10000_population,57,57
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Adh Dhahirah,rate_per_10000_population,310,310
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Ash Sharqiyah North,rate_per_10000_population,207,207
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Ash Sharqiyah South,rate_per_10000_population,441,441
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Al Batinah South,rate_per_10000_population,176,176
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Al Batinah North,rate_per_10000_population,333,333
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Ad Dakhliyah,rate_per_10000_population,200,200
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Al Buraymi,rate_per_10000_population,221,221
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Musandam,rate_per_10000_population,131,131
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Dhofar,rate_per_10000_population,163,163
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Khoula Hospital,rate_per_10000_population,27,27
+9-15,457,9-32,2025,Both,XV,"Pregnancy, Childbirth & the Puerperium#",group,,Royal Hospital,rate_per_10000_population,147,147
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",National Total,rate_per_10000_population,55,55
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Al Wusta,rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Adh Dhahirah,rate_per_10000_population,100,100
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah North,rate_per_10000_population,84,84
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah South,rate_per_10000_population,69,69
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah South,rate_per_10000_population,73,73
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah North,rate_per_10000_population,71,71
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Ad Dakhliyah,rate_per_10000_population,71,71
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Al Buraymi,rate_per_10000_population,76,76
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Musandam,rate_per_10000_population,60,60
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Dhofar,rate_per_10000_population,66,66
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Khoula Hospital,rate_per_10000_population,15,15
+9-15,457,9-32,2025,Both,XV,Pregnancy with Abortive Outcomes,sub,"Pregnancy, Childbirth & the Puerperium#",Royal Hospital,rate_per_10000_population,29,29
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",National Total,rate_per_10000_population,43,43
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Al Wusta,rate_per_10000_population,48,48
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Adh Dhahirah,rate_per_10000_population,57,57
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah North,rate_per_10000_population,67,67
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah South,rate_per_10000_population,115,115
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah South,rate_per_10000_population,37,37
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah North,rate_per_10000_population,72,72
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Ad Dakhliyah,rate_per_10000_population,74,74
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Al Buraymi,rate_per_10000_population,57,57
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Musandam,rate_per_10000_population,36,36
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Dhofar,rate_per_10000_population,34,34
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Khoula Hospital,rate_per_10000_population,5,5
+9-15,457,9-32,2025,Both,XV,Maternal disorders predominantly related to pregnancy & deliveries,sub,"Pregnancy, Childbirth & the Puerperium#",Royal Hospital,rate_per_10000_population,12,12
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",National Total,rate_per_10000_population,44,44
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Al Wusta,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Adh Dhahirah,rate_per_10000_population,57,57
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah North,rate_per_10000_population,32,32
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah South,rate_per_10000_population,96,96
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah South,rate_per_10000_population,29,29
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah North,rate_per_10000_population,110,110
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Ad Dakhliyah,rate_per_10000_population,17,17
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Al Buraymi,rate_per_10000_population,39,39
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Musandam,rate_per_10000_population,14,14
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Dhofar,rate_per_10000_population,26,26
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Khoula Hospital,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XV,Maternal care related to the fetus & amniotic cavity,sub,"Pregnancy, Childbirth & the Puerperium#",Royal Hospital,rate_per_10000_population,39,39
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",National Total,rate_per_10000_population,56,56
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Al Wusta,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Adh Dhahirah,rate_per_10000_population,96,96
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah North,rate_per_10000_population,24,24
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Ash Sharqiyah South,rate_per_10000_population,161,161
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah South,rate_per_10000_population,37,37
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Al Batinah North,rate_per_10000_population,80,80
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Ad Dakhliyah,rate_per_10000_population,38,38
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Al Buraymi,rate_per_10000_population,50,50
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Musandam,rate_per_10000_population,21,21
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Dhofar,rate_per_10000_population,37,37
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Khoula Hospital,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XV,Complications predominantly related to puerperium & other obstetric conditions,sub,"Pregnancy, Childbirth & the Puerperium#",Royal Hospital,rate_per_10000_population,68,68
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,National Total,rate_per_10000_population,1856,1856
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Al Wusta,rate_per_10000_population,317,317
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Adh Dhahirah,rate_per_10000_population,3725,3725
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Ash Sharqiyah North,rate_per_10000_population,2071,2071
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Ash Sharqiyah South,rate_per_10000_population,1312,1312
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Al Batinah South,rate_per_10000_population,1197,1197
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Al Batinah North,rate_per_10000_population,1186,1186
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Ad Dakhliyah,rate_per_10000_population,3274,3274
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Al Buraymi,rate_per_10000_population,1559,1559
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Musandam,rate_per_10000_population,1656,1656
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Dhofar,rate_per_10000_population,1213,1213
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,326,326
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Khoula Hospital,rate_per_10000_population,551,551
+9-15,457,9-32,2025,Both,XVI,Certain Conditions Originating in Perinatal Period@,group,,Royal Hospital,rate_per_10000_population,929,929
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,National Total,rate_per_10000_population,388,388
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Al Wusta,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Adh Dhahirah,rate_per_10000_population,555,555
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah North,rate_per_10000_population,312,312
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah South,rate_per_10000_population,286,286
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah South,rate_per_10000_population,282,282
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah North,rate_per_10000_population,365,365
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Ad Dakhliyah,rate_per_10000_population,612,612
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Al Buraymi,rate_per_10000_population,215,215
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Musandam,rate_per_10000_population,227,227
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Dhofar,rate_per_10000_population,304,304
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Khoula Hospital,rate_per_10000_population,226,226
+9-15,457,9-32,2025,Both,XVI,Newborns affected by complications of pregnancy & labour,sub,Certain Conditions Originating in Perinatal Period@,Royal Hospital,rate_per_10000_population,192,192
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,National Total,rate_per_10000_population,624,624
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Al Wusta,rate_per_10000_population,159,159
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Adh Dhahirah,rate_per_10000_population,1014,1014
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah North,rate_per_10000_population,1018,1018
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah South,rate_per_10000_population,414,414
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah South,rate_per_10000_population,430,430
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah North,rate_per_10000_population,409,409
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Ad Dakhliyah,rate_per_10000_population,830,830
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Al Buraymi,rate_per_10000_population,655,655
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Musandam,rate_per_10000_population,844,844
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Dhofar,rate_per_10000_population,298,298
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,292,292
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Khoula Hospital,rate_per_10000_population,102,102
+9-15,457,9-32,2025,Both,XVI,Kernicterus & Neonatal jaundice,sub,Certain Conditions Originating in Perinatal Period@,Royal Hospital,rate_per_10000_population,322,322
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,National Total,rate_per_10000_population,844,844
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Al Wusta,rate_per_10000_population,159,159
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Adh Dhahirah,rate_per_10000_population,2156,2156
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah North,rate_per_10000_population,741,741
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Ash Sharqiyah South,rate_per_10000_population,612,612
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah South,rate_per_10000_population,486,486
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Al Batinah North,rate_per_10000_population,411,411
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Ad Dakhliyah,rate_per_10000_population,1831,1831
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Al Buraymi,rate_per_10000_population,689,689
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Musandam,rate_per_10000_population,584,584
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Dhofar,rate_per_10000_population,611,611
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,34,34
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Khoula Hospital,rate_per_10000_population,223,223
+9-15,457,9-32,2025,Both,XVI,Other conditions specific for newborns,sub,Certain Conditions Originating in Perinatal Period@,Royal Hospital,rate_per_10000_population,415,415
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,National Total,rate_per_10000_population,9,9
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Al Wusta,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Adh Dhahirah,rate_per_10000_population,4,4
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Ash Sharqiyah North,rate_per_10000_population,9,9
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Ash Sharqiyah South,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Al Batinah South,rate_per_10000_population,6,6
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Al Batinah North,rate_per_10000_population,4,4
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Ad Dakhliyah,rate_per_10000_population,4,4
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Al Buraymi,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Musandam,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Dhofar,rate_per_10000_population,5,5
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Khoula Hospital,rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XVII,"Congenital Malformations, Deformations & Chromosomal Abnormalities",group,,Royal Hospital,rate_per_10000_population,12,12
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",National Total,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Wusta,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Adh Dhahirah,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah North,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah South,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah South,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah North,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ad Dakhliyah,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Buraymi,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Musandam,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Dhofar,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Khoula Hospital,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Circulatory system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Royal Hospital,rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",National Total,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Wusta,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Adh Dhahirah,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah North,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah South,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah South,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah North,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ad Dakhliyah,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Buraymi,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Musandam,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Dhofar,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Khoula Hospital,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other Congenital malformations of the Digestive system,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Royal Hospital,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",National Total,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Wusta,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Adh Dhahirah,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah North,rate_per_10000_population,6,6
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah South,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah South,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah North,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ad Dakhliyah,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Buraymi,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Musandam,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Dhofar,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Khoula Hospital,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Congenital malformations of the Genital Organs,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Royal Hospital,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",National Total,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Wusta,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Adh Dhahirah,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah North,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ash Sharqiyah South,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah South,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Batinah North,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Ad Dakhliyah,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Al Buraymi,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Musandam,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Dhofar,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Khoula Hospital,rate_per_10000_population,5,5
+9-15,457,9-32,2025,Both,XVII,Other conditions,sub,"Congenital Malformations, Deformations & Chromosomal Abnormalities",Royal Hospital,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,National Total,rate_per_10000_population,44,44
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Al Wusta,rate_per_10000_population,189,189
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Adh Dhahirah,rate_per_10000_population,82,82
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Ash Sharqiyah North,rate_per_10000_population,112,112
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Ash Sharqiyah South,rate_per_10000_population,57,57
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Al Batinah South,rate_per_10000_population,33,33
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Al Batinah North,rate_per_10000_population,22,22
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Ad Dakhliyah,rate_per_10000_population,40,40
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Al Buraymi,rate_per_10000_population,90,90
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Musandam,rate_per_10000_population,72,72
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Dhofar,rate_per_10000_population,60,60
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,5,5
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Khoula Hospital,rate_per_10000_population,4,4
+9-15,457,9-32,2025,Both,XVIII,"Symptoms, Signs & Abnormal Clinical & Laboratory Findings, NEC",group,,Royal Hospital,rate_per_10000_population,13,13
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,National Total,rate_per_10000_population,25,25
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Al Wusta,rate_per_10000_population,11,11
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Adh Dhahirah,rate_per_10000_population,29,29
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Ash Sharqiyah North,rate_per_10000_population,34,34
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Ash Sharqiyah South,rate_per_10000_population,25,25
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Al Batinah South,rate_per_10000_population,26,26
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Al Batinah North,rate_per_10000_population,22,22
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Ad Dakhliyah,rate_per_10000_population,18,18
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Al Buraymi,rate_per_10000_population,15,15
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Musandam,rate_per_10000_population,17,17
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Dhofar,rate_per_10000_population,20,20
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Khoula Hospital,rate_per_10000_population,20,20
+9-15,457,9-32,2025,Both,XIX,"Injuries, Poisoning and Certain Other Consequences of External Causes",group,,Royal Hospital,rate_per_10000_population,6,6
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",National Total,rate_per_10000_population,11,11
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Wusta,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Adh Dhahirah,rate_per_10000_population,12,12
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah North,rate_per_10000_population,16,16
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah South,rate_per_10000_population,12,12
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah South,rate_per_10000_population,13,13
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah North,rate_per_10000_population,11,11
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ad Dakhliyah,rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Buraymi,rate_per_10000_population,4,4
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Musandam,rate_per_10000_population,8,8
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Dhofar,rate_per_10000_population,10,10
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Khoula Hospital,rate_per_10000_population,11,11
+9-15,457,9-32,2025,Both,XIX,"Fractures, Joint Dislocations and Sprains & Strains of Joints & Adjacents",sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Royal Hospital,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",National Total,rate_per_10000_population,9,9
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Wusta,rate_per_10000_population,6,6
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Adh Dhahirah,rate_per_10000_population,12,12
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah North,rate_per_10000_population,10,10
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah South,rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah South,rate_per_10000_population,10,10
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah North,rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ad Dakhliyah,rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Buraymi,rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Musandam,rate_per_10000_population,5,5
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Dhofar,rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Khoula Hospital,rate_per_10000_population,8,8
+9-15,457,9-32,2025,Both,XIX,Other Injuries,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Royal Hospital,rate_per_10000_population,5,5
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",National Total,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Wusta,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Adh Dhahirah,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah North,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah South,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah South,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah North,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ad Dakhliyah,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Buraymi,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Musandam,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Dhofar,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Khoula Hospital,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XIX,Burns & Corrosions,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Royal Hospital,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",National Total,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Wusta,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Adh Dhahirah,rate_per_10000_population,4,4
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah North,rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ash Sharqiyah South,rate_per_10000_population,5,5
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah South,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Batinah North,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Ad Dakhliyah,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Al Buraymi,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Musandam,rate_per_10000_population,3,3
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Dhofar,rate_per_10000_population,2,2
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Khoula Hospital,rate_per_10000_population,0,0
+9-15,457,9-32,2025,Both,XIX,Poisoning and Toxic Effects,sub,"Injuries, Poisoning and Certain Other Consequences of External Causes",Royal Hospital,rate_per_10000_population,1,1
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,National Total,rate_per_10000_population,69,69
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Al Wusta,rate_per_10000_population,14,14
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Adh Dhahirah,rate_per_10000_population,80,80
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Ash Sharqiyah North,rate_per_10000_population,90,90
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Ash Sharqiyah South,rate_per_10000_population,64,64
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Al Batinah South,rate_per_10000_population,23,23
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Al Batinah North,rate_per_10000_population,42,42
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Ad Dakhliyah,rate_per_10000_population,186,186
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Al Buraymi,rate_per_10000_population,65,65
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Musandam,rate_per_10000_population,109,109
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Dhofar,rate_per_10000_population,59,59
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,7,7
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Khoula Hospital,rate_per_10000_population,18,18
+9-15,457,9-32,2025,Both,XXI,Factors Influencing Health Status & Contact with Health Services,group,,Royal Hospital,rate_per_10000_population,34,34
+9-15,457,9-32,2025,Both,,TOTAL,total,,National Total,rate_per_10000_population,583,583
+9-15,457,9-32,2025,Both,,TOTAL,total,,Al Wusta,rate_per_10000_population,856,856
+9-15,457,9-32,2025,Both,,TOTAL,total,,Adh Dhahirah,rate_per_10000_population,787,787
+9-15,457,9-32,2025,Both,,TOTAL,total,,Ash Sharqiyah North,rate_per_10000_population,1130,1130
+9-15,457,9-32,2025,Both,,TOTAL,total,,Ash Sharqiyah South,rate_per_10000_population,669,669
+9-15,457,9-32,2025,Both,,TOTAL,total,,Al Batinah South,rate_per_10000_population,395,395
+9-15,457,9-32,2025,Both,,TOTAL,total,,Al Batinah North,rate_per_10000_population,419,419
+9-15,457,9-32,2025,Both,,TOTAL,total,,Ad Dakhliyah,rate_per_10000_population,725,725
+9-15,457,9-32,2025,Both,,TOTAL,total,,Al Buraymi,rate_per_10000_population,593,593
+9-15,457,9-32,2025,Both,,TOTAL,total,,Musandam,rate_per_10000_population,587,587
+9-15,457,9-32,2025,Both,,TOTAL,total,,Dhofar,rate_per_10000_population,559,559
+9-15,457,9-32,2025,Both,,TOTAL,total,,Muscat (excl. Royal & Khoula hospitals),rate_per_10000_population,,
+9-15,457,9-32,2025,Both,,TOTAL,total,,Khoula Hospital,rate_per_10000_population,,
+9-15,457,9-32,2025,Both,,TOTAL,total,,Royal Hospital,rate_per_10000_population,,
+9-15,457,9-32,2025,Both,,TOTAL,total,,Muscat governorate incl. Royal & Khoula hospitals (merged cell),rate_per_10000_population,531,531

@@ -1,0 +1,315 @@
+# ---------------------------------------------------------------------------
+# Common outpatient presentations - what Omanis attend MOH clinics for.
+#
+# Source (tier A): MOH Annual Health Report 2025, Tables 9-3 and 9-4, outpatient
+# morbidity per 10,000 population by condition, age and sex, MOH institutions.
+# The rates are put on a per-Omani basis with the visits per person by
+# nationality, sex and age of Table 7-2 and the population of Table 1-3.
+#
+# The upstream disease modules already produce part of this (sinusitis, sore
+# throat, cystitis ...).  The module generated from this file adds only what is
+# missing: for every row, age band and sex
+#     added = report rate - rate already simulated (codes under `existing`)
+# The simulated part is measured by `python -m omansynth calibrate-utilisation`
+# and stored in config/calibration/outpatient_existing.csv.
+#
+# Tier D (assumptions, each can be replaced):
+#   * `concepts`: the report gives the row total only, not the diagnoses inside
+#     it.  Per diagnosis:
+#       weight    share of the row, among the diagnoses possible at that age
+#       ages      [from, to) in years; outside it the diagnosis is not given
+#       pregnant  false: not given during pregnancy
+#       days      [low, high]: how long the problem stays open (default: closed
+#                 3 to 9 days after the visit); the mean of the range is used
+#       chronic   true: stays open; a second episode is not given
+#       refer     share of first visits referred to the specialist clinic that
+#                 owns the diagnosis in config/care_routing/conditions.csv
+#                 (default `referral.share`); scaled per clinic by the fitted
+#                 `referral_<clinic>`
+#     Codes are SNOMED CT International, checked against the 2026-07-01 edition.
+#   * `emergency`: share of the added episodes seen in accident and emergency
+#     (scaled as a whole to the A&E visits of Table 7-9).
+#   * Three rows keep their printed label although the report's own figures show
+#     the label cannot be right (see data/raw/moh_annual_report_2025/morbidity/NOTES.md).
+#
+# Rows listed under `not_added` are produced by a disease module and are only
+# compared with the report (validation/utilisation.csv).
+# ---------------------------------------------------------------------------
+settings:
+  draws_per_year: 26            # an episode can start every two weeks
+  recover_days: [3, 6, 9]       # an acute problem is closed this long after the visit
+  encounter: {code: "185345009", display: "Encounter for symptom (procedure)"}
+  emergency_encounter: {code: "50849002", display: "Emergency room admission (procedure)"}
+  # Visits without a diagnosis.  Table 9-1 classifies 8,029,972 of the 16,123,944 outpatient
+  # visits of 2025 (its footnote: attendance for "symptoms, signs and ill-defined conditions and
+  # non-curative reasons" is not included).  What the cohort still lacks to reach 5.1 clinic
+  # visits per Omani (Table 7-1) is added as check-up visits in general practice, spread over
+  # age and sex like all classified episodes (D).
+  non_curative: {code: "185349003", display: "Encounter for check up (procedure)"}
+  # A referred patient: first visit in general practice, then a new-patient visit at the
+  # specialist clinic and follow-up visits there.
+  #   share        referred share of first visits when the diagnosis sets no `refer` (D)
+  #   visits       mean specialist visits per referral when `followup_<clinic>` is not fitted (D)
+  #   wait_weeks   referral to first specialist visit.  Figure 7-13 gives the average wait for a
+  #                new outpatient visit per hospital and quarter (mean of its 2025 values is used
+  #                when the figure file is present; this range is the fallback)
+  #   follow_up_weeks  between specialist visits (D)
+  referral:
+    share: 0.10
+    max_share: 0.90
+    visits: 3.0
+    max_visits: 8
+    wait_weeks: [1, 8]
+    follow_up_weeks: [4, 12]
+    new_visit: {class: outpatient, code: "185387006", display: "New patient consultation (procedure)"}
+    follow_up: {class: outpatient, code: "185389009", display: "Follow-up visit (procedure)"}
+
+# Rows of Tables 9-3/9-4 that a disease module produces.  They are not added to and not
+# fitted; `pattern` (regular expression on the diagnosis name) selects the simulated new
+# diagnoses compared with the row.
+not_added:
+  - {row: Otitis media, pattern: "otitis media", fitted: "yes"}
+  - {row: Lower respiratory infections, pattern: "bronchitis|pneumonia|bronchiolitis", fitted: "yes"}
+  - {row: Asthma, pattern: "asthma"}
+  - {row: Oral Diseases, pattern: "gingiv|caries|dental|tooth|periodon|pulpitis|stomatitis"}
+  - {row: Hypertension and hypertensive diseases, pattern: "hypertens"}
+  - {row: "Diabetes & blood sugar related disorders", pattern: "diabetes|prediabetes|hyperglyc"}
+  - {row: "Iron & other deficiency anaemias", pattern: "anemia|anaemia"}
+  - {row: Disorders of the thyroid and parathyroid glands, pattern: "thyroid"}
+  - {row: Cataract, pattern: "cataract"}
+  - {row: Glaucoma, pattern: "glaucoma"}
+  - {row: Ischemic heart diseases, pattern: "ischemic heart|coronary|myocardial infarction|angina"}
+  - {row: Cerebrovascular diseases, pattern: "stroke|cerebrovascular|transient ischemic"}
+
+rows:
+  - row: Upper respiratory infections
+    group: Respiratory
+    emergency: 0.08
+    existing: ["444814009", "195662009", "43878008", "36971009", "75498004", "40055000", "267102003"]
+    concepts:
+      - {code: "54150009", display: "Upper respiratory infection (disorder)", weight: 0.55}
+      - {code: "82272006", display: "Common cold (disorder)", weight: 0.28}
+      - {code: "17741008", display: "Acute tonsillitis (disorder)", weight: 0.14, ages: [2, 200]}
+      - {code: "45913009", display: "Laryngitis (disorder)", weight: 0.03}
+  - row: Other disorders & symptoms of respiratory diseases
+    group: Respiratory
+    emergency: 0.1
+    existing: ["49727002", "248595008", "267036007", "56018004", "446096008", "232353008", "367498001"]
+    concepts:
+      - {code: "49727002", display: "Cough (finding)", weight: 0.45}
+      - {code: "61582004", display: "Allergic rhinitis (disorder)", weight: 0.25, ages: [3, 200], chronic: true, refer: 0.08}
+      - {code: "68235000", display: "Nasal congestion (finding)", weight: 0.2}
+      - {code: "249366005", display: "Bleeding from nose (finding)", weight: 0.1, ages: [2, 200]}
+  - row: Disorders of the external ear
+    group: Ear
+    emergency: 0.04
+    concepts:
+      - {code: "3135009", display: "Otitis externa (disorder)", weight: 0.6, ages: [1, 200]}
+      - {code: "18070006", display: "Impacted cerumen (disorder)", weight: 0.4, ages: [2, 200]}
+  - row: Hearing loss and deafness
+    group: Ear
+    concepts:
+      - {code: "15188001", display: "Hearing loss (disorder)", weight: 1.0, ages: [3, 200], chronic: true, refer: 0.6}
+  - row: Other Disorder of Ear & Mastoid process
+    group: Ear
+    emergency: 0.04
+    concepts:
+      - {code: "301354004", display: "Pain of ear (finding)", weight: 0.7}
+      - {code: "60862001", display: "Tinnitus (finding)", weight: 0.3, ages: [18, 200], days: [30, 180], refer: 0.25}
+  - row: Disorders of Eyelid, Lacrimal system & Orbit
+    group: Eye
+    emergency: 0.03
+    concepts:
+      - {code: "41446000", display: "Blepharitis (disorder)", weight: 0.5, ages: [5, 200], refer: 0.05}
+      - {code: "1482004", display: "Cyst of meibomian gland (disorder)", weight: 0.5, ages: [2, 200], days: [14, 60], refer: 0.2}
+  - row: Disorders of refraction & accommodations
+    group: Eye
+    concepts:
+      - {code: "39021009", display: "Disorder of refraction (disorder)", weight: 0.5, ages: [4, 40], chronic: true, refer: 0.6}
+      - {code: "57190000", display: "Myopia (disorder)", weight: 0.5, ages: [6, 40], chronic: true, refer: 0.6}
+      - {code: "41256004", display: "Presbyopia (disorder)", weight: 1.0, ages: [40, 200], chronic: true, refer: 0.6}
+  - row: Disorders of Conjunctiva
+    group: Eye
+    emergency: 0.05
+    concepts:
+      - {code: "9826008", display: "Conjunctivitis (disorder)", weight: 0.7, refer: 0.03}
+      - {code: "473460002", display: "Allergic conjunctivitis (disorder)", weight: 0.3, ages: [3, 200], days: [7, 30], refer: 0.05}
+  - row: Other Disorders of Eye & Adnexa
+    group: Eye
+    emergency: 0.05
+    concepts:
+      - {code: "162290004", display: "Dry eyes (finding)", weight: 0.6, ages: [18, 200], days: [30, 180], refer: 0.05}
+      - {code: "41652007", display: "Pain in eye (finding)", weight: 0.4, ages: [5, 200], refer: 0.2}
+  - row: Other Disorders of digestive system
+    group: Digestive
+    emergency: 0.1
+    concepts:
+      - {code: "21522001", display: "Abdominal pain (finding)", weight: 0.27, ages: [3, 200]}
+      - {code: "162031009", display: "Indigestion (finding)", weight: 0.27, ages: [15, 200]}
+      - {code: "14760008", display: "Constipation (finding)", weight: 0.21}
+      - {code: "4556007", display: "Gastritis (disorder)", weight: 0.21, ages: [15, 200]}
+      - {code: "70153002", display: "Hemorrhoids (disorder)", weight: 0.04, ages: [20, 200], days: [14, 60], refer: 0.25}
+      - {code: "422400008", display: "Vomiting (disorder)", weight: 0.3, ages: [0, 15]}
+      - {code: "9991008", display: "Abdominal colic (finding)", weight: 0.25, ages: [0, 3]}
+  - row: Diseases of Appendix
+    group: Digestive
+    emergency: 0.1
+    concepts:
+      - {code: "21522001", display: "Abdominal pain (finding)", weight: 0.5, ages: [3, 200], refer: 0.3}
+      - {code: "162031009", display: "Indigestion (finding)", weight: 0.2, ages: [15, 200]}
+      - {code: "14760008", display: "Constipation (finding)", weight: 0.15}
+      - {code: "422400008", display: "Vomiting (disorder)", weight: 0.15, ages: [0, 15]}
+  - row: Irritable bowel and other functional intestinal disorders
+    group: Digestive
+    emergency: 0.05
+    concepts:
+      - {code: "10743008", display: "Irritable bowel syndrome (disorder)", weight: 0.5, ages: [15, 200], chronic: true}
+      - {code: "14760008", display: "Constipation (finding)", weight: 0.5}
+      - {code: "9991008", display: "Abdominal colic (finding)", weight: 0.5, ages: [0, 3]}
+  - row: Hernia
+    group: Digestive
+    emergency: 0.05
+    concepts:
+      - {code: "396232000", display: "Inguinal hernia (disorder)", weight: 0.7, chronic: true, refer: 0.7}
+      - {code: "396347007", display: "Umbilical hernia (disorder)", weight: 0.3, chronic: true, refer: 0.5}
+  - row: Peptic ulcer, gastritis, duodenitis
+    group: Digestive
+    emergency: 0.1
+    concepts:
+      - {code: "4556007", display: "Gastritis (disorder)", weight: 1.0, ages: [15, 200]}
+  - row: Other disorders and symptoms of cardiovascular system
+    group: Circulatory symptoms
+    emergency: 0.25
+    concepts:
+      - {code: "29857009", display: "Chest pain (finding)", weight: 0.6, ages: [10, 200], refer: 0.15}
+      - {code: "80313002", display: "Palpitations (finding)", weight: 0.4, ages: [10, 200], refer: 0.15}
+  - row: Other arthropathies
+    group: Musculoskeletal
+    emergency: 0.04
+    existing: ["57676002", "239873007", "239872002"]
+    concepts:
+      - {code: "57676002", display: "Pain of joint (finding)", weight: 0.65, ages: [5, 200]}
+      - {code: "45326000", display: "Pain of shoulder region (finding)", weight: 0.35, ages: [15, 200]}
+  - row: Dorsopathies (Disorders of the spine and back)
+    group: Musculoskeletal
+    emergency: 0.04
+    existing: ["278860009", "1121000119107"]
+    concepts:
+      - {code: "279039007", display: "Low back pain (disorder)", weight: 0.75, ages: [10, 200]}
+      - {code: "81680005", display: "Neck pain (finding)", weight: 0.25, ages: [10, 200]}
+  - row: Other disorders & symptoms of Musculo-Skeletal system
+    group: Musculoskeletal
+    emergency: 0.04
+    existing: ["68962001", "203082005"]
+    concepts:
+      - {code: "68962001", display: "Muscle pain (finding)", weight: 0.45, ages: [5, 200]}
+      - {code: "90834002", display: "Pain in limb (finding)", weight: 0.35, ages: [2, 200]}
+      - {code: "34840004", display: "Tendinitis (disorder)", weight: 0.2, ages: [15, 200]}
+  - row: Meningitis, encephalitis & myelitis
+    group: Nervous and mental
+    emergency: 0.08
+    existing: ["25064002"]
+    concepts:
+      - {code: "25064002", display: "Headache (finding)", weight: 1.0, ages: [5, 200]}
+  - row: Other Mental or behavioural problems
+    group: Nervous and mental
+    emergency: 0.03
+    existing: ["80583007"]
+    concepts:
+      - {code: "48694002", display: "Anxiety (finding)", weight: 0.5, ages: [10, 200]}
+      - {code: "193462001", display: "Insomnia (disorder)", weight: 0.5, ages: [15, 200]}
+  - row: Other disorders & symptoms of the urinary system
+    group: Urinary
+    emergency: 0.1
+    existing: ["307426000", "45816000", "197927001"]
+    concepts:
+      - {code: "68566005", display: "Urinary tract infectious disease (disorder)", weight: 0.7}
+      - {code: "49650001", display: "Dysuria (finding)", weight: 0.3, ages: [5, 200]}
+  - row: Calculus of Kidney, ureters & lower urinary tract
+    group: Urinary
+    emergency: 0.3
+    concepts:
+      - {code: "95570007", display: "Kidney stone (disorder)", weight: 1.0, ages: [15, 200], days: [7, 30], refer: 0.4}
+  - row: Inflammatory disease of female pelvic organs
+    group: Female genital
+    emergency: 0.05
+    concepts:
+      - {code: "30800001", display: "Vaginitis (disorder)", weight: 0.6, ages: [15, 200]}
+      - {code: "198130006", display: "Female pelvic inflammatory disease (disorder)", weight: 0.4, ages: [15, 55], refer: 0.3}
+      - {code: "271939006", display: "Vaginal discharge (finding)", weight: 0.5, ages: [0, 15]}
+  - row: Non Inflammatory disorders of female genital tract
+    group: Female genital
+    emergency: 0.03
+    concepts:
+      - {code: "266599000", display: "Dysmenorrhea (disorder)", weight: 0.35, ages: [12, 50], pregnant: false}
+      - {code: "80182007", display: "Irregular periods (finding)", weight: 0.35, ages: [12, 52], pregnant: false}
+      - {code: "386692008", display: "Menorrhagia (finding)", weight: 0.2, ages: [12, 52], pregnant: false, refer: 0.2}
+      - {code: "14302001", display: "Amenorrhea (finding)", weight: 0.1, ages: [15, 50], pregnant: false, refer: 0.2}
+      - {code: "76742009", display: "Postmenopausal bleeding (finding)", weight: 1.0, ages: [52, 200], refer: 0.6}
+      - {code: "271939006", display: "Vaginal discharge (finding)", weight: 1.0, ages: [0, 12]}
+  - row: Disorders of the Breast
+    group: Breast
+    concepts:
+      - {code: "53430007", display: "Pain of breast (finding)", weight: 0.6, ages: [12, 200]}
+      - {code: "89164003", display: "Breast lump (finding)", weight: 0.4, ages: [15, 200], days: [30, 120], refer: 0.6}
+  - row: Infections of the skin & subcutaneous tissues
+    group: Skin
+    emergency: 0.06
+    concepts:
+      - {code: "47382004", display: "Dermatophytosis (disorder)", weight: 0.4, days: [14, 42]}
+      - {code: "128045006", display: "Cellulitis (disorder)", weight: 0.35}
+      - {code: "48277006", display: "Impetigo (disorder)", weight: 0.25, ages: [0, 15]}
+      - {code: "71906005", display: "Paronychia (disorder)", weight: 0.1}
+  - row: Dermatitis, eczema, urticaria, pruritus & related conditions
+    group: Skin
+    emergency: 0.04
+    existing: ["24079001", "40275004"]
+    concepts:
+      - {code: "40275004", display: "Contact dermatitis (disorder)", weight: 0.3}
+      - {code: "418290006", display: "Itching (finding)", weight: 0.3, ages: [2, 200]}
+      - {code: "126485001", display: "Urticaria (disorder)", weight: 0.25}
+      - {code: "91487003", display: "Diaper rash (disorder)", weight: 0.6, ages: [0, 3]}
+      - {code: "50563003", display: "Seborrheic dermatitis (disorder)", weight: 0.15, days: [30, 120]}
+  - row: Disorder of skin appendages
+    group: Skin
+    concepts:
+      - {code: "88616000", display: "Acne vulgaris (disorder)", weight: 0.8, ages: [11, 40], days: [90, 540], refer: 0.15}
+      - {code: "56317004", display: "Alopecia (disorder)", weight: 0.2, ages: [18, 200], chronic: true, refer: 0.3}
+      - {code: "71906005", display: "Paronychia (disorder)", weight: 1.0, ages: [0, 11]}
+      - {code: "71906005", display: "Paronychia (disorder)", weight: 0.15, ages: [40, 200]}
+  - row: Other disorders & symptoms of skin & subcutaneous tissues
+    group: Skin
+    emergency: 0.04
+    concepts:
+      - {code: "271807003", display: "Eruption of skin (disorder)", weight: 1.0}
+  - row: Other & Unspecified Effects of External Causes
+    group: External causes
+    emergency: 0.5
+    existing: ["241929008"]
+    concepts:
+      - {code: "241929008", display: "Acute allergic reaction (disorder)", weight: 0.6}
+      - {code: "276433004", display: "Insect bite - wound (disorder)", weight: 0.4}
+  - row: Other Morbidity for Communicable Disease not mention before
+    group: Other communicable
+    emergency: 0.12
+    concepts:
+      - {code: "34014006", display: "Viral disease (disorder)", weight: 0.5}
+      - {code: "25374005", display: "Inflammation of stomach and intestine (disorder)", weight: 0.45}
+      - {code: "38907003", display: "Varicella (disorder)", weight: 0.05, ages: [0, 20]}
+  - row: Other Morbidity for Non-Communicable Disease not mention before
+    group: Other and unspecified
+    emergency: 0.08
+    concepts:
+      - {code: "404640003", display: "Dizziness (finding)", weight: 0.45, ages: [10, 200]}
+      - {code: "399153001", display: "Vertigo (finding)", weight: 0.25, ages: [18, 200]}
+      - {code: "79890006", display: "Loss of appetite (finding)", weight: 0.3}
+      - {code: "78164000", display: "Feeding problem (finding)", weight: 0.7, ages: [0, 3]}
+  - row: Other Morbidity Unspecified
+    group: Other and unspecified
+    emergency: 0.15
+    existing: ["386661006", "84229001", "43724002", "422587007", "249497008", "36955009"]
+    concepts:
+      - {code: "386661006", display: "Fever (finding)", weight: 0.5}
+      - {code: "84229001", display: "Fatigue (finding)", weight: 0.3, ages: [10, 200]}
+      - {code: "422587007", display: "Nausea (finding)", weight: 0.2, ages: [5, 200]}
+      - {code: "62315008", display: "Diarrhea (finding)", weight: 0.1, ages: [0, 5]}

@@ -1,0 +1,73 @@
+table_no,pdf_page,report_page,governorate,measure,value
+1-4,47,1-10,Muscat,population_density_per_sq_km,404
+1-4,47,1-10,Muscat,pct_expatriates,60
+1-4,47,1-10,Muscat,pct_of_national_total,29
+1-4,47,1-10,Muscat,total_population,1532486
+1-4,47,1-10,Muscat,males,952290
+1-4,47,1-10,Muscat,females,580196
+1-4,47,1-10,Dhofar,population_density_per_sq_km,5
+1-4,47,1-10,Dhofar,pct_expatriates,55
+1-4,47,1-10,Dhofar,pct_of_national_total,10
+1-4,47,1-10,Dhofar,total_population,532897
+1-4,47,1-10,Dhofar,males,343110
+1-4,47,1-10,Dhofar,females,189787
+1-4,47,1-10,Musandam,population_density_per_sq_km,35
+1-4,47,1-10,Musandam,pct_expatriates,34
+1-4,47,1-10,Musandam,pct_of_national_total,1
+1-4,47,1-10,Musandam,total_population,56002
+1-4,47,1-10,Musandam,males,33650
+1-4,47,1-10,Musandam,females,22352
+1-4,47,1-10,Al Buraymi,population_density_per_sq_km,18
+1-4,47,1-10,Al Buraymi,pct_expatriates,43
+1-4,47,1-10,Al Buraymi,pct_of_national_total,3
+1-4,47,1-10,Al Buraymi,total_population,135509
+1-4,47,1-10,Al Buraymi,males,82072
+1-4,47,1-10,Al Buraymi,females,53437
+1-4,47,1-10,Ad Dakhliyah,population_density_per_sq_km,18
+1-4,47,1-10,Ad Dakhliyah,pct_expatriates,27
+1-4,47,1-10,Ad Dakhliyah,pct_of_national_total,11
+1-4,47,1-10,Ad Dakhliyah,total_population,570269
+1-4,47,1-10,Ad Dakhliyah,males,325292
+1-4,47,1-10,Ad Dakhliyah,females,244977
+1-4,47,1-10,Al Batinah North,population_density_per_sq_km,119
+1-4,47,1-10,Al Batinah North,pct_expatriates,35
+1-4,47,1-10,Al Batinah North,pct_of_national_total,18
+1-4,47,1-10,Al Batinah North,total_population,939746
+1-4,47,1-10,Al Batinah North,males,559512
+1-4,47,1-10,Al Batinah North,females,380234
+1-4,47,1-10,Al Batinah South,population_density_per_sq_km,110
+1-4,47,1-10,Al Batinah South,pct_expatriates,32
+1-4,47,1-10,Al Batinah South,pct_of_national_total,11
+1-4,47,1-10,Al Batinah South,total_population,585794
+1-4,47,1-10,Al Batinah South,males,347194
+1-4,47,1-10,Al Batinah South,females,238600
+1-4,47,1-10,Ash Sharqiyah South,population_density_per_sq_km,31
+1-4,47,1-10,Ash Sharqiyah South,pct_expatriates,33
+1-4,47,1-10,Ash Sharqiyah South,pct_of_national_total,7
+1-4,47,1-10,Ash Sharqiyah South,total_population,374962
+1-4,47,1-10,Ash Sharqiyah South,males,220888
+1-4,47,1-10,Ash Sharqiyah South,females,154074
+1-4,47,1-10,Ash Sharqiyah North,population_density_per_sq_km,15
+1-4,47,1-10,Ash Sharqiyah North,pct_expatriates,34
+1-4,47,1-10,Ash Sharqiyah North,pct_of_national_total,6
+1-4,47,1-10,Ash Sharqiyah North,total_population,321045
+1-4,47,1-10,Ash Sharqiyah North,males,192994
+1-4,47,1-10,Ash Sharqiyah North,females,128051
+1-4,47,1-10,Adh Dhahirah,population_density_per_sq_km,7
+1-4,47,1-10,Adh Dhahirah,pct_expatriates,27
+1-4,47,1-10,Adh Dhahirah,pct_of_national_total,5
+1-4,47,1-10,Adh Dhahirah,total_population,246823
+1-4,47,1-10,Adh Dhahirah,males,140795
+1-4,47,1-10,Adh Dhahirah,females,106028
+1-4,47,1-10,Al Wusta,population_density_per_sq_km,1
+1-4,47,1-10,Al Wusta,pct_expatriates,54
+1-4,47,1-10,Al Wusta,pct_of_national_total,1
+1-4,47,1-10,Al Wusta,total_population,64024
+1-4,47,1-10,Al Wusta,males,46548
+1-4,47,1-10,Al Wusta,females,17476
+1-4,47,1-10,National Total,population_density_per_sq_km,17
+1-4,47,1-10,National Total,pct_expatriates,43
+1-4,47,1-10,National Total,pct_of_national_total,100
+1-4,47,1-10,National Total,total_population,5359557
+1-4,47,1-10,National Total,males,3244345
+1-4,47,1-10,National Total,females,2115212

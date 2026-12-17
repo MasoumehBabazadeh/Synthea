@@ -1,0 +1,30 @@
+comparison,item,simulated_visits,simulated_share,report_visits,report_share,source,difference_pp
+clinic_type,General Practice Clinics,627,59.89,9544389,59.19,Table 7-9,0.7
+clinic_type,Medical and Surgical Clinics,141,13.47,2214629,13.74,Table 7-9,-0.27
+clinic_type,"Child Health, Immunization and Paediatric Clinics",116,11.08,1717352,10.65,Table 7-9,0.43
+clinic_type,Accident & Emergency Clinics,56,5.35,1046577,6.49,Table 7-9,-1.14
+clinic_type,Ante & Post-Natal Clinics,50,4.78,636359,3.95,Table 7-9,0.83
+clinic_type,Dental Clinics,32,3.06,544787,3.38,Table 7-9,-0.32
+clinic_type,Gynaecology Clinics,14,1.34,314784,1.95,Table 7-9,-0.61
+clinic_type,Birth Spacing Clinics,11,1.05,105067,0.65,Table 7-9,0.4
+specialist_mix,General Medicine Clinic,52,36.88,897693,30.05,Tables 7-16 to 7-19,6.83
+specialist_mix,Ophthalmology Clinic,15,10.64,408439,13.67,Tables 7-16 to 7-19,-3.03
+specialist_mix,Orthopaedic Clinic,14,9.93,374644,12.54,Tables 7-16 to 7-19,-2.61
+specialist_mix,General Surgery Clinic,5,3.55,296084,9.91,Tables 7-16 to 7-19,-6.36
+specialist_mix,"Ear, Nose and Throat Clinic",15,10.64,283989,9.51,Tables 7-16 to 7-19,1.13
+specialist_mix,Dermatology Clinic,18,12.77,228346,7.64,Tables 7-16 to 7-19,5.13
+specialist_mix,Psychiatric Clinic,2,1.42,123928,4.15,Tables 7-16 to 7-19,-2.73
+specialist_mix,Diabetology Clinic,6,4.26,102517,3.43,Tables 7-16 to 7-19,0.83
+specialist_mix,Cardiology Clinic,2,1.42,74100,2.48,Tables 7-16 to 7-19,-1.06
+specialist_mix,Nephrology Clinic,1,0.71,46935,1.57,Tables 7-16 to 7-19,-0.86
+specialist_mix,Neurology Clinic,2,1.42,44830,1.5,Tables 7-16 to 7-19,-0.08
+specialist_mix,Urology Clinic,0,0.0,35049,1.17,Tables 7-16 to 7-19,-1.17
+specialist_mix,Plastic Surgery Clinic,0,0.0,26304,0.88,Tables 7-16 to 7-19,-0.88
+specialist_mix,Oncology Clinic,6,4.26,17845,0.6,Tables 7-16 to 7-19,3.66
+specialist_mix,Hand Surgery Clinic,0,0.0,16704,0.56,Tables 7-16 to 7-19,-0.56
+specialist_mix,Gastro-enterology Clinic,2,1.42,9713,0.33,Tables 7-16 to 7-19,1.09
+specialist_mix,Chest Medicine,1,0.71,0,0.0,Tables 7-16 to 7-19,0.71
+institution,Health centres and extended health centres,751,71.73,11032285,68.42,Table 7-1,3.31
+institution,Hospitals,296,28.27,5091659,31.58,Table 7-1,-3.31
+not_scored_sessions,Dietetic Clinic,12,14.46,0,,not an outpatient clinic visit in the report,
+not_scored_sessions,Primary Care Nursing,71,85.54,0,,not an outpatient clinic visit in the report,

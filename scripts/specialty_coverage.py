@@ -92,6 +92,13 @@ def summarize(root, writer=None):
             specialty[code] = lead
             pathway[code] = "Direct service"
 
+    # The care network places every visit (docs/CARE_NETWORK.md): the clinics of each
+    # institution, and the clinician a patient meets when the clinic of the lead specialty is
+    # replaced by another (a child at the paediatric clinic, the nearest general clinic).
+    network = json.loads((parts[0] / "care_network.json").read_text())
+    titles = network["titles"]
+    offered = {(f["name"], network["services"][s]["specialty"])
+               for f in network["facilities"] for s in f["services"]}
     labels = {}
     counts = defaultdict(Counter)
     for part in parts:
@@ -115,7 +122,9 @@ def summarize(root, writer=None):
             counts[code]["diagnosed"] += n
         orders = table("referrals", "PATIENT REASONCODE ORDER_KIND")
         visits = table("specialist_visits", "PATIENT REASONCODE ENCOUNTER PROVIDER ROLE SPECIALITY")
-        if set(zip(visits.REASONCODE, visits.ROLE, visits.SPECIALITY)) - roles:
+        substitute = visits.ROLE.eq(visits.SPECIALITY.map(titles).fillna(visits.SPECIALITY))
+        named = visits[~substitute]
+        if set(zip(named.REASONCODE, named.ROLE, named.SPECIALITY)) - roles:
             raise ValueError(f"Unconfigured care role for referral reason in {part}")
         for code, group in orders.groupby("REASONCODE"):
             counts[code]["ordered"] += group.PATIENT.nunique()
@@ -169,16 +178,20 @@ def summarize(root, writer=None):
         matches = visits.SPECIALITY.eq(expected(visits.REASONCODE, visits.ENCOUNTER))
         if (age_routed & ~matches).any():
             raise ValueError(f"Incorrect age-specific scheduled specialty in {part}")
-        for role, clinic in config["specialty_clinics"].items():
+        # Every clinician works at an institution of the network that has such a clinic.
+        for role in config["specialty_clinics"]:
             selected = enc[enc.specialty == role]
-            permitted = config["clinic_visits_2025"][clinic]
-            if not selected.ORGANIZATION.map(sites.NAME).map(permitted).fillna(0).gt(0).all():
+            if not all((name, role) in offered for name in selected.ORGANIZATION.map(sites.NAME).unique()):
                 raise ValueError(f"Unlisted clinic for {role} in {part}")
 
-        direct = enc[enc.ENCOUNTERCLASS.isin(["ambulatory", "outpatient", "virtual"])
+        # The network sends a visit for a mapped reason to general practice or to the clinic
+        # that owns the problem (shares fitted to the report). Direct visits are those the
+        # lead specialty handled; the others are counted as visits for the reason only.
+        reason = enc[enc.ENCOUNTERCLASS.isin(["ambulatory", "outpatient", "virtual"])
                      & enc.REASONCODE.isin(specialty) & ~enc.index.isin(visits.ENCOUNTER)]
-        if not direct.specialty.eq(expected(direct.REASONCODE, direct.index.to_series())).all():
-            raise ValueError(f"Primary reason and lead specialty disagree in {part}")
+        direct = reason[reason.specialty.eq(expected(reason.REASONCODE, reason.index.to_series()))]
+        for code, n in reason.REASONCODE.value_counts().items():
+            counts[code]["reason_visits"] += int(n)
         if writer is not None:
             bridge = table("care_team_encounters", "PATIENT TEAM CODE ENCOUNTER PROVIDER SPECIALITY")
             links = bridge.drop_duplicates("ENCOUNTER", keep=False).set_index("ENCOUNTER")
@@ -218,9 +231,17 @@ def summarize(root, writer=None):
                 for code, n in events.ENCOUNTER.map(selected.REASONCODE).value_counts().items():
                     counts[code][name] += int(n)
 
+    # A diagnosis without a care pathway is routed by the network's condition table
+    # (config/care_routing/conditions.csv): the clinic that owns it, seen in primary care
+    # first when the management class says so.
+    routed = network["routing"]["conditions"]
     for code in sorted(set(counts) | set(specialty)):
         lead = specialty.get(code, "")
         clinic = config["specialty_clinics"].get(lead, "")
+        if code not in pathway and code in routed:
+            service = network["services"][routed[code]["service"]]
+            pathway[code] = "Network routing"
+            lead, clinic = service.get("specialty", ""), service["label"]
         if code in adult_lead:
             lead += " (<18) / " + adult_lead[code] + " (18+)"
             clinic += " (<18) / " + config["specialty_clinics"][adult_lead[code]] + " (18+)"
@@ -230,7 +251,7 @@ def summarize(root, writer=None):
                record["diagnosed"], record["ordered"], record["seen"], record["follow_up"],
                record["visits"], record["direct"], record["medications"],
                record["observations"], record["procedures"], record["dx_rows"],
-               record["dx_lead"], record["indicated"], record["rx_lead"]]
+               record["dx_lead"], record["indicated"], record["rx_lead"], record["reason_visits"]]
 
 
 if __name__ == "__main__":
@@ -254,5 +275,5 @@ if __name__ == "__main__":
                      "Same-clinician orders", "Scheduled visits (all roles)", "Direct visits",
                      "Visit medication rows", "Observations excluding visit reason", "Procedure rows",
                      "Condition rows", "Condition rows with lead", "Medications with mapped indication",
-                     "Indicated medications with lead"])
+                     "Indicated medications with lead", "Visits for the reason (any clinic)"])
     writer.writerows(result)

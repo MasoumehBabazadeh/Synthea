@@ -1,0 +1,685 @@
+table_no,pdf_page,report_page,year,sex,disease_category,row_type,age_group,measure,value
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,Total,deaths_count,347
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,<7 days,deaths_count,2
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,28 days-<1 year,deaths_count,5
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,1-4,deaths_count,1
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,5-9,deaths_count,2
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,10-19,deaths_count,4
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,20-29,deaths_count,4
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,30-39,deaths_count,12
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,40-49,deaths_count,12
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,50-59,deaths_count,25
+9-26,475,9-50,2025,Male,Certain Infectious and Parasitic Diseases,icd_chapter,60+,deaths_count,280
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,Total,deaths_count,152
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,28 days-<1 year,deaths_count,0
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,1-4,deaths_count,1
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,5-9,deaths_count,0
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,10-19,deaths_count,1
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,20-29,deaths_count,3
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,30-39,deaths_count,6
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,40-49,deaths_count,11
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,50-59,deaths_count,23
+9-26,475,9-50,2025,Male,Neoplasms,icd_chapter,60+,deaths_count,107
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,Total,deaths_count,26
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,28 days-<1 year,deaths_count,1
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,1-4,deaths_count,0
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,5-9,deaths_count,2
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,10-19,deaths_count,0
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,20-29,deaths_count,6
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,30-39,deaths_count,2
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,40-49,deaths_count,3
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,50-59,deaths_count,0
+9-26,475,9-50,2025,Male,Disease of Blood & Blood Forming Organs,icd_chapter,60+,deaths_count,12
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Total,deaths_count,61
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,28 days-<1 year,deaths_count,1
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,1-4,deaths_count,0
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,5-9,deaths_count,2
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,10-19,deaths_count,2
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,20-29,deaths_count,0
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,30-39,deaths_count,1
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,40-49,deaths_count,5
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,50-59,deaths_count,7
+9-26,475,9-50,2025,Male,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,60+,deaths_count,43
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,Total,deaths_count,3
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,28 days-<1 year,deaths_count,0
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,1-4,deaths_count,0
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,5-9,deaths_count,0
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,10-19,deaths_count,0
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,20-29,deaths_count,0
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,30-39,deaths_count,1
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,40-49,deaths_count,0
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,50-59,deaths_count,1
+9-26,475,9-50,2025,Male,Mental and Behavioural Disorders,icd_chapter,60+,deaths_count,1
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,Total,deaths_count,42
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,28 days-<1 year,deaths_count,1
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,1-4,deaths_count,7
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,5-9,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,10-19,deaths_count,5
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,20-29,deaths_count,4
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,30-39,deaths_count,2
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,40-49,deaths_count,3
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,50-59,deaths_count,5
+9-26,475,9-50,2025,Male,Diseases of the Nervous System & Sense Organs,icd_chapter,60+,deaths_count,15
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,Total,deaths_count,522
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,<7 days,deaths_count,1
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,28 days-<1 year,deaths_count,7
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,1-4,deaths_count,2
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,5-9,deaths_count,1
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,10-19,deaths_count,3
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,20-29,deaths_count,6
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,30-39,deaths_count,22
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,40-49,deaths_count,67
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,50-59,deaths_count,77
+9-26,475,9-50,2025,Male,Diseases of the Circulatory System,icd_chapter,60+,deaths_count,336
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,Total,deaths_count,352
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,28 days-<1 year,deaths_count,12
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,1-4,deaths_count,5
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,5-9,deaths_count,3
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,10-19,deaths_count,7
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,20-29,deaths_count,6
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,30-39,deaths_count,8
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,40-49,deaths_count,9
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,50-59,deaths_count,19
+9-26,475,9-50,2025,Male,Diseases of the Respiratory System,icd_chapter,60+,deaths_count,283
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,Total,deaths_count,95
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,28 days-<1 year,deaths_count,2
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,1-4,deaths_count,1
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,5-9,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,10-19,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,20-29,deaths_count,4
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,30-39,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,40-49,deaths_count,17
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,50-59,deaths_count,14
+9-26,475,9-50,2025,Male,Diseases of the Digestive System,icd_chapter,60+,deaths_count,57
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Total,deaths_count,10
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,28 days-<1 year,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,1-4,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,5-9,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,10-19,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,20-29,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,30-39,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,40-49,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,50-59,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,60+,deaths_count,10
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Total,deaths_count,12
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,7-27 days,deaths_count,1
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,28 days-<1 year,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,1-4,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,5-9,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,10-19,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,20-29,deaths_count,1
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,30-39,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,40-49,deaths_count,2
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,50-59,deaths_count,4
+9-26,475,9-50,2025,Male,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,60+,deaths_count,4
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,Total,deaths_count,95
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,28 days-<1 year,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,1-4,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,5-9,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,10-19,deaths_count,2
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,20-29,deaths_count,0
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,30-39,deaths_count,4
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,40-49,deaths_count,11
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,50-59,deaths_count,9
+9-26,475,9-50,2025,Male,Diseases of the Genitourinary System,icd_chapter,60+,deaths_count,69
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Total,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,28 days-<1 year,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,1-4,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,5-9,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,10-19,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,20-29,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,30-39,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,40-49,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,50-59,deaths_count,0
+9-26,475,9-50,2025,Male,"Pregnancy, Childbirth and the Puerperium",icd_chapter,60+,deaths_count,0
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,Total,deaths_count,125
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,<7 days,deaths_count,88
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,7-27 days,deaths_count,25
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,28 days-<1 year,deaths_count,12
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,1-4,deaths_count,0
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,5-9,deaths_count,0
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,10-19,deaths_count,0
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,20-29,deaths_count,0
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,30-39,deaths_count,0
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,40-49,deaths_count,0
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,50-59,deaths_count,0
+9-26,475,9-50,2025,Male,Certain Conditions Originating in the Perinatal Period,icd_chapter,60+,deaths_count,0
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Total,deaths_count,80
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,<7 days,deaths_count,45
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,7-27 days,deaths_count,9
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,28 days-<1 year,deaths_count,13
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,1-4,deaths_count,3
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,5-9,deaths_count,2
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,10-19,deaths_count,4
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,20-29,deaths_count,0
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,30-39,deaths_count,1
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,40-49,deaths_count,0
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,50-59,deaths_count,0
+9-26,475,9-50,2025,Male,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,60+,deaths_count,3
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Total,deaths_count,132
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,<7 days,deaths_count,1
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,28 days-<1 year,deaths_count,2
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,1-4,deaths_count,1
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,5-9,deaths_count,4
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,10-19,deaths_count,3
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,20-29,deaths_count,2
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,30-39,deaths_count,4
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,40-49,deaths_count,15
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,50-59,deaths_count,12
+9-26,475,9-50,2025,Male,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,60+,deaths_count,88
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Total,deaths_count,90
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,<7 days,deaths_count,0
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,7-27 days,deaths_count,0
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,28 days-<1 year,deaths_count,0
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,1-4,deaths_count,1
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,5-9,deaths_count,3
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,10-19,deaths_count,7
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,20-29,deaths_count,12
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,30-39,deaths_count,20
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,40-49,deaths_count,17
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,50-59,deaths_count,9
+9-26,475,9-50,2025,Male,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,60+,deaths_count,21
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Total,deaths_count,63
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,<7 days,deaths_count,12
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,7-27 days,deaths_count,4
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,28 days-<1 year,deaths_count,2
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,1-4,deaths_count,2
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,5-9,deaths_count,1
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,10-19,deaths_count,3
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,20-29,deaths_count,1
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,30-39,deaths_count,2
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,40-49,deaths_count,3
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,50-59,deaths_count,1
+9-26,475,9-50,2025,Male,Factors Influencing Health Status and Contact with Health Services,icd_chapter,60+,deaths_count,32
+9-26,475,9-50,2025,Male,Total,total,Total,deaths_count,2207
+9-26,475,9-50,2025,Male,Total,total,<7 days,deaths_count,149
+9-26,475,9-50,2025,Male,Total,total,7-27 days,deaths_count,39
+9-26,475,9-50,2025,Male,Total,total,28 days-<1 year,deaths_count,58
+9-26,475,9-50,2025,Male,Total,total,1-4,deaths_count,24
+9-26,475,9-50,2025,Male,Total,total,5-9,deaths_count,20
+9-26,475,9-50,2025,Male,Total,total,10-19,deaths_count,41
+9-26,475,9-50,2025,Male,Total,total,20-29,deaths_count,49
+9-26,475,9-50,2025,Male,Total,total,30-39,deaths_count,85
+9-26,475,9-50,2025,Male,Total,total,40-49,deaths_count,175
+9-26,475,9-50,2025,Male,Total,total,50-59,deaths_count,206
+9-26,475,9-50,2025,Male,Total,total,60+,deaths_count,1361
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,Total,deaths_count,320
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,7-27 days,deaths_count,1
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,28 days-<1 year,deaths_count,7
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,1-4,deaths_count,1
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,5-9,deaths_count,1
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,10-19,deaths_count,1
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,20-29,deaths_count,6
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,30-39,deaths_count,10
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,40-49,deaths_count,23
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,50-59,deaths_count,15
+9-27,476,9-51,2025,Female,Certain Infectious and Parasitic Diseases,icd_chapter,60+,deaths_count,255
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,Total,deaths_count,151
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,28 days-<1 year,deaths_count,0
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,1-4,deaths_count,4
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,5-9,deaths_count,3
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,10-19,deaths_count,0
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,20-29,deaths_count,3
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,30-39,deaths_count,16
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,40-49,deaths_count,27
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,50-59,deaths_count,27
+9-27,476,9-51,2025,Female,Neoplasms,icd_chapter,60+,deaths_count,71
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,Total,deaths_count,21
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,28 days-<1 year,deaths_count,1
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,1-4,deaths_count,0
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,5-9,deaths_count,0
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,10-19,deaths_count,1
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,30-39,deaths_count,2
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,40-49,deaths_count,4
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,50-59,deaths_count,0
+9-27,476,9-51,2025,Female,Disease of Blood & Blood Forming Organs,icd_chapter,60+,deaths_count,13
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Total,deaths_count,63
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,7-27 days,deaths_count,1
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,28 days-<1 year,deaths_count,1
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,1-4,deaths_count,0
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,5-9,deaths_count,1
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,10-19,deaths_count,1
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,30-39,deaths_count,1
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,40-49,deaths_count,7
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,50-59,deaths_count,4
+9-27,476,9-51,2025,Female,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,60+,deaths_count,47
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,Total,deaths_count,4
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,28 days-<1 year,deaths_count,0
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,1-4,deaths_count,0
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,5-9,deaths_count,0
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,10-19,deaths_count,0
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,30-39,deaths_count,0
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,40-49,deaths_count,0
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,50-59,deaths_count,1
+9-27,476,9-51,2025,Female,Mental and Behavioural Disorders,icd_chapter,60+,deaths_count,3
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,Total,deaths_count,26
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,<7 days,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,28 days-<1 year,deaths_count,3
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,1-4,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,5-9,deaths_count,4
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,10-19,deaths_count,3
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,30-39,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,40-49,deaths_count,2
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,50-59,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Nervous System & Sense Organs,icd_chapter,60+,deaths_count,11
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,Total,deaths_count,363
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,28 days-<1 year,deaths_count,3
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,1-4,deaths_count,5
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,5-9,deaths_count,4
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,10-19,deaths_count,4
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,20-29,deaths_count,2
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,30-39,deaths_count,7
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,40-49,deaths_count,15
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,50-59,deaths_count,29
+9-27,476,9-51,2025,Female,Diseases of the Circulatory System,icd_chapter,60+,deaths_count,294
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,Total,deaths_count,314
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,<7 days,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,28 days-<1 year,deaths_count,8
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,1-4,deaths_count,5
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,5-9,deaths_count,5
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,10-19,deaths_count,6
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,20-29,deaths_count,2
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,30-39,deaths_count,9
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,40-49,deaths_count,8
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,50-59,deaths_count,6
+9-27,476,9-51,2025,Female,Diseases of the Respiratory System,icd_chapter,60+,deaths_count,264
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,Total,deaths_count,82
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,28 days-<1 year,deaths_count,2
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,1-4,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,5-9,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,10-19,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,20-29,deaths_count,2
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,30-39,deaths_count,2
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,40-49,deaths_count,6
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,50-59,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Digestive System,icd_chapter,60+,deaths_count,67
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Total,deaths_count,15
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,28 days-<1 year,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,1-4,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,5-9,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,10-19,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,30-39,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,40-49,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,50-59,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,60+,deaths_count,14
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Total,deaths_count,6
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,28 days-<1 year,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,1-4,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,5-9,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,10-19,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,30-39,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,40-49,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,50-59,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,60+,deaths_count,4
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,Total,deaths_count,84
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,28 days-<1 year,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,1-4,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,5-9,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,10-19,deaths_count,2
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,30-39,deaths_count,1
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,40-49,deaths_count,2
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,50-59,deaths_count,7
+9-27,476,9-51,2025,Female,Diseases of the Genitourinary System,icd_chapter,60+,deaths_count,72
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Total,deaths_count,4
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,7-27 days,deaths_count,2
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,28 days-<1 year,deaths_count,0
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,1-4,deaths_count,0
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,5-9,deaths_count,0
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,10-19,deaths_count,0
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,30-39,deaths_count,0
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,40-49,deaths_count,2
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,50-59,deaths_count,0
+9-27,476,9-51,2025,Female,"Pregnancy, Childbirth and the Puerperium",icd_chapter,60+,deaths_count,0
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,Total,deaths_count,90
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,<7 days,deaths_count,51
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,7-27 days,deaths_count,26
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,28 days-<1 year,deaths_count,10
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,1-4,deaths_count,2
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,5-9,deaths_count,0
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,10-19,deaths_count,1
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,30-39,deaths_count,0
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,40-49,deaths_count,0
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,50-59,deaths_count,0
+9-27,476,9-51,2025,Female,Certain Conditions Originating in the Perinatal Period,icd_chapter,60+,deaths_count,0
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Total,deaths_count,70
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,<7 days,deaths_count,43
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,7-27 days,deaths_count,7
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,28 days-<1 year,deaths_count,13
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,1-4,deaths_count,3
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,5-9,deaths_count,0
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,10-19,deaths_count,3
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,30-39,deaths_count,0
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,40-49,deaths_count,1
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,50-59,deaths_count,0
+9-27,476,9-51,2025,Female,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,60+,deaths_count,0
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Total,deaths_count,84
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,<7 days,deaths_count,1
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,28 days-<1 year,deaths_count,2
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,1-4,deaths_count,3
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,5-9,deaths_count,3
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,10-19,deaths_count,1
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,20-29,deaths_count,2
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,30-39,deaths_count,3
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,40-49,deaths_count,3
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,50-59,deaths_count,3
+9-27,476,9-51,2025,Female,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,60+,deaths_count,63
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Total,deaths_count,33
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,<7 days,deaths_count,0
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,7-27 days,deaths_count,0
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,28 days-<1 year,deaths_count,0
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,1-4,deaths_count,2
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,5-9,deaths_count,1
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,10-19,deaths_count,4
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,20-29,deaths_count,0
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,30-39,deaths_count,2
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,40-49,deaths_count,1
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,50-59,deaths_count,2
+9-27,476,9-51,2025,Female,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,60+,deaths_count,21
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Total,deaths_count,55
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,<7 days,deaths_count,10
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,7-27 days,deaths_count,2
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,28 days-<1 year,deaths_count,1
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,1-4,deaths_count,1
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,5-9,deaths_count,0
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,10-19,deaths_count,0
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,20-29,deaths_count,1
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,30-39,deaths_count,2
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,40-49,deaths_count,0
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,50-59,deaths_count,3
+9-27,476,9-51,2025,Female,Factors Influencing Health Status and Contact with Health Services,icd_chapter,60+,deaths_count,35
+9-27,476,9-51,2025,Female,Total,total,Total,deaths_count,1785
+9-27,476,9-51,2025,Female,Total,total,<7 days,deaths_count,107
+9-27,476,9-51,2025,Female,Total,total,7-27 days,deaths_count,39
+9-27,476,9-51,2025,Female,Total,total,28 days-<1 year,deaths_count,51
+9-27,476,9-51,2025,Female,Total,total,1-4,deaths_count,27
+9-27,476,9-51,2025,Female,Total,total,5-9,deaths_count,23
+9-27,476,9-51,2025,Female,Total,total,10-19,deaths_count,28
+9-27,476,9-51,2025,Female,Total,total,20-29,deaths_count,18
+9-27,476,9-51,2025,Female,Total,total,30-39,deaths_count,56
+9-27,476,9-51,2025,Female,Total,total,40-49,deaths_count,103
+9-27,476,9-51,2025,Female,Total,total,50-59,deaths_count,99
+9-27,476,9-51,2025,Female,Total,total,60+,deaths_count,1234
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,Total,deaths_count,667
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,<7 days,deaths_count,2
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,7-27 days,deaths_count,1
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,28 days-<1 year,deaths_count,12
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,1-4,deaths_count,2
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,5-9,deaths_count,3
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,10-19,deaths_count,5
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,20-29,deaths_count,10
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,30-39,deaths_count,22
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,40-49,deaths_count,35
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,50-59,deaths_count,40
+9-28,477,9-52,2025,Both,Certain Infectious and Parasitic Diseases,icd_chapter,60+,deaths_count,535
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,Total,deaths_count,303
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,<7 days,deaths_count,0
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,28 days-<1 year,deaths_count,0
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,1-4,deaths_count,5
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,5-9,deaths_count,3
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,10-19,deaths_count,1
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,20-29,deaths_count,6
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,30-39,deaths_count,22
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,40-49,deaths_count,38
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,50-59,deaths_count,50
+9-28,477,9-52,2025,Both,Neoplasms,icd_chapter,60+,deaths_count,178
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,Total,deaths_count,47
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,<7 days,deaths_count,0
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,28 days-<1 year,deaths_count,2
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,1-4,deaths_count,0
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,5-9,deaths_count,2
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,10-19,deaths_count,1
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,20-29,deaths_count,6
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,30-39,deaths_count,4
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,40-49,deaths_count,7
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,50-59,deaths_count,0
+9-28,477,9-52,2025,Both,Disease of Blood & Blood Forming Organs,icd_chapter,60+,deaths_count,25
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,Total,deaths_count,124
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,<7 days,deaths_count,0
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,7-27 days,deaths_count,1
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,28 days-<1 year,deaths_count,2
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,1-4,deaths_count,0
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,5-9,deaths_count,3
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,10-19,deaths_count,3
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,20-29,deaths_count,0
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,30-39,deaths_count,2
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,40-49,deaths_count,12
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,50-59,deaths_count,11
+9-28,477,9-52,2025,Both,"Endocrine, Nutritional and Metabolic Diseases",icd_chapter,60+,deaths_count,90
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,Total,deaths_count,7
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,<7 days,deaths_count,0
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,28 days-<1 year,deaths_count,0
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,1-4,deaths_count,0
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,5-9,deaths_count,0
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,10-19,deaths_count,0
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,20-29,deaths_count,0
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,30-39,deaths_count,1
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,40-49,deaths_count,0
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,50-59,deaths_count,2
+9-28,477,9-52,2025,Both,Mental and Behavioural Disorders,icd_chapter,60+,deaths_count,4
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,Total,deaths_count,68
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,<7 days,deaths_count,1
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,28 days-<1 year,deaths_count,4
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,1-4,deaths_count,8
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,5-9,deaths_count,4
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,10-19,deaths_count,8
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,20-29,deaths_count,4
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,30-39,deaths_count,3
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,40-49,deaths_count,5
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,50-59,deaths_count,5
+9-28,477,9-52,2025,Both,Diseases of the Nervous System & Sense Organs,icd_chapter,60+,deaths_count,26
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,Total,deaths_count,885
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,<7 days,deaths_count,1
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,28 days-<1 year,deaths_count,10
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,1-4,deaths_count,7
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,5-9,deaths_count,5
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,10-19,deaths_count,7
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,20-29,deaths_count,8
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,30-39,deaths_count,29
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,40-49,deaths_count,82
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,50-59,deaths_count,106
+9-28,477,9-52,2025,Both,Diseases of the Circulatory System,icd_chapter,60+,deaths_count,630
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,Total,deaths_count,666
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,<7 days,deaths_count,1
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,28 days-<1 year,deaths_count,20
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,1-4,deaths_count,10
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,5-9,deaths_count,8
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,10-19,deaths_count,13
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,20-29,deaths_count,8
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,30-39,deaths_count,17
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,40-49,deaths_count,17
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,50-59,deaths_count,25
+9-28,477,9-52,2025,Both,Diseases of the Respiratory System,icd_chapter,60+,deaths_count,547
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,Total,deaths_count,177
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,<7 days,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,28 days-<1 year,deaths_count,4
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,1-4,deaths_count,1
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,5-9,deaths_count,1
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,10-19,deaths_count,1
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,20-29,deaths_count,6
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,30-39,deaths_count,2
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,40-49,deaths_count,23
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,50-59,deaths_count,15
+9-28,477,9-52,2025,Both,Diseases of the Digestive System,icd_chapter,60+,deaths_count,124
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,Total,deaths_count,25
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,<7 days,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,28 days-<1 year,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,1-4,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,5-9,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,10-19,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,20-29,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,30-39,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,40-49,deaths_count,1
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,50-59,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Skin and Subcutaneous Tissue,icd_chapter,60+,deaths_count,24
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,Total,deaths_count,18
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,<7 days,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,7-27 days,deaths_count,1
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,28 days-<1 year,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,1-4,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,5-9,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,10-19,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,20-29,deaths_count,1
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,30-39,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,40-49,deaths_count,3
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,50-59,deaths_count,5
+9-28,477,9-52,2025,Both,Diseases of the Musculoskeletal System and Connective Tissue,icd_chapter,60+,deaths_count,8
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,Total,deaths_count,179
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,<7 days,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,28 days-<1 year,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,1-4,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,5-9,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,10-19,deaths_count,4
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,20-29,deaths_count,0
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,30-39,deaths_count,5
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,40-49,deaths_count,13
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,50-59,deaths_count,16
+9-28,477,9-52,2025,Both,Diseases of the Genitourinary System,icd_chapter,60+,deaths_count,141
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,Total,deaths_count,4
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,<7 days,deaths_count,0
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,7-27 days,deaths_count,2
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,28 days-<1 year,deaths_count,0
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,1-4,deaths_count,0
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,5-9,deaths_count,0
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,10-19,deaths_count,0
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,20-29,deaths_count,0
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,30-39,deaths_count,0
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,40-49,deaths_count,2
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,50-59,deaths_count,0
+9-28,477,9-52,2025,Both,"Pregnancy, Childbirth and the Puerperium",icd_chapter,60+,deaths_count,0
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,Total,deaths_count,215
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,<7 days,deaths_count,139
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,7-27 days,deaths_count,51
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,28 days-<1 year,deaths_count,22
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,1-4,deaths_count,2
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,5-9,deaths_count,0
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,10-19,deaths_count,1
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,20-29,deaths_count,0
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,30-39,deaths_count,0
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,40-49,deaths_count,0
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,50-59,deaths_count,0
+9-28,477,9-52,2025,Both,Certain Conditions Originating in the Perinatal Period,icd_chapter,60+,deaths_count,0
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,Total,deaths_count,150
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,<7 days,deaths_count,88
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,7-27 days,deaths_count,16
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,28 days-<1 year,deaths_count,26
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,1-4,deaths_count,6
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,5-9,deaths_count,2
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,10-19,deaths_count,7
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,20-29,deaths_count,0
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,30-39,deaths_count,1
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,40-49,deaths_count,1
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,50-59,deaths_count,0
+9-28,477,9-52,2025,Both,"Congenital Malformations, Deformations and Chromosomal Abnormalities",icd_chapter,60+,deaths_count,3
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,Total,deaths_count,216
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,<7 days,deaths_count,2
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,28 days-<1 year,deaths_count,4
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,1-4,deaths_count,4
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,5-9,deaths_count,7
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,10-19,deaths_count,4
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,20-29,deaths_count,4
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,30-39,deaths_count,7
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,40-49,deaths_count,18
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,50-59,deaths_count,15
+9-28,477,9-52,2025,Both,"Symptoms, Signs and Abnormal Clinical and Laboratory Findings, NEC",icd_chapter,60+,deaths_count,151
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,Total,deaths_count,123
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,<7 days,deaths_count,0
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,7-27 days,deaths_count,0
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,28 days-<1 year,deaths_count,0
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,1-4,deaths_count,3
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,5-9,deaths_count,4
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,10-19,deaths_count,11
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,20-29,deaths_count,12
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,30-39,deaths_count,22
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,40-49,deaths_count,18
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,50-59,deaths_count,11
+9-28,477,9-52,2025,Both,"Injury, Poisoning and Certain Other Consequences of External Causes",icd_chapter,60+,deaths_count,42
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,Total,deaths_count,118
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,<7 days,deaths_count,22
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,7-27 days,deaths_count,6
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,28 days-<1 year,deaths_count,3
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,1-4,deaths_count,3
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,5-9,deaths_count,1
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,10-19,deaths_count,3
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,20-29,deaths_count,2
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,30-39,deaths_count,4
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,40-49,deaths_count,3
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,50-59,deaths_count,4
+9-28,477,9-52,2025,Both,Factors Influencing Health Status and Contact with Health Services,icd_chapter,60+,deaths_count,67
+9-28,477,9-52,2025,Both,Total,total,Total,deaths_count,3992
+9-28,477,9-52,2025,Both,Total,total,<7 days,deaths_count,256
+9-28,477,9-52,2025,Both,Total,total,7-27 days,deaths_count,78
+9-28,477,9-52,2025,Both,Total,total,28 days-<1 year,deaths_count,109
+9-28,477,9-52,2025,Both,Total,total,1-4,deaths_count,51
+9-28,477,9-52,2025,Both,Total,total,5-9,deaths_count,43
+9-28,477,9-52,2025,Both,Total,total,10-19,deaths_count,69
+9-28,477,9-52,2025,Both,Total,total,20-29,deaths_count,67
+9-28,477,9-52,2025,Both,Total,total,30-39,deaths_count,141
+9-28,477,9-52,2025,Both,Total,total,40-49,deaths_count,278
+9-28,477,9-52,2025,Both,Total,total,50-59,deaths_count,305
+9-28,477,9-52,2025,Both,Total,total,60+,deaths_count,2595

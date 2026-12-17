@@ -1,0 +1,25 @@
+table_no,pdf_page,report_page,year,coverage,panel,department_or_hospital,referrals_thousands_as_labelled,source_note
+Figure 7-12,294,7-87,2025,MOH,top10_departments_referred_to,EMERGENCY,208.0,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,top10_departments_referred_to,OBSTETRICS & GYNECOLOGY,143.0,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,top10_departments_referred_to,OPHTHALMOLOGY,119.2,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,top10_departments_referred_to,ORTHOPEDICS,106.8,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,top10_departments_referred_to,GENERAL MEDICINE,102.3,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,top10_departments_referred_to,ENT,92.8,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,top10_departments_referred_to,GENERAL SURGERY,68.9,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,top10_departments_referred_to,DERMATOLOGY,56.6,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,top10_departments_referred_to,PAEDIATRICS,48.1,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,top10_departments_referred_to,PHYSIOTHERAPY,41.4,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,SOHAR HOSPITAL,138.3,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,ROYAL HOSPITAL,79.0,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,IBRA HOSPITAL,72.8,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,KHAWLAH HOSPITAL,70.6,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,AR RUSTAQ HOSPITAL,70.1,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,AS SULTAN QABOOS HOSPITAL,69.9,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,NIZWA HOSPITAL,64.8,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,IBRI HOSPITAL,62.0,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,AN NAHDAH HOSPITAL,56.2,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,SUR HOSPITAL,41.6,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,AL BURAYMI HOSPITAL,26.0,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,AL MASARRA HOSPITAL,5.9,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,KHASAB HOSPITAL,2.1,bar data label read from figure image (rounded to 0.1k by the report); not in text layer
+Figure 7-12,294,7-87,2025,MOH,referrals_to_regional_hospital,HAYMA HOSPITAL,0.61,bar data label read from figure image (rounded to 0.1k by the report); not in text layer

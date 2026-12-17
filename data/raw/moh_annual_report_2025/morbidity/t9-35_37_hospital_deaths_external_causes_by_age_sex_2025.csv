@@ -1,0 +1,1009 @@
+table_no,pdf_page,report_page,year,setting,sex,external_cause,row_type,age_group,measure,value
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,Total,count,61
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,1-4,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,5-9,count,3
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,10-19,count,8
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,20-29,count,10
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,30-39,count,13
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,40-49,count,11
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,50-59,count,8
+9-35,494,9-69,2025,inpatient deaths,Male,Road traffic accidents,cause,60+,count,7
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Water transport accidents,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other transport accidents,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,Total,count,12
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,10-19,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,30-39,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,40-49,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from same level surface,cause,60+,count,8
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,Total,count,10
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,30-39,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,40-49,count,3
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,50-59,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from different level - Others,cause,60+,count,4
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from ladder & scaffolding,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,Total,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,40-49,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Falls from tree & cliff,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,Total,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,20-29,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,50-59,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Unspecified Falls,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,Total,count,8
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,10-19,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,30-39,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,40-49,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,50-59,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to mechanical forces (inanimate/animate),cause,60+,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,Total,count,3
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,1-4,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,40-49,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental Drowning/Submersion,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,Total,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Other accidental threats to breathing,cause,60+,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Total,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,20-29,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,50-59,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,Total,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,30-39,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,40-49,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Exposure to smoke, fire and flames",cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,Total,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with heat and hot substances,cause,60+,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous snakes & lizards,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous spiders & scorpions,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Contact with hornets, bees & wasps & millipedes",cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with other specified venomous arthropods,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Contact with venomous marine animals & plants,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Exposure to forces of nature,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,Total,count,2
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,40-49,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,50-59,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Accidental poisoning by and exposure to noxious substances,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,Total,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,30-39,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Intentional self harm,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,Total,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,40-49,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Assault,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,Total,count,3
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,20-29,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,30-39,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,40-49,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,50-59,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Event of undetermined intent,cause,60+,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,Total,count,12
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,20-29,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,40-49,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,50-59,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Complications of medical and surgical care,cause,60+,count,10
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,Total,count,7
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,1-4,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,5-9,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,10-19,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,20-29,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,30-39,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,40-49,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,50-59,count,1
+9-35,494,9-69,2025,inpatient deaths,Male,Sequelae of external causes of morbidity,cause,60+,count,4
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,Total,count,130
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,<7 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,7-28 days,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,29 days-<1 year,count,0
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,1-4,count,3
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,5-9,count,3
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,10-19,count,10
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,20-29,count,14
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,30-39,count,21
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,40-49,count,26
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,50-59,count,15
+9-35,494,9-69,2025,inpatient deaths,Male,Total,total,60+,count,38
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,Total,count,10
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,10-19,count,4
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,30-39,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,40-49,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,50-59,count,3
+9-36,495,9-70,2025,inpatient deaths,Female,Road traffic accidents,cause,60+,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Water transport accidents,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other transport accidents,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,Total,count,10
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,1-4,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,30-39,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from same level surface,cause,60+,count,8
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,Total,count,2
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from different level - Others,cause,60+,count,2
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from ladder & scaffolding,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Falls from tree & cliff,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,Total,count,3
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Unspecified Falls,cause,60+,count,3
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to mechanical forces (inanimate/animate),cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,Total,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,1-4,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental Drowning/Submersion,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,Total,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,5-9,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Other accidental threats to breathing,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,Total,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Exposure to smoke, fire and flames",cause,60+,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,Total,count,2
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with heat and hot substances,cause,60+,count,2
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous snakes & lizards,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous spiders & scorpions,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Contact with hornets, bees & wasps & millipedes",cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with other specified venomous arthropods,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Contact with venomous marine animals & plants,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Exposure to forces of nature,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Accidental poisoning by and exposure to noxious substances,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Intentional self harm,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Assault,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,Total,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Event of undetermined intent,cause,60+,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,Total,count,3
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Complications of medical and surgical care,cause,60+,count,3
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,Total,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,1-4,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,5-9,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,10-19,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,30-39,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,40-49,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,50-59,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Sequelae of external causes of morbidity,cause,60+,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,Total,count,34
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,<7 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,7-28 days,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,29 days-<1 year,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,1-4,count,2
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,5-9,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,10-19,count,4
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,20-29,count,0
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,30-39,count,2
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,40-49,count,1
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,50-59,count,3
+9-36,495,9-70,2025,inpatient deaths,Female,Total,total,60+,count,21
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,Total,count,71
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,1-4,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,5-9,count,3
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,10-19,count,12
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,20-29,count,10
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,30-39,count,14
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,40-49,count,12
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,50-59,count,11
+9-37,496,9-71,2025,inpatient deaths,Both,Road traffic accidents,cause,60+,count,8
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Water transport accidents,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other transport accidents,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,Total,count,22
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,1-4,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,10-19,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,30-39,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,40-49,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from same level surface,cause,60+,count,16
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,Total,count,12
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,30-39,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,40-49,count,3
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,50-59,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from different level - Others,cause,60+,count,6
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from ladder & scaffolding,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,Total,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,40-49,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Falls from tree & cliff,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,Total,count,5
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,20-29,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,50-59,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Unspecified Falls,cause,60+,count,3
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,Total,count,8
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,10-19,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,30-39,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,40-49,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,50-59,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to mechanical forces (inanimate/animate),cause,60+,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,Total,count,4
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,1-4,count,3
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,40-49,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental Drowning/Submersion,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,Total,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,5-9,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Other accidental threats to breathing,cause,60+,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,Total,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,20-29,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,50-59,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to electric current, radiation and extreme ambient air temperature & pressure",cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,Total,count,3
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,30-39,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,40-49,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Exposure to smoke, fire and flames",cause,60+,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,Total,count,4
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with heat and hot substances,cause,60+,count,4
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous snakes & lizards,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous spiders & scorpions,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Contact with hornets, bees & wasps & millipedes",cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with other specified venomous arthropods,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Contact with venomous marine animals & plants,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Exposure to forces of nature,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,Total,count,2
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,40-49,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,50-59,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Accidental poisoning by and exposure to noxious substances,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,"Others (Overexertion, travel & privation, exposure to unspecified factors)",cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,Total,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,30-39,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Intentional self harm,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,Total,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,40-49,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Assault,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,Total,count,3
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,20-29,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,30-39,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,40-49,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,50-59,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Event of undetermined intent,cause,60+,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,Total,count,15
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,20-29,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,40-49,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,50-59,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Complications of medical and surgical care,cause,60+,count,13
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,Total,count,8
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,1-4,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,5-9,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,10-19,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,20-29,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,30-39,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,40-49,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,50-59,count,1
+9-37,496,9-71,2025,inpatient deaths,Both,Sequelae of external causes of morbidity,cause,60+,count,5
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,Total,count,164
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,<7 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,7-28 days,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,29 days-<1 year,count,0
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,1-4,count,5
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,5-9,count,4
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,10-19,count,14
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,20-29,count,14
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,30-39,count,23
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,40-49,count,27
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,50-59,count,18
+9-37,496,9-71,2025,inpatient deaths,Both,Total,total,60+,count,59

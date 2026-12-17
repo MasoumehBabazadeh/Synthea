@@ -9,13 +9,16 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 TABLES = {
-    "care_teams": "Id PATIENT PATHWAY CODE DIAGNOSIS_ENCOUNTER START STOP",
-    "care_team_members": "TEAM PATIENT ROLE PROVIDER START STOP",
+    "care_teams": "Id PATIENT PATHWAY CODE DIAGNOSIS_ENCOUNTER START STOP MEMBERS CURRENT_MEMBERS",
+    "care_team_members": "TEAM PATIENT ROLE PROVIDER START STOP SPECIALITY ORGANIZATION "
+                         "ENCOUNTERS LAST_SEEN DIAGNOSING",
     "referrals": "Id TEAM PATIENT ORDERED REFERRER PROVIDER ROLE ORGANIZATION REASONCODE "
                  "SERVICE FIRST_VISIT STATUS MISSED_COUNT ORDER_KIND",
     "specialist_visits": "ENCOUNTER PATIENT START TEAM REFERRAL PROVIDER NAME ROLE SPECIALITY "
                          "ORGANIZATION FACILITY REASONCODE SERVICE",
     "missed_visits": "PATIENT REFERRAL DATE ROLE REASONCODE",
+    "encounter_services": "ENCOUNTER PATIENT SERVICE SERVICE_NAME CARE_LEVEL FACILITY_LEVEL "
+                          "ROUTING_RULE",
 }
 
 
@@ -23,7 +26,7 @@ def stamp(ms: int) -> str:
     return datetime.fromtimestamp(ms / 1000, timezone.utc).isoformat(timespec="seconds") if ms else ""
 
 
-def fhir_links(file: Path, patient: str, rows: list[dict]) -> None:
+def fhir_links(file: Path, patient: str, obj: dict) -> None:
     """Add team and order resources to an existing native R4 transaction bundle."""
     bundle = json.loads(file.read_text(encoding="utf8"))
     encounters = {e["resource"]["id"]: e["resource"] for e in bundle["entry"]
@@ -36,42 +39,43 @@ def fhir_links(file: Path, patient: str, rows: list[dict]) -> None:
         bundle["entry"].append({"resource": resource, "fullUrl": "urn:uuid:" + resource["id"],
                                 "request": {"method": "POST", "url": kind}})
 
-    for r in rows:
-        period = {"start": stamp(r["ordered"])}
-        if r["closed"]:
-            period["end"] = stamp(r["closed"])
-        reason = [{"coding": [{"system": "http://snomed.info/sct", "code": r["code"]}]}]
+    def who(encounter_id):
+        enc = encounters.get(encounter_id)
+        return enc["participant"][0]["individual"] if enc and enc.get("participant") else None
+
+    def reason(r):
         if not r.get("system", "SNOMED-CT").upper().startswith("SNOMED"):
-            reason = [{"text": r["pathway"]}]
-        origin = encounters.get(r["origin"])
-        requester = (origin["participant"][0]["individual"]
-                     if origin and origin.get("participant") else None)
-        if r["team"] not in teams:
-            participants = [{"member": subject, "role": [{"text": "Patient"}]}]
-            if requester:
-                participants.append({"member": requester, "role": [{"text": "Diagnosing clinician"}]})
-            team = dict(resourceType="CareTeam", id=r["team"], name=r["pathway"],
-                        status="inactive" if r["closed"] else "active", period=period,
-                        reasonCode=reason, subject=subject, participant=participants)
-            if origin:
-                team["encounter"] = {"reference": "urn:uuid:" + r["origin"]}
-            teams[r["team"]] = team
-            append(team)
-        if "referral" not in r:
-            continue
-        seen = r["encounters"]
+            return [{"text": r["pathway"]}]
+        return [{"coding": [{"system": "http://snomed.info/sct", "code": r["code"]}]}]
+
+    for t in obj.get("teams", []):
+        period = {"start": stamp(t["ordered"])}
+        if t["closed"]:
+            period["end"] = stamp(t["closed"])
+        participants = [{"member": subject, "role": [{"text": "Patient"}]}]
+        for m in t["members"]:
+            member = who(m["encounter"])
+            if member:
+                participants.append({"member": member, "role": [{"text": m["role"]}],
+                                     "period": dict(period, start=stamp(m["start"]))})
+        team = dict(resourceType="CareTeam", id=t["team"], name=t["pathway"],
+                    status="inactive" if t["closed"] else "active", period=period,
+                    reasonCode=reason(t), subject=subject, participant=participants)
+        if t["origin"] in encounters:
+            team["encounter"] = {"reference": "urn:uuid:" + t["origin"]}
+        teams[t["team"]] = team
+        append(team)
+    for r in obj["referrals"]:
+        seen = [v["encounter"] for v in r["visits"]]
         order = dict(resourceType="ServiceRequest", id=r["referral"], intent="order",
                      status="completed" if seen else ("revoked" if r["closed"] else "active"),
-                     subject=subject, authoredOn=period["start"], reasonCode=reason,
+                     subject=subject, authoredOn=stamp(r["ordered"]), reasonCode=reason(r),
                      code={"text": r["visit"]["service"]})
+        requester = who(r["origin"])
         if requester:
             order["requester"] = requester
         if seen:
-            member = encounters[seen[0]]["participant"][0]["individual"]
-            order["performer"] = [member]
-            teams[r["team"]]["participant"].append({
-                "member": member, "role": [{"text": r["visit"]["role"]}],
-                "period": dict(period, start=stamp(r["times"][seen[0]]))})
+            order["performer"] = [who(seen[0])]
         for key in seen:
             enc = encounters[key]
             enc.setdefault("basedOn", []).append({"reference": "urn:uuid:" + r["referral"]})
@@ -86,8 +90,10 @@ def export_care(out: Path, formats: list[str]) -> dict:
     """Read one accepted patient at a time. IDs come from the live Synthea record."""
     want_csv = bool({"csv", "all"}.intersection(formats))
     want_fhir = bool({"fhir", "all"}.intersection(formats))
+    labels = {k: v["label"] for k, v in json.loads(
+        (out / "care_network.json").read_text(encoding="utf8"))["services"].items()}
     stats = Counter()
-    roles = Counter()
+    roles, clinics, levels, sizes = Counter(), Counter(), Counter(), Counter()
     with ExitStack() as stack:
         writers = {}
         if want_csv:
@@ -105,44 +111,49 @@ def export_care(out: Path, formats: list[str]) -> dict:
         trace = stack.enter_context((out / "care_events.ndjson").open(encoding="utf8"))
         for line in trace:
             obj = json.loads(line)
-            pid, rows = obj["patient"], obj["referrals"] + obj.get("diagnoses", [])
+            pid = obj["patient"]
             stats["patients"] += 1
-            if want_fhir and rows:
-                fhir_links(out / "fhir" / (pid + ".json"), pid, rows)
-            teams = set()
-            for r in rows:
-                team, rid, code = r["team"], r.get("referral"), r["code"]
-                start, stop = stamp(r["ordered"]), stamp(r["closed"])
-                if team not in teams:
-                    teams.add(team)
-                    emit("care_teams", team, pid, r["pathway"], code, r["origin"], start, stop)
-                    if r["referrer"]:
-                        emit("care_team_members", team, pid, "Diagnosing clinician",
-                             r["referrer"], start, stop)
-                if rid is None:
-                    stats["diagnosis_only_teams"] += 1
-                    continue
-                visit, seen = r["visit"], r["encounters"]
-                if seen:
-                    emit("care_team_members", team, pid, visit["role"], r["provider"],
-                         stamp(r["times"][seen[0]]), stop)
+            if want_fhir and (obj["referrals"] or obj["teams"]):
+                fhir_links(out / "fhir" / (pid + ".json"), pid, obj)
+            for eid, service, level, rule, facility_level in obj["services"]:
+                clinics[labels[service]] += 1
+                levels[level] += 1
+                emit("encounter_services", eid, pid, service, labels[service], level,
+                     facility_level, rule)
+            for t in obj["teams"]:
+                stop = stamp(t["closed"])
+                people = {m["provider"] for m in t["members"]}
+                sizes[min(len(people), 5)] += 1
+                emit("care_teams", t["team"], pid, t["pathway"], t["code"], t["origin"],
+                     stamp(t["ordered"]), stop, len(people),
+                     len({m["provider"] for m in t["members"] if m["active"]}))
+                for m in t["members"]:
+                    # A member who is no longer seen for the condition left at the last visit.
+                    emit("care_team_members", t["team"], pid, m["role"], m["provider"],
+                         stamp(m["start"]), stop if m["active"] else stamp(m["last"]),
+                         m["speciality"], m["organization"],
+                         m["encounters"], stamp(m["last"]), str(m["diagnosing"]).lower())
+            for r in obj["referrals"]:
+                rid, code, visit, seen = r["referral"], r["code"], r["visit"], r["visits"]
+                stop = stamp(r["closed"])
                 kind = "unknown"
                 if r["referrer"]:
                     kind = "follow_up" if r["referrer"] == r["provider"] else "referral"
-                emit("referrals", rid, team, pid, start, r["referrer"], r["provider"],
-                     visit["role"], r["organization"], code, visit["service"],
-                     seen[0] if seen else "", "seen" if seen else ("closed" if stop else "pending"),
-                     len(r["missed"]), kind)
+                emit("referrals", rid, r["team"], pid, stamp(r["ordered"]), r["referrer"],
+                     r["provider"], visit["role"], r["organization"], code, visit["service"],
+                     seen[0]["encounter"] if seen else "",
+                     "seen" if seen else ("closed" if stop else "pending"), len(r["missed"]), kind)
                 for missed in r["missed"]:
                     emit("missed_visits", pid, rid, stamp(missed), visit["role"], code)
-                for eid in seen:
-                    roles[visit["role"]] += 1
-                    emit("specialist_visits", eid, pid, stamp(r["times"][eid]), team, rid,
-                         r["provider"], r["providerName"], visit["role"], visit["specialty"],
-                         r["organization"], r["facility"], code, visit["service"])
-    if want_csv:
-        stats["team_encounter_links"] = link_team_encounters(out / "csv")
-    return {**stats, "visits_by_role": dict(roles)}
+                for v in seen:
+                    roles[v["role"]] += 1
+                    emit("specialist_visits", v["encounter"], pid, stamp(v["time"]), r["team"], rid,
+                         v["provider"], v["providerName"], v["role"], v["speciality"],
+                         v["organization"], v["facility"], code, visit["service"])
+    return {**stats, "visits_by_role": dict(roles),
+            "encounters_by_clinic": dict(clinics.most_common()),
+            "encounters_by_level": dict(levels),
+            "teams_by_member_count": {str(k): v for k, v in sorted(sizes.items())}}
 
 
 def link_team_encounters(folder: Path) -> int:

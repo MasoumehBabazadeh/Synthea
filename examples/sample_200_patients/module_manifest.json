@@ -19,6 +19,11 @@
   "variant": false,
   "why": "No Oman-specific parameter override"
  },
+ "Oman care network": {
+  "action": "native",
+  "source": "MOH Annual Health Report 2025; config/care_delivery.yaml; config/care_routing",
+  "why": "Every encounter is attributed to the MOH clinic and clinician that owns it"
+ },
  "Oman multidisciplinary care": {
   "action": "native",
   "source": "config/care_pathways.json",
@@ -32,6 +37,12 @@
   ],
   "base": "synthea",
   "blob": "da4470c473c088d031990251a46a352c1ca1b51d",
+  "bounded_durations": [
+   "Check_Bacteremia",
+   "Determine_Levofloxacin_Prophylaxis",
+   "Wait for Treatment",
+   "Wait for Discharge"
+  ],
   "condition_codes": {
    "409089005": "Febrile neutropenia (disorder)",
    "47318007": "Drug-induced neutropenia (disorder)",
@@ -39,7 +50,7 @@
    "91861009": "Acute myeloid leukemia (disorder)"
   },
   "dependencies": [],
-  "effective_sha256": "06da45df18b83cb547e8ea36fa017a146f9120600e2b0afbe83f6ca694817866",
+  "effective_sha256": "86b65689a55944f5bbf6b46704961f3d6556fa306a8bcaf69a05f197b8eac8d3",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
@@ -176,7 +187,7 @@
   "why": "No Oman-specific parameter override"
  },
  "allergies/immunotherapy.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
@@ -188,14 +199,14 @@
    "allergies/allergy_panel.json",
    "allergies/outgrow_env_allergies.json"
   ],
-  "effective_sha256": "9e2b94b2d7df92778d51ad2b1b0a09e24ec669027ee3e94b3457541575e68a31",
+  "effective_sha256": "e0c0ee37b7d9f96ac7f89b5897c98125692f1a6f716bc92731ca1a810854fe81",
   "kind": "submodule",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "A: MOH Annual Health Report 2025 Tables 7-16 to 7-19 (no such clinic); D: share treated",
   "state_count": 23,
   "variant": false,
-  "why": "No Oman-specific parameter override"
+  "why": "Upstream gives 75% of referred patients 60 allergen injections; the MOH clinic tables list no allergy or immunology clinic"
  },
  "allergies/outgrow_env_allergies.json": {
   "action": "keep",
@@ -429,13 +440,16 @@
   "why": "TIET-AI module with Oman onset/undiagnosed model"
  },
  "bone_marrow_transplant.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
   ],
   "base": "synthea",
   "blob": "63dccc7a92f5d6ef23c763237f58bead5cfdce78",
+  "bounded_durations": [
+   "Wait_for_Consultation"
+  ],
   "condition_codes": {
    "108631000119101": "History of autologous bone marrow transplant (situation)",
    "152621000119105": "History of allotransplantation of bone marrow (situation)",
@@ -443,14 +457,14 @@
    "698303004": "Awaiting transplantation of bone marrow (situation)"
   },
   "dependencies": [],
-  "effective_sha256": "5c87047528a8a37e89f0ec7321481cc36bb6e8b4832135dc7e7995f9d3a369f4",
+  "effective_sha256": "bd6c6c898220c6aea34f7cab50cd3816648ce7274a7a32e0acb6657055a287d5",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "D: a quarter of the mean (docs/METHODS.md)",
   "state_count": 33,
   "variant": true,
-  "why": "No Oman-specific parameter override"
+  "why": "Lower limit for normally distributed durations: upstream could draw a procedure that ends before it starts"
  },
  "breast_cancer.json": {
   "action": "oman",
@@ -536,25 +550,29 @@
   "why": "No Oman-specific parameter override"
  },
  "breast_cancer/surgery_therapy_breast.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
   ],
   "base": "synthea",
   "blob": "278b246d41ce2f45cbb02a8b9b488912834d87df",
+  "bounded_durations": [
+   "Lymph_Node Surgery",
+   "End_Lymph_Node_Surgery"
+  ],
   "condition_codes": {},
   "dependencies": [
    "breast_cancer/chemotherapy_breast.json"
   ],
-  "effective_sha256": "e12a67ae2c87b34b92a874638806e7154eb2dfc37b4399970ec0fdf568c37cd7",
+  "effective_sha256": "537d21116630a6283e7c2416ca56f16b9d1165e6c9b974316b446467a3effa6d",
   "kind": "submodule",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "D: a quarter of the mean (docs/METHODS.md)",
   "state_count": 48,
   "variant": false,
-  "why": "No Oman-specific parameter override"
+  "why": "Lower limit for normally distributed durations: upstream could draw a procedure that ends before it starts"
  },
  "breast_cancer/tnm_diagnosis.json": {
   "action": "keep",
@@ -576,7 +594,7 @@
   "why": "No Oman-specific parameter override"
  },
  "bronchitis.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
@@ -587,14 +605,14 @@
    "10509002": "Acute bronchitis (disorder)"
   },
   "dependencies": [],
-  "effective_sha256": "0a1f1d96751463a21ef9bd45d90c38f2c3244e91e5fe612937ffd41651e52069",
+  "effective_sha256": "67e2fe569fd7bdd17ec144bef59c84f6ce699c6639834e4731a6f0490c510a93",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (lower respiratory infections by age and sex)",
   "state_count": 41,
   "variant": false,
-  "why": "No Oman-specific parameter override"
+  "why": "Upstream US incidence of acute bronchitis gives more outpatient episodes than MOH records for lower respiratory infections; the chance of an infection is fitted to the reported episodes"
  },
  "cerebral_palsy.json": {
   "action": "keep",
@@ -644,14 +662,14 @@
    "204949001": "Renal dysplasia (disorder)"
   },
   "dependencies": [],
-  "effective_sha256": "d1e5a6d0f0ee8cb0fed0d4342e47bf016159c0707cac3dff625cf3ce1ec8e816",
+  "effective_sha256": "2dde480d00abfe131de31909d6530d1ee722294bfe239ed17b5ea9f501b5febc",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); D: coding of early CKD",
+  "source": "C: GBD 2021 (Oman CKD age-standardised prevalence ~9%); Alsuwaida 2010 (Saudi); A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on haemodialysis); D: coding of early CKD, symptom scores",
   "state_count": 35,
   "variant": false,
-  "why": "Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded"
+  "why": "Upstream US diabetic/hypertensive nephropathy progression yields ~25-35% coded CKD at 45+; GCC all-stage CKD ~8-10% of adults with stage 1-2 rarely coded; progression to end-stage disease fitted to MOH haemodialysis patients; symptom scores lowered because upstream scores send patients to urgent care weekly, which blocks dialysis sessions"
  },
  "cirrhosis.json": {
   "action": "vendor+oman",
@@ -773,14 +791,14 @@
    "contraceptives/patch_contraceptive.json",
    "contraceptives/ring_contraceptive.json"
   ],
-  "effective_sha256": "cd78ec832d0546d429129e25ce4923dd0fe4ae6ff346002153c83be8b1448f83",
+  "effective_sha256": "a40d957e4318bd8d7c28488cbcc3653e9759a9f32d807d3e64614bef40addd44",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users)",
+  "source": "A/C: Oman MICS 2014; NCSI fertility statistics; MOH Health Facts 2025 TFR 2.8; Muscat 2022 birth-spacing data (IUD 29%, implant 20% of users); A: MOH Annual Health Report 2025 Table 7-9 (birth-spacing clinics)",
   "state_count": 28,
   "variant": false,
-  "why": "Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8)"
+  "why": "Oman: low contraceptive prevalence among married women (~30% any method, ~20% modern), female sterilisation and vasectomy rare (TFR 2.8); the share of injections against pills and the time between two method choices are fitted to MOH birth-spacing clinic visits"
  },
  "contraceptives/clear_contraceptive.json": {
   "action": "keep",
@@ -1484,7 +1502,7 @@
   "why": "Lower coded dementia prevalence in GCC (diagnosis gap, family care)"
  },
  "dental_and_oral_examination.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
@@ -1502,14 +1520,14 @@
    "61804006": "Alveolitis of jaw (disorder)"
   },
   "dependencies": [],
-  "effective_sha256": "60deadfb59d6a33e830a9b7fc0d6bc28676a6c279902151176dc7cb6489206ac",
+  "effective_sha256": "ae81af19a63d7c46efb91dd400364e0559012d3edd45fa54b820181b9360b669",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
-  "state_count": 71,
+  "source": "A: MOH Annual Health Report 2025 Table 7-9 (544,787 dental clinic visits)",
+  "state_count": 72,
   "variant": false,
-  "why": "No Oman-specific parameter override"
+  "why": "Upstream sends every patient to the dentist after each routine examination (US recall practice); the share that attends is fitted to MOH dental clinic visits"
  },
  "dentures.json": {
   "action": "keep",
@@ -1705,7 +1723,7 @@
   "why": "No Oman-specific parameter override"
  },
  "dialysis.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
@@ -1716,14 +1734,14 @@
   "dependencies": [
    "anemia/anemia_sub.json"
   ],
-  "effective_sha256": "8a6546619c4f499ba9fd92a2cda09f5524ed917b47695bbdf56f0277951f2589",
+  "effective_sha256": "ec88d005349a06973ce49a557b3713ec4b1177ab9cb190eabbf401540b249f1b",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "A: MOH Annual Health Report 2025 Table 7-1 (2,842 patients on dialysis, 401,560 sessions, 11.8 sessions per patient per month)",
   "state_count": 17,
   "variant": true,
-  "why": "No Oman-specific parameter override"
+  "why": "Upstream starts dialysis at CKD stage 4 with a session every 3 days; in Oman renal replacement is for end-stage disease, 11.8 sessions per patient per month (one every 62 hours)"
  },
  "dme/wheelchair.json": {
   "action": "keep",
@@ -1766,7 +1784,7 @@
   "why": "No Oman-specific parameter override"
  },
  "ear_infections.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
@@ -1780,14 +1798,14 @@
    "medications/ear_infection_antibiotic.json",
    "medications/otc_pain_reliever.json"
   ],
-  "effective_sha256": "4da9c31b37a105fd3feb8af4aadcf769cadcb31ef7c3e4d79c89e5f43f671bc8",
+  "effective_sha256": "5deee5c7d57167cdeba251e9617ac5d1f52f7df1cde946687cd6f6d1fdd3ad6e",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (otitis media by age and sex)",
   "state_count": 16,
   "variant": false,
-  "why": "No Oman-specific parameter override"
+  "why": "Upstream US incidence of otitis media gives more outpatient episodes than MOH records; the chance of an infection is fitted to the reported episodes"
  },
  "encounter/anxiety_screening.json": {
   "action": "tune",
@@ -2047,7 +2065,7 @@
   "why": "No Oman-specific parameter override"
  },
  "female_reproduction.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
@@ -2056,14 +2074,14 @@
   "blob": "22d6facae39869ddb6af64876b9a4e3084bef3ca",
   "condition_codes": {},
   "dependencies": [],
-  "effective_sha256": "d519c7c8d466c978ec0d5ce354febca063c7cc8d17d9c43b61860cd198841f60",
+  "effective_sha256": "141defe2c0d06cedae8d7093aa411ba29bc5c5a307faeb9f897f14bce2e147c5",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
-  "state_count": 12,
+  "source": "B: age-specific fertility of Omani women 2023, NCSI as tabulated by the Gulf Labour Markets and Migration programme (15-19: 3.94, 20-24: 57.71, 25-29: 152.38, 30-34: 160.44, 35-39: 130.24, 40-44: 62.53, 45-49: 6.84 per 1,000; a total fertility rate of 2.87 against the 2.90 printed with them), scaled to the total fertility rate 2.8 of MOH Annual Health Report 2025 Table 1-2; the share that passes the gate is fitted per age band",
+  "state_count": 20,
   "variant": true,
-  "why": "No Oman-specific parameter override"
+  "why": "Upstream gives a sexually active woman without contraception a 19.3% chance of conceiving per cycle at every age and has no birth spacing: about four times the Omani birth rate, with a mean age at delivery of 35. An age gate after conception reproduces Omani fertility by age of mother"
  },
  "fibromyalgia.json": {
   "action": "keep",
@@ -2356,13 +2374,16 @@
   "why": "No Oman-specific parameter override"
  },
  "heart/avrr/outcomes.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
   ],
   "base": "synthea",
   "blob": "5f4d3fb3ad49ab471275a4fbc7e4ebd03c31ad8f",
+  "bounded_durations": [
+   "Reexploration procedure"
+  ],
   "condition_codes": {
    "129574000": "Postoperative myocardial infarction (disorder)",
    "129721000119106": "Acute renal failure on dialysis (disorder)",
@@ -2373,14 +2394,14 @@
    "65710008": "Acute respiratory failure (disorder)"
   },
   "dependencies": [],
-  "effective_sha256": "a1d9b71246ae78e48e04a219496629ebf4b3e2f46c117b9f096143a0a8398a1b",
+  "effective_sha256": "e8986f75b538e7211c1effb7b5141854503556cd8d78647479967d8737ff3f79",
   "kind": "submodule",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "D: a quarter of the mean (docs/METHODS.md)",
   "state_count": 32,
   "variant": false,
-  "why": "No Oman-specific parameter override"
+  "why": "Lower limit for normally distributed durations: upstream could draw a procedure that ends before it starts"
  },
  "heart/avrr/preoperative.json": {
   "action": "keep",
@@ -2404,13 +2425,16 @@
   "why": "No Oman-specific parameter override"
  },
  "heart/avrr/savrr_operation.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
   ],
   "base": "synthea",
   "blob": "cfb1e1f32060aef9ce371593eac7a9d387a27209",
+  "bounded_durations": [
+   "AV Replacement Procedure"
+  ],
   "condition_codes": {
    "119481000119105": "History of aortic valve repair (situation)",
    "1231000119100": "History of aortic valve replacement (situation)"
@@ -2419,14 +2443,14 @@
    "heart/avrr/intraop_meds_blood.json",
    "surgery/general_anesthesia.json"
   ],
-  "effective_sha256": "bea0ea2675468b81c42fdb0d64c7b80133faaab36f367cddc1d817db1c9c0514",
+  "effective_sha256": "4d87918d906ee3869b483eca621a4fe5e1de615e228752ca262c8e94479493f0",
   "kind": "submodule",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "D: a quarter of the mean (docs/METHODS.md)",
   "state_count": 25,
   "variant": false,
-  "why": "No Oman-specific parameter override"
+  "why": "Lower limit for normally distributed durations: upstream could draw a procedure that ends before it starts"
  },
  "heart/avrr/savrr_postop.json": {
   "action": "keep",
@@ -3104,13 +3128,18 @@
   "why": "No Oman-specific parameter override"
  },
  "heart/tavr/operation.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
   ],
   "base": "synthea",
   "blob": "69306b2f806d40174be6e606dfbf570eea17697e",
+  "bounded_durations": [
+   "Anesthesia",
+   "Transfemoral TAVR",
+   "TAVR"
+  ],
   "condition_codes": {
    "1231000119100": "History of aortic valve replacement (situation)"
   },
@@ -3118,14 +3147,14 @@
    "heart/avrr/intraop_meds_blood.json",
    "heart/tavr/alt_access.json"
   ],
-  "effective_sha256": "302da398444e5201875aec8f484164edc6853b36694efa28116aefcb3acc9006",
+  "effective_sha256": "0edadbc7fa9f192f77f4d12b9bfdc65b643b80c1057e4c148fcced0ad5c9af4c",
   "kind": "submodule",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "D: a quarter of the mean (docs/METHODS.md)",
   "state_count": 15,
   "variant": false,
-  "why": "No Oman-specific parameter override"
+  "why": "Lower limit for normally distributed durations: upstream could draw a procedure that ends before it starts"
  },
  "heart/tavr/operative_status.json": {
   "action": "keep",
@@ -3147,13 +3176,16 @@
   "why": "No Oman-specific parameter override"
  },
  "heart/tavr/outcomes.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
   ],
   "base": "synthea",
   "blob": "7a0668c15f8ca147dad551820121a2f8482ac86e",
+  "bounded_durations": [
+   "Reexploration procedure"
+  ],
   "condition_codes": {
    "129574000": "Postoperative myocardial infarction (disorder)",
    "129721000119106": "Acute renal failure on dialysis (disorder)",
@@ -3163,14 +3195,14 @@
    "65710008": "Acute respiratory failure (disorder)"
   },
   "dependencies": [],
-  "effective_sha256": "82770eeb3e2169521d001063fa65c6f9371b26c7e0e680e7ad97faaae36678e4",
+  "effective_sha256": "3c8f5c2062689fa84944fb1dfcfd260f1ee9090924086028da3bfba408c93adf",
   "kind": "submodule",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "D: a quarter of the mean (docs/METHODS.md)",
   "state_count": 29,
   "variant": false,
-  "why": "No Oman-specific parameter override"
+  "why": "Lower limit for normally distributed durations: upstream could draw a procedure that ends before it starts"
  },
  "heart/tavr/postop.json": {
   "action": "keep",
@@ -3778,14 +3810,14 @@
    "medications/otc_pain_reliever.json",
    "snf/skilled_nursing_facility.json"
   ],
-  "effective_sha256": "a4e008993cc2fbcc8edfc2b0ad6f6487e7018cd0a273bc85a3b2fece690eccf4",
+  "effective_sha256": "a5cec824f43bb4b40acdcfc227c148ffae68891e98e49af7f752bbb8246001a7",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "C: WHO; D",
+  "source": "C: WHO; D (firearms). A: MOH Annual Health Report 2025 Tables 9-3/9-4, Injuries (all injuries)",
   "state_count": 200,
   "variant": false,
-  "why": "Firearm injuries are very rare in Oman"
+  "why": "Firearm injuries are very rare in Oman; injuries seen as outpatients fitted to the report (upstream US rates gave about three times as many)"
  },
  "injuries/broken_jaw.json": {
   "action": "keep",
@@ -3816,27 +3848,31 @@
   "why": "No Oman-specific parameter override"
  },
  "kidney_transplant.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
   ],
   "base": "synthea",
   "blob": "fd4fe85c96d518481f75a9d778183975f5d38273",
+  "bounded_durations": [
+   "Kidney Transplant",
+   "Wait for Consultation"
+  ],
   "condition_codes": {
    "161665007": "History of renal transplant (situation)",
    "213150003": "Kidney transplant failure and rejection (disorder)",
    "698306007": "Awaiting transplantation of kidney (situation)"
   },
   "dependencies": [],
-  "effective_sha256": "2fdffc035a2ed079a627c8f53aab202fbd9d60d0e6f7807837fc72ad8b87ca1a",
+  "effective_sha256": "cc7058fd7ed735456dbee3835208641a6f6b77a82ce5d1358095b0bc5b5adb23",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
-  "state_count": 59,
+  "source": "A: MOH Annual Health Report 2025 Table 8-55 (38 kidney transplants), Table 7-1 (2,842 on haemodialysis), Table 7-22 (301 on peritoneal dialysis); D: share derived (38 a year against about 3,143 / 7 new patients a year, five in six alive after the wait)",
+  "state_count": 60,
   "variant": true,
-  "why": "No Oman-specific parameter override"
+  "why": "Upstream transplants every patient about five years after stage 4 kidney disease; Oman did 38 kidney transplants in 2025 for some 3,100 patients on dialysis"
  },
  "lung_cancer.json": {
   "action": "tune",
@@ -4725,6 +4761,111 @@
   "state_count": 41,
   "why": "Registry-derived cancer incidence"
  },
+ "oman_outpatient_course.json": {
+  "action": "new",
+  "base": "oman",
+  "condition_codes": {},
+  "dependencies": [],
+  "effective_sha256": "cb0a29cc8324568155bd4ca67a997965345906e3c16a63ca3862d648468eb2cc",
+  "kind": "module",
+  "source": "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (rates), 7-2, 1-3 (per-Omani basis), Figures 7-12, 7-13 (referrals, waiting time); D: diagnoses within a row (config/epidemiology/outpatient_morbidity.yaml)",
+  "state_count": 32,
+  "why": "Closes outpatient problems that last longer than a few days"
+ },
+ "oman_outpatient_morbidity.json": {
+  "action": "new",
+  "base": "oman",
+  "condition_codes": {
+   "10743008": "Irritable bowel syndrome (disorder)",
+   "126485001": "Urticaria (disorder)",
+   "128045006": "Cellulitis (disorder)",
+   "14302001": "Amenorrhea (finding)",
+   "14760008": "Constipation (finding)",
+   "1482004": "Cyst of meibomian gland (disorder)",
+   "15188001": "Hearing loss (disorder)",
+   "162031009": "Indigestion (finding)",
+   "162290004": "Dry eyes (finding)",
+   "17741008": "Acute tonsillitis (disorder)",
+   "18070006": "Impacted cerumen (disorder)",
+   "193462001": "Insomnia (disorder)",
+   "198130006": "Female pelvic inflammatory disease (disorder)",
+   "21522001": "Abdominal pain (finding)",
+   "241929008": "Acute allergic reaction (disorder)",
+   "249366005": "Bleeding from nose (finding)",
+   "25064002": "Headache (finding)",
+   "25374005": "Inflammation of stomach and intestine (disorder)",
+   "266599000": "Dysmenorrhea (disorder)",
+   "271807003": "Eruption of skin (disorder)",
+   "271939006": "Vaginal discharge (finding)",
+   "276433004": "Insect bite - wound (disorder)",
+   "279039007": "Low back pain (disorder)",
+   "29857009": "Chest pain (finding)",
+   "301354004": "Pain of ear (finding)",
+   "30800001": "Vaginitis (disorder)",
+   "3135009": "Otitis externa (disorder)",
+   "34014006": "Viral disease (disorder)",
+   "34840004": "Tendinitis (disorder)",
+   "386661006": "Fever (finding)",
+   "386692008": "Menorrhagia (finding)",
+   "38907003": "Varicella (disorder)",
+   "39021009": "Disorder of refraction (disorder)",
+   "396232000": "Inguinal hernia (disorder)",
+   "396347007": "Umbilical hernia (disorder)",
+   "399153001": "Vertigo (finding)",
+   "40275004": "Contact dermatitis (disorder)",
+   "404640003": "Dizziness (finding)",
+   "41256004": "Presbyopia (disorder)",
+   "41446000": "Blepharitis (disorder)",
+   "41652007": "Pain in eye (finding)",
+   "418290006": "Itching (finding)",
+   "422400008": "Vomiting (disorder)",
+   "422587007": "Nausea (finding)",
+   "45326000": "Pain of shoulder region (finding)",
+   "4556007": "Gastritis (disorder)",
+   "45913009": "Laryngitis (disorder)",
+   "473460002": "Allergic conjunctivitis (disorder)",
+   "47382004": "Dermatophytosis (disorder)",
+   "48277006": "Impetigo (disorder)",
+   "48694002": "Anxiety (finding)",
+   "49650001": "Dysuria (finding)",
+   "49727002": "Cough (finding)",
+   "50563003": "Seborrheic dermatitis (disorder)",
+   "53430007": "Pain of breast (finding)",
+   "54150009": "Upper respiratory infection (disorder)",
+   "56317004": "Alopecia (disorder)",
+   "57190000": "Myopia (disorder)",
+   "57676002": "Pain of joint (finding)",
+   "60862001": "Tinnitus (finding)",
+   "61582004": "Allergic rhinitis (disorder)",
+   "62315008": "Diarrhea (finding)",
+   "68235000": "Nasal congestion (finding)",
+   "68566005": "Urinary tract infectious disease (disorder)",
+   "68962001": "Muscle pain (finding)",
+   "70153002": "Hemorrhoids (disorder)",
+   "71906005": "Paronychia (disorder)",
+   "76742009": "Postmenopausal bleeding (finding)",
+   "78164000": "Feeding problem (finding)",
+   "79890006": "Loss of appetite (finding)",
+   "80182007": "Irregular periods (finding)",
+   "80313002": "Palpitations (finding)",
+   "81680005": "Neck pain (finding)",
+   "82272006": "Common cold (disorder)",
+   "84229001": "Fatigue (finding)",
+   "88616000": "Acne vulgaris (disorder)",
+   "89164003": "Breast lump (finding)",
+   "90834002": "Pain in limb (finding)",
+   "91487003": "Diaper rash (disorder)",
+   "95570007": "Kidney stone (disorder)",
+   "9826008": "Conjunctivitis (disorder)",
+   "9991008": "Abdominal colic (finding)"
+  },
+  "dependencies": [],
+  "effective_sha256": "c0f96a3563e2387026cd262b193204fea9412b2badec54c6a6898d1c3c45b353",
+  "kind": "module",
+  "source": "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (rates), 7-2, 1-3 (per-Omani basis), Figures 7-12, 7-13 (referrals, waiting time); D: diagnoses within a row (config/epidemiology/outpatient_morbidity.yaml)",
+  "state_count": 807,
+  "why": "Common outpatient presentations by condition, age and sex"
+ },
  "oman_ovarian_cancer.json": {
   "action": "new",
   "base": "oman",
@@ -4778,6 +4919,17 @@
   "source": "A: STEPS 2025 consanguinity; B: Oman genetic blood disorder surveys",
   "state_count": 56,
   "why": "Consanguinity-adjusted inherited blood disorders"
+ },
+ "oman_specialist_referral.json": {
+  "action": "new",
+  "base": "oman",
+  "condition_codes": {},
+  "dependencies": [],
+  "effective_sha256": "c60971a0061c47c3cc450862fbadede36630adfc3bf8c4bccacbccc4a12d9a9d",
+  "kind": "module",
+  "source": "A: MOH Annual Health Report 2025 Tables 9-3, 9-4 (rates), 7-2, 1-3 (per-Omani basis), Figures 7-12, 7-13 (referrals, waiting time); D: diagnoses within a row (config/epidemiology/outpatient_morbidity.yaml)",
+  "state_count": 13,
+  "why": "Specialist visits of patients referred from general practice"
  },
  "oman_stomach_cancer.json": {
   "action": "new",
@@ -4847,14 +4999,14 @@
    "82423001": "Chronic pain (finding)"
   },
   "dependencies": [],
-  "effective_sha256": "9f5cff56b1bee18364416640f6b5cd205ba22a1175be2091afeb6b3fb5badf05",
+  "effective_sha256": "a1bf3e40423b54aca1537032bf548403613bb117fef94252fd782298a91563f4",
   "kind": "module",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "C: UNODC World Drug Report 2024 (GCC); D",
+  "source": "C: UNODC World Drug Report 2024 (GCC); A: MOH Annual Health Report 2025 Table 8-41 (5,205 visits); D",
   "state_count": 63,
   "variant": false,
-  "why": "Opioid misuse / addiction is rare in Oman; opioids tightly controlled"
+  "why": "Opioid misuse / addiction is rare in Oman; opioids tightly controlled; entry into misuse is fitted to MOH visits for substance use"
  },
  "osteoarthritis.json": {
   "action": "keep",
@@ -5301,23 +5453,26 @@
   "why": "US risk-equation events x0.944"
  },
  "surgery/general_anesthesia.json": {
-  "action": "keep",
+  "action": "tune",
   "available": [
    "synthea",
    "tietai"
   ],
   "base": "synthea",
   "blob": "0abd5d30b84289641551fc247aa855084b3452d6",
+  "bounded_durations": [
+   "Anesthesia Submodule"
+  ],
   "condition_codes": {},
   "dependencies": [],
-  "effective_sha256": "543f02782453928c1d37a589b7975fd2772ced2bba0d6fd64d90ca662027f1a0",
+  "effective_sha256": "58c0733c13dea3347c27469289d1132215cb91be1d9a459ee0d175582a738435",
   "kind": "submodule",
   "override": false,
   "revision": "0857400eacbbecc5a67c7d05740efa227d22db39",
-  "source": "synthea",
+  "source": "D: a quarter of the mean (docs/METHODS.md)",
   "state_count": 33,
   "variant": true,
-  "why": "No Oman-specific parameter override"
+  "why": "Lower limit for normally distributed durations: upstream could draw a procedure that ends before it starts"
  },
  "total_joint_replacement.json": {
   "action": "keep",

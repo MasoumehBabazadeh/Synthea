@@ -1,0 +1,81 @@
+table_no,pdf_page,report_page,year,nationality,category_code,category,parent_code,sector,number,pct_of_category_total_printed
+4-3,128,4-5,2025,All nationalities,1,Health Administrators,,Total (all sectors),1151,
+4-3,128,4-5,2025,All nationalities,1,Health Administrators,,Private Sector,993,86%
+4-3,128,4-5,2025,All nationalities,1,Health Administrators,,Governmental Non-MOH,35,3%
+4-3,128,4-5,2025,All nationalities,1,Health Administrators,,Ministry of Health,123,11%
+4-3,128,4-5,2025,All nationalities,2,Doctors,,Total (all sectors),12021,
+4-3,128,4-5,2025,All nationalities,2,Doctors,,Private Sector,3475,29%
+4-3,128,4-5,2025,All nationalities,2,Doctors,,Governmental Non-MOH,636,5%
+4-3,128,4-5,2025,All nationalities,2,Doctors,,Ministry of Health,7910,66%
+4-3,128,4-5,2025,All nationalities,2.1,Consultants,2,Total (all sectors),1424,
+4-3,128,4-5,2025,All nationalities,2.1,Consultants,2,Private Sector,380,27%
+4-3,128,4-5,2025,All nationalities,2.1,Consultants,2,Governmental Non-MOH,272,19%
+4-3,128,4-5,2025,All nationalities,2.1,Consultants,2,Ministry of Health,772,54%
+4-3,128,4-5,2025,All nationalities,2.2,Specialists,2,Total (all sectors),4499,
+4-3,128,4-5,2025,All nationalities,2.2,Specialists,2,Private Sector,1747,39%
+4-3,128,4-5,2025,All nationalities,2.2,Specialists,2,Governmental Non-MOH,257,6%
+4-3,128,4-5,2025,All nationalities,2.2,Specialists,2,Ministry of Health,2495,55%
+4-3,128,4-5,2025,All nationalities,2.3,General Practitioners (GP),2,Total (all sectors),6098,
+4-3,128,4-5,2025,All nationalities,2.3,General Practitioners (GP),2,Private Sector,1348,22%
+4-3,128,4-5,2025,All nationalities,2.3,General Practitioners (GP),2,Governmental Non-MOH,107,2%
+4-3,128,4-5,2025,All nationalities,2.3,General Practitioners (GP),2,Ministry of Health,4643,76%
+4-3,128,4-5,2025,All nationalities,3,Dentists,,Total (all sectors),1841,
+4-3,128,4-5,2025,All nationalities,3,Dentists,,Private Sector,1473,80%
+4-3,128,4-5,2025,All nationalities,3,Dentists,,Governmental Non-MOH,19,1%
+4-3,128,4-5,2025,All nationalities,3,Dentists,,Ministry of Health,349,19%
+4-3,128,4-5,2025,All nationalities,4,Pharmacists,,Total (all sectors),4191,
+4-3,128,4-5,2025,All nationalities,4,Pharmacists,,Private Sector,2873,69%
+4-3,128,4-5,2025,All nationalities,4,Pharmacists,,Governmental Non-MOH,184,4%
+4-3,128,4-5,2025,All nationalities,4,Pharmacists,,Ministry of Health,1134,27%
+4-3,128,4-5,2025,All nationalities,5,Nurses,,Total (all sectors),24437,
+4-3,128,4-5,2025,All nationalities,5,Nurses,,Private Sector,5014,21%
+4-3,128,4-5,2025,All nationalities,5,Nurses,,Governmental Non-MOH,2007,8%
+4-3,128,4-5,2025,All nationalities,5,Nurses,,Ministry of Health,17416,71%
+4-3,128,4-5,2025,All nationalities,6,Medical / Health Assistants,,Total (all sectors),1675,
+4-3,128,4-5,2025,All nationalities,6,Medical / Health Assistants,,Private Sector,353,21%
+4-3,128,4-5,2025,All nationalities,6,Medical / Health Assistants,,Governmental Non-MOH,14,1%
+4-3,128,4-5,2025,All nationalities,6,Medical / Health Assistants,,Ministry of Health,1308,78%
+4-3,128,4-5,2025,All nationalities,7,Physiotherapists,,Total (all sectors),910,
+4-3,128,4-5,2025,All nationalities,7,Physiotherapists,,Private Sector,457,50%
+4-3,128,4-5,2025,All nationalities,7,Physiotherapists,,Governmental Non-MOH,41,5%
+4-3,128,4-5,2025,All nationalities,7,Physiotherapists,,Ministry of Health,412,45%
+4-3,128,4-5,2025,All nationalities,8,Sanitary Inspectors/Supervisors,,Total (all sectors),148,
+4-3,128,4-5,2025,All nationalities,8,Sanitary Inspectors/Supervisors,,Private Sector,0,0%
+4-3,128,4-5,2025,All nationalities,8,Sanitary Inspectors/Supervisors,,Governmental Non-MOH,0,0%
+4-3,128,4-5,2025,All nationalities,8,Sanitary Inspectors/Supervisors,,Ministry of Health,148,100%
+4-3,128,4-5,2025,All nationalities,9,Radiographers,,Total (all sectors),1382,
+4-3,128,4-5,2025,All nationalities,9,Radiographers,,Private Sector,401,29%
+4-3,128,4-5,2025,All nationalities,9,Radiographers,,Governmental Non-MOH,97,7%
+4-3,128,4-5,2025,All nationalities,9,Radiographers,,Ministry of Health,884,64%
+4-3,128,4-5,2025,All nationalities,10,Laboratory Technicians,,Total (all sectors),2985,
+4-3,128,4-5,2025,All nationalities,10,Laboratory Technicians,,Private Sector,859,29%
+4-3,128,4-5,2025,All nationalities,10,Laboratory Technicians,,Governmental Non-MOH,228,8%
+4-3,128,4-5,2025,All nationalities,10,Laboratory Technicians,,Ministry of Health,1898,64%
+4-3,128,4-5,2025,All nationalities,11,Asst. Pharmacists,,Total (all sectors),1628,
+4-3,128,4-5,2025,All nationalities,11,Asst. Pharmacists,,Private Sector,451,28%
+4-3,128,4-5,2025,All nationalities,11,Asst. Pharmacists,,Governmental Non-MOH,22,1%
+4-3,128,4-5,2025,All nationalities,11,Asst. Pharmacists,,Ministry of Health,1155,71%
+4-3,128,4-5,2025,All nationalities,12,Medical Orderlies,,Total (all sectors),2632,
+4-3,128,4-5,2025,All nationalities,12,Medical Orderlies,,Private Sector,476,18%
+4-3,128,4-5,2025,All nationalities,12,Medical Orderlies,,Governmental Non-MOH,277,11%
+4-3,128,4-5,2025,All nationalities,12,Medical Orderlies,,Ministry of Health,1879,71%
+4-3,128,4-5,2025,All nationalities,13,Other Para-Medical Staff,,Total (all sectors),4351,
+4-3,128,4-5,2025,All nationalities,13,Other Para-Medical Staff,,Private Sector,1715,39%
+4-3,128,4-5,2025,All nationalities,13,Other Para-Medical Staff,,Governmental Non-MOH,342,8%
+4-3,128,4-5,2025,All nationalities,13,Other Para-Medical Staff,,Ministry of Health,2294,53%
+4-3,128,4-5,2025,All nationalities,14,Other Technical Staff,,Total (all sectors),1776,
+4-3,128,4-5,2025,All nationalities,14,Other Technical Staff,,Private Sector,873,49%
+4-3,128,4-5,2025,All nationalities,14,Other Technical Staff,,Governmental Non-MOH,208,12%
+4-3,128,4-5,2025,All nationalities,14,Other Technical Staff,,Ministry of Health,695,39%
+4-3,128,4-5,2025,All nationalities,15,Other Support Staff,,Total (all sectors),17457,
+4-3,128,4-5,2025,All nationalities,15,Other Support Staff,,Private Sector,9682,55%
+4-3,128,4-5,2025,All nationalities,15,Other Support Staff,,Governmental Non-MOH,1051,6%
+4-3,128,4-5,2025,All nationalities,15,Other Support Staff,,Ministry of Health,6724,39%
+4-3,128,4-5,2025,All nationalities,16,Teachers/Tutors,,Total (all sectors),408,
+4-3,128,4-5,2025,All nationalities,16,Teachers/Tutors,,Private Sector,8,2%
+4-3,128,4-5,2025,All nationalities,16,Teachers/Tutors,,Governmental Non-MOH,389,95%
+4-3,128,4-5,2025,All nationalities,16,Teachers/Tutors,,Ministry of Health,11,3%
+4-3,128,4-5,2025,All nationalities,,Grand Total,,Total (all sectors),78993,
+4-3,128,4-5,2025,All nationalities,,Grand Total,,Private Sector,29103,37%
+4-3,128,4-5,2025,All nationalities,,Grand Total,,Governmental Non-MOH,5550,7%
+4-3,128,4-5,2025,All nationalities,,Grand Total,,Ministry of Health,44340,56%

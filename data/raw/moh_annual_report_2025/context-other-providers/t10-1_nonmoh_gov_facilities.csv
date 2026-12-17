@@ -1,0 +1,91 @@
+table_no,pdf_page,report_page,section,item,provider,year,value,note
+10-1,507,10-2,Hospitals,Number,Medical City Hospital for Military and Security Services,2025,6,
+10-1,507,10-2,Hospitals,Number,Medical City Hospital for Military and Security Services,2024,6,
+10-1,507,10-2,Hospitals,Number,Petroleum Development Oman,2025,,cell shaded grey in report
+10-1,507,10-2,Hospitals,Number,Petroleum Development Oman,2024,0,
+10-1,507,10-2,Hospitals,Number,Sultan Qaboos University Hospital,2025,1,
+10-1,507,10-2,Hospitals,Number,Sultan Qaboos University Hospital,2024,1,
+10-1,507,10-2,Hospitals,Number,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,1,
+10-1,507,10-2,Hospitals,Number,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,1,
+10-1,507,10-2,Hospitals,Number,Total,2025,8,
+10-1,507,10-2,Hospitals,Number,Total,2024,8,
+10-1,507,10-2,Hospitals,Beds,Medical City Hospital for Military and Security Services,2025,1105,
+10-1,507,10-2,Hospitals,Beds,Medical City Hospital for Military and Security Services,2024,1018,
+10-1,507,10-2,Hospitals,Beds,Petroleum Development Oman,2025,,cell shaded grey in report
+10-1,507,10-2,Hospitals,Beds,Petroleum Development Oman,2024,0,
+10-1,507,10-2,Hospitals,Beds,Sultan Qaboos University Hospital,2025,445,
+10-1,507,10-2,Hospitals,Beds,Sultan Qaboos University Hospital,2024,444,
+10-1,507,10-2,Hospitals,Beds,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,101,
+10-1,507,10-2,Hospitals,Beds,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,101,
+10-1,507,10-2,Hospitals,Beds,Total,2025,1651,
+10-1,507,10-2,Hospitals,Beds,Total,2024,1563,
+10-1,507,10-2,Hospital beds by specialty,Surgery,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-1,507,10-2,Hospital beds by specialty,Surgery,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-1,507,10-2,Hospital beds by specialty,Surgery,Petroleum Development Oman,2025,,cell shaded grey in report
+10-1,507,10-2,Hospital beds by specialty,Surgery,Petroleum Development Oman,2024,0,
+10-1,507,10-2,Hospital beds by specialty,Surgery,Sultan Qaboos University Hospital,2025,100,
+10-1,507,10-2,Hospital beds by specialty,Surgery,Sultan Qaboos University Hospital,2024,102,
+10-1,507,10-2,Hospital beds by specialty,Surgery,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,25,
+10-1,507,10-2,Hospital beds by specialty,Surgery,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,25,
+10-1,507,10-2,Hospital beds by specialty,Surgery,Total,2025,125,
+10-1,507,10-2,Hospital beds by specialty,Surgery,Total,2024,127,
+10-1,507,10-2,Hospital beds by specialty,Medicine,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-1,507,10-2,Hospital beds by specialty,Medicine,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-1,507,10-2,Hospital beds by specialty,Medicine,Petroleum Development Oman,2025,,cell shaded grey in report
+10-1,507,10-2,Hospital beds by specialty,Medicine,Petroleum Development Oman,2024,0,
+10-1,507,10-2,Hospital beds by specialty,Medicine,Sultan Qaboos University Hospital,2025,128,
+10-1,507,10-2,Hospital beds by specialty,Medicine,Sultan Qaboos University Hospital,2024,56,
+10-1,507,10-2,Hospital beds by specialty,Medicine,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,58,
+10-1,507,10-2,Hospital beds by specialty,Medicine,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,58,
+10-1,507,10-2,Hospital beds by specialty,Medicine,Total,2025,186,
+10-1,507,10-2,Hospital beds by specialty,Medicine,Total,2024,114,
+10-1,507,10-2,Hospital beds by specialty,Obstet. & Gynae,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-1,507,10-2,Hospital beds by specialty,Obstet. & Gynae,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-1,507,10-2,Hospital beds by specialty,Obstet. & Gynae,Petroleum Development Oman,2025,,cell shaded grey in report
+10-1,507,10-2,Hospital beds by specialty,Obstet. & Gynae,Petroleum Development Oman,2024,0,
+10-1,507,10-2,Hospital beds by specialty,Obstet. & Gynae,Sultan Qaboos University Hospital,2025,40,
+10-1,507,10-2,Hospital beds by specialty,Obstet. & Gynae,Sultan Qaboos University Hospital,2024,38,
+10-1,507,10-2,Hospital beds by specialty,Obstet. & Gynae,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,0,
+10-1,507,10-2,Hospital beds by specialty,Obstet. & Gynae,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,0,
+10-1,507,10-2,Hospital beds by specialty,Obstet. & Gynae,Total,2025,40,
+10-1,507,10-2,Hospital beds by specialty,Obstet. & Gynae,Total,2024,38,
+10-1,507,10-2,Hospital beds by specialty,Paediatrics,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-1,507,10-2,Hospital beds by specialty,Paediatrics,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-1,507,10-2,Hospital beds by specialty,Paediatrics,Petroleum Development Oman,2025,,cell shaded grey in report
+10-1,507,10-2,Hospital beds by specialty,Paediatrics,Petroleum Development Oman,2024,0,
+10-1,507,10-2,Hospital beds by specialty,Paediatrics,Sultan Qaboos University Hospital,2025,103,
+10-1,507,10-2,Hospital beds by specialty,Paediatrics,Sultan Qaboos University Hospital,2024,72,
+10-1,507,10-2,Hospital beds by specialty,Paediatrics,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,0,
+10-1,507,10-2,Hospital beds by specialty,Paediatrics,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,0,
+10-1,507,10-2,Hospital beds by specialty,Paediatrics,Total,2025,103,
+10-1,507,10-2,Hospital beds by specialty,Paediatrics,Total,2024,72,
+10-1,507,10-2,Hospital beds by specialty,Others,Medical City Hospital for Military and Security Services,2025,,blank in report
+10-1,507,10-2,Hospital beds by specialty,Others,Medical City Hospital for Military and Security Services,2024,,blank in report
+10-1,507,10-2,Hospital beds by specialty,Others,Petroleum Development Oman,2025,,cell shaded grey in report
+10-1,507,10-2,Hospital beds by specialty,Others,Petroleum Development Oman,2024,0,
+10-1,507,10-2,Hospital beds by specialty,Others,Sultan Qaboos University Hospital,2025,74,
+10-1,507,10-2,Hospital beds by specialty,Others,Sultan Qaboos University Hospital,2024,176,
+10-1,507,10-2,Hospital beds by specialty,Others,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,18,
+10-1,507,10-2,Hospital beds by specialty,Others,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,18,
+10-1,507,10-2,Hospital beds by specialty,Others,Total,2025,92,
+10-1,507,10-2,Hospital beds by specialty,Others,Total,2024,194,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number,Medical City Hospital for Military and Security Services,2025,74,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number,Medical City Hospital for Military and Security Services,2024,74,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number,Petroleum Development Oman,2025,11,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number,Petroleum Development Oman,2024,11,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number,Sultan Qaboos University Hospital,2025,1,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number,Sultan Qaboos University Hospital,2024,2,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,0,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,0,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number,Total,2025,86,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number,Total,2024,87,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number of Observation Beds,Medical City Hospital for Military and Security Services,2025,797,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number of Observation Beds,Medical City Hospital for Military and Security Services,2024,797,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number of Observation Beds,Petroleum Development Oman,2025,36,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number of Observation Beds,Petroleum Development Oman,2024,36,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number of Observation Beds,Sultan Qaboos University Hospital,2025,0,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number of Observation Beds,Sultan Qaboos University Hospital,2024,0,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number of Observation Beds,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2025,0,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number of Observation Beds,Sultan Qaboos Comprehensive Cancer Care and Research Centre,2024,0,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number of Observation Beds,Total,2025,833,
+10-1,507,10-2,Dispensaries / Primary Health Care Centres,Number of Observation Beds,Total,2024,833,

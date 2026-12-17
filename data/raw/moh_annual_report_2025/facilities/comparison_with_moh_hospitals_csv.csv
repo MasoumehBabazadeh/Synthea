@@ -1,0 +1,70 @@
+reference_name,reference_governorate,reference_wilayat,reference_beds,reference_level,status,report_institution,report_governorate,report_wilayat_as_printed,report_type,report_beds,table_no,pdf_page,issues
+Royal Hospital,Muscat,Bawshar,630,tertiary,matched_hospital,Royal Hospital,Muscat,Bawshar,national_referral_governorate_hospital,748,3-3,77,beds differ (reference 630 vs report 748)
+Khoula Hospital,Muscat,Muttrah,510,tertiary,matched_hospital,Khawlah Hospital,Muscat,Mutrah,national_referral_governorate_hospital,501,3-3,76,beds differ (reference 510 vs report 501)
+Al Nahdha Hospital,Muscat,Muscat,180,tertiary,matched_hospital,An Nahdah Hospital,Muscat,Mutrah,national_referral_governorate_hospital,157,3-3,76,beds differ (reference 180 vs report 157); wilayat differs (reference Muscat vs report lists it under Mutrah)
+Sultan Qaboos University Hospital,Muscat,As Seeb,700,tertiary,in_reference_not_in_report_chapter_3,,,,,,,,Not an MOH institution; Chapter 3 lists MOH institutions only
+Al Masarra Hospital,Muscat,Bawshar,190,tertiary,matched_hospital,Al Masarra Hospital,Muscat,Al Amrat,national_referral_governorate_hospital,185,3-3,76,beds differ (reference 190 vs report 185); wilayat differs (reference Bawshar vs report lists it under Al Amrat)
+Ibn Sina Hospital,Muscat,Bawshar,60,secondary,in_reference_not_in_report_chapter_3,,,,,,,,No institution of this name in Table 3-3 (Muscat)
+As Seeb Hospital,Muscat,As Seeb,150,secondary,type_mismatch_not_a_hospital_in_report,As Seeb Extended Health center,Muscat,As Seeb,extended_health_centre,,3-3,77,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+Al Amrat Hospital,Muscat,Al Amrat,80,secondary,type_mismatch_not_a_hospital_in_report,Al Amrat Health Center,Muscat,Al Amrat,health_centre_without_beds,,3-3,76,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+Qurayyat Hospital,Muscat,Qurayyat,60,secondary,matched_hospital,Qurayyat Hospital,Muscat,Qurayyat,local_hospital,31,3-3,77,"beds differ (reference 60 vs report 31); reference level ""secondary"" but report type is local hospital (report definition: primary care plus inpatient observation)"
+Royal Oman Police Hospital,Muscat,As Seeb,120,secondary,in_reference_not_in_report_chapter_3,,,,,,,,Not an MOH institution; Chapter 3 lists MOH institutions only
+Sohar Hospital,North Al Batinah,Sohar,520,tertiary,matched_hospital,Sohar Hospital,Al Batinah North,Sohar,governorate_hospital,469,3-8,92,beds differ (reference 520 vs report 469)
+Shinas Hospital,North Al Batinah,Shinas,60,secondary,type_mismatch_not_a_hospital_in_report,Shinas Extended Health Center,Al Batinah North,Shinas,extended_health_centre,8,3-8,92,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+Saham Hospital,North Al Batinah,Saham,80,secondary,matched_hospital,Saham Hospital,Al Batinah North,Saham,wilayat_hospital,55,3-8,92,beds differ (reference 80 vs report 55)
+Al Khaburah Hospital,North Al Batinah,Al Khaburah,80,secondary,type_mismatch_not_a_hospital_in_report,Al Khaburah Extended Health Center,Al Batinah North,Al Khaburah,extended_health_centre,,3-8,93,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+As Suwayq Hospital,North Al Batinah,As Suwayq,100,secondary,type_mismatch_not_a_hospital_in_report,As Suwayq Extended Health Center,Al Batinah North,As Suwayq,extended_health_centre,,3-8,93,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+Liwa Hospital,North Al Batinah,Liwa,40,secondary,type_mismatch_not_a_hospital_in_report,Liwa Extended Health Center,Al Batinah North,Liwa,extended_health_centre,,3-8,92,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+Ar Rustaq Hospital,South Al Batinah,Ar Rustaq,280,tertiary,matched_hospital,Ar Rustaq Hospital,Al Batinah South,Al Rustaq,governorate_hospital,217,3-9,96,beds differ (reference 280 vs report 217)
+Barka Hospital,South Al Batinah,Barka,80,secondary,type_mismatch_not_a_hospital_in_report,Barka Extended Health Center,Al Batinah South,Barka,extended_health_centre,,3-9,96,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+Nakhal Hospital,South Al Batinah,Nakhal,30,secondary,type_mismatch_not_a_hospital_in_report,Nakhal Health Center (with beds),Al Batinah South,Nakhal,health_centre_with_beds,1,3-9,96,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+Al Musanaah Hospital,South Al Batinah,Al Musanaah,40,secondary,type_mismatch_not_a_hospital_in_report,Al Musanaah Extended Health Center,Al Batinah South,Al Musanaah,extended_health_centre,,3-9,96,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+Nizwa Hospital,Ad Dakhiliyah,Nizwa,350,tertiary,matched_hospital,Nizwa Hospital,Ad Dakhliyah,Nizwa,governorate_hospital,368,3-7,88,beds differ (reference 350 vs report 368)
+Bahla Hospital,Ad Dakhiliyah,Bahla,90,secondary,matched_hospital,Bahla Hospital,Ad Dakhliyah,Bahla,wilayat_hospital,58,3-7,88,beds differ (reference 90 vs report 58)
+Samail Hospital,Ad Dakhiliyah,Samail,90,secondary,matched_hospital,Samail Hospital,Ad Dakhliyah,Samail,wilayat_hospital,93,3-7,89,beds differ (reference 90 vs report 93)
+Izki Hospital,Ad Dakhiliyah,Izki,40,secondary,matched_hospital,Izki Hospital,Ad Dakhliyah,Izki,local_hospital,25,3-7,89,"beds differ (reference 40 vs report 25); reference level ""secondary"" but report type is local hospital (report definition: primary care plus inpatient observation)"
+Adam Hospital,Ad Dakhiliyah,Adam,30,secondary,matched_hospital,Adam Hospital,Ad Dakhliyah,Adam,local_hospital,30,3-7,89,"reference level ""secondary"" but report type is local hospital (report definition: primary care plus inpatient observation)"
+Al Hamra Hospital,Ad Dakhiliyah,Al Hamra,30,secondary,type_mismatch_not_a_hospital_in_report,Al Hamra Health Center (with beds),Ad Dakhliyah,Al Hamra,health_centre_with_beds,,3-7,88,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+Sultan Qaboos Hospital,Dhofar,Salalah,500,tertiary,matched_hospital,As Sultan Qaboos Hospital,Dhofar,Salalah,governorate_hospital,515,3-4,80,beds differ (reference 500 vs report 515)
+Salalah Mother and Child Hospital,Dhofar,Salalah,150,secondary,in_reference_not_in_report_chapter_3,,,,,,,,No institution of this name in Table 3-4 (Dhofar)
+Taqah Hospital,Dhofar,Taqah,30,secondary,matched_hospital,Taqah Hospital,Dhofar,Taqah,local_hospital,25,3-4,80,"beds differ (reference 30 vs report 25); reference level ""secondary"" but report type is local hospital (report definition: primary care plus inpatient observation)"
+Mirbat Hospital,Dhofar,Mirbat,30,secondary,matched_hospital,Mirbat Hospital,Dhofar,Mirbat,local_hospital,20,3-4,80,"beds differ (reference 30 vs report 20); reference level ""secondary"" but report type is local hospital (report definition: primary care plus inpatient observation)"
+Thumrait Hospital,Dhofar,Thumrait,30,secondary,matched_hospital,Thumrayt Hospital,Dhofar,Thumrayt,local_hospital,2,3-4,80,"beds differ (reference 30 vs report 2); reference level ""secondary"" but report type is local hospital (report definition: primary care plus inpatient observation)"
+Ibra Hospital,North Ash Sharqiyah,Ibra,250,tertiary,matched_hospital,Ibra Hospital,Ash Sharqiyah North,Ibra,governorate_hospital,190,3-11,100,beds differ (reference 250 vs report 190)
+Al Mudaybi Hospital,North Ash Sharqiyah,Al Mudaybi,40,secondary,type_mismatch_not_a_hospital_in_report,Al Mudaybi Health Center,Ash Sharqiyah North,Al Mudaybi,health_centre_without_beds,,3-11,100,"Report lists no hospital of this name; nearest same-named MOH institution in that wilayat is shown (name-based pairing by the extractor, not stated in the report)"
+Sinaw Hospital,North Ash Sharqiyah,Sinaw,40,secondary,matched_hospital,Sinaw Hospital,Ash Sharqiyah North,Sinaw,wilayat_hospital,89,3-11,100,beds differ (reference 40 vs report 89)
+Sur Hospital,South Ash Sharqiyah,Sur,300,tertiary,matched_hospital,Sur Hospital,Ash Sharqiyah South,Sur,governorate_hospital,184,3-10,98,beds differ (reference 300 vs report 184)
+Jaalan Bani Bu Ali Hospital,South Ash Sharqiyah,Jaalan Bani Bu Ali,80,secondary,matched_hospital,Jaalan Bani Bu Ali Hospital,Ash Sharqiyah South,Jaalan bani bu Ali,wilayat_hospital,89,3-10,98,beds differ (reference 80 vs report 89)
+Masirah Hospital,South Ash Sharqiyah,Masirah,20,secondary,matched_hospital,Masirah Hospital,Ash Sharqiyah South,Masirah,local_hospital,40,3-10,98,"beds differ (reference 20 vs report 40); reference level ""secondary"" but report type is local hospital (report definition: primary care plus inpatient observation)"
+Ibri Hospital,Ad Dhahirah,Ibri,300,tertiary,matched_hospital,Ibri Hospital,Adh Dhahirah,Ibri,governorate_hospital,249,3-12,102,beds differ (reference 300 vs report 249)
+Yanqul Hospital,Ad Dhahirah,Yanqul,30,secondary,matched_hospital,Yanqul Hospital,Adh Dhahirah,Yanqul,local_hospital,12,3-12,102,"beds differ (reference 30 vs report 12); reference level ""secondary"" but report type is local hospital (report definition: primary care plus inpatient observation)"
+Al Buraimi Hospital,Al Buraimi,Al Buraimi,200,tertiary,matched_hospital,Al Buraymi Hospital,Al Buraymi,Al Buraymi,governorate_hospital,144,3-6,86,beds differ (reference 200 vs report 144)
+Khasab Hospital,Musandam,Khasab,90,secondary,matched_hospital,Khasab Hospital,Musandam,Khasab,governorate_hospital,102,3-5,84,"beds differ (reference 90 vs report 102); reference level ""secondary"" but report type is governorate hospital (report definition: secondary and tertiary care)"
+Daba Hospital,Musandam,Daba,40,secondary,matched_hospital,Daba Hospital,Musandam,Daba,local_hospital,40,3-5,84,"reference level ""secondary"" but report type is local hospital (report definition: primary care plus inpatient observation)"
+Haima Hospital,Al Wusta,Haima,30,secondary,matched_hospital,Hayma Hospital,Al Wusta,Hayma,governorate_hospital,40,3-13,104,"beds differ (reference 30 vs report 40); reference level ""secondary"" but report type is governorate hospital (report definition: secondary and tertiary care)"
+Ad Duqm Hospital,Al Wusta,Ad Duqm,30,secondary,matched_hospital,Ad Duqm Hospital,Al Wusta,Ad Duqm,local_hospital,17,3-13,104,"beds differ (reference 30 vs report 17); reference level ""secondary"" but report type is local hospital (report definition: primary care plus inpatient observation)"
+,,,,,in_report_missing_from_reference,Ar Rahmah Hospital,Muscat,Mutrah,local_hospital,24,3-3,76,
+,,,,,in_report_missing_from_reference,Muscat Taafi Center,Muscat,Al Amrat,governorate_hospital_addiction_centre,170,3-3,76,
+,,,,,in_report_missing_from_reference,Madinat Al Haqq Hospital,Dhofar,Taqah,local_hospital,14,3-4,80,
+,,,,,in_report_missing_from_reference,Tawi Atayr (Local Hospital),Dhofar,Mirbat,local_hospital,13,3-4,80,
+,,,,,in_report_missing_from_reference,Rakhyut Hospital,Dhofar,Rakhyut,local_hospital,18,3-4,80,
+,,,,,in_report_missing_from_reference,Al Mazyunah Hospital,Dhofar,Al Mazuynah,wilayat_hospital,36,3-4,81,
+,,,,,in_report_missing_from_reference,Muqshin Hospital,Dhofar,Muqshin,local_hospital,8,3-4,81,
+,,,,,in_report_missing_from_reference,Shalim Hospital,Dhofar,Shalim wa juzor al Hallniyat,local_hospital,16,3-4,81,
+,,,,,in_report_missing_from_reference,Sadah Hospital,Dhofar,Sadah,local_hospital,18,3-4,81,
+,,,,,in_report_missing_from_reference,Bukha Hospital,Musandam,Bukha,local_hospital,16,3-5,84,
+,,,,,in_report_missing_from_reference,Wadi Al Jizzi Hospital,Al Buraymi,Al Buraymi,local_hospital,6,3-6,86,
+,,,,,in_report_missing_from_reference,Al Jabal Al Akhdar Hospital,Ad Dakhliyah,AL Jabal Alakhdar,local_hospital,25,3-7,88,
+,,,,,in_report_missing_from_reference,Wadi Hibi Hospital,Al Batinah North,Sohar,local_hospital,18,3-8,92,
+,,,,,in_report_missing_from_reference,Wadi As Sarami Hospital,Al Batinah North,Al Khaburah,local_hospital,9,3-8,93,
+,,,,,in_report_missing_from_reference,Wadi Al Hawasinah Hospital,Al Batinah North,Al Khaburah,local_hospital,9,3-8,93,
+,,,,,in_report_missing_from_reference,Wadi Bani Ghafir Hospital,Al Batinah South,Al Rustaq,local_hospital,6,3-9,96,
+,,,,,in_report_missing_from_reference,Wadi Al Haymli Hospital,Al Batinah South,Al Rustaq,local_hospital,10,3-9,96,
+,,,,,in_report_missing_from_reference,Wadi Bani Kharus Hospital,Al Batinah South,Al Awabi,local_hospital,17,3-9,96,
+,,,,,in_report_missing_from_reference,Wadi Mistal Hospital,Al Batinah South,Nakhal,local_hospital,6,3-9,96,
+,,,,,in_report_missing_from_reference,Jaalan Bani Bu Hasan Hospital,Ash Sharqiyah South,Jaalan bani bu Hasan,local_hospital,41,3-10,98,
+,,,,,in_report_missing_from_reference,Samad Ash Shan Hospital,Ash Sharqiyah North,Al Mudaybi,local_hospital,24,3-11,100,
+,,,,,in_report_missing_from_reference,Bidiyah Hospital,Ash Sharqiyah North,Bidiyah,local_hospital,24,3-11,100,
+,,,,,in_report_missing_from_reference,Wadi Bani Khalid Hospital,Ash Sharqiyah North,Wadi bani Khalid,local_hospital,17,3-11,100,
+,,,,,in_report_missing_from_reference,Wadi Dama Wa At Taiyin Hospital,Ash Sharqiyah North,Dima wa at Taiyin,local_hospital,26,3-11,100,
+,,,,,in_report_missing_from_reference,Al Jazir Hospital,Al Wusta,Al Jazir,local_hospital,23,3-13,104,

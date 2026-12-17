@@ -12,7 +12,6 @@ import org.mitre.synthea.modules.LifecycleModule;
 import org.mitre.synthea.export.CSVConstants;
 import org.mitre.synthea.helpers.Config;
 import org.mitre.synthea.helpers.RandomNumberGenerator;
-import org.mitre.synthea.helpers.Utilities;
 import java.util.Map;
 import org.mitre.synthea.world.agents.Person;
 import org.mitre.synthea.world.concepts.HealthRecord;
@@ -50,13 +49,13 @@ public final class OmanGenerator extends Generator {
   // the fallback target for unrelated renewals from another disease module.
   static final class CareRecord extends HealthRecord {
     final transient Set<UUID> closedVisits = new HashSet<>();
+    /** Clinic that handled each encounter, for the service and care team exports. */
+    final transient Map<UUID, Network.Assignment> services = new java.util.HashMap<>();
     private final transient Person patient;
-    private final transient CareModule.Settings settings;
 
-    CareRecord(Person p, CareModule.Settings settings) {
+    CareRecord(Person p) {
       super(p);
       patient = p;
-      this.settings = settings;
       HealthRecord base = p.record;
       encounters = base.encounters;
       present = base.present;
@@ -72,6 +71,19 @@ public final class OmanGenerator extends Generator {
       Observation obs = super.observation(time, type, value);
       panel.add(patient, currentEncounter(time), obs);
       return obs;
+    }
+
+    // Closing a problem by attribute also closes whatever episode of that code is open. A
+    // module whose clock is behind (a referral follow-up, a three-day symptom) would close
+    // an episode that another module starts later in the same step, before its start date.
+    // That episode is not the caller's: leave it open for its own module to close.
+    @Override
+    public void conditionEnd(long time, String primaryCode) {
+      Entry open = present.get(primaryCode);
+      if (open != null && open.start > time) {
+        return;
+      }
+      super.conditionEnd(time, primaryCode);
     }
 
     // Modules can process a backdated discontinuation after another module
@@ -91,68 +103,6 @@ public final class OmanGenerator extends Generator {
           return;
         }
       }
-    }
-
-    // At closure the reason and diagnoses are known. Route the actual encounter
-    // before native billing and export, preserving dedicated referral visits.
-    @Override
-    public void encounterEnd(long time, EncounterType type) {
-      if (settings != null && (type == EncounterType.AMBULATORY
-          || type == EncounterType.OUTPATIENT || type == EncounterType.VIRTUAL)) {
-        for (int i = encounters.size() - 1; i >= 0; i--) {
-          Encounter e = encounters.get(i);
-          if (!e.ended && EncounterType.fromString(e.type) == type) {
-            if (!closedVisits.contains(e.uuid)) {
-              assignLead(e, type);
-            }
-            break;
-          }
-        }
-      }
-      super.encounterEnd(time, type);
-    }
-
-    private String specialty(Code code, long time) {
-      return code.system != null && code.system.toUpperCase(java.util.Locale.ROOT).contains("SNOMED")
-          ? settings.lead(code.code, patient, time) : null;
-    }
-
-    private void assignLead(Encounter e, EncounterType type) {
-      // A documented primary reason takes precedence over incidental diagnoses.
-      String lead = e.reason == null ? null : specialty(e.reason, e.start);
-      if (e.reason == null) {
-        for (Entry condition : e.conditions) {
-          if (condition.codes.isEmpty()) {
-            continue;
-          }
-          String candidate = specialty(condition.codes.get(0), e.start);
-          if (candidate != null) {
-            if (lead != null && !lead.equals(candidate)) {
-              return;
-            }
-            lead = candidate;
-          }
-        }
-      }
-      if (lead == null) {
-        return;
-      }
-      var doctor = settings.select(patient, "HOSPITAL", lead);
-      var site = doctor.getOrganization();
-      if (e.clinician != doctor) {
-        doctor.incrementEncounters();
-      }
-      if (e.provider != site) {
-        site.incrementEncounters(type, Utilities.getYear(e.start));
-      }
-      for (Procedure procedure : e.procedures) {
-        if (procedure.clinician == e.clinician && procedure.provider == e.provider) {
-          procedure.clinician = doctor;
-          procedure.provider = site;
-        }
-      }
-      e.provider = site;
-      e.clinician = doctor;
     }
 
     // Some SNOMED codes occur both as a procedure and as a care plan. Synthea
@@ -209,7 +159,7 @@ public final class OmanGenerator extends Generator {
       if (person.hasMultipleRecords || person.lossOfCareEnabled) {
         throw new IllegalStateException("Oman care requires a unified health record");
       }
-      person.record = person.defaultRecord = new CareRecord(person, settings);
+      person.record = person.defaultRecord = new CareRecord(person);
       int lifecycle = 0;
       while (lifecycle < person.currentModules.size()
           && !(person.currentModules.get(lifecycle) instanceof LifecycleModule)) {
@@ -224,6 +174,18 @@ public final class OmanGenerator extends Generator {
       }
     }
     super.updatePerson(person);
+    // A death scheduled inside the engine's last step falls after the snapshot. The patient
+    // is alive on the reference date, yet the engine certifies the death when the step is
+    // over. Nothing dated after the snapshot belongs to the record.
+    if (person.alive(stop - 1)) {
+      person.record.encounters.removeIf(e -> e.start >= stop);
+    }
+    // The whole chart is known now: send each encounter to the clinic that owns its problem.
+    // The network decides clinic, institution and clinician for every encounter; the lead
+    // specialty of a diagnosis (care_pathways.json) heads its pathway visits.
+    if (settings != null && person.record instanceof CareRecord chart) {
+      settings.network.routeAll(person, chart.services);
+    }
     // The upstream export clock adds a whole step after the last update.
     // Bound the snapshot by the simulation end and existing coverage so the
     // C-CDA summary cannot create a claim in a subsequent insurance period.
@@ -251,6 +213,9 @@ public final class OmanGenerator extends Generator {
       Config.set("oman.snapshot", Long.toString(options.endTime - 1));
       CareModule.Settings settings = args[6].isEmpty() ? null : new Gson().fromJson(
           Files.readString(Path.of(args[6])), CareModule.Settings.class);
+      if (settings != null) {
+        settings.network = new Gson().fromJson(Files.readString(Path.of(args[7])), Network.class);
+      }
       PopulationProfile population = new Gson().fromJson(Files.readString(
           Path.of(args[0]).resolveSibling("population_profile.json")), PopulationProfile.class);
       if (population.max_age != 84 + population.age85plus.length) {
@@ -260,7 +225,7 @@ public final class OmanGenerator extends Generator {
       OmanGenerator generator = new OmanGenerator(options, settings, population);
       Path output = Files.createDirectories(Path.of(Config.get("exporter.baseDirectory")));
       if (settings != null) {
-        Files.writeString(output.resolve("care_roster.json"), new Gson().toJson(settings.roster));
+        Files.writeString(output.resolve("care_roster.json"), new Gson().toJson(settings.network.roster));
       }
       generator.run();
       if (generator.stats.get("alive").get() != options.population) {
